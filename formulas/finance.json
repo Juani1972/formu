@@ -920,8 +920,8 @@
      "id": "a",
      "symbol": "a",
      "label": {
-      "es": "Alquiler mensual",
-      "en": "Monthly rent"
+      "es": "Cuota mensual",
+      "en": "Monthly payment"
      },
      "default": "700"
     },
@@ -1007,8 +1007,8 @@
      "id": "g",
      "symbol": "g",
      "label": {
-      "es": "Ganancia o valor final",
-      "en": "Final value"
+      "es": "Valor final (con lo invertido)",
+      "en": "Final value (including the investment)"
      },
      "default": "13000"
     }
@@ -1041,8 +1041,8 @@
      "id": "g",
      "symbol": "g",
      "label": {
-      "es": "Ganancia o valor final",
-      "en": "Final value"
+      "es": "Valor final (con lo invertido)",
+      "en": "Final value (including the investment)"
      },
      "default": "13000"
     },
@@ -1064,7 +1064,7 @@
     "es": "Rentabilidad real descontando la inflación",
     "en": "Real return after inflation"
    },
-   "latex": "r_{r}=100\\left(\\frac{1+\\frac{r}{100}}{1+\\frac{\\pi }{100}}-1\\right)",
+   "latex": "r_{r}=100\\left(\\frac{1+\\frac{r}{100}}{1+\\frac{f}{100}}-1\\right)",
    "expression": "100*((1+r/100)/(1+p/100)-1)",
    "result": {
     "symbol": "rᵣ",
@@ -1083,7 +1083,7 @@
     },
     {
      "id": "p",
-     "symbol": "π",
+     "symbol": "f",
      "label": {
       "es": "Inflación anual",
       "en": "Annual inflation"
@@ -1100,7 +1100,7 @@
     "es": "Poder adquisitivo tras la inflación",
     "en": "Purchasing power after inflation"
    },
-   "latex": "M=\\frac{C}{\\left(1+\\frac{\\pi }{100}\\right)^{n}}",
+   "latex": "M=\\frac{C}{\\left(1+\\frac{f}{100}\\right)^{n}}",
    "expression": "c/(1+p/100)^n",
    "result": {
     "symbol": "M",
@@ -1118,7 +1118,7 @@
     },
     {
      "id": "p",
-     "symbol": "π",
+     "symbol": "f",
      "label": {
       "es": "Inflación anual",
       "en": "Annual inflation"
@@ -1144,7 +1144,7 @@
     "es": "Precio futuro con inflación",
     "en": "Future price with inflation"
    },
-   "latex": "M=q\\left(1+\\frac{\\pi }{100}\\right)^{n}",
+   "latex": "M=q\\left(1+\\frac{f}{100}\\right)^{n}",
    "expression": "q*(1+p/100)^n",
    "result": {
     "symbol": "M",
@@ -1155,14 +1155,14 @@
      "id": "q",
      "symbol": "q",
      "label": {
-      "es": "Precio sin IVA",
-      "en": "Price before VAT"
+      "es": "Precio actual",
+      "en": "Current price"
      },
      "default": "100"
     },
     {
      "id": "p",
-     "symbol": "π",
+     "symbol": "f",
      "label": {
       "es": "Inflación anual",
       "en": "Annual inflation"
@@ -1314,8 +1314,8 @@
      "id": "d",
      "symbol": "d",
      "label": {
-      "es": "Descuento 1",
-      "en": "Discount 1"
+      "es": "Descuento",
+      "en": "Discount"
      },
      "unit": "%",
      "default": "20"
@@ -1349,8 +1349,8 @@
      "id": "k",
      "symbol": "k",
      "label": {
-      "es": "Coste variable por unidad",
-      "en": "Variable cost per unit"
+      "es": "Coste",
+      "en": "Cost"
      },
      "default": "10"
     }
@@ -1383,8 +1383,8 @@
      "id": "k",
      "symbol": "k",
      "label": {
-      "es": "Coste variable por unidad",
-      "en": "Variable cost per unit"
+      "es": "Coste",
+      "en": "Cost"
      },
      "default": "10"
     }
@@ -1408,8 +1408,8 @@
      "id": "k",
      "symbol": "k",
      "label": {
-      "es": "Coste variable por unidad",
-      "en": "Variable cost per unit"
+      "es": "Coste",
+      "en": "Cost"
      },
      "default": "10"
     },

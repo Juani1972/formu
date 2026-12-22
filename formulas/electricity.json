@@ -958,8 +958,8 @@
      "id": "q",
      "symbol": "q",
      "label": {
-      "es": "Carga 1",
-      "en": "Charge 1"
+      "es": "Carga",
+      "en": "Charge"
      },
      "unit": "C",
      "default": "0.000001"
@@ -997,8 +997,8 @@
      "id": "q",
      "symbol": "q",
      "label": {
-      "es": "Carga 1",
-      "en": "Charge 1"
+      "es": "Carga",
+      "en": "Charge"
      },
      "unit": "C",
      "default": "0.000001"
@@ -1961,8 +1961,8 @@
      "id": "l",
      "symbol": "L",
      "label": {
-      "es": "Longitud del conductor",
-      "en": "Conductor length"
+      "es": "Longitud del solenoide",
+      "en": "Solenoid length"
      },
      "unit": "m",
      "default": "0.5"
@@ -2067,7 +2067,7 @@
   {
    "id": "inverting_amplifier_output",
    "title": {
-    "es": "Ganancia de un amplificador inversor",
+    "es": "Tensión de salida de un amplificador inversor",
     "en": "Inverting amplifier output"
    },
    "latex": "V=\\frac{-V_{2}R_f}{R_{1}}",

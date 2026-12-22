@@ -1044,8 +1044,8 @@
      "id": "p",
      "symbol": "p",
      "label": {
-      "es": "Proporción p",
-      "en": "Proportion p"
+      "es": "Probabilidad de acierto",
+      "en": "Probability of success"
      },
      "default": "0.1"
     },
@@ -1110,8 +1110,8 @@
      "id": "p",
      "symbol": "p",
      "label": {
-      "es": "Proporción p",
-      "en": "Proportion p"
+      "es": "Probabilidad de acierto",
+      "en": "Probability of success"
      },
      "default": "0.2"
     },
@@ -1143,8 +1143,8 @@
      "id": "l",
      "symbol": "λ",
      "label": {
-      "es": "Media de sucesos",
-      "en": "Mean number of events"
+      "es": "Sucesos por unidad de tiempo",
+      "en": "Events per unit of time"
      },
      "default": "3"
     },
@@ -1238,8 +1238,8 @@
      "id": "p",
      "symbol": "p",
      "label": {
-      "es": "Proporción p",
-      "en": "Proportion p"
+      "es": "Probabilidad de acierto",
+      "en": "Probability of success"
      },
      "default": "0.5"
     }
@@ -1271,8 +1271,8 @@
      "id": "p",
      "symbol": "p",
      "label": {
-      "es": "Proporción p",
-      "en": "Proportion p"
+      "es": "Probabilidad de acierto",
+      "en": "Probability of success"
      },
      "default": "0.5"
     }

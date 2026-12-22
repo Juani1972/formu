@@ -513,7 +513,7 @@
     "en": "Height from two angles (unreachable base)"
    },
    "latex": "H=\\frac{d}{\\frac{1}{\\tan\\left(\\alpha \\right)}-\\frac{1}{\\tan\\left(\\beta \\right)}}",
-   "expression": "d/(1/tan(A*pi/180)-1/tan(B*pi/180))",
+   "expression": "d/(cos(A*pi/180)/sin(A*pi/180)-cos(B*pi/180)/sin(B*pi/180))",
    "result": {
     "symbol": "H",
     "unit": ""
@@ -663,7 +663,7 @@
     "en": "Tangent of a sum"
    },
    "latex": "y=\\frac{\\tan\\left(\\alpha \\right)+\\tan\\left(\\beta \\right)}{1-\\tan\\left(\\alpha \\right)\\,\\tan\\left(\\beta \\right)}",
-   "expression": "(tan(A*pi/180)+tan(B*pi/180))/(1-tan(A*pi/180)*tan(B*pi/180))",
+   "expression": "sin((A+B)*pi/180)/cos((A+B)*pi/180)",
    "result": {
     "symbol": "y",
     "unit": ""
@@ -751,7 +751,7 @@
     "en": "Tangent of a double angle"
    },
    "latex": "y=\\frac{2\\,\\tan\\left(\\alpha \\right)}{1-\\tan^{2}\\left(\\alpha \\right)}",
-   "expression": "2*tan(A*pi/180)/(1-tan(A*pi/180)^2)",
+   "expression": "sin(2*A*pi/180)/cos(2*A*pi/180)",
    "result": {
     "symbol": "y",
     "unit": ""
@@ -879,7 +879,7 @@
     "en": "Cotangent"
    },
    "latex": "y=\\frac{1}{\\tan\\left(\\alpha \\right)}",
-   "expression": "1/tan(A*pi/180)",
+   "expression": "cos(A*pi/180)/sin(A*pi/180)",
    "result": {
     "symbol": "y",
     "unit": ""

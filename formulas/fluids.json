@@ -245,8 +245,8 @@
      "id": "S",
      "symbol": "S",
      "label": {
-      "es": "Sección 1",
-      "en": "Section 1"
+      "es": "Sección",
+      "en": "Cross-section"
      },
      "unit": "m²",
      "default": "0.03"
@@ -1075,8 +1075,8 @@
      "id": "h",
      "symbol": "h",
      "label": {
-      "es": "Profundidad",
-      "en": "Depth"
+      "es": "Altura de elevación",
+      "en": "Pumping head"
      },
      "unit": "m",
      "default": "10"
@@ -1147,8 +1147,8 @@
      "id": "p0",
      "symbol": "p₀",
      "label": {
-      "es": "Presión en la superficie",
-      "en": "Surface pressure"
+      "es": "Presión a nivel del mar",
+      "en": "Sea-level pressure"
      },
      "unit": "Pa",
      "default": "101325"
@@ -1167,8 +1167,8 @@
      "id": "h",
      "symbol": "h",
      "label": {
-      "es": "Profundidad",
-      "en": "Depth"
+      "es": "Altitud",
+      "en": "Altitude"
      },
      "unit": "m",
      "default": "2000"
