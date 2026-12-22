@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "finance",
+    "icon": "savings",
+    "title": {
+      "es": "Finanzas",
+      "en": "Finance"
+    }
+  },
+  "formulas": [
+    {
+      "id": "compound_interest",
+      "title": {
+        "es": "Interés compuesto",
+        "en": "Compound interest"
+      },
+      "latex": "C_f=C\\left(1+\\frac{i}{100}\\right)^{n}",
+      "expression": "c*(1+i/100)^n",
+      "result": {
+        "symbol": "C",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "c",
+          "label": {
+            "es": "Capital inicial",
+            "en": "Initial capital"
+          },
+          "default": "1000"
+        },
+        {
+          "id": "i",
+          "label": {
+            "es": "Interés anual",
+            "en": "Annual rate"
+          },
+          "unit": "%",
+          "default": "3"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Años",
+            "en": "Years"
+          },
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "id": "loan_payment",
+      "title": {
+        "es": "Cuota mensual de un préstamo",
+        "en": "Monthly loan payment"
+      },
+      "latex": "M=\\frac{C\\,r}{1-(1+r)^{-12n}},\\; r=\\tfrac{i}{1200}",
+      "expression": "c*(i/1200)/(1-(1+i/1200)^(-12*n))",
+      "result": {
+        "symbol": "M",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "c",
+          "label": {
+            "es": "Importe",
+            "en": "Amount"
+          },
+          "default": "150000"
+        },
+        {
+          "id": "i",
+          "label": {
+            "es": "Interés anual (TIN)",
+            "en": "Annual nominal rate"
+          },
+          "unit": "%",
+          "default": "3"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Años",
+            "en": "Years"
+          },
+          "default": "25"
+        }
+      ],
+      "note": {
+        "es": "Cuota constante (sistema francés), sin comisiones ni seguros.",
+        "en": "Constant payment, without fees or insurance."
+      }
+    },
+    {
+      "id": "percent_change",
+      "title": {
+        "es": "Variación porcentual",
+        "en": "Percentage change"
+      },
+      "latex": "\\Delta=\\frac{b-a}{a}\\cdot 100",
+      "expression": "(b-a)/a*100",
+      "result": {
+        "symbol": "Δ",
+        "unit": "%"
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Valor inicial",
+            "en": "Initial value"
+          },
+          "default": "80"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Valor final",
+            "en": "Final value"
+          },
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "id": "discount",
+      "title": {
+        "es": "Precio con descuento",
+        "en": "Discounted price"
+      },
+      "latex": "P_f=P\\left(1-\\frac{d}{100}\\right)",
+      "expression": "p*(1-d/100)",
+      "result": {
+        "symbol": "P",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "p",
+          "label": {
+            "es": "Precio",
+            "en": "Price"
+          },
+          "default": "60"
+        },
+        {
+          "id": "d",
+          "label": {
+            "es": "Descuento",
+            "en": "Discount"
+          },
+          "unit": "%",
+          "default": "20"
+        }
+      ]
+    }
+  ]
+}

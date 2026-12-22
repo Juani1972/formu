@@ -1,0 +1,26 @@
+# formu
+
+Catálogo público de **FormulaLab**: fórmulas, plantillas, guías y mensajes de error. La app lo descarga
+de la rama `main`, así que un cambio aquí llega a los usuarios sin recompilar.
+
+## Cambiar algo
+
+1. Edita el JSON que quieras.
+2. Recalcula el manifiesto: `.\herramientas\manifest.ps1` (Windows) o `python3 herramientas/manifest.py`.
+3. `git add -A`, `git commit` y `git push`.
+
+Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
+
+| Archivo | Contenido |
+|---|---|
+| `manifest.json` | Versión, SHA-256 y tamaño de cada archivo (lo escribe el script) |
+| `formulas/*.json` | Una materia por archivo. Para añadir otra, crea un archivo nuevo |
+| `templates.json` | Plantillas: `kind` es `integral`, `system`, `plot` o `calc`; `{a}` es el hueco del campo `a` |
+| `guides/guides.json` | Guías paso a paso: `scope` es `integral`, `system`, `plot`, `calc` o `general` |
+| `guides/symbols.json` | Ayuda de cada símbolo |
+| `errors_xx.json` | Errores en lenguaje claro; crea `errors_fr.json`, etc. para otros idiomas |
+
+- **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
+- **`id` de los campos de una fórmula:** una letra, o una letra y un número (`m`, `v0`), igual que en `expression`.
+- **`latex`:** en JSON la barra se escribe doble: `\\frac{a}{b}`.
+- **`minAppVersion`** (en el manifiesto): súbelo solo si el catálogo necesita una versión más nueva de la app.

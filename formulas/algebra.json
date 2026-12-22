@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "algebra",
+    "icon": "functions",
+    "title": {
+      "es": "Álgebra",
+      "en": "Algebra"
+    }
+  },
+  "formulas": [
+    {
+      "id": "quadratic_plus",
+      "title": {
+        "es": "Ecuación de segundo grado (raíz +)",
+        "en": "Quadratic formula (+ root)"
+      },
+      "latex": "x=\\frac{-b+\\sqrt{b^{2}-4ac}}{2a}",
+      "expression": "(-b+sqrt(b^2-4*a*c))/(2*a)",
+      "result": {
+        "symbol": "x",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Coeficiente a",
+            "en": "Coefficient a"
+          },
+          "default": "1"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Coeficiente b",
+            "en": "Coefficient b"
+          },
+          "default": "-5"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Coeficiente c",
+            "en": "Coefficient c"
+          },
+          "default": "6"
+        }
+      ],
+      "note": {
+        "es": "Si b² − 4ac es negativo no hay soluciones reales.",
+        "en": "If b² − 4ac is negative there are no real solutions."
+      }
+    },
+    {
+      "id": "quadratic_minus",
+      "title": {
+        "es": "Ecuación de segundo grado (raíz −)",
+        "en": "Quadratic formula (− root)"
+      },
+      "latex": "x=\\frac{-b-\\sqrt{b^{2}-4ac}}{2a}",
+      "expression": "(-b-sqrt(b^2-4*a*c))/(2*a)",
+      "result": {
+        "symbol": "x",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Coeficiente a",
+            "en": "Coefficient a"
+          },
+          "default": "1"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Coeficiente b",
+            "en": "Coefficient b"
+          },
+          "default": "-5"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Coeficiente c",
+            "en": "Coefficient c"
+          },
+          "default": "6"
+        }
+      ]
+    },
+    {
+      "id": "arithmetic_sum",
+      "title": {
+        "es": "Suma de una progresión aritmética",
+        "en": "Sum of an arithmetic sequence"
+      },
+      "latex": "S_n=\\frac{n(a_1+a_n)}{2}",
+      "expression": "n*(a1+a2)/2",
+      "result": {
+        "symbol": "S",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Número de términos",
+            "en": "Number of terms"
+          },
+          "default": "100"
+        },
+        {
+          "id": "a1",
+          "label": {
+            "es": "Primer término",
+            "en": "First term"
+          },
+          "default": "1"
+        },
+        {
+          "id": "a2",
+          "label": {
+            "es": "Último término",
+            "en": "Last term"
+          },
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "id": "geometric_sum",
+      "title": {
+        "es": "Suma de una progresión geométrica",
+        "en": "Sum of a geometric sequence"
+      },
+      "latex": "S_n=a_1\\frac{r^{n}-1}{r-1}",
+      "expression": "a1*(r^n-1)/(r-1)",
+      "result": {
+        "symbol": "S",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a1",
+          "label": {
+            "es": "Primer término",
+            "en": "First term"
+          },
+          "default": "1"
+        },
+        {
+          "id": "r",
+          "label": {
+            "es": "Razón (≠ 1)",
+            "en": "Ratio (≠ 1)"
+          },
+          "default": "2"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Número de términos",
+            "en": "Number of terms"
+          },
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "id": "log_base",
+      "title": {
+        "es": "Cambio de base de un logaritmo",
+        "en": "Logarithm change of base"
+      },
+      "latex": "\\log_b x=\\frac{\\ln x}{\\ln b}",
+      "expression": "ln(x)/ln(b)",
+      "result": {
+        "symbol": "y",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "x",
+          "label": {
+            "es": "Número x",
+            "en": "Number x"
+          },
+          "default": "8"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Base b",
+            "en": "Base b"
+          },
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "id": "combinations",
+      "title": {
+        "es": "Combinaciones",
+        "en": "Combinations"
+      },
+      "latex": "\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}",
+      "expression": "n!/(k!*(n-k)!)",
+      "result": {
+        "symbol": "C",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Elementos n",
+            "en": "Items n"
+          },
+          "default": "10"
+        },
+        {
+          "id": "k",
+          "label": {
+            "es": "Elegidos k",
+            "en": "Chosen k"
+          },
+          "default": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "lang": "es",
+  "errors": {
+    "VACIO": "Falta rellenar este hueco.",
+    "SINTAXIS": "No entiendo esta parte. Revisa si falta un número o sobra un signo.",
+    "PARENTESIS": "Hay un paréntesis sin pareja. Cuenta los que abres y los que cierras.",
+    "FUNCION_DESCONOCIDA": "No conozco esta función. Prueba con sin, cos, tan, ln, log o sqrt.",
+    "VARIABLE_DESCONOCIDA": "Esta letra no es la variable del problema. Cámbiala o dale un número.",
+    "LIMITE_NO_NUMERICO": "Los límites tienen que ser números, como 2, π/2 o ∞.",
+    "DIVISION_CERO": "Se está dividiendo entre cero, y eso no tiene resultado.",
+    "DOMINIO": "La operación no existe con números reales aquí: por ejemplo, la raíz o el logaritmo de un número negativo.",
+    "DESBORDAMIENTO": "El resultado es demasiado grande para mostrarlo.",
+    "TIEMPO": "El cálculo tarda demasiado y se ha parado. Prueba con una expresión más sencilla.",
+    "MEMORIA": "La expresión crece demasiado. Divide el problema en partes.",
+    "INTEGRAL_DIVERGE": "La integral diverge: el área crece sin límite y no tiene un valor finito.",
+    "CONVERGENCIA_DUDOSA": "No puedo asegurar que esta integral converja, así que prefiero no darte un número.",
+    "ECUACION_SIN_IGUAL": "A esta ecuación le falta el signo =.",
+    "SISTEMA_DIMENSION": "El número de ecuaciones y el de incógnitas no encajan para este método.",
+    "SIN_CONVERGENCIA": "No he encontrado ninguna solución real. Puede que no exista.",
+    "RANGO_GRAFICA": "El intervalo de la gráfica no es válido.",
+    "INTERNO": "Algo ha fallado al calcular. Prueba a escribirlo de otra forma."
+  }
+}

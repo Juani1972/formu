@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "electricity",
+    "icon": "bolt",
+    "title": {
+      "es": "Electricidad",
+      "en": "Electricity"
+    }
+  },
+  "formulas": [
+    {
+      "id": "ohm",
+      "title": {
+        "es": "Ley de Ohm",
+        "en": "Ohm’s law"
+      },
+      "latex": "I=\\frac{V}{R}",
+      "expression": "v/r",
+      "result": {
+        "symbol": "I",
+        "unit": "A"
+      },
+      "fields": [
+        {
+          "id": "v",
+          "label": {
+            "es": "Tensión",
+            "en": "Voltage"
+          },
+          "unit": "V",
+          "default": "230"
+        },
+        {
+          "id": "r",
+          "label": {
+            "es": "Resistencia",
+            "en": "Resistance"
+          },
+          "unit": "Ω",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "id": "electric_power",
+      "title": {
+        "es": "Potencia eléctrica",
+        "en": "Electric power"
+      },
+      "latex": "P=VI",
+      "expression": "v*i",
+      "result": {
+        "symbol": "P",
+        "unit": "W"
+      },
+      "fields": [
+        {
+          "id": "v",
+          "label": {
+            "es": "Tensión",
+            "en": "Voltage"
+          },
+          "unit": "V",
+          "default": "230"
+        },
+        {
+          "id": "i",
+          "label": {
+            "es": "Intensidad",
+            "en": "Current"
+          },
+          "unit": "A",
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "id": "parallel",
+      "title": {
+        "es": "Dos resistencias en paralelo",
+        "en": "Two resistors in parallel"
+      },
+      "latex": "R=\\frac{R_1R_2}{R_1+R_2}",
+      "expression": "r1*r2/(r1+r2)",
+      "result": {
+        "symbol": "R",
+        "unit": "Ω"
+      },
+      "fields": [
+        {
+          "id": "r1",
+          "label": {
+            "es": "Resistencia 1",
+            "en": "Resistor 1"
+          },
+          "unit": "Ω",
+          "default": "100"
+        },
+        {
+          "id": "r2",
+          "label": {
+            "es": "Resistencia 2",
+            "en": "Resistor 2"
+          },
+          "unit": "Ω",
+          "default": "220"
+        }
+      ]
+    },
+    {
+      "id": "energy_cost",
+      "title": {
+        "es": "Coste de la energía consumida",
+        "en": "Cost of energy used"
+      },
+      "latex": "C=\\frac{P\\,t}{1000}\\,p",
+      "expression": "p*t*c/1000",
+      "result": {
+        "symbol": "C",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "p",
+          "label": {
+            "es": "Potencia",
+            "en": "Power"
+          },
+          "unit": "W",
+          "default": "1500"
+        },
+        {
+          "id": "t",
+          "label": {
+            "es": "Horas de uso",
+            "en": "Hours used"
+          },
+          "unit": "h",
+          "default": "4"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Precio del kWh",
+            "en": "Price per kWh"
+          },
+          "default": "0.15"
+        }
+      ]
+    },
+    {
+      "id": "rc_time",
+      "title": {
+        "es": "Constante de tiempo RC",
+        "en": "RC time constant"
+      },
+      "latex": "\\tau=RC",
+      "expression": "r*c",
+      "result": {
+        "symbol": "τ",
+        "unit": "s"
+      },
+      "fields": [
+        {
+          "id": "r",
+          "label": {
+            "es": "Resistencia",
+            "en": "Resistance"
+          },
+          "unit": "Ω",
+          "default": "10000"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Capacidad",
+            "en": "Capacitance"
+          },
+          "unit": "F",
+          "default": "1E-5"
+        }
+      ]
+    }
+  ]
+}

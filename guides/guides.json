@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "guides": [
+    {
+      "id": "integral_howto",
+      "scope": "integral",
+      "title": {
+        "es": "Cómo elegir el método de integración",
+        "en": "How to choose an integration method"
+      },
+      "steps": [
+        {
+          "title": {
+            "es": "Mira la tabla",
+            "en": "Check the table"
+          },
+          "text": {
+            "es": "Potencias, exponenciales, senos y cosenos salen directamente.",
+            "en": "Powers, exponentials, sines and cosines come straight from the table."
+          },
+          "latex": "\\int x^{n}\\,dx=\\frac{x^{n+1}}{n+1}+C"
+        },
+        {
+          "title": {
+            "es": "¿Hay una función y su derivada?",
+            "en": "Is there a function and its derivative?"
+          },
+          "text": {
+            "es": "Entonces prueba un cambio de variable.",
+            "en": "Then try a substitution."
+          },
+          "latex": "\\int f(g(x))\\,g\\'(x)\\,dx=\\int f(u)\\,du"
+        },
+        {
+          "title": {
+            "es": "¿Es un producto?",
+            "en": "Is it a product?"
+          },
+          "text": {
+            "es": "Polinomio por exponencial, seno o logaritmo: por partes.",
+            "en": "Polynomial times exponential, sine or logarithm: by parts."
+          },
+          "latex": "\\int f\\,g'\\,dx=f\\,g-\\int f'g\\,dx"
+        },
+        {
+          "title": {
+            "es": "¿Es una fracción de polinomios?",
+            "en": "Is it a fraction of polynomials?"
+          },
+          "text": {
+            "es": "Divide si hace falta y descompón en fracciones simples.",
+            "en": "Divide if needed and split into partial fractions."
+          },
+          "latex": "\\frac{1}{x^{2}-1}=\\frac{1}{2(x-1)}-\\frac{1}{2(x+1)}"
+        },
+        {
+          "title": {
+            "es": "¿Nada funciona?",
+            "en": "Nothing works?"
+          },
+          "text": {
+            "es": "Algunas funciones no tienen primitiva elemental. Pon límites y calcula el valor aproximado.",
+            "en": "Some functions have no elementary antiderivative. Set limits and compute an approximate value."
+          },
+          "latex": "\\int e^{-x^{2}}dx"
+        }
+      ]
+    },
+    {
+      "id": "integral_improper",
+      "scope": "integral",
+      "title": {
+        "es": "Integrales impropias",
+        "en": "Improper integrals"
+      },
+      "steps": [
+        {
+          "title": {
+            "es": "Límite infinito",
+            "en": "Infinite limit"
+          },
+          "text": {
+            "es": "Escribe ∞ en el límite. La integral converge si la función baja lo bastante rápido.",
+            "en": "Type ∞ as the limit. It converges if the function falls fast enough."
+          },
+          "latex": "\\int_{1}^{\\infty}\\frac{dx}{x^{2}}=1"
+        },
+        {
+          "title": {
+            "es": "Punto donde la función se dispara",
+            "en": "Point where the function blows up"
+          },
+          "text": {
+            "es": "La app parte el intervalo en ese punto y comprueba cada trozo.",
+            "en": "The app splits the interval at that point and checks each piece."
+          },
+          "latex": "\\int_{0}^{1}\\frac{dx}{\\sqrt{x}}=2"
+        },
+        {
+          "title": {
+            "es": "Divergente",
+            "en": "Divergent"
+          },
+          "text": {
+            "es": "Si el área crece sin límite, no hay resultado, aunque las dos mitades parezcan anularse.",
+            "en": "If the area grows without bound there is no result, even if both halves seem to cancel."
+          },
+          "latex": "\\int_{-1}^{1}\\frac{dx}{x}"
+        }
+      ]
+    },
+    {
+      "id": "system_howto",
+      "scope": "system",
+      "title": {
+        "es": "Cómo leer la solución de un sistema",
+        "en": "How to read the solution of a system"
+      },
+      "steps": [
+        {
+          "title": {
+            "es": "Una solución",
+            "en": "One solution"
+          },
+          "text": {
+            "es": "Hay tantas ecuaciones independientes como incógnitas.",
+            "en": "There are as many independent equations as unknowns."
+          },
+          "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)=n"
+        },
+        {
+          "title": {
+            "es": "Infinitas soluciones",
+            "en": "Infinitely many solutions"
+          },
+          "text": {
+            "es": "Sobra alguna incógnita: queda en función de un parámetro t.",
+            "en": "Some unknown is free: it depends on a parameter t."
+          },
+          "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)<n"
+        },
+        {
+          "title": {
+            "es": "Sin solución",
+            "en": "No solution"
+          },
+          "text": {
+            "es": "Las ecuaciones se contradicen.",
+            "en": "The equations contradict each other."
+          },
+          "latex": "\\operatorname{rg}(A)<\\operatorname{rg}(A|b)"
+        },
+        {
+          "title": {
+            "es": "Mal condicionado",
+            "en": "Ill-conditioned"
+          },
+          "text": {
+            "es": "Un cambio mínimo en los datos cambia mucho la solución: no te fíes de los últimos decimales.",
+            "en": "A tiny change in the data changes the solution a lot: do not trust the last decimals."
+          }
+        }
+      ]
+    },
+    {
+      "id": "plot_howto",
+      "scope": "plot",
+      "title": {
+        "es": "Sacar partido a la gráfica",
+        "en": "Getting the most out of the graph"
+      },
+      "steps": [
+        {
+          "title": {
+            "es": "Muévete",
+            "en": "Move around"
+          },
+          "text": {
+            "es": "Arrastra con un dedo y usa dos para acercar o alejar.",
+            "en": "Drag with one finger and pinch with two to zoom."
+          }
+        },
+        {
+          "title": {
+            "es": "Toca la curva",
+            "en": "Tap the curve"
+          },
+          "text": {
+            "es": "Verás las coordenadas del punto.",
+            "en": "You will see the coordinates of the point."
+          }
+        },
+        {
+          "title": {
+            "es": "Puntos notables",
+            "en": "Key points"
+          },
+          "text": {
+            "es": "Raíces, máximos y mínimos se marcan solos dentro de lo que se ve.",
+            "en": "Roots, maxima and minima are marked within the visible range."
+          }
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "scope": "general",
+      "title": {
+        "es": "Cómo escribir expresiones",
+        "en": "How to write expressions"
+      },
+      "steps": [
+        {
+          "title": {
+            "es": "El producto se puede omitir",
+            "en": "You can omit the product sign"
+          },
+          "text": {
+            "es": "2x es 2·x y x sen x es x·sen(x).",
+            "en": "2x is 2·x and x sin x is x·sin(x)."
+          },
+          "latex": "2x\\,\\sin x"
+        },
+        {
+          "title": {
+            "es": "Usa paréntesis en las fracciones",
+            "en": "Use parentheses in fractions"
+          },
+          "text": {
+            "es": "1/2x se lee como (1/2)·x. Para dividir entre 2x escribe 1/(2x).",
+            "en": "1/2x is read as (1/2)·x. To divide by 2x type 1/(2x)."
+          },
+          "latex": "\\frac{1}{2x}"
+        },
+        {
+          "title": {
+            "es": "Coma o punto",
+            "en": "Comma or point"
+          },
+          "text": {
+            "es": "Para los decimales valen los dos: 0,5 o 0.5.",
+            "en": "Both work for decimals: 0,5 or 0.5."
+          }
+        }
+      ]
+    }
+  ]
+}

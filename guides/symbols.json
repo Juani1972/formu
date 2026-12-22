@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "symbols": [
+    {
+      "symbol": "∫",
+      "latex": "\\int",
+      "help": {
+        "es": "Integral: suma continua; con límites, el área entre la curva y el eje.",
+        "en": "Integral: continuous sum; with limits, the area between the curve and the axis."
+      }
+    },
+    {
+      "symbol": "d/dx",
+      "latex": "\\frac{d}{dx}",
+      "help": {
+        "es": "Derivada: la pendiente de la curva en cada punto.",
+        "en": "Derivative: the slope of the curve at each point."
+      }
+    },
+    {
+      "symbol": "√",
+      "latex": "\\sqrt{x}",
+      "help": {
+        "es": "Raíz cuadrada. Con números negativos no da un número real.",
+        "en": "Square root. Negative numbers have no real square root."
+      }
+    },
+    {
+      "symbol": "^",
+      "latex": "x^{n}",
+      "help": {
+        "es": "Potencia: 2^3 es 8. Los exponentes negativos van entre paréntesis.",
+        "en": "Power: 2^3 is 8. Put negative exponents in parentheses."
+      }
+    },
+    {
+      "symbol": "π",
+      "latex": "\\pi",
+      "help": {
+        "es": "Número pi: 3,14159…",
+        "en": "The number pi: 3.14159…"
+      }
+    },
+    {
+      "symbol": "e",
+      "latex": "e",
+      "help": {
+        "es": "Número e, base de los logaritmos naturales: 2,71828…",
+        "en": "The number e, base of natural logarithms: 2.71828…"
+      }
+    },
+    {
+      "symbol": "∞",
+      "latex": "\\infty",
+      "help": {
+        "es": "Infinito: solo se usa en los límites de integración.",
+        "en": "Infinity: only for integration limits."
+      }
+    },
+    {
+      "symbol": "ln",
+      "latex": "\\ln x",
+      "help": {
+        "es": "Logaritmo natural (base e). Solo admite números positivos.",
+        "en": "Natural logarithm (base e). Positive numbers only."
+      }
+    },
+    {
+      "symbol": "log",
+      "latex": "\\log_{10}x",
+      "help": {
+        "es": "Logaritmo decimal (base 10).",
+        "en": "Decimal logarithm (base 10)."
+      }
+    },
+    {
+      "symbol": "sin",
+      "latex": "\\sin x",
+      "help": {
+        "es": "Seno. En la calculadora puedes usar grados o radianes; en integrales y gráficas, siempre radianes.",
+        "en": "Sine. The calculator accepts degrees or radians; integrals and graphs always use radians."
+      }
+    },
+    {
+      "symbol": "asin",
+      "latex": "\\arcsin x",
+      "help": {
+        "es": "Arcoseno: el ángulo cuyo seno es x (entre −1 y 1).",
+        "en": "Arcsine: the angle whose sine is x (between −1 and 1)."
+      }
+    },
+    {
+      "symbol": "abs",
+      "latex": "\\left|x\\right|",
+      "help": {
+        "es": "Valor absoluto: el número sin su signo.",
+        "en": "Absolute value: the number without its sign."
+      }
+    },
+    {
+      "symbol": "!",
+      "latex": "n!",
+      "help": {
+        "es": "Factorial: 5! = 5·4·3·2·1. Solo enteros positivos.",
+        "en": "Factorial: 5! = 5·4·3·2·1. Positive integers only."
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "version": "2026.12.22",
+  "minAppVersion": 1,
+  "files": [
+    {
+      "path": "errors_en.json",
+      "sha256": "e029bff8f7f000e37fcfad1c1793ff081b7d5881fa92ad91a84b89f47a7d3f1e",
+      "bytes": 1543
+    },
+    {
+      "path": "errors_es.json",
+      "sha256": "d853a09655f7007db11a27194ce0401d67f485d8158db2299fd36e59845a134a",
+      "bytes": 1656
+    },
+    {
+      "path": "formulas/algebra.json",
+      "sha256": "48cd5a940cab04bf45f31d2ba30932bdc557d13baae08badea923ee00ce69006",
+      "bytes": 5110
+    },
+    {
+      "path": "formulas/chemistry.json",
+      "sha256": "fb5ded591afb816df41ac3059b1adac98a0d724bc7ce4819dbd7cc7ea724e21a",
+      "bytes": 4021
+    },
+    {
+      "path": "formulas/electricity.json",
+      "sha256": "b24bd709ff226c96e07461dcf56e941c8e971306e93c13f699178c63247a90ce",
+      "bytes": 3725
+    },
+    {
+      "path": "formulas/finance.json",
+      "sha256": "a84c57cad6dd96f5833c451f66a5e379693f760f4085842cc30f212e27cc1096",
+      "bytes": 3411
+    },
+    {
+      "path": "formulas/geometry.json",
+      "sha256": "2450307bc6c2bed8a5b92a646c60132b825ae2ee680467d7b6e60fcf734665c9",
+      "bytes": 5129
+    },
+    {
+      "path": "formulas/physics.json",
+      "sha256": "53a1c2cba899bbc0380e063a05cccb3fb8eeb247afa44c8ed8483c00c95499c0",
+      "bytes": 6712
+    },
+    {
+      "path": "formulas/statistics.json",
+      "sha256": "c4391482a7fdd1dd38a2ce9220078224b3ce1a614b6c0dac3e5cf842049803a3",
+      "bytes": 3435
+    },
+    {
+      "path": "guides/guides.json",
+      "sha256": "a573927e89ded9441f7ff7ae17353428fd1eebd0d980cde894ce6ee11315d8e9",
+      "bytes": 7738
+    },
+    {
+      "path": "guides/symbols.json",
+      "sha256": "e5a7ec8674982cf3c96e8250e0b4e5391243e33d0539bf30f870f7d2f018df88",
+      "bytes": 2996
+    },
+    {
+      "path": "templates.json",
+      "sha256": "a9e1bb381b0eb1404a3ad09af7c53d1b8cfe167d1d195f134917d383b305b91b",
+      "bytes": 12240
+    }
+  ]
+}

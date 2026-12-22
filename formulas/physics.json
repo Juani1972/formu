@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "physics",
+    "icon": "speed",
+    "title": {
+      "es": "Física",
+      "en": "Physics"
+    }
+  },
+  "formulas": [
+    {
+      "id": "kinetic_energy",
+      "title": {
+        "es": "Energía cinética",
+        "en": "Kinetic energy"
+      },
+      "latex": "E_c=\\frac{1}{2}mv^{2}",
+      "expression": "m*v^2/2",
+      "result": {
+        "symbol": "E",
+        "unit": "J"
+      },
+      "fields": [
+        {
+          "id": "m",
+          "label": {
+            "es": "Masa",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "default": "2"
+        },
+        {
+          "id": "v",
+          "label": {
+            "es": "Velocidad",
+            "en": "Speed"
+          },
+          "unit": "m/s",
+          "default": "3"
+        }
+      ]
+    },
+    {
+      "id": "potential_energy",
+      "title": {
+        "es": "Energía potencial gravitatoria",
+        "en": "Gravitational potential energy"
+      },
+      "latex": "E_p=mgh",
+      "expression": "m*g*h",
+      "result": {
+        "symbol": "E",
+        "unit": "J"
+      },
+      "fields": [
+        {
+          "id": "m",
+          "label": {
+            "es": "Masa",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "default": "2"
+        },
+        {
+          "id": "g",
+          "label": {
+            "es": "Gravedad",
+            "en": "Gravity"
+          },
+          "unit": "m/s²",
+          "default": "9.81"
+        },
+        {
+          "id": "h",
+          "label": {
+            "es": "Altura",
+            "en": "Height"
+          },
+          "unit": "m",
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "id": "uniform_acceleration",
+      "title": {
+        "es": "Movimiento uniformemente acelerado",
+        "en": "Uniformly accelerated motion"
+      },
+      "latex": "s=v_0t+\\frac{1}{2}at^{2}",
+      "expression": "v0*t+a*t^2/2",
+      "result": {
+        "symbol": "s",
+        "unit": "m"
+      },
+      "fields": [
+        {
+          "id": "v0",
+          "label": {
+            "es": "Velocidad inicial",
+            "en": "Initial speed"
+          },
+          "unit": "m/s",
+          "default": "0"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Aceleración",
+            "en": "Acceleration"
+          },
+          "unit": "m/s²",
+          "default": "9.81"
+        },
+        {
+          "id": "t",
+          "label": {
+            "es": "Tiempo",
+            "en": "Time"
+          },
+          "unit": "s",
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "id": "newton_second",
+      "title": {
+        "es": "Segunda ley de Newton",
+        "en": "Newton’s second law"
+      },
+      "latex": "F=ma",
+      "expression": "m*a",
+      "result": {
+        "symbol": "F",
+        "unit": "N"
+      },
+      "fields": [
+        {
+          "id": "m",
+          "label": {
+            "es": "Masa",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "default": "5"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Aceleración",
+            "en": "Acceleration"
+          },
+          "unit": "m/s²",
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "id": "gravitation",
+      "title": {
+        "es": "Ley de la gravitación universal",
+        "en": "Law of universal gravitation"
+      },
+      "latex": "F=G\\frac{m_1m_2}{r^{2}}",
+      "expression": "6.6743E-11*m1*m2/r^2",
+      "result": {
+        "symbol": "F",
+        "unit": "N"
+      },
+      "fields": [
+        {
+          "id": "m1",
+          "label": {
+            "es": "Masa 1",
+            "en": "Mass 1"
+          },
+          "unit": "kg",
+          "default": "5.972E24"
+        },
+        {
+          "id": "m2",
+          "label": {
+            "es": "Masa 2",
+            "en": "Mass 2"
+          },
+          "unit": "kg",
+          "default": "70"
+        },
+        {
+          "id": "r",
+          "label": {
+            "es": "Distancia",
+            "en": "Distance"
+          },
+          "unit": "m",
+          "default": "6.371E6"
+        }
+      ]
+    },
+    {
+      "id": "projectile_range",
+      "title": {
+        "es": "Alcance de un proyectil",
+        "en": "Projectile range"
+      },
+      "latex": "R=\\frac{v^{2}\\sin 2\\alpha}{g}",
+      "expression": "v^2*sin(2*a*pi/180)/g",
+      "result": {
+        "symbol": "R",
+        "unit": "m"
+      },
+      "fields": [
+        {
+          "id": "v",
+          "label": {
+            "es": "Velocidad inicial",
+            "en": "Initial speed"
+          },
+          "unit": "m/s",
+          "default": "20"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Ángulo",
+            "en": "Angle"
+          },
+          "unit": "°",
+          "default": "45"
+        },
+        {
+          "id": "g",
+          "label": {
+            "es": "Gravedad",
+            "en": "Gravity"
+          },
+          "unit": "m/s²",
+          "default": "9.81"
+        }
+      ],
+      "note": {
+        "es": "Sin rozamiento del aire y con salida y llegada a la misma altura.",
+        "en": "No air resistance; launch and landing at the same height."
+      }
+    },
+    {
+      "id": "pendulum",
+      "title": {
+        "es": "Periodo de un péndulo",
+        "en": "Pendulum period"
+      },
+      "latex": "T=2\\pi\\sqrt{\\frac{L}{g}}",
+      "expression": "2*pi*sqrt(l/g)",
+      "result": {
+        "symbol": "T",
+        "unit": "s"
+      },
+      "fields": [
+        {
+          "id": "l",
+          "label": {
+            "es": "Longitud",
+            "en": "Length"
+          },
+          "unit": "m",
+          "default": "1"
+        },
+        {
+          "id": "g",
+          "label": {
+            "es": "Gravedad",
+            "en": "Gravity"
+          },
+          "unit": "m/s²",
+          "default": "9.81"
+        }
+      ],
+      "note": {
+        "es": "Válida para oscilaciones pequeñas.",
+        "en": "Valid for small oscillations."
+      }
+    },
+    {
+      "id": "density",
+      "title": {
+        "es": "Densidad",
+        "en": "Density"
+      },
+      "latex": "\\rho=\\frac{m}{V}",
+      "expression": "m/v",
+      "result": {
+        "symbol": "ρ",
+        "unit": "kg/m³"
+      },
+      "fields": [
+        {
+          "id": "m",
+          "label": {
+            "es": "Masa",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "default": "10"
+        },
+        {
+          "id": "v",
+          "label": {
+            "es": "Volumen",
+            "en": "Volume"
+          },
+          "unit": "m³",
+          "default": "0.01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "chemistry",
+    "icon": "science",
+    "title": {
+      "es": "Química",
+      "en": "Chemistry"
+    }
+  },
+  "formulas": [
+    {
+      "id": "moles",
+      "title": {
+        "es": "Cantidad de sustancia",
+        "en": "Amount of substance"
+      },
+      "latex": "n=\\frac{m}{M}",
+      "expression": "m/a",
+      "result": {
+        "symbol": "n",
+        "unit": "mol"
+      },
+      "fields": [
+        {
+          "id": "m",
+          "label": {
+            "es": "Masa",
+            "en": "Mass"
+          },
+          "unit": "g",
+          "default": "36"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Masa molar",
+            "en": "Molar mass"
+          },
+          "unit": "g/mol",
+          "default": "18.015"
+        }
+      ]
+    },
+    {
+      "id": "molarity",
+      "title": {
+        "es": "Molaridad",
+        "en": "Molarity"
+      },
+      "latex": "c=\\frac{n}{V}",
+      "expression": "n/v",
+      "result": {
+        "symbol": "c",
+        "unit": "mol/L"
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Moles",
+            "en": "Moles"
+          },
+          "unit": "mol",
+          "default": "0.5"
+        },
+        {
+          "id": "v",
+          "label": {
+            "es": "Volumen de disolución",
+            "en": "Solution volume"
+          },
+          "unit": "L",
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "id": "ideal_gas",
+      "title": {
+        "es": "Gas ideal (presión)",
+        "en": "Ideal gas (pressure)"
+      },
+      "latex": "P=\\frac{nRT}{V}",
+      "expression": "n*8.314462618*t/v",
+      "result": {
+        "symbol": "P",
+        "unit": "Pa"
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Moles",
+            "en": "Moles"
+          },
+          "unit": "mol",
+          "default": "1"
+        },
+        {
+          "id": "t",
+          "label": {
+            "es": "Temperatura",
+            "en": "Temperature"
+          },
+          "unit": "K",
+          "default": "273.15"
+        },
+        {
+          "id": "v",
+          "label": {
+            "es": "Volumen",
+            "en": "Volume"
+          },
+          "unit": "m³",
+          "default": "0.0224"
+        }
+      ],
+      "note": {
+        "es": "La temperatura, siempre en kelvin (°C + 273,15).",
+        "en": "Temperature must be in kelvin (°C + 273.15)."
+      }
+    },
+    {
+      "id": "dilution",
+      "title": {
+        "es": "Dilución (volumen que hay que tomar)",
+        "en": "Dilution (volume to take)"
+      },
+      "latex": "V_1=\\frac{c_2V_2}{c_1}",
+      "expression": "c2*v2/c1",
+      "result": {
+        "symbol": "V",
+        "unit": "mL"
+      },
+      "fields": [
+        {
+          "id": "c1",
+          "label": {
+            "es": "Concentración inicial",
+            "en": "Initial concentration"
+          },
+          "unit": "mol/L",
+          "default": "2"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "es": "Concentración final",
+            "en": "Final concentration"
+          },
+          "unit": "mol/L",
+          "default": "0.5"
+        },
+        {
+          "id": "v2",
+          "label": {
+            "es": "Volumen final",
+            "en": "Final volume"
+          },
+          "unit": "mL",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "id": "ph",
+      "title": {
+        "es": "pH a partir de la concentración",
+        "en": "pH from concentration"
+      },
+      "latex": "\\mathrm{pH}=-\\log_{10}[\\mathrm{H^{+}}]",
+      "expression": "-log(c)",
+      "result": {
+        "symbol": "pH",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "c",
+          "label": {
+            "es": "Concentración de H⁺",
+            "en": "H⁺ concentration"
+          },
+          "unit": "mol/L",
+          "default": "0.001"
+        }
+      ]
+    }
+  ]
+}

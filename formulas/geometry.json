@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "geometry",
+    "icon": "shapes",
+    "title": {
+      "es": "Geometría",
+      "en": "Geometry"
+    }
+  },
+  "formulas": [
+    {
+      "id": "circle_area",
+      "title": {
+        "es": "Área del círculo",
+        "en": "Area of a circle"
+      },
+      "latex": "A=\\pi r^{2}",
+      "expression": "pi*r^2",
+      "result": {
+        "symbol": "A",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "r",
+          "label": {
+            "es": "Radio",
+            "en": "Radius"
+          },
+          "default": "3"
+        }
+      ]
+    },
+    {
+      "id": "pythagoras",
+      "title": {
+        "es": "Teorema de Pitágoras",
+        "en": "Pythagorean theorem"
+      },
+      "latex": "c=\\sqrt{a^{2}+b^{2}}",
+      "expression": "sqrt(a^2+b^2)",
+      "result": {
+        "symbol": "c",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Cateto",
+            "en": "Leg"
+          },
+          "default": "3"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Cateto",
+            "en": "Leg"
+          },
+          "default": "4"
+        }
+      ]
+    },
+    {
+      "id": "triangle_heron",
+      "title": {
+        "es": "Área de un triángulo (Herón)",
+        "en": "Triangle area (Heron)"
+      },
+      "latex": "A=\\sqrt{s(s-a)(s-b)(s-c)},\\; s=\\tfrac{a+b+c}{2}",
+      "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/4",
+      "result": {
+        "symbol": "A",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Lado a",
+            "en": "Side a"
+          },
+          "default": "3"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Lado b",
+            "en": "Side b"
+          },
+          "default": "4"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Lado c",
+            "en": "Side c"
+          },
+          "default": "5"
+        }
+      ],
+      "note": {
+        "es": "Los tres lados tienen que poder formar un triángulo.",
+        "en": "The three sides must be able to form a triangle."
+      }
+    },
+    {
+      "id": "sphere_volume",
+      "title": {
+        "es": "Volumen de la esfera",
+        "en": "Volume of a sphere"
+      },
+      "latex": "V=\\frac{4}{3}\\pi r^{3}",
+      "expression": "4/3*pi*r^3",
+      "result": {
+        "symbol": "V",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "r",
+          "label": {
+            "es": "Radio",
+            "en": "Radius"
+          },
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "id": "cone_volume",
+      "title": {
+        "es": "Volumen del cono",
+        "en": "Volume of a cone"
+      },
+      "latex": "V=\\frac{\\pi r^{2}h}{3}",
+      "expression": "pi*r^2*h/3",
+      "result": {
+        "symbol": "V",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "r",
+          "label": {
+            "es": "Radio",
+            "en": "Radius"
+          },
+          "default": "3"
+        },
+        {
+          "id": "h",
+          "label": {
+            "es": "Altura",
+            "en": "Height"
+          },
+          "default": "5"
+        }
+      ]
+    },
+    {
+      "id": "law_cosines",
+      "title": {
+        "es": "Teorema del coseno",
+        "en": "Law of cosines"
+      },
+      "latex": "c=\\sqrt{a^{2}+b^{2}-2ab\\cos\\gamma}",
+      "expression": "sqrt(a^2+b^2-2*a*b*cos(g*pi/180))",
+      "result": {
+        "symbol": "c",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Lado a",
+            "en": "Side a"
+          },
+          "default": "5"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Lado b",
+            "en": "Side b"
+          },
+          "default": "7"
+        },
+        {
+          "id": "g",
+          "label": {
+            "es": "Ángulo γ",
+            "en": "Angle γ"
+          },
+          "unit": "°",
+          "default": "60"
+        }
+      ]
+    },
+    {
+      "id": "distance",
+      "title": {
+        "es": "Distancia entre dos puntos",
+        "en": "Distance between two points"
+      },
+      "latex": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}",
+      "expression": "sqrt((x2-x1)^2+(y2-y1)^2)",
+      "result": {
+        "symbol": "d",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "x1",
+          "label": {
+            "es": "x₁",
+            "en": "x₁"
+          },
+          "default": "1"
+        },
+        {
+          "id": "y1",
+          "label": {
+            "es": "y₁",
+            "en": "y₁"
+          },
+          "default": "2"
+        },
+        {
+          "id": "x2",
+          "label": {
+            "es": "x₂",
+            "en": "x₂"
+          },
+          "default": "4"
+        },
+        {
+          "id": "y2",
+          "label": {
+            "es": "y₂",
+            "en": "y₂"
+          },
+          "default": "6"
+        }
+      ]
+    }
+  ]
+}

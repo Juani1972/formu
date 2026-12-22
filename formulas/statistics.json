@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "subject": {
+    "id": "statistics",
+    "icon": "bar_chart",
+    "title": {
+      "es": "Estadística",
+      "en": "Statistics"
+    }
+  },
+  "formulas": [
+    {
+      "id": "z_score",
+      "title": {
+        "es": "Puntuación típica",
+        "en": "Standard score"
+      },
+      "latex": "z=\\frac{x-\\mu}{\\sigma}",
+      "expression": "(x-m)/s",
+      "result": {
+        "symbol": "z",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "x",
+          "label": {
+            "es": "Valor",
+            "en": "Value"
+          },
+          "default": "130"
+        },
+        {
+          "id": "m",
+          "label": {
+            "es": "Media μ",
+            "en": "Mean μ"
+          },
+          "default": "100"
+        },
+        {
+          "id": "s",
+          "label": {
+            "es": "Desviación típica σ",
+            "en": "Standard deviation σ"
+          },
+          "default": "15"
+        }
+      ]
+    },
+    {
+      "id": "normal_density",
+      "title": {
+        "es": "Densidad de la normal",
+        "en": "Normal density"
+      },
+      "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}}",
+      "expression": "e^(-(x-m)^2/(2*s^2))/(s*sqrt(2*pi))",
+      "result": {
+        "symbol": "f",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "x",
+          "label": {
+            "es": "Valor",
+            "en": "Value"
+          },
+          "default": "0"
+        },
+        {
+          "id": "m",
+          "label": {
+            "es": "Media μ",
+            "en": "Mean μ"
+          },
+          "default": "0"
+        },
+        {
+          "id": "s",
+          "label": {
+            "es": "Desviación típica σ",
+            "en": "Standard deviation σ"
+          },
+          "default": "1"
+        }
+      ]
+    },
+    {
+      "id": "binomial",
+      "title": {
+        "es": "Probabilidad binomial",
+        "en": "Binomial probability"
+      },
+      "latex": "P=\\binom{n}{k}p^{k}(1-p)^{n-k}",
+      "expression": "n!/(k!*(n-k)!)*p^k*(1-p)^(n-k)",
+      "result": {
+        "symbol": "P",
+        "unit": ""
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Intentos n",
+            "en": "Trials n"
+          },
+          "default": "10"
+        },
+        {
+          "id": "k",
+          "label": {
+            "es": "Aciertos k",
+            "en": "Successes k"
+          },
+          "default": "3"
+        },
+        {
+          "id": "p",
+          "label": {
+            "es": "Probabilidad p",
+            "en": "Probability p"
+          },
+          "default": "0.5"
+        }
+      ]
+    },
+    {
+      "id": "margin_error",
+      "title": {
+        "es": "Margen de error de una encuesta (95 %)",
+        "en": "Survey margin of error (95%)"
+      },
+      "latex": "E=1{,}96\\sqrt{\\frac{p(1-p)}{n}}\\cdot 100",
+      "expression": "1.96*sqrt(p*(1-p)/n)*100",
+      "result": {
+        "symbol": "E",
+        "unit": "%"
+      },
+      "fields": [
+        {
+          "id": "p",
+          "label": {
+            "es": "Proporción p",
+            "en": "Proportion p"
+          },
+          "default": "0.5"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Tamaño de la muestra",
+            "en": "Sample size"
+          },
+          "default": "1000"
+        }
+      ]
+    }
+  ]
+}

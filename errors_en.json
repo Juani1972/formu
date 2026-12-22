@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "lang": "en",
+  "errors": {
+    "VACIO": "This blank is still empty.",
+    "SINTAXIS": "I can’t read this part. Check for a missing number or an extra sign.",
+    "PARENTESIS": "There is an unmatched parenthesis. Count the ones you open and close.",
+    "FUNCION_DESCONOCIDA": "I don’t know this function. Try sin, cos, tan, ln, log or sqrt.",
+    "VARIABLE_DESCONOCIDA": "This letter is not the variable of the problem. Change it or use a number.",
+    "LIMITE_NO_NUMERICO": "Limits must be numbers, such as 2, π/2 or ∞.",
+    "DIVISION_CERO": "This divides by zero, which has no result.",
+    "DOMINIO": "This operation doesn’t exist for real numbers here: for example, the root or logarithm of a negative number.",
+    "DESBORDAMIENTO": "The result is too large to show.",
+    "TIEMPO": "The calculation took too long and was stopped. Try a simpler expression.",
+    "MEMORIA": "The expression grows too large. Split the problem into parts.",
+    "INTEGRAL_DIVERGE": "The integral diverges: the area grows without bound and has no finite value.",
+    "CONVERGENCIA_DUDOSA": "I can’t be sure this integral converges, so I won’t give you a number.",
+    "ECUACION_SIN_IGUAL": "This equation is missing the = sign.",
+    "SISTEMA_DIMENSION": "The number of equations and unknowns doesn’t fit this method.",
+    "SIN_CONVERGENCIA": "I found no real solution. There may not be one.",
+    "RANGO_GRAFICA": "The graph range is not valid.",
+    "INTERNO": "Something went wrong. Try writing it another way."
+  }
+}

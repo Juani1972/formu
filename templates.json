@@ -1,0 +1,552 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "id": "area_parabola",
+      "kind": "integral",
+      "subject": "geometry",
+      "title": {
+        "es": "Área bajo una parábola",
+        "en": "Area under a parabola"
+      },
+      "description": {
+        "es": "La integral definida de ax² + bx + c.",
+        "en": "The definite integral of ax² + bx + c."
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Coeficiente a",
+            "en": "Coefficient a"
+          },
+          "default": "1"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Coeficiente b",
+            "en": "Coefficient b"
+          },
+          "default": "0"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Coeficiente c",
+            "en": "Coefficient c"
+          },
+          "default": "0"
+        },
+        {
+          "id": "p",
+          "label": {
+            "es": "Desde",
+            "en": "From"
+          },
+          "default": "0"
+        },
+        {
+          "id": "q",
+          "label": {
+            "es": "Hasta",
+            "en": "To"
+          },
+          "default": "3"
+        }
+      ],
+      "expression": "{a}*x^2+{b}*x+{c}",
+      "from": "{p}",
+      "to": "{q}"
+    },
+    {
+      "id": "power_rule",
+      "kind": "integral",
+      "subject": "algebra",
+      "title": {
+        "es": "Regla de la potencia",
+        "en": "Power rule"
+      },
+      "description": {
+        "es": "Primitiva de k·xⁿ.",
+        "en": "Antiderivative of k·xⁿ."
+      },
+      "fields": [
+        {
+          "id": "k",
+          "label": {
+            "es": "Coeficiente k",
+            "en": "Coefficient k"
+          },
+          "default": "5"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Exponente n",
+            "en": "Exponent n"
+          },
+          "default": "3",
+          "hint": {
+            "es": "Con n = −1 sale un logaritmo.",
+            "en": "With n = −1 you get a logarithm."
+          }
+        }
+      ],
+      "expression": "{k}*x^{n}"
+    },
+    {
+      "id": "by_parts",
+      "kind": "integral",
+      "subject": "algebra",
+      "title": {
+        "es": "Integración por partes",
+        "en": "Integration by parts"
+      },
+      "description": {
+        "es": "xⁿ por una exponencial: se deriva la potencia y se integra eᵃˣ.",
+        "en": "xⁿ times an exponential: differentiate the power, integrate eᵃˣ."
+      },
+      "fields": [
+        {
+          "id": "n",
+          "label": {
+            "es": "Exponente n",
+            "en": "Exponent n"
+          },
+          "default": "2"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Coeficiente a",
+            "en": "Coefficient a"
+          },
+          "default": "-1"
+        }
+      ],
+      "expression": "x^{n}*e^({a}*x)"
+    },
+    {
+      "id": "distance_from_speed",
+      "kind": "integral",
+      "subject": "physics",
+      "title": {
+        "es": "Distancia a partir de la velocidad",
+        "en": "Distance from speed"
+      },
+      "description": {
+        "es": "Integra v(t) = v₀ + a·t entre dos instantes.",
+        "en": "Integrate v(t) = v₀ + a·t between two instants."
+      },
+      "fields": [
+        {
+          "id": "v",
+          "label": {
+            "es": "Velocidad inicial",
+            "en": "Initial speed"
+          },
+          "unit": "m/s",
+          "default": "5"
+        },
+        {
+          "id": "a",
+          "label": {
+            "es": "Aceleración",
+            "en": "Acceleration"
+          },
+          "unit": "m/s²",
+          "default": "2"
+        },
+        {
+          "id": "p",
+          "label": {
+            "es": "Instante inicial",
+            "en": "Start time"
+          },
+          "unit": "s",
+          "default": "0"
+        },
+        {
+          "id": "q",
+          "label": {
+            "es": "Instante final",
+            "en": "End time"
+          },
+          "unit": "s",
+          "default": "4"
+        }
+      ],
+      "expression": "{v}+{a}*t",
+      "variable": "t",
+      "from": "{p}",
+      "to": "{q}"
+    },
+    {
+      "id": "gauss_bell",
+      "kind": "integral",
+      "subject": "statistics",
+      "title": {
+        "es": "Área bajo la campana de Gauss",
+        "en": "Area under the bell curve"
+      },
+      "description": {
+        "es": "Probabilidad entre dos valores de una normal estándar.",
+        "en": "Probability between two values of a standard normal."
+      },
+      "fields": [
+        {
+          "id": "p",
+          "label": {
+            "es": "Desde",
+            "en": "From"
+          },
+          "default": "-1"
+        },
+        {
+          "id": "q",
+          "label": {
+            "es": "Hasta",
+            "en": "To"
+          },
+          "default": "1"
+        }
+      ],
+      "expression": "e^(-x^2/2)/sqrt(2*pi)",
+      "from": "{p}",
+      "to": "{q}"
+    },
+    {
+      "id": "system_2x2",
+      "kind": "system",
+      "subject": "algebra",
+      "title": {
+        "es": "Dos ecuaciones con dos incógnitas",
+        "en": "Two equations, two unknowns"
+      },
+      "description": {
+        "es": "Rellena los coeficientes de ax + by = c.",
+        "en": "Fill in the coefficients of ax + by = c."
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "a₁",
+            "en": "a₁"
+          },
+          "default": "2"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "b₁",
+            "en": "b₁"
+          },
+          "default": "3"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "c₁",
+            "en": "c₁"
+          },
+          "default": "7"
+        },
+        {
+          "id": "d",
+          "label": {
+            "es": "a₂",
+            "en": "a₂"
+          },
+          "default": "1"
+        },
+        {
+          "id": "f",
+          "label": {
+            "es": "b₂",
+            "en": "b₂"
+          },
+          "default": "-1"
+        },
+        {
+          "id": "g",
+          "label": {
+            "es": "c₂",
+            "en": "c₂"
+          },
+          "default": "1"
+        }
+      ],
+      "equations": [
+        "{a}*x+{b}*y={c}",
+        "{d}*x+{f}*y={g}"
+      ],
+      "unknowns": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "mixture",
+      "kind": "system",
+      "subject": "chemistry",
+      "title": {
+        "es": "Problema de mezclas",
+        "en": "Mixture problem"
+      },
+      "description": {
+        "es": "Cuánto de cada producto hace falta para conseguir una mezcla.",
+        "en": "How much of each product you need for a mixture."
+      },
+      "fields": [
+        {
+          "id": "p",
+          "label": {
+            "es": "Precio o riqueza del primero",
+            "en": "Price or strength of the first"
+          },
+          "default": "6"
+        },
+        {
+          "id": "q",
+          "label": {
+            "es": "Precio o riqueza del segundo",
+            "en": "Price or strength of the second"
+          },
+          "default": "10"
+        },
+        {
+          "id": "r",
+          "label": {
+            "es": "Precio o riqueza de la mezcla",
+            "en": "Price or strength of the mixture"
+          },
+          "default": "7"
+        },
+        {
+          "id": "t",
+          "label": {
+            "es": "Cantidad total",
+            "en": "Total amount"
+          },
+          "default": "40"
+        }
+      ],
+      "equations": [
+        "x+y={t}",
+        "{p}*x+{q}*y={r}*{t}"
+      ],
+      "unknowns": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "ages_sum",
+      "kind": "system",
+      "subject": "algebra",
+      "title": {
+        "es": "Suma y diferencia",
+        "en": "Sum and difference"
+      },
+      "description": {
+        "es": "Halla dos números conociendo su suma y su diferencia.",
+        "en": "Find two numbers from their sum and difference."
+      },
+      "fields": [
+        {
+          "id": "s",
+          "label": {
+            "es": "Suma",
+            "en": "Sum"
+          },
+          "default": "50"
+        },
+        {
+          "id": "d",
+          "label": {
+            "es": "Diferencia",
+            "en": "Difference"
+          },
+          "default": "12"
+        }
+      ],
+      "equations": [
+        "x+y={s}",
+        "x-y={d}"
+      ],
+      "unknowns": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "circle_line",
+      "kind": "system",
+      "subject": "geometry",
+      "title": {
+        "es": "Corte de circunferencia y recta",
+        "en": "Circle and line intersection"
+      },
+      "description": {
+        "es": "Circunferencia de radio r y recta y = mx + n.",
+        "en": "Circle of radius r and line y = mx + n."
+      },
+      "fields": [
+        {
+          "id": "r",
+          "label": {
+            "es": "Radio",
+            "en": "Radius"
+          },
+          "default": "5"
+        },
+        {
+          "id": "m",
+          "label": {
+            "es": "Pendiente m",
+            "en": "Slope m"
+          },
+          "default": "-1"
+        },
+        {
+          "id": "n",
+          "label": {
+            "es": "Ordenada n",
+            "en": "Intercept n"
+          },
+          "default": "7"
+        }
+      ],
+      "equations": [
+        "x^2+y^2={r}^2",
+        "y={m}*x+{n}"
+      ],
+      "unknowns": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "plot_wave",
+      "kind": "plot",
+      "subject": "physics",
+      "title": {
+        "es": "Onda senoidal",
+        "en": "Sine wave"
+      },
+      "description": {
+        "es": "Amplitud, frecuencia y fase.",
+        "en": "Amplitude, frequency and phase."
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Amplitud",
+            "en": "Amplitude"
+          },
+          "default": "2"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Frecuencia angular",
+            "en": "Angular frequency"
+          },
+          "default": "1"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Fase",
+            "en": "Phase"
+          },
+          "default": "0"
+        }
+      ],
+      "expression": "{a}*sin({b}*x+{c})"
+    },
+    {
+      "id": "plot_damped",
+      "kind": "plot",
+      "subject": "physics",
+      "title": {
+        "es": "Oscilación amortiguada",
+        "en": "Damped oscillation"
+      },
+      "description": {
+        "es": "Una onda que se apaga con el tiempo.",
+        "en": "A wave that fades over time."
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Amplitud",
+            "en": "Amplitude"
+          },
+          "default": "4"
+        },
+        {
+          "id": "k",
+          "label": {
+            "es": "Amortiguamiento",
+            "en": "Damping"
+          },
+          "default": "0.2"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Frecuencia angular",
+            "en": "Angular frequency"
+          },
+          "default": "3"
+        }
+      ],
+      "expression": "{a}*e^(-{k}*x)*cos({b}*x)"
+    },
+    {
+      "id": "plot_parabola",
+      "kind": "plot",
+      "subject": "algebra",
+      "title": {
+        "es": "Parábola",
+        "en": "Parabola"
+      },
+      "description": {
+        "es": "Observa cómo cambian el vértice y los cortes.",
+        "en": "See how the vertex and the intercepts change."
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": {
+            "es": "Coeficiente a",
+            "en": "Coefficient a"
+          },
+          "default": "1"
+        },
+        {
+          "id": "b",
+          "label": {
+            "es": "Coeficiente b",
+            "en": "Coefficient b"
+          },
+          "default": "-2"
+        },
+        {
+          "id": "c",
+          "label": {
+            "es": "Coeficiente c",
+            "en": "Coefficient c"
+          },
+          "default": "-3"
+        }
+      ],
+      "expression": "{a}*x^2+{b}*x+{c}"
+    }
+  ]
+}
