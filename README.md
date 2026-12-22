@@ -20,6 +20,7 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 | `guides/symbols.json` | Ayuda de cada símbolo |
 | `errors_xx.json` | Errores en lenguaje claro; crea `errors_fr.json`, etc. para otros idiomas |
 
+- **`mode`** (plantillas `calc`): `calculate`, `solve`, `derive`, `simplify` o `expand`.
 - **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
 - **`id` de los campos de una fórmula:** una letra, o una letra y un número (`m`, `v0`), igual que en `expression`.
 - **Opcionales:** `symbol` en cada campo (la letra que sale en la fórmula, `λ`) y `keywords` en la fórmula (otras palabras para el buscador).

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.22.1",
+  "version": "2026.12.22.2",
   "minAppVersion": 1,
   "files": [
     {
@@ -100,8 +100,8 @@
     },
     {
       "path": "templates.json",
-      "sha256": "a9e1bb381b0eb1404a3ad09af7c53d1b8cfe167d1d195f134917d383b305b91b",
-      "bytes": 12240
+      "sha256": "9347914dbb84682128c18717c4e7f249a64321f6df7b10fdd5ffe05e2fce32cb",
+      "bytes": 68952
     }
   ]
 }
