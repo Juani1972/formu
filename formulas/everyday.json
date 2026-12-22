@@ -30,7 +30,8 @@
       "en": "Liters filled"
      },
      "unit": "L",
-     "default": "40"
+     "default": "40",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -40,7 +41,8 @@
       "en": "Distance driven"
      },
      "unit": "km",
-     "default": "650"
+     "default": "650",
+     "range": "(0,)"
     }
    ],
    "keywords": "gasolina coche diésel"
@@ -66,7 +68,8 @@
       "en": "Fuel consumption"
      },
      "unit": "L/100 km",
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -76,7 +79,8 @@
       "en": "Trip distance"
      },
      "unit": "km",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -85,7 +89,8 @@
       "es": "Precio del litro",
       "en": "Price per liter"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "gasolina coche"
@@ -111,7 +116,8 @@
       "en": "Trip distance"
      },
      "unit": "km",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -121,7 +127,8 @@
       "en": "Speed"
      },
      "unit": "km/h",
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     }
    ],
    "keywords": "coche"
@@ -147,7 +154,8 @@
       "en": "Fuel consumption"
      },
      "unit": "L/100 km",
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -157,7 +165,8 @@
       "en": "Trip distance"
      },
      "unit": "km",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -166,7 +175,8 @@
       "es": "Precio del litro",
       "en": "Price per liter"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -175,7 +185,9 @@
       "es": "Personas",
       "en": "People"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "compartir coche"
@@ -200,7 +212,8 @@
       "es": "Total de la cuenta",
       "en": "Bill total"
      },
-     "default": "80"
+     "default": "80",
+     "range": "[0,)"
     },
     {
      "id": "q",
@@ -210,7 +223,8 @@
       "en": "Tip"
      },
      "unit": "%",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -219,7 +233,9 @@
       "es": "Personas",
       "en": "People"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "restaurante"
@@ -244,7 +260,8 @@
       "es": "Cantidad de la receta",
       "en": "Amount in the recipe"
      },
-     "default": "250"
+     "default": "250",
+     "range": "[0,)"
     },
     {
      "id": "r1",
@@ -253,7 +270,8 @@
       "es": "Raciones de la receta",
       "en": "Servings in the recipe"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "r2",
@@ -262,7 +280,8 @@
       "es": "Raciones que quieres",
       "en": "Servings you want"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     }
    ],
    "keywords": "cocina raciones cooking"
@@ -287,7 +306,8 @@
       "es": "Precio",
       "en": "Price"
      },
-     "default": "3.5"
+     "default": "3.5",
+     "range": "[0,)"
     },
     {
      "id": "y",
@@ -297,7 +317,8 @@
       "en": "Package amount"
      },
      "unit": "g",
-     "default": "400"
+     "default": "400",
+     "range": "(0,)"
     }
    ],
    "keywords": "supermercado comparar"
@@ -323,7 +344,8 @@
       "en": "Weight"
      },
      "unit": "kg",
-     "default": "70"
+     "default": "70",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -333,7 +355,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "1.75"
+     "default": "1.75",
+     "range": "(0,)"
     }
    ],
    "keywords": "bmi peso salud",
@@ -363,7 +386,8 @@
       "en": "Pace per kilometer"
      },
      "unit": "min",
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
    "keywords": "correr running"
@@ -389,7 +413,8 @@
       "en": "Appliance power"
      },
      "unit": "W",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "H",
@@ -399,7 +424,8 @@
       "en": "Hours per day"
      },
      "unit": "h",
-     "default": "5"
+     "default": "5",
+     "range": "[0,24]"
     },
     {
      "id": "D",
@@ -408,7 +434,8 @@
       "es": "Días",
       "en": "Days"
      },
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     },
     {
      "id": "z",
@@ -417,7 +444,8 @@
       "es": "Precio del kWh",
       "en": "Price per kWh"
      },
-     "default": "0.15"
+     "default": "0.15",
+     "range": "[0,)"
     }
    ],
    "keywords": "luz consumo"
@@ -443,7 +471,8 @@
       "en": "File size"
      },
      "unit": "MB",
-     "default": "2000"
+     "default": "2000",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -453,7 +482,8 @@
       "en": "Connection speed"
      },
      "unit": "Mbit/s",
-     "default": "300"
+     "default": "300",
+     "range": "(0,)"
     }
    ],
    "keywords": "internet mega"
@@ -478,7 +508,9 @@
       "es": "Ancho en píxeles",
       "en": "Width in pixels"
      },
-     "default": "1920"
+     "default": "1920",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "h",
@@ -487,7 +519,9 @@
       "es": "Alto en píxeles",
       "en": "Height in pixels"
      },
-     "default": "1080"
+     "default": "1080",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "i",
@@ -497,7 +531,8 @@
       "en": "Diagonal in inches"
      },
      "unit": "″",
-     "default": "24"
+     "default": "24",
+     "range": "(0,)"
     }
    ],
    "keywords": "monitor ppp"
@@ -522,7 +557,9 @@
       "es": "Ancho en píxeles",
       "en": "Width in pixels"
      },
-     "default": "1920"
+     "default": "1920",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "h",
@@ -531,7 +568,9 @@
       "es": "Alto en píxeles",
       "en": "Height in pixels"
      },
-     "default": "1080"
+     "default": "1080",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -540,7 +579,9 @@
       "es": "Bits por píxel",
       "en": "Bits per pixel"
      },
-     "default": "24"
+     "default": "24",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "foto"
@@ -566,7 +607,8 @@
       "en": "Samples per second"
      },
      "unit": "Hz",
-     "default": "44100"
+     "default": "44100",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -575,7 +617,9 @@
       "es": "Bits por muestra",
       "en": "Bits per sample"
      },
-     "default": "16"
+     "default": "16",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "o",
@@ -584,7 +628,9 @@
       "es": "Canales",
       "en": "Channels"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "t",
@@ -594,7 +640,8 @@
       "en": "Duration"
      },
      "unit": "s",
-     "default": "180"
+     "default": "180",
+     "range": "[0,)"
     }
    ],
    "keywords": "música wav"
@@ -619,7 +666,9 @@
       "es": "Longitud de la contraseña",
       "en": "Password length"
      },
-     "default": "12"
+     "default": "12",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "N",
@@ -628,7 +677,9 @@
       "es": "Símbolos posibles",
       "en": "Possible symbols"
      },
-     "default": "62"
+     "default": "62",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "seguridad clave"
@@ -654,7 +705,8 @@
       "en": "Manufacturer terabytes"
      },
      "unit": "TB",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ],
    "keywords": "disco duro"
@@ -680,7 +732,8 @@
       "en": "Kilometers per hour"
      },
      "unit": "km/h",
-     "default": "120"
+     "default": "120",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión velocidad"
@@ -706,7 +759,8 @@
       "en": "Miles"
      },
      "unit": "mi",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión"
@@ -732,7 +786,8 @@
       "en": "Kilometers"
      },
      "unit": "km",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión"
@@ -758,7 +813,8 @@
       "en": "Inches"
      },
      "unit": "in",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión"
@@ -784,7 +840,8 @@
       "en": "Pounds"
      },
      "unit": "lb",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión peso"
@@ -810,7 +867,8 @@
       "en": "Metric horsepower"
      },
      "unit": "CV",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión coche"

@@ -119,7 +119,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "a1",
@@ -179,7 +181,16 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
+    }
+   ],
+   "special": [
+    {
+     "zero": "r-1",
+     "latex": "S_n=na_1",
+     "expression": "n*a1"
     }
    ]
   },
@@ -203,7 +214,8 @@
       "es": "Número x",
       "en": "Number x"
      },
-     "default": "8"
+     "default": "8",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -212,7 +224,8 @@
       "es": "Base b",
       "en": "Base b"
      },
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ]
   },
@@ -236,7 +249,9 @@
       "es": "Elementos n",
       "en": "Items n"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -245,10 +260,18 @@
       "es": "Elegidos k",
       "en": "Chosen k"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)",
+     "integer": true
     }
    ],
-   "keywords": "combinatoria lotería"
+   "keywords": "combinatoria lotería",
+   "conditions": [
+    {
+     "text": "k ≤ n",
+     "expression": "n-k"
+    }
+   ]
   },
   {
    "id": "discriminant_of_a_quadratic",
@@ -471,7 +494,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -513,7 +538,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -546,7 +573,8 @@
       "es": "Razón",
       "en": "Common ratio"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "(-1,1)"
     }
    ],
    "keywords": "serie",
@@ -575,7 +603,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "gauss"
@@ -600,7 +630,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -624,7 +656,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -648,7 +682,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -672,7 +708,9 @@
       "es": "Elementos",
       "en": "Items"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "factorial ordenar combinatoria"
@@ -697,7 +735,9 @@
       "es": "Elementos",
       "en": "Items"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -706,10 +746,18 @@
       "es": "Elegidos",
       "en": "Chosen"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)",
+     "integer": true
     }
    ],
-   "keywords": "combinatoria"
+   "keywords": "combinatoria",
+   "conditions": [
+    {
+     "text": "k ≤ n",
+     "expression": "n-k"
+    }
+   ]
   },
   {
    "id": "permutations_with_repetition",
@@ -731,7 +779,9 @@
       "es": "Elementos",
       "en": "Items"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -740,7 +790,9 @@
       "es": "Elegidos",
       "en": "Chosen"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "combinatoria contraseñas passwords"
@@ -765,7 +817,9 @@
       "es": "Elementos",
       "en": "Items"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -774,7 +828,9 @@
       "es": "Elegidos",
       "en": "Chosen"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "combinatoria"
@@ -1187,7 +1243,8 @@
       "es": "Tiempo",
       "en": "Time"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "población population bacterias"
@@ -1212,7 +1269,8 @@
       "es": "Tasa de crecimiento",
       "en": "Growth rate"
      },
-     "default": "0.05"
+     "default": "0.05",
+     "range": "(0,)"
     }
    ]
   },
@@ -1296,7 +1354,9 @@
       "es": "Número de términos",
       "en": "Number of terms"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "áurea golden"

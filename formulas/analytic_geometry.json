@@ -1208,7 +1208,8 @@
       "es": "Semieje mayor",
       "en": "Semi-major axis"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -1217,7 +1218,14 @@
       "es": "Semieje menor",
       "en": "Semi-minor axis"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "b ≤ a",
+     "expression": "a-b"
     }
    ]
   },
@@ -1241,7 +1249,8 @@
       "es": "Semieje mayor",
       "en": "Semi-major axis"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -1250,7 +1259,8 @@
       "es": "Semieje menor",
       "en": "Semi-minor axis"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },

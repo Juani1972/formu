@@ -47,7 +47,8 @@
       "es": "Desviación típica σ",
       "en": "Standard deviation σ"
      },
-     "default": "15"
+     "default": "15",
+     "range": "(0,)"
     }
    ],
    "keywords": "normal tipificar"
@@ -90,7 +91,8 @@
       "es": "Desviación típica σ",
       "en": "Standard deviation σ"
      },
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     }
    ],
    "keywords": "gauss campana"
@@ -115,7 +117,9 @@
       "es": "Intentos n",
       "en": "Trials n"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -124,7 +128,9 @@
       "es": "Aciertos k",
       "en": "Successes k"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "p",
@@ -133,10 +139,17 @@
       "es": "Probabilidad p",
       "en": "Probability p"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,1]"
     }
    ],
-   "keywords": "moneda dados"
+   "keywords": "moneda dados",
+   "conditions": [
+    {
+     "text": "k ≤ n",
+     "expression": "n-k"
+    }
+   ]
   },
   {
    "id": "margin_error",
@@ -158,7 +171,8 @@
       "es": "Proporción p",
       "en": "Proportion p"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,1]"
     },
     {
      "id": "n",
@@ -167,7 +181,9 @@
       "es": "Tamaño de la muestra",
       "en": "Sample size"
      },
-     "default": "1000"
+     "default": "1000",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "elecciones sondeo"
@@ -262,7 +278,8 @@
       "es": "Peso 1",
       "en": "Weight 1"
      },
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -280,7 +297,8 @@
       "es": "Peso 2",
       "en": "Weight 2"
      },
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -298,7 +316,8 @@
       "es": "Peso 3",
       "en": "Weight 3"
      },
-     "default": "40"
+     "default": "40",
+     "range": "[0,)"
     }
    ],
    "keywords": "promedio notas grades"
@@ -384,7 +403,8 @@
       "es": "Desviación típica",
       "en": "Standard deviation"
      },
-     "default": "15"
+     "default": "15",
+     "range": "[0,)"
     },
     {
      "id": "m",
@@ -429,7 +449,13 @@
      "default": "12"
     }
    ],
-   "keywords": "recorrido"
+   "keywords": "recorrido",
+   "conditions": [
+    {
+     "text": "L ≤ M",
+     "expression": "M-L"
+    }
+   ]
   },
   {
    "id": "interquartile_range",
@@ -461,6 +487,12 @@
       "en": "Third quartile"
      },
      "default": "35"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "Q₁ ≤ Q₃",
+     "expression": "q3-q1"
     }
    ]
   },
@@ -496,7 +528,13 @@
      "default": "35"
     }
    ],
-   "keywords": "outlier diagrama caja"
+   "keywords": "outlier diagrama caja",
+   "conditions": [
+    {
+     "text": "Q₁ ≤ Q₃",
+     "expression": "q3-q1"
+    }
+   ]
   },
   {
    "id": "lower_outlier_limit",
@@ -530,7 +568,13 @@
      "default": "35"
     }
    ],
-   "keywords": "outlier diagrama caja"
+   "keywords": "outlier diagrama caja",
+   "conditions": [
+    {
+     "text": "Q₁ ≤ Q₃",
+     "expression": "q3-q1"
+    }
+   ]
   },
   {
    "id": "standard_error_of_the_mean",
@@ -552,7 +596,8 @@
       "es": "Desviación típica",
       "en": "Standard deviation"
      },
-     "default": "15"
+     "default": "15",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -561,7 +606,9 @@
       "es": "Tamaño de la muestra",
       "en": "Sample size"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -603,7 +650,8 @@
       "es": "Desviación típica",
       "en": "Standard deviation"
      },
-     "default": "15"
+     "default": "15",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -612,7 +660,9 @@
       "es": "Tamaño de la muestra",
       "en": "Sample size"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -654,7 +704,8 @@
       "es": "Desviación típica",
       "en": "Standard deviation"
      },
-     "default": "15"
+     "default": "15",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -663,7 +714,9 @@
       "es": "Tamaño de la muestra",
       "en": "Sample size"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -696,7 +749,8 @@
       "es": "Proporción p",
       "en": "Proportion p"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,1]"
     },
     {
      "id": "j1",
@@ -706,7 +760,8 @@
       "en": "Margin of error"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(0,100]"
     }
    ],
    "keywords": "elecciones"
@@ -749,7 +804,8 @@
       "es": "Desviación típica",
       "en": "Standard deviation"
      },
-     "default": "15"
+     "default": "15",
+     "range": "(0,)"
     },
     {
      "id": "n",
@@ -758,7 +814,9 @@
       "es": "Tamaño de la muestra",
       "en": "Sample size"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "contraste hipótesis student"
@@ -792,7 +850,8 @@
       "es": "Desviación típica de x",
       "en": "Standard deviation of x"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "s2",
@@ -801,7 +860,8 @@
       "es": "Desviación típica de y",
       "en": "Standard deviation of y"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ]
   },
@@ -825,7 +885,8 @@
       "es": "Correlación",
       "en": "Correlation"
      },
-     "default": "0.6"
+     "default": "0.6",
+     "range": "[-1,1]"
     },
     {
      "id": "s1",
@@ -834,7 +895,8 @@
       "es": "Desviación típica de x",
       "en": "Standard deviation of x"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "s2",
@@ -843,7 +905,8 @@
       "es": "Desviación típica de y",
       "en": "Standard deviation of y"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "mínimos cuadrados"
@@ -877,7 +940,8 @@
       "es": "Correlación",
       "en": "Correlation"
      },
-     "default": "0.6"
+     "default": "0.6",
+     "range": "[-1,1]"
     },
     {
      "id": "s2",
@@ -886,7 +950,8 @@
       "es": "Desviación típica de y",
       "en": "Standard deviation of y"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "s1",
@@ -895,7 +960,8 @@
       "es": "Desviación típica de x",
       "en": "Standard deviation of x"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "m1",
@@ -929,7 +995,8 @@
       "es": "Probabilidad de A",
       "en": "Probability of A"
      },
-     "default": "0.3"
+     "default": "0.3",
+     "range": "[0,1]"
     },
     {
      "id": "B",
@@ -938,7 +1005,8 @@
       "es": "Probabilidad de B",
       "en": "Probability of B"
      },
-     "default": "0.4"
+     "default": "0.4",
+     "range": "[0,1]"
     },
     {
      "id": "C",
@@ -947,10 +1015,25 @@
       "es": "Probabilidad de A y B",
       "en": "Probability of A and B"
      },
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,1]"
     }
    ],
-   "keywords": "unión"
+   "keywords": "unión",
+   "conditions": [
+    {
+     "text": "P(A∩B) ≤ P(A)",
+     "expression": "A-C"
+    },
+    {
+     "text": "P(A∩B) ≤ P(B)",
+     "expression": "B-C"
+    },
+    {
+     "text": "P(A) + P(B) − P(A∩B) ≤ 1",
+     "expression": "1-A-B+C"
+    }
+   ]
   },
   {
    "id": "conditional_probability",
@@ -972,7 +1055,8 @@
       "es": "Probabilidad de A y B",
       "en": "Probability of A and B"
      },
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,1]"
     },
     {
      "id": "B",
@@ -981,7 +1065,14 @@
       "es": "Probabilidad de B",
       "en": "Probability of B"
      },
-     "default": "0.4"
+     "default": "0.4",
+     "range": "(0,1]"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "P(A∩B) ≤ P(B)",
+     "expression": "B-C"
     }
    ]
   },
@@ -1005,7 +1096,8 @@
       "es": "Probabilidad de B si ocurre A",
       "en": "Probability of B given A"
      },
-     "default": "0.8"
+     "default": "0.8",
+     "range": "[0,1]"
     },
     {
      "id": "A",
@@ -1014,7 +1106,8 @@
       "es": "Probabilidad de A",
       "en": "Probability of A"
      },
-     "default": "0.3"
+     "default": "0.3",
+     "range": "[0,1]"
     },
     {
      "id": "B",
@@ -1023,7 +1116,18 @@
       "es": "Probabilidad de B",
       "en": "Probability of B"
      },
-     "default": "0.4"
+     "default": "0.4",
+     "range": "(0,1]"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "P(B|A)·P(A) ≤ P(B)",
+     "expression": "B-D*A"
+    },
+    {
+     "text": "P(B) − P(B|A)·P(A) ≤ 1 − P(A)",
+     "expression": "1-A-B+D*A"
     }
    ]
   },
@@ -1047,7 +1151,8 @@
       "es": "Probabilidad de acierto",
       "en": "Probability of success"
      },
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,1]"
     },
     {
      "id": "n",
@@ -1056,7 +1161,9 @@
       "es": "Intentos",
       "en": "Trials"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     }
    ]
   },
@@ -1080,7 +1187,8 @@
       "es": "Media de sucesos",
       "en": "Mean number of events"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1089,7 +1197,9 @@
       "es": "Número de sucesos",
       "en": "Number of events"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)",
+     "integer": true
     }
    ]
   },
@@ -1113,7 +1223,8 @@
       "es": "Probabilidad de acierto",
       "en": "Probability of success"
      },
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,1]"
     },
     {
      "id": "k",
@@ -1122,7 +1233,9 @@
       "es": "Intento del primer acierto",
       "en": "Trial of the first success"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -1146,7 +1259,8 @@
       "es": "Sucesos por unidad de tiempo",
       "en": "Events per unit of time"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -1155,7 +1269,8 @@
       "es": "Tiempo",
       "en": "Time"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "espera"
@@ -1180,7 +1295,9 @@
       "es": "Tamaño de la población",
       "en": "Population size"
      },
-     "default": "50"
+     "default": "50",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "K",
@@ -1189,7 +1306,9 @@
       "es": "Aciertos en la población",
       "en": "Successes in the population"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "n",
@@ -1198,7 +1317,9 @@
       "es": "Extracciones",
       "en": "Draws"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "k",
@@ -1207,10 +1328,34 @@
       "es": "Aciertos buscados",
       "en": "Successes wanted"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)",
+     "integer": true
     }
    ],
-   "keywords": "cartas lotería cards"
+   "keywords": "cartas lotería cards",
+   "conditions": [
+    {
+     "text": "K ≤ N",
+     "expression": "N-K"
+    },
+    {
+     "text": "n ≤ N",
+     "expression": "N-n"
+    },
+    {
+     "text": "k ≤ K",
+     "expression": "K-k"
+    },
+    {
+     "text": "k ≤ n",
+     "expression": "n-k"
+    },
+    {
+     "text": "n − k ≤ N − K",
+     "expression": "N-K-n+k"
+    }
+   ]
   },
   {
    "id": "mean_of_a_binomial",
@@ -1232,7 +1377,9 @@
       "es": "Intentos",
       "en": "Trials"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "p",
@@ -1241,7 +1388,8 @@
       "es": "Probabilidad de acierto",
       "en": "Probability of success"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,1]"
     }
    ]
   },
@@ -1265,7 +1413,9 @@
       "es": "Intentos",
       "en": "Trials"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "p",
@@ -1274,7 +1424,8 @@
       "es": "Probabilidad de acierto",
       "en": "Probability of success"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,1]"
     }
    ]
   },
@@ -1298,7 +1449,9 @@
       "es": "Verdaderos positivos",
       "en": "True positives"
      },
-     "default": "90"
+     "default": "90",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "W",
@@ -1307,7 +1460,9 @@
       "es": "Falsos positivos",
       "en": "False positives"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "machine learning"
@@ -1332,7 +1487,9 @@
       "es": "Verdaderos positivos",
       "en": "True positives"
      },
-     "default": "90"
+     "default": "90",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "X",
@@ -1341,7 +1498,9 @@
       "es": "Falsos negativos",
       "en": "False negatives"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "machine learning sensibilidad"
@@ -1366,7 +1525,9 @@
       "es": "Verdaderos positivos",
       "en": "True positives"
      },
-     "default": "90"
+     "default": "90",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "W",
@@ -1375,7 +1536,9 @@
       "es": "Falsos positivos",
       "en": "False positives"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "X",
@@ -1384,7 +1547,9 @@
       "es": "Falsos negativos",
       "en": "False negatives"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "Y",
@@ -1393,7 +1558,9 @@
       "es": "Verdaderos negativos",
       "en": "True negatives"
      },
-     "default": "95"
+     "default": "95",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "machine learning"
@@ -1418,7 +1585,9 @@
       "es": "Verdaderos positivos",
       "en": "True positives"
      },
-     "default": "90"
+     "default": "90",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "W",
@@ -1427,7 +1596,9 @@
       "es": "Falsos positivos",
       "en": "False positives"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "X",
@@ -1436,7 +1607,9 @@
       "es": "Falsos negativos",
       "en": "False negatives"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)",
+     "integer": true
     }
    ],
    "keywords": "machine learning"
@@ -1462,7 +1635,8 @@
       "en": "Sensitivity"
      },
      "unit": "%",
-     "default": "95"
+     "default": "95",
+     "range": "[0,100]"
     },
     {
      "id": "E",
@@ -1472,7 +1646,8 @@
       "en": "Specificity"
      },
      "unit": "%",
-     "default": "90"
+     "default": "90",
+     "range": "[0,100]"
     },
     {
      "id": "P",
@@ -1482,7 +1657,8 @@
       "en": "Prevalence"
      },
      "unit": "%",
-     "default": "2"
+     "default": "2",
+     "range": "[0,100]"
     }
    ],
    "keywords": "bayes diagnóstico"

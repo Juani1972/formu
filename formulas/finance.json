@@ -29,7 +29,8 @@
       "es": "Capital inicial",
       "en": "Initial capital"
      },
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -39,7 +40,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -48,7 +50,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "ahorro depósito capital"
@@ -73,7 +76,8 @@
       "es": "Importe",
       "en": "Amount"
      },
-     "default": "150000"
+     "default": "150000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -83,7 +87,8 @@
       "en": "Annual nominal rate"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -92,14 +97,22 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "25"
+     "default": "25",
+     "range": "(0,)"
     }
    ],
    "note": {
     "es": "Cuota constante (sistema francés), sin comisiones ni seguros.",
     "en": "Constant payment, without fees or insurance."
    },
-   "keywords": "hipoteca mortgage cuota"
+   "keywords": "hipoteca mortgage cuota",
+   "special": [
+    {
+     "zero": "i",
+     "latex": "M=\\frac{C}{12n}",
+     "expression": "c/(12*n)"
+    }
+   ]
   },
   {
    "id": "percent_change",
@@ -155,7 +168,8 @@
       "es": "Precio",
       "en": "Price"
      },
-     "default": "60"
+     "default": "60",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -165,7 +179,8 @@
       "en": "Discount"
      },
      "unit": "%",
-     "default": "20"
+     "default": "20",
+     "range": "[0,100]"
     }
    ],
    "keywords": "rebajas oferta sale"
@@ -190,7 +205,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -200,7 +216,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -209,7 +226,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ]
   },
@@ -233,7 +251,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -243,7 +262,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -252,7 +272,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ]
   },
@@ -276,7 +297,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -286,7 +308,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "m",
@@ -295,7 +318,9 @@
       "es": "Capitalizaciones al año",
       "en": "Compounding periods per year"
      },
-     "default": "12"
+     "default": "12",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "n",
@@ -304,7 +329,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "depósito mensual"
@@ -329,7 +355,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -339,7 +366,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -348,7 +376,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ]
   },
@@ -372,7 +401,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -382,7 +412,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -391,7 +422,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "depósito"
@@ -417,7 +449,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "m",
@@ -426,7 +459,9 @@
       "es": "Capitalizaciones al año",
       "en": "Compounding periods per year"
      },
-     "default": "12"
+     "default": "12",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "apr apy"
@@ -451,7 +486,8 @@
       "es": "Capital final",
       "en": "Final capital"
      },
-     "default": "15000"
+     "default": "15000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -461,7 +497,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -470,7 +507,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "descuento"
@@ -495,7 +533,8 @@
       "es": "Capital final",
       "en": "Final capital"
      },
-     "default": "15000"
+     "default": "15000",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -504,7 +543,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "(0,)"
     },
     {
      "id": "i",
@@ -514,10 +554,17 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ],
-   "keywords": "años"
+   "keywords": "años",
+   "conditions": [
+    {
+     "text": "C ≤ Cf",
+     "expression": "f-c"
+    }
+   ]
   },
   {
    "id": "rate_needed_to_reach_a_target",
@@ -539,7 +586,8 @@
       "es": "Capital final",
       "en": "Final capital"
      },
-     "default": "15000"
+     "default": "15000",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -548,7 +596,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "(0,)"
     },
     {
      "id": "n",
@@ -557,7 +606,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ]
   },
@@ -582,7 +632,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ],
    "keywords": "duplicar"
@@ -617,7 +668,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -626,10 +678,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     }
    ],
-   "keywords": "plan pensiones fondo"
+   "keywords": "plan pensiones fondo",
+   "special": [
+    {
+     "zero": "r",
+     "latex": "M=12na",
+     "expression": "12*n*a"
+    }
+   ]
   },
   {
    "id": "initial_amount_plus_monthly_savings",
@@ -651,7 +711,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "a",
@@ -670,7 +731,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -679,10 +741,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     }
    ],
-   "keywords": "plan pensiones fondo"
+   "keywords": "plan pensiones fondo",
+   "special": [
+    {
+     "zero": "r",
+     "latex": "M=C+12na",
+     "expression": "c+12*n*a"
+    }
+   ]
   },
   {
    "id": "monthly_saving_for_a_goal",
@@ -704,7 +774,8 @@
       "es": "Capital final",
       "en": "Final capital"
      },
-     "default": "15000"
+     "default": "15000",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -714,7 +785,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -723,10 +795,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
-   "keywords": "meta"
+   "keywords": "meta",
+   "special": [
+    {
+     "zero": "r",
+     "latex": "a=\\frac{C_f}{12n}",
+     "expression": "f/(12*n)"
+    }
+   ]
   },
   {
    "id": "present_value_of_an_annuity",
@@ -758,7 +838,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -767,10 +848,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
-   "keywords": "jubilación"
+   "keywords": "jubilación",
+   "special": [
+    {
+     "zero": "r",
+     "latex": "M=na",
+     "expression": "n*a"
+    }
+   ]
   },
   {
    "id": "value_of_a_perpetuity",
@@ -802,7 +891,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ]
   },
@@ -826,7 +916,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "150000"
+     "default": "150000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -836,7 +927,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -845,10 +937,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "25"
+     "default": "25",
+     "range": "(0,)"
     }
    ],
-   "keywords": "hipoteca mortgage"
+   "keywords": "hipoteca mortgage",
+   "special": [
+    {
+     "zero": "i",
+     "latex": "I=0",
+     "expression": "0*c*n"
+    }
+   ]
   },
   {
    "id": "outstanding_loan_balance",
@@ -870,7 +970,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "150000"
+     "default": "150000",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -880,7 +981,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -889,7 +991,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "25"
+     "default": "25",
+     "range": "(0,)"
     },
     {
      "id": "k",
@@ -898,10 +1001,25 @@
       "es": "Cuotas pagadas",
       "en": "Payments made"
      },
-     "default": "60"
+     "default": "60",
+     "range": "[0,)",
+     "integer": true
     }
    ],
-   "keywords": "hipoteca mortgage"
+   "keywords": "hipoteca mortgage",
+   "conditions": [
+    {
+     "text": "k ≤ 12·n",
+     "expression": "12*n-k"
+    }
+   ],
+   "special": [
+    {
+     "zero": "i",
+     "latex": "M=C\\left(1-\\frac{k}{12n}\\right)",
+     "expression": "c*(1-k/(12*n))"
+    }
+   ]
   },
   {
    "id": "loan_amount_from_the_payment",
@@ -923,7 +1041,8 @@
       "es": "Cuota mensual",
       "en": "Monthly payment"
      },
-     "default": "700"
+     "default": "700",
+     "range": "[0,)"
     },
     {
      "id": "i",
@@ -933,7 +1052,8 @@
       "en": "Annual rate"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -942,10 +1062,18 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     }
    ],
-   "keywords": "hipoteca mortgage"
+   "keywords": "hipoteca mortgage",
+   "special": [
+    {
+     "zero": "i",
+     "latex": "M=12na",
+     "expression": "12*n*a"
+    }
+   ]
   },
   {
    "id": "debt_to_income_ratio",
@@ -967,7 +1095,8 @@
       "es": "Cuotas mensuales de deudas",
       "en": "Monthly debt payments"
      },
-     "default": "700"
+     "default": "700",
+     "range": "[0,)"
     },
     {
      "id": "r1",
@@ -976,7 +1105,8 @@
       "es": "Ingresos mensuales",
       "en": "Monthly income"
      },
-     "default": "2500"
+     "default": "2500",
+     "range": "(0,)"
     }
    ],
    "keywords": "hipoteca"
@@ -1001,7 +1131,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -1010,7 +1141,8 @@
       "es": "Valor final (con lo invertido)",
       "en": "Final value (including the investment)"
      },
-     "default": "13000"
+     "default": "13000",
+     "range": "[0,)"
     }
    ],
    "keywords": "ganancia"
@@ -1035,7 +1167,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -1044,7 +1177,8 @@
       "es": "Valor final (con lo invertido)",
       "en": "Final value (including the investment)"
      },
-     "default": "13000"
+     "default": "13000",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -1053,7 +1187,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
    "keywords": "cagr tae"
@@ -1079,7 +1214,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "5"
+     "default": "5",
+     "range": "(-100,)"
     },
     {
      "id": "p",
@@ -1089,7 +1225,8 @@
       "en": "Annual inflation"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     }
    ],
    "keywords": "fisher"
@@ -1114,7 +1251,8 @@
       "es": "Capital",
       "en": "Capital"
      },
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -1124,7 +1262,8 @@
       "en": "Annual inflation"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -1133,7 +1272,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "ipc"
@@ -1158,7 +1298,8 @@
       "es": "Precio actual",
       "en": "Current price"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -1168,7 +1309,8 @@
       "en": "Annual inflation"
      },
      "unit": "%",
-     "default": "3"
+     "default": "3",
+     "range": "(-100,)"
     },
     {
      "id": "n",
@@ -1177,7 +1319,8 @@
       "es": "Años",
       "en": "Years"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "ipc"
@@ -1202,7 +1345,8 @@
       "es": "Precio sin IVA",
       "en": "Price before VAT"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -1212,7 +1356,8 @@
       "en": "VAT rate"
      },
      "unit": "%",
-     "default": "21"
+     "default": "21",
+     "range": "[0,)"
     }
    ],
    "keywords": "impuesto tax"
@@ -1237,7 +1382,8 @@
       "es": "Precio con IVA",
       "en": "Price with VAT"
      },
-     "default": "121"
+     "default": "121",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -1247,7 +1393,8 @@
       "en": "VAT rate"
      },
      "unit": "%",
-     "default": "21"
+     "default": "21",
+     "range": "[0,)"
     }
    ],
    "keywords": "impuesto tax base imponible"
@@ -1273,7 +1420,8 @@
       "en": "Discount 1"
      },
      "unit": "%",
-     "default": "20"
+     "default": "20",
+     "range": "[0,100]"
     },
     {
      "id": "d2",
@@ -1283,7 +1431,8 @@
       "en": "Discount 2"
      },
      "unit": "%",
-     "default": "10"
+     "default": "10",
+     "range": "[0,100]"
     }
    ],
    "keywords": "rebajas"
@@ -1308,7 +1457,8 @@
       "es": "Precio de venta",
       "en": "Selling price"
      },
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -1318,7 +1468,8 @@
       "en": "Discount"
      },
      "unit": "%",
-     "default": "20"
+     "default": "20",
+     "range": "[0,100)"
     }
    ],
    "keywords": "rebajas"
@@ -1343,7 +1494,8 @@
       "es": "Precio de venta",
       "en": "Selling price"
      },
-     "default": "25"
+     "default": "25",
+     "range": "(0,)"
     },
     {
      "id": "k",
@@ -1352,7 +1504,8 @@
       "es": "Coste",
       "en": "Cost"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "beneficio"
@@ -1377,7 +1530,8 @@
       "es": "Precio de venta",
       "en": "Selling price"
      },
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1386,7 +1540,8 @@
       "es": "Coste",
       "en": "Cost"
      },
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ],
    "keywords": "beneficio"
@@ -1411,7 +1566,8 @@
       "es": "Coste",
       "en": "Cost"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1421,7 +1577,8 @@
       "en": "Desired margin"
      },
      "unit": "%",
-     "default": "60"
+     "default": "60",
+     "range": "[0,100)"
     }
    ],
    "keywords": "beneficio"
@@ -1446,7 +1603,8 @@
       "es": "Costes fijos",
       "en": "Fixed costs"
      },
-     "default": "6000"
+     "default": "6000",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1455,7 +1613,8 @@
       "es": "Precio de venta",
       "en": "Selling price"
      },
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1464,10 +1623,18 @@
       "es": "Coste variable por unidad",
       "en": "Variable cost per unit"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
-   "keywords": "umbral rentabilidad"
+   "keywords": "umbral rentabilidad",
+   "conditions": [
+    {
+     "text": "k < v",
+     "expression": "v-k",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "profit_from_units_sold",
@@ -1489,7 +1656,8 @@
       "es": "Unidades vendidas",
       "en": "Units sold"
      },
-     "default": "500"
+     "default": "500",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1498,7 +1666,8 @@
       "es": "Precio de venta",
       "en": "Selling price"
      },
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1507,7 +1676,8 @@
       "es": "Coste variable por unidad",
       "en": "Variable cost per unit"
      },
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "x",
@@ -1516,7 +1686,8 @@
       "es": "Costes fijos",
       "en": "Fixed costs"
      },
-     "default": "6000"
+     "default": "6000",
+     "range": "[0,)"
     }
    ]
   },
@@ -1540,7 +1711,8 @@
       "es": "Salario bruto anual",
       "en": "Gross annual salary"
      },
-     "default": "24000"
+     "default": "24000",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1549,7 +1721,8 @@
       "es": "Horas al año",
       "en": "Hours per year"
      },
-     "default": "1780"
+     "default": "1780",
+     "range": "[0,8784]"
     }
    ],
    "keywords": "sueldo salario"
@@ -1574,7 +1747,8 @@
       "es": "Dividendo anual por acción",
       "en": "Annual dividend per share"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -1583,7 +1757,8 @@
       "es": "Precio de la acción",
       "en": "Share price"
      },
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     }
    ],
    "keywords": "acción bolsa"
@@ -1608,7 +1783,8 @@
       "es": "Precio de la acción",
       "en": "Share price"
      },
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     },
     {
      "id": "z",
@@ -1643,7 +1819,8 @@
       "en": "Risk-free rate"
      },
      "unit": "%",
-     "default": "2.5"
+     "default": "2.5",
+     "range": "(-100,)"
     },
     {
      "id": "b1",
@@ -1662,7 +1839,8 @@
       "en": "Market return"
      },
      "unit": "%",
-     "default": "8"
+     "default": "8",
+     "range": "(-100,)"
     }
    ],
    "keywords": "bolsa beta"
@@ -1688,7 +1866,8 @@
       "en": "Annual return"
      },
      "unit": "%",
-     "default": "9"
+     "default": "9",
+     "range": "(-100,)"
     },
     {
      "id": "f1",
@@ -1698,7 +1877,8 @@
       "en": "Risk-free rate"
      },
      "unit": "%",
-     "default": "2.5"
+     "default": "2.5",
+     "range": "(-100,)"
     },
     {
      "id": "s1",
@@ -1708,7 +1888,8 @@
       "en": "Volatility"
      },
      "unit": "%",
-     "default": "15"
+     "default": "15",
+     "range": "(0,)"
     }
    ],
    "keywords": "bolsa riesgo"
@@ -1733,7 +1914,8 @@
       "es": "Valor de compra",
       "en": "Purchase value"
      },
-     "default": "20000"
+     "default": "20000",
+     "range": "[0,)"
     },
     {
      "id": "l",
@@ -1742,7 +1924,8 @@
       "es": "Valor residual",
       "en": "Residual value"
      },
-     "default": "2000"
+     "default": "2000",
+     "range": "[0,)"
     },
     {
      "id": "j",
@@ -1751,10 +1934,17 @@
       "es": "Vida útil en años",
       "en": "Useful life in years"
      },
-     "default": "8"
+     "default": "8",
+     "range": "(0,)"
     }
    ],
-   "keywords": "contabilidad"
+   "keywords": "contabilidad",
+   "conditions": [
+    {
+     "text": "l ≤ o",
+     "expression": "o-l"
+    }
+   ]
   },
   {
    "id": "current_ratio",
@@ -1776,7 +1966,8 @@
       "es": "Activo corriente",
       "en": "Current assets"
      },
-     "default": "50000"
+     "default": "50000",
+     "range": "[0,)"
     },
     {
      "id": "j2",
@@ -1785,7 +1976,8 @@
       "es": "Pasivo corriente",
       "en": "Current liabilities"
      },
-     "default": "30000"
+     "default": "30000",
+     "range": "(0,)"
     }
    ],
    "keywords": "contabilidad"
@@ -1810,7 +2002,8 @@
       "es": "Deuda total",
       "en": "Total debt"
      },
-     "default": "80000"
+     "default": "80000",
+     "range": "[0,)"
     },
     {
      "id": "j4",
@@ -1844,7 +2037,8 @@
       "es": "Alquiler mensual",
       "en": "Monthly rent"
      },
-     "default": "700"
+     "default": "700",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1853,7 +2047,8 @@
       "es": "Valor de la vivienda",
       "en": "Property value"
      },
-     "default": "150000"
+     "default": "150000",
+     "range": "(0,)"
     }
    ],
    "keywords": "vivienda piso"
@@ -1878,7 +2073,8 @@
       "es": "Alquiler mensual",
       "en": "Monthly rent"
      },
-     "default": "700"
+     "default": "700",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1887,7 +2083,8 @@
       "es": "Gastos anuales",
       "en": "Annual expenses"
      },
-     "default": "1500"
+     "default": "1500",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1896,7 +2093,8 @@
       "es": "Valor de la vivienda",
       "en": "Property value"
      },
-     "default": "150000"
+     "default": "150000",
+     "range": "(0,)"
     }
    ],
    "keywords": "vivienda piso"
@@ -1921,7 +2119,8 @@
       "es": "Importe en la moneda de origen",
       "en": "Amount in original currency"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1930,7 +2129,8 @@
       "es": "Tipo de cambio",
       "en": "Exchange rate"
      },
-     "default": "1.08"
+     "default": "1.08",
+     "range": "[0,)"
     }
    ],
    "keywords": "divisa euro dólar"
@@ -1955,7 +2155,8 @@
       "es": "Demanda anual",
       "en": "Annual demand"
      },
-     "default": "5000"
+     "default": "5000",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1964,7 +2165,8 @@
       "es": "Coste por pedido",
       "en": "Cost per order"
      },
-     "default": "40"
+     "default": "40",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1973,7 +2175,8 @@
       "es": "Coste de almacén por unidad y año",
       "en": "Holding cost per unit per year"
      },
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ],
    "keywords": "inventario stock"

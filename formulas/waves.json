@@ -30,7 +30,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "f",
@@ -40,7 +41,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "440"
+     "default": "440",
+     "range": "(0,)"
     }
    ]
   },
@@ -65,7 +67,8 @@
       "en": "Wavelength"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "f",
@@ -75,7 +78,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "440"
+     "default": "440",
+     "range": "[0,)"
     }
    ]
   },
@@ -100,7 +104,8 @@
       "en": "Air temperature"
      },
      "unit": "°C",
-     "default": "20"
+     "default": "20",
+     "range": "[-273.15,)"
     }
    ],
    "keywords": "temperatura"
@@ -126,7 +131,8 @@
       "en": "String tension"
      },
      "unit": "N",
-     "default": "80"
+     "default": "80",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -136,7 +142,8 @@
       "en": "Mass per meter of string"
      },
      "unit": "kg/m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "guitarra guitar"
@@ -161,7 +168,9 @@
       "es": "Número de armónico",
       "en": "Harmonic number"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "T",
@@ -171,7 +180,8 @@
       "en": "String tension"
      },
      "unit": "N",
-     "default": "80"
+     "default": "80",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -181,7 +191,8 @@
       "en": "Mass per meter of string"
      },
      "unit": "kg/m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     },
     {
      "id": "L",
@@ -191,7 +202,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "0.65"
+     "default": "0.65",
+     "range": "(0,)"
     }
    ],
    "keywords": "guitarra guitar armónico"
@@ -216,7 +228,9 @@
       "es": "Número de armónico",
       "en": "Harmonic number"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "v",
@@ -226,7 +240,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -236,7 +251,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "0.65"
+     "default": "0.65",
+     "range": "(0,)"
     }
    ],
    "keywords": "flauta flute"
@@ -261,7 +277,9 @@
       "es": "Número de armónico",
       "en": "Harmonic number"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "v",
@@ -271,7 +289,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -281,7 +300,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "0.65"
+     "default": "0.65",
+     "range": "(0,)"
     }
    ],
    "keywords": "clarinete"
@@ -307,7 +327,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "440"
+     "default": "440",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -317,7 +338,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -344,7 +366,18 @@
    "note": {
     "es": "Velocidades positivas cuando se acercan.",
     "en": "Speeds are positive when approaching."
-   }
+   },
+   "conditions": [
+    {
+     "text": "vₛ < v",
+     "expression": "v-v2",
+     "strict": true
+    },
+    {
+     "text": "0 ≤ v + vₒ",
+     "expression": "v+v1"
+    }
+   ]
   },
   {
    "id": "beat_frequency",
@@ -367,7 +400,8 @@
       "en": "Frequency 1"
      },
      "unit": "Hz",
-     "default": "440"
+     "default": "440",
+     "range": "[0,)"
     },
     {
      "id": "f2",
@@ -377,7 +411,8 @@
       "en": "Frequency 2"
      },
      "unit": "Hz",
-     "default": "443"
+     "default": "443",
+     "range": "[0,)"
     }
    ],
    "keywords": "afinar tuning"
@@ -428,7 +463,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -438,7 +474,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
    "keywords": "sonar"
@@ -464,7 +501,8 @@
       "en": "Wave speed"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -474,7 +512,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
    "keywords": "tormenta trueno thunder"
@@ -500,7 +539,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -510,7 +550,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ]
   },
@@ -535,7 +576,8 @@
       "en": "Intensity"
      },
      "unit": "W/m²",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "decibelios ruido noise"
@@ -571,7 +613,8 @@
       "en": "Distance 1"
      },
      "unit": "m",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     },
     {
      "id": "r2",
@@ -581,7 +624,8 @@
       "en": "Distance 2"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "(0,)"
     }
    ],
    "keywords": "decibelios ruido noise"
@@ -643,7 +687,8 @@
       "en": "Room volume"
      },
      "unit": "m³",
-     "default": "200"
+     "default": "200",
+     "range": "[0,)"
     },
     {
      "id": "S",
@@ -653,7 +698,8 @@
       "en": "Room absorption"
      },
      "unit": "m²",
-     "default": "40"
+     "default": "40",
+     "range": "(0,)"
     }
    ],
    "keywords": "acústica sala"
@@ -678,7 +724,8 @@
       "es": "Índice de refracción 1",
       "en": "Refractive index 1"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "n2",
@@ -687,7 +734,8 @@
       "es": "Índice de refracción 2",
       "en": "Refractive index 2"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "(0,)"
     },
     {
      "id": "A",
@@ -697,10 +745,17 @@
       "en": "Angle of incidence"
      },
      "unit": "°",
-     "default": "40"
+     "default": "40",
+     "range": "[0,90]"
     }
    ],
-   "keywords": "luz light"
+   "keywords": "luz light",
+   "conditions": [
+    {
+     "text": "n₁ · sin θ₁ ≤ n₂",
+     "expression": "n2-n1*sin(A*pi/180)"
+    }
+   ]
   },
   {
    "id": "critical_angle",
@@ -722,7 +777,8 @@
       "es": "Índice de refracción 1",
       "en": "Refractive index 1"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "(0,)"
     },
     {
      "id": "n2",
@@ -731,10 +787,17 @@
       "es": "Índice de refracción 2",
       "en": "Refractive index 2"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ],
-   "keywords": "fibra óptica fiber"
+   "keywords": "fibra óptica fiber",
+   "conditions": [
+    {
+     "text": "n₂ ≤ n₁",
+     "expression": "n1-n2"
+    }
+   ]
   },
   {
    "id": "brewsters_angle",
@@ -756,7 +819,8 @@
       "es": "Índice de refracción 1",
       "en": "Refractive index 1"
      },
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     },
     {
      "id": "n2",
@@ -765,7 +829,8 @@
       "es": "Índice de refracción 2",
       "en": "Refractive index 2"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "polarización"
@@ -790,7 +855,8 @@
       "es": "Índice de refracción",
       "en": "Refractive index"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "(0,)"
     }
    ],
    "keywords": "refracción",
@@ -916,7 +982,8 @@
       "es": "Índice de refracción",
       "en": "Refractive index"
      },
-     "default": "1.5"
+     "default": "1.5",
+     "range": "[0,)"
     },
     {
      "id": "R1",
@@ -1022,7 +1089,8 @@
       "en": "Wavelength"
      },
      "unit": "m",
-     "default": "5.5E-7"
+     "default": "5.5E-7",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -1032,10 +1100,17 @@
       "en": "Aperture diameter"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
-   "keywords": "telescopio difracción"
+   "keywords": "telescopio difracción",
+   "conditions": [
+    {
+     "text": "1.22 · λ ≤ D",
+     "expression": "D-1.22*l"
+    }
+   ]
   },
   {
    "id": "fringe_spacing_young",
@@ -1058,7 +1133,8 @@
       "en": "Wavelength"
      },
      "unit": "m",
-     "default": "5.5E-7"
+     "default": "5.5E-7",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -1068,7 +1144,8 @@
       "en": "Distance to the screen"
      },
      "unit": "m",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -1078,7 +1155,8 @@
       "en": "Slit separation"
      },
      "unit": "m",
-     "default": "0.0002"
+     "default": "0.0002",
+     "range": "(0,)"
     }
    ],
    "keywords": "interferencia doble rendija"
@@ -1103,7 +1181,9 @@
       "es": "Orden de la franja",
       "en": "Fringe order"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "l",
@@ -1113,7 +1193,8 @@
       "en": "Wavelength"
      },
      "unit": "m",
-     "default": "5.5E-7"
+     "default": "5.5E-7",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -1123,7 +1204,14 @@
       "en": "Slit separation"
      },
      "unit": "m",
-     "default": "0.000002"
+     "default": "0.000002",
+     "range": "(0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "m · λ ≤ d",
+     "expression": "d-m*l"
     }
    ]
   },
@@ -1148,7 +1236,8 @@
       "en": "Initial intensity"
      },
      "unit": "W/m²",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "B",
@@ -1184,7 +1273,8 @@
       "en": "Focal length"
      },
      "unit": "mm",
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     },
     {
      "id": "N",
@@ -1193,7 +1283,8 @@
       "es": "Número f",
       "en": "f-number"
      },
-     "default": "8"
+     "default": "8",
+     "range": "(0,)"
     },
     {
      "id": "k",
@@ -1203,7 +1294,8 @@
       "en": "Circle of confusion"
      },
      "unit": "mm",
-     "default": "0.03"
+     "default": "0.03",
+     "range": "(0,)"
     }
    ],
    "keywords": "fotografía cámara photography"
@@ -1229,7 +1321,8 @@
       "en": "Sensor width"
      },
      "unit": "mm",
-     "default": "36"
+     "default": "36",
+     "range": "[0,)"
     },
     {
      "id": "f",
@@ -1239,7 +1332,8 @@
       "en": "Focal length"
      },
      "unit": "mm",
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     }
    ],
    "keywords": "fotografía cámara photography"

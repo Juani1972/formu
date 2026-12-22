@@ -30,7 +30,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "[0,)"
     }
    ],
    "keywords": "einstein relatividad",
@@ -60,7 +61,8 @@
       "en": "Speed"
      },
      "unit": "m/s",
-     "default": "1.5E8"
+     "default": "1.5E8",
+     "range": "(-299792458,299792458)"
     }
    ],
    "keywords": "relatividad",
@@ -90,7 +92,8 @@
       "en": "Proper time"
      },
      "unit": "s",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -100,7 +103,8 @@
       "en": "Speed"
      },
      "unit": "m/s",
-     "default": "1.5E8"
+     "default": "1.5E8",
+     "range": "(-299792458,299792458)"
     }
    ],
    "keywords": "relatividad einstein",
@@ -130,7 +134,8 @@
       "en": "Proper length"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -140,7 +145,8 @@
       "en": "Speed"
      },
      "unit": "m/s",
-     "default": "1.5E8"
+     "default": "1.5E8",
+     "range": "(-299792458,299792458)"
     }
    ],
    "keywords": "relatividad einstein",
@@ -170,7 +176,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -180,7 +187,8 @@
       "en": "Speed"
      },
      "unit": "m/s",
-     "default": "1.5E8"
+     "default": "1.5E8",
+     "range": "(-299792458,299792458)"
     }
    ],
    "keywords": "relatividad",
@@ -210,7 +218,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "6E14"
+     "default": "6E14",
+     "range": "[0,)"
     }
    ],
    "keywords": "planck",
@@ -240,7 +249,8 @@
       "en": "Wavelength"
      },
      "unit": "m",
-     "default": "5E-7"
+     "default": "5E-7",
+     "range": "(0,)"
     }
    ],
    "keywords": "planck",
@@ -296,7 +306,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "6E14"
+     "default": "6E14",
+     "range": "[0,)"
     },
     {
      "id": "W",
@@ -306,14 +317,21 @@
       "en": "Work function"
      },
      "unit": "J",
-     "default": "3.2E-19"
+     "default": "3.2E-19",
+     "range": "[0,)"
     }
    ],
    "keywords": "einstein",
    "note": {
     "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s.",
     "en": "h: Planck constant, 6.626·10⁻³⁴ J·s."
-   }
+   },
+   "conditions": [
+    {
+     "text": "φ ≤ h · f",
+     "expression": "6.62607015E-34*f-W"
+    }
+   ]
   },
   {
    "id": "de_broglie_wavelength",
@@ -336,7 +354,8 @@
       "en": "Particle mass"
      },
      "unit": "kg",
-     "default": "9.109E-31"
+     "default": "9.109E-31",
+     "range": "(0,)"
     },
     {
      "id": "v",
@@ -346,7 +365,8 @@
       "en": "Particle speed"
      },
      "unit": "m/s",
-     "default": "1000000"
+     "default": "1000000",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -375,7 +395,8 @@
       "en": "Position uncertainty"
      },
      "unit": "m",
-     "default": "1E-10"
+     "default": "1E-10",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -404,7 +425,8 @@
       "en": "Scattering angle"
      },
      "unit": "°",
-     "default": "90"
+     "default": "90",
+     "range": "[0,180]"
     }
    ],
    "note": {
@@ -433,7 +455,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "5778"
+     "default": "5778",
+     "range": "(0,)"
     }
    ],
    "keywords": "estrella color",
@@ -462,7 +485,9 @@
       "es": "Número atómico",
       "en": "Atomic number"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "n",
@@ -471,7 +496,9 @@
       "es": "Nivel",
       "en": "Level"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "bohr átomo"
@@ -496,7 +523,9 @@
       "es": "Nivel inferior",
       "en": "Lower level"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "n2",
@@ -505,14 +534,23 @@
       "es": "Nivel superior",
       "en": "Upper level"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "hidrógeno espectro",
    "note": {
     "es": "R∞: constante de Rydberg, 1,0974·10⁷ m⁻¹.",
     "en": "R∞: Rydberg constant, 1.0974·10⁷ m⁻¹."
-   }
+   },
+   "conditions": [
+    {
+     "text": "n₁ < n₂",
+     "expression": "n2-n1",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "radioactive_decay",
@@ -534,7 +572,8 @@
       "es": "Cantidad inicial",
       "en": "Initial amount"
      },
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -544,7 +583,8 @@
       "en": "Time"
      },
      "unit": "años",
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -554,7 +594,8 @@
       "en": "Half-life"
      },
      "unit": "años",
-     "default": "5730"
+     "default": "5730",
+     "range": "(0,)"
     }
    ],
    "keywords": "carbono 14 semivida"
@@ -580,7 +621,8 @@
       "en": "Percentage left"
      },
      "unit": "%",
-     "default": "25"
+     "default": "25",
+     "range": "(0,100]"
     }
    ],
    "keywords": "arqueología edad"
@@ -606,7 +648,8 @@
       "en": "Mass defect"
      },
      "unit": "kg",
-     "default": "5E-29"
+     "default": "5E-29",
+     "range": "[0,)"
     }
    ],
    "keywords": "átomo",
@@ -636,7 +679,8 @@
       "en": "Mass of the body"
      },
      "unit": "kg",
-     "default": "5.972E24"
+     "default": "5.972E24",
+     "range": "[0,)"
     },
     {
      "id": "R",
@@ -646,7 +690,8 @@
       "en": "Radius of the body"
      },
      "unit": "m",
-     "default": "6371000"
+     "default": "6371000",
+     "range": "(0,)"
     }
    ],
    "keywords": "planeta",
@@ -676,7 +721,8 @@
       "en": "Mass of the body"
      },
      "unit": "kg",
-     "default": "5.972E24"
+     "default": "5.972E24",
+     "range": "[0,)"
     },
     {
      "id": "R",
@@ -686,7 +732,8 @@
       "en": "Radius of the body"
      },
      "unit": "m",
-     "default": "6371000"
+     "default": "6371000",
+     "range": "(0,)"
     }
    ],
    "keywords": "cohete planeta",
@@ -716,7 +763,8 @@
       "en": "Mass of the body"
      },
      "unit": "kg",
-     "default": "5.972E24"
+     "default": "5.972E24",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -726,7 +774,8 @@
       "en": "Orbit radius"
      },
      "unit": "m",
-     "default": "6778000"
+     "default": "6778000",
+     "range": "(0,)"
     }
    ],
    "keywords": "satélite",
@@ -756,7 +805,8 @@
       "en": "Semi-major axis"
      },
      "unit": "m",
-     "default": "1.496E11"
+     "default": "1.496E11",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -766,7 +816,8 @@
       "en": "Mass of the star"
      },
      "unit": "kg",
-     "default": "1.989E30"
+     "default": "1.989E30",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -795,7 +846,8 @@
       "en": "Semi-major axis"
      },
      "unit": "UA",
-     "default": "5.2"
+     "default": "5.2",
+     "range": "[0,)"
     }
    ],
    "keywords": "kepler"
@@ -821,7 +873,8 @@
       "en": "Mass of the body"
      },
      "unit": "kg",
-     "default": "5.972E24"
+     "default": "5.972E24",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -831,7 +884,8 @@
       "en": "Rotation period"
      },
      "unit": "s",
-     "default": "86164"
+     "default": "86164",
+     "range": "[0,)"
     }
    ],
    "keywords": "satélite",
@@ -861,7 +915,8 @@
       "en": "Mass of the star"
      },
      "unit": "kg",
-     "default": "1.989E30"
+     "default": "1.989E30",
+     "range": "[0,)"
     }
    ],
    "keywords": "agujero negro black hole",
@@ -891,7 +946,8 @@
       "en": "Parallax"
      },
      "unit": "″",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "keywords": "estrella"
@@ -927,7 +983,8 @@
       "en": "Hubble constant"
      },
      "unit": "(km/s)/Mpc",
-     "default": "70"
+     "default": "70",
+     "range": "(0,)"
     }
    ],
    "keywords": "galaxia"
@@ -962,7 +1019,8 @@
       "en": "Distance"
      },
      "unit": "pc",
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     }
    ],
    "keywords": "brillo"
@@ -988,7 +1046,8 @@
       "en": "Radius of the star"
      },
      "unit": "m",
-     "default": "6.957E8"
+     "default": "6.957E8",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -998,7 +1057,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "5778"
+     "default": "5778",
+     "range": "[0,)"
     }
    ],
    "note": {
@@ -1027,7 +1087,8 @@
       "en": "Observed wavelength"
      },
      "unit": "nm",
-     "default": "670"
+     "default": "670",
+     "range": "[0,)"
     },
     {
      "id": "L0",
@@ -1037,7 +1098,8 @@
       "en": "Rest wavelength"
      },
      "unit": "nm",
-     "default": "656.3"
+     "default": "656.3",
+     "range": "(0,)"
     }
    ],
    "keywords": "galaxia"
@@ -1073,7 +1135,8 @@
       "en": "Initial mass"
      },
      "unit": "kg",
-     "default": "100000"
+     "default": "100000",
+     "range": "(0,)"
     },
     {
      "id": "m1",
@@ -1083,10 +1146,17 @@
       "en": "Final mass"
      },
      "unit": "kg",
-     "default": "20000"
+     "default": "20000",
+     "range": "(0,)"
     }
    ],
-   "keywords": "espacio"
+   "keywords": "espacio",
+   "conditions": [
+    {
+     "text": "m₁ ≤ m₀",
+     "expression": "m0-m1"
+    }
+   ]
   },
   {
    "id": "light_years_to_kilometers",
@@ -1109,7 +1179,8 @@
       "en": "Distance in light-years"
      },
      "unit": "al",
-     "default": "4.24"
+     "default": "4.24",
+     "range": "[0,)"
     }
    ],
    "keywords": "conversión"

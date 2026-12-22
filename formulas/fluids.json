@@ -40,7 +40,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "0.25"
+     "default": "0.25",
+     "range": "(0,)"
     }
    ]
   },
@@ -65,7 +66,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -75,7 +77,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -85,7 +88,8 @@
       "en": "Depth"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "agua buceo diving"
@@ -111,7 +115,8 @@
       "en": "Surface pressure"
      },
      "unit": "Pa",
-     "default": "101325"
+     "default": "101325",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -121,7 +126,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -131,7 +137,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -141,7 +148,8 @@
       "en": "Depth"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ],
    "keywords": "agua buceo diving"
@@ -167,7 +175,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -177,7 +186,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -187,7 +197,8 @@
       "en": "Volume"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "[0,)"
     }
    ],
    "keywords": "flotar flotación"
@@ -213,7 +224,8 @@
       "en": "Body density"
      },
      "unit": "kg/m³",
-     "default": "917"
+     "default": "917",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -223,10 +235,17 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1025"
+     "default": "1025",
+     "range": "(0,)"
     }
    ],
-   "keywords": "iceberg barco"
+   "keywords": "iceberg barco",
+   "conditions": [
+    {
+     "text": "ρₛ ≤ ρ",
+     "expression": "p-s"
+    }
+   ]
   },
   {
    "id": "flow_rate",
@@ -249,7 +268,8 @@
       "en": "Cross-section"
      },
      "unit": "m²",
-     "default": "0.03"
+     "default": "0.03",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -284,7 +304,8 @@
       "en": "Section 1"
      },
      "unit": "m²",
-     "default": "0.03"
+     "default": "0.03",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -304,7 +325,8 @@
       "en": "Section 2"
      },
      "unit": "m²",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "(0,)"
     }
    ]
   },
@@ -329,7 +351,8 @@
       "en": "Pressure 1"
      },
      "unit": "Pa",
-     "default": "200000"
+     "default": "200000",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -339,7 +362,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -389,7 +413,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     }
    ]
   },
@@ -414,7 +439,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -424,7 +450,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "depósito tank"
@@ -450,7 +477,8 @@
       "en": "Volume"
      },
      "unit": "m³",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "Q",
@@ -460,7 +488,8 @@
       "en": "Flow rate"
      },
      "unit": "m³/s",
-     "default": "0.005"
+     "default": "0.005",
+     "range": "(0,)"
     }
    ],
    "keywords": "piscina pool"
@@ -496,7 +525,8 @@
       "en": "Section 1"
      },
      "unit": "m²",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "(0,)"
     },
     {
      "id": "S2",
@@ -506,7 +536,8 @@
       "en": "Section 2"
      },
      "unit": "m²",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "pascal"
@@ -532,7 +563,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -552,7 +584,8 @@
       "en": "Diameter"
      },
      "unit": "m",
-     "default": "0.05"
+     "default": "0.05",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -562,7 +595,8 @@
       "en": "Viscosity"
      },
      "unit": "Pa·s",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "turbulento laminar"
@@ -598,7 +632,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -608,7 +643,8 @@
       "en": "Viscosity"
      },
      "unit": "Pa·s",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     },
     {
      "id": "L",
@@ -618,7 +654,8 @@
       "en": "Pipe length"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     }
    ]
   },
@@ -642,7 +679,8 @@
       "es": "Factor de fricción",
       "en": "Friction factor"
      },
-     "default": "0.02"
+     "default": "0.02",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -652,7 +690,8 @@
       "en": "Pipe length"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -662,7 +701,8 @@
       "en": "Diameter"
      },
      "unit": "m",
-     "default": "0.05"
+     "default": "0.05",
+     "range": "(0,)"
     },
     {
      "id": "v",
@@ -682,7 +722,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "keywords": "tubería pipe"
@@ -708,7 +749,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.00005"
+     "default": "0.00005",
+     "range": "[0,)"
     },
     {
      "id": "s",
@@ -718,7 +760,8 @@
       "en": "Body density"
      },
      "unit": "kg/m³",
-     "default": "2650"
+     "default": "2650",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -728,7 +771,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -738,7 +782,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -748,7 +793,8 @@
       "en": "Viscosity"
      },
      "unit": "Pa·s",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "partícula"
@@ -774,7 +820,8 @@
       "en": "Air density"
      },
      "unit": "kg/m³",
-     "default": "1.225"
+     "default": "1.225",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -793,7 +840,8 @@
       "es": "Coeficiente aerodinámico",
       "en": "Drag coefficient"
      },
-     "default": "0.3"
+     "default": "0.3",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -803,7 +851,8 @@
       "en": "Frontal area"
      },
      "unit": "m²",
-     "default": "2.2"
+     "default": "2.2",
+     "range": "[0,)"
     }
    ],
    "keywords": "aire air"
@@ -829,7 +878,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "80"
+     "default": "80",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -839,7 +889,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -849,7 +900,8 @@
       "en": "Air density"
      },
      "unit": "kg/m³",
-     "default": "1.225"
+     "default": "1.225",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -858,7 +910,8 @@
       "es": "Coeficiente aerodinámico",
       "en": "Drag coefficient"
      },
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     },
     {
      "id": "A",
@@ -868,7 +921,8 @@
       "en": "Frontal area"
      },
      "unit": "m²",
-     "default": "0.7"
+     "default": "0.7",
+     "range": "(0,)"
     }
    ],
    "keywords": "paracaidista skydiver"
@@ -894,7 +948,8 @@
       "en": "Air density"
      },
      "unit": "kg/m³",
-     "default": "1.225"
+     "default": "1.225",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -923,7 +978,8 @@
       "en": "Wing area"
      },
      "unit": "m²",
-     "default": "16"
+     "default": "16",
+     "range": "[0,)"
     }
    ],
    "keywords": "avión ala airplane"
@@ -949,7 +1005,8 @@
       "en": "Surface tension"
      },
      "unit": "N/m",
-     "default": "0.0728"
+     "default": "0.0728",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -959,7 +1016,8 @@
       "en": "Contact angle"
      },
      "unit": "°",
-     "default": "0"
+     "default": "0",
+     "range": "[0,180]"
     },
     {
      "id": "p",
@@ -969,7 +1027,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -979,7 +1038,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     },
     {
      "id": "r",
@@ -989,7 +1049,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ]
   },
@@ -1014,7 +1075,8 @@
       "en": "Surface tension"
      },
      "unit": "N/m",
-     "default": "0.0728"
+     "default": "0.0728",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1024,7 +1086,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ]
   },
@@ -1049,7 +1112,8 @@
       "en": "Fluid density"
      },
      "unit": "kg/m³",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1059,7 +1123,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "Q",
@@ -1069,7 +1134,8 @@
       "en": "Flow rate"
      },
      "unit": "m³/s",
-     "default": "0.005"
+     "default": "0.005",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1079,7 +1145,8 @@
       "en": "Pumping head"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -1089,7 +1156,8 @@
       "en": "Efficiency"
      },
      "unit": "%",
-     "default": "70"
+     "default": "70",
+     "range": "(0,100]"
     }
    ],
    "keywords": "agua water"
@@ -1125,7 +1193,8 @@
       "en": "Speed of sound"
      },
      "unit": "m/s",
-     "default": "340"
+     "default": "340",
+     "range": "(0,)"
     }
    ],
    "keywords": "avión supersónico"
@@ -1151,7 +1220,8 @@
       "en": "Sea-level pressure"
      },
      "unit": "Pa",
-     "default": "101325"
+     "default": "101325",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1161,7 +1231,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1181,7 +1252,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "288"
+     "default": "288",
+     "range": "(0,)"
     }
    ],
    "keywords": "barométrica montaña",

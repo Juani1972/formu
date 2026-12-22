@@ -24,5 +24,9 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 - **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
 - **`id` de los campos de una fórmula:** una letra, o una letra y un número (`m`, `v0`), igual que en `expression`.
 - **Opcionales:** `symbol` en cada campo (la letra que sale en la fórmula, `λ`) y `keywords` en la fórmula (otras palabras para el buscador).
+- **`range`** (campo): valores posibles, como intervalo. `[0,1]` de 0 a 1; `(0,)` mayor que 0; `[0,)` 0 o más; `(0,180)` entre 0 y 180 sin llegar. Sin `range` vale cualquiera.
+- **`integer`: `true`** (campo): solo números enteros.
+- **`conditions`** (fórmula): lo que tienen que cumplir varios datos a la vez. `{"text": "k ≤ n", "expression": "n-k"}` exige que `n-k` sea 0 o más; con `"strict": true`, mayor que 0.
+- **`special`** (fórmula): la que se usa cuando algo vale 0. `{"zero": "i", "latex": "M=\\frac{C}{12n}", "expression": "c/(12*n)"}` es la cuota de un préstamo al 0 %.
 - **`latex`:** en JSON la barra se escribe doble: `\\frac{a}{b}`.
 - **`minAppVersion`** (en el manifiesto): súbelo solo si el catálogo necesita una versión más nueva de la app.

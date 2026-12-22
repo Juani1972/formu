@@ -30,7 +30,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -40,7 +41,8 @@
       "en": "Width"
      },
      "unit": "m",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -50,7 +52,8 @@
       "en": "Height or thickness"
      },
      "unit": "m",
-     "default": "0.15"
+     "default": "0.15",
+     "range": "[0,)"
     }
    ],
    "keywords": "cemento obra"
@@ -76,7 +79,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -86,7 +90,8 @@
       "en": "Width"
      },
      "unit": "m",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -96,7 +101,8 @@
       "en": "Wall height"
      },
      "unit": "m",
-     "default": "2.5"
+     "default": "2.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "pintar"
@@ -122,7 +128,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -131,7 +138,8 @@
       "es": "Número de manos",
       "en": "Number of coats"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -141,7 +149,8 @@
       "en": "Paint coverage"
      },
      "unit": "m²/L",
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ],
    "keywords": "pintar pared"
@@ -167,7 +176,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "p",
@@ -177,7 +187,8 @@
       "en": "Waste"
      },
      "unit": "%",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "a",
@@ -187,7 +198,8 @@
       "en": "Tile length"
      },
      "unit": "m",
-     "default": "0.6"
+     "default": "0.6",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -197,7 +209,8 @@
       "en": "Tile width"
      },
      "unit": "m",
-     "default": "0.3"
+     "default": "0.3",
+     "range": "(0,)"
     }
    ],
    "keywords": "azulejos suelo alicatar"
@@ -223,7 +236,8 @@
       "en": "Total stair height"
      },
      "unit": "m",
-     "default": "2.8"
+     "default": "2.8",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -233,7 +247,8 @@
       "en": "Riser height"
      },
      "unit": "m",
-     "default": "0.175"
+     "default": "0.175",
+     "range": "(0,)"
     }
    ],
    "keywords": "escalera stairs"
@@ -259,7 +274,8 @@
       "en": "Riser height"
      },
      "unit": "cm",
-     "default": "17.5"
+     "default": "17.5",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -269,7 +285,8 @@
       "en": "Tread depth"
      },
      "unit": "cm",
-     "default": "28"
+     "default": "28",
+     "range": "[0,)"
     }
    ],
    "keywords": "peldaño huella",
@@ -309,7 +326,8 @@
       "en": "Horizontal length"
      },
      "unit": "m",
-     "default": "6"
+     "default": "6",
+     "range": "(0,)"
     }
    ],
    "keywords": "accesibilidad"
@@ -335,7 +353,8 @@
       "en": "Diameter"
      },
      "unit": "m",
-     "default": "0.012"
+     "default": "0.012",
+     "range": "[0,)"
     },
     {
      "id": "l",
@@ -345,7 +364,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "m",
@@ -355,7 +375,8 @@
       "en": "Material density"
      },
      "unit": "kg/m³",
-     "default": "7850"
+     "default": "7850",
+     "range": "[0,)"
     }
    ],
    "keywords": "acero steel varilla"
@@ -381,7 +402,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -391,7 +413,8 @@
       "en": "Width"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -401,7 +424,8 @@
       "en": "Height or thickness"
      },
      "unit": "m",
-     "default": "0.003"
+     "default": "0.003",
+     "range": "[0,)"
     },
     {
      "id": "m",
@@ -411,7 +435,8 @@
       "en": "Material density"
      },
      "unit": "kg/m³",
-     "default": "7850"
+     "default": "7850",
+     "range": "[0,)"
     }
    ],
    "keywords": "acero steel"
@@ -447,7 +472,8 @@
       "en": "Cross-section"
      },
      "unit": "m²",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "(0,)"
     }
    ],
    "keywords": "esfuerzo"
@@ -483,7 +509,8 @@
       "en": "Original length"
      },
      "unit": "m",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ]
   },
@@ -518,7 +545,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -528,7 +556,8 @@
       "en": "Cross-section"
      },
      "unit": "m²",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "(0,)"
     },
     {
      "id": "E",
@@ -538,7 +567,8 @@
       "en": "Young’s modulus"
      },
      "unit": "Pa",
-     "default": "2.1E11"
+     "default": "2.1E11",
+     "range": "(0,)"
     }
    ],
    "keywords": "hooke young"
@@ -564,7 +594,8 @@
       "en": "Material strength"
      },
      "unit": "Pa",
-     "default": "2.5E8"
+     "default": "2.5E8",
+     "range": "[0,)"
     },
     {
      "id": "s",
@@ -574,7 +605,8 @@
       "en": "Working stress"
      },
      "unit": "Pa",
-     "default": "1E8"
+     "default": "1E8",
+     "range": "(0,)"
     }
    ]
   },
@@ -599,7 +631,8 @@
       "en": "Section width"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -609,7 +642,8 @@
       "en": "Section depth"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,)"
     }
    ],
    "keywords": "viga beam"
@@ -635,7 +669,8 @@
       "en": "Section width"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -645,7 +680,8 @@
       "en": "Section depth"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,)"
     }
    ],
    "keywords": "viga beam"
@@ -681,7 +717,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "flexión beam"
@@ -717,7 +754,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "E",
@@ -727,7 +765,8 @@
       "en": "Young’s modulus"
      },
      "unit": "Pa",
-     "default": "2.1E11"
+     "default": "2.1E11",
+     "range": "(0,)"
     },
     {
      "id": "I",
@@ -737,7 +776,8 @@
       "en": "Second moment of area"
      },
      "unit": "m⁴",
-     "default": "0.00001"
+     "default": "0.00001",
+     "range": "(0,)"
     }
    ],
    "keywords": "flexión beam"
@@ -773,7 +813,8 @@
       "en": "Section width"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     },
     {
      "id": "k",
@@ -783,7 +824,8 @@
       "en": "Section depth"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "(0,)"
     }
    ],
    "keywords": "viga beam"
@@ -809,7 +851,8 @@
       "en": "Young’s modulus"
      },
      "unit": "Pa",
-     "default": "2.1E11"
+     "default": "2.1E11",
+     "range": "[0,)"
     },
     {
      "id": "I",
@@ -819,7 +862,8 @@
       "en": "Second moment of area"
      },
      "unit": "m⁴",
-     "default": "0.00001"
+     "default": "0.00001",
+     "range": "[0,)"
     },
     {
      "id": "K",
@@ -828,7 +872,8 @@
       "es": "Factor de longitud efectiva",
       "en": "Effective length factor"
      },
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     },
     {
      "id": "l",
@@ -838,7 +883,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
    "keywords": "columna pilar"
@@ -864,7 +910,8 @@
       "en": "Driver speed"
      },
      "unit": "rpm",
-     "default": "1500"
+     "default": "1500",
+     "range": "[0,)"
     },
     {
      "id": "z1",
@@ -873,7 +920,9 @@
       "es": "Dientes del piñón",
       "en": "Driver teeth"
      },
-     "default": "20"
+     "default": "20",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "z2",
@@ -882,7 +931,9 @@
       "es": "Dientes de la rueda",
       "en": "Driven teeth"
      },
-     "default": "60"
+     "default": "60",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "transmisión"
@@ -908,7 +959,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "5000"
+     "default": "5000",
+     "range": "[0,)"
     },
     {
      "id": "N",
@@ -918,7 +970,8 @@
       "en": "Rotation speed"
      },
      "unit": "rpm",
-     "default": "1500"
+     "default": "1500",
+     "range": "(0,)"
     }
    ],
    "keywords": "motor"
@@ -944,7 +997,8 @@
       "en": "Cutting speed"
      },
      "unit": "m/min",
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -954,7 +1008,8 @@
       "en": "Drill or workpiece diameter"
      },
      "unit": "mm",
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ],
    "keywords": "taladro torno fresadora"
@@ -980,7 +1035,8 @@
       "en": "Room area"
      },
      "unit": "m²",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "j",
@@ -990,7 +1046,8 @@
       "en": "Power per square meter"
      },
      "unit": "W/m²",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "radiador aire acondicionado"

@@ -30,7 +30,8 @@
       "en": "Mass"
      },
      "unit": "g",
-     "default": "36"
+     "default": "36",
+     "range": "[0,)"
     },
     {
      "id": "a",
@@ -40,7 +41,8 @@
       "en": "Molar mass"
      },
      "unit": "g/mol",
-     "default": "18.015"
+     "default": "18.015",
+     "range": "(0,)"
     }
    ],
    "keywords": "avogadro"
@@ -66,7 +68,8 @@
       "en": "Moles"
      },
      "unit": "mol",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -76,7 +79,8 @@
       "en": "Solution volume"
      },
      "unit": "L",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ],
    "keywords": "concentración"
@@ -102,7 +106,8 @@
       "en": "Moles"
      },
      "unit": "mol",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -112,7 +117,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "273.15"
+     "default": "273.15",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -122,7 +128,8 @@
       "en": "Volume"
      },
      "unit": "m³",
-     "default": "0.0224"
+     "default": "0.0224",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -152,7 +159,8 @@
       "en": "Initial concentration"
      },
      "unit": "mol/L",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     },
     {
      "id": "c2",
@@ -162,7 +170,8 @@
       "en": "Final concentration"
      },
      "unit": "mol/L",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "v2",
@@ -172,7 +181,8 @@
       "en": "Final volume"
      },
      "unit": "mL",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "diluir laboratorio"
@@ -198,7 +208,8 @@
       "en": "H⁺ concentration"
      },
      "unit": "mol/L",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "ácido base"
@@ -224,7 +235,8 @@
       "en": "Amount of substance"
      },
      "unit": "mol",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -234,7 +246,8 @@
       "en": "Molar mass"
      },
      "unit": "g/mol",
-     "default": "58.44"
+     "default": "58.44",
+     "range": "[0,)"
     }
    ]
   },
@@ -259,7 +272,8 @@
       "en": "Amount of substance"
      },
      "unit": "mol",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     }
    ],
    "keywords": "avogadro átomos",
@@ -289,7 +303,8 @@
       "en": "Mass of solute"
      },
      "unit": "g",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -299,7 +314,14 @@
       "en": "Mass of solution"
      },
      "unit": "g",
-     "default": "200"
+     "default": "200",
+     "range": "(0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "m ≤ M",
+     "expression": "M-m"
     }
    ]
   },
@@ -324,7 +346,8 @@
       "en": "Volume of solute"
      },
      "unit": "mL",
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -334,10 +357,17 @@
       "en": "Volume of solution"
      },
      "unit": "mL",
-     "default": "250"
+     "default": "250",
+     "range": "(0,)"
     }
    ],
-   "keywords": "alcohol"
+   "keywords": "alcohol",
+   "conditions": [
+    {
+     "text": "v ≤ V",
+     "expression": "V-v"
+    }
+   ]
   },
   {
    "id": "concentration_in_g_l",
@@ -360,7 +390,8 @@
       "en": "Mass of solute"
      },
      "unit": "g",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -370,7 +401,8 @@
       "en": "Volume of solution"
      },
      "unit": "mL",
-     "default": "250"
+     "default": "250",
+     "range": "(0,)"
     }
    ]
   },
@@ -395,7 +427,8 @@
       "en": "Amount of substance"
      },
      "unit": "mol",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -405,7 +438,8 @@
       "en": "Mass of solvent"
      },
      "unit": "kg",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "(0,)"
     }
    ]
   },
@@ -430,7 +464,8 @@
       "en": "Moles of the component"
      },
      "unit": "mol",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "n2",
@@ -440,7 +475,8 @@
       "en": "Moles of the rest"
      },
      "unit": "mol",
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -465,7 +501,8 @@
       "en": "Mass of solute"
      },
      "unit": "g",
-     "default": "0.002"
+     "default": "0.002",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -475,7 +512,8 @@
       "en": "Mass of solution"
      },
      "unit": "g",
-     "default": "200"
+     "default": "200",
+     "range": "(0,)"
     }
    ]
   },
@@ -500,7 +538,8 @@
       "en": "Mass percent"
      },
      "unit": "%",
-     "default": "37"
+     "default": "37",
+     "range": "[0,100]"
     },
     {
      "id": "d",
@@ -510,7 +549,8 @@
       "en": "Solution density"
      },
      "unit": "g/mL",
-     "default": "1.18"
+     "default": "1.18",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -520,7 +560,8 @@
       "en": "Molar mass"
      },
      "unit": "g/mol",
-     "default": "36.46"
+     "default": "36.46",
+     "range": "(0,)"
     }
    ],
    "keywords": "clorhídrico comercial"
@@ -546,7 +587,8 @@
       "en": "Concentration"
      },
      "unit": "mol/L",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -556,7 +598,8 @@
       "en": "Volume"
      },
      "unit": "L",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -566,7 +609,8 @@
       "en": "Molar mass"
      },
      "unit": "g/mol",
-     "default": "58.44"
+     "default": "58.44",
+     "range": "[0,)"
     }
    ],
    "keywords": "laboratorio"
@@ -645,7 +689,8 @@
       "es": "Constante de acidez",
       "en": "Acid dissociation constant"
      },
-     "default": "0.000018"
+     "default": "0.000018",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -655,7 +700,8 @@
       "en": "Concentration"
      },
      "unit": "mol/L",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "keywords": "acético",
@@ -694,7 +740,8 @@
       "en": "Base concentration"
      },
      "unit": "mol/L",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     },
     {
      "id": "a",
@@ -704,7 +751,8 @@
       "en": "Acid concentration"
      },
      "unit": "mol/L",
-     "default": "0.05"
+     "default": "0.05",
+     "range": "(0,)"
     }
    ],
    "keywords": "tampón"
@@ -730,7 +778,8 @@
       "en": "Base concentration"
      },
      "unit": "mol/L",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     },
     {
      "id": "v2",
@@ -740,7 +789,8 @@
       "en": "Base volume"
      },
      "unit": "mL",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -750,7 +800,8 @@
       "en": "Acid volume"
      },
      "unit": "mL",
-     "default": "25"
+     "default": "25",
+     "range": "(0,)"
     }
    ],
    "keywords": "valoración titration"
@@ -776,7 +827,8 @@
       "en": "Actual yield"
      },
      "unit": "g",
-     "default": "8"
+     "default": "8",
+     "range": "[0,)"
     },
     {
      "id": "r2",
@@ -786,7 +838,8 @@
       "en": "Theoretical yield"
      },
      "unit": "g",
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ]
   },
@@ -821,7 +874,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "[0,)"
     },
     {
      "id": "z",
@@ -830,7 +884,9 @@
       "es": "Electrones intercambiados",
       "en": "Electrons transferred"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "Q",
@@ -839,7 +895,8 @@
       "es": "Cociente de reacción",
       "en": "Reaction quotient"
      },
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ],
    "keywords": "pila electroquímica",
@@ -879,7 +936,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "3600"
+     "default": "3600",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -889,7 +947,8 @@
       "en": "Molar mass of the metal"
      },
      "unit": "g/mol",
-     "default": "63.55"
+     "default": "63.55",
+     "range": "[0,)"
     },
     {
      "id": "z",
@@ -898,7 +957,9 @@
       "es": "Electrones intercambiados",
       "en": "Electrons transferred"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "note": {
@@ -937,7 +998,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "[0,)"
     },
     {
      "id": "S",
@@ -983,7 +1045,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -1011,7 +1074,8 @@
       "es": "Constante de equilibrio",
       "en": "Equilibrium constant"
      },
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     },
     {
      "id": "T",
@@ -1021,7 +1085,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "[0,)"
     }
    ],
    "note": {
@@ -1050,7 +1115,8 @@
       "en": "Frequency factor"
      },
      "unit": "1/s",
-     "default": "1E13"
+     "default": "1E13",
+     "range": "[0,)"
     },
     {
      "id": "E",
@@ -1060,7 +1126,8 @@
       "en": "Activation energy"
      },
      "unit": "J/mol",
-     "default": "80000"
+     "default": "80000",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -1070,7 +1137,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "(0,)"
     }
    ],
    "keywords": "velocidad cinética",
@@ -1100,7 +1168,8 @@
       "en": "Initial concentration"
      },
      "unit": "mol/L",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -1110,7 +1179,8 @@
       "en": "Rate constant"
      },
      "unit": "1/s",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -1120,7 +1190,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "600"
+     "default": "600",
+     "range": "[0,)"
     }
    ],
    "keywords": "cinética"
@@ -1146,7 +1217,8 @@
       "en": "Rate constant"
      },
      "unit": "1/s",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "keywords": "cinética"
@@ -1171,7 +1243,8 @@
       "es": "Factor de Van ’t Hoff",
       "en": "Van ’t Hoff factor"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "k1",
@@ -1181,7 +1254,8 @@
       "en": "Cryoscopic constant"
      },
      "unit": "K·kg/mol",
-     "default": "1.86"
+     "default": "1.86",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1191,7 +1265,8 @@
       "en": "Molality"
      },
      "unit": "mol/kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ],
    "keywords": "anticongelante sal"
@@ -1216,7 +1291,8 @@
       "es": "Factor de Van ’t Hoff",
       "en": "Van ’t Hoff factor"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "k2",
@@ -1226,7 +1302,8 @@
       "en": "Ebullioscopic constant"
      },
      "unit": "K·kg/mol",
-     "default": "0.512"
+     "default": "0.512",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1236,7 +1313,8 @@
       "en": "Molality"
      },
      "unit": "mol/kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ]
   },
@@ -1260,7 +1338,8 @@
       "es": "Factor de Van ’t Hoff",
       "en": "Van ’t Hoff factor"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1270,7 +1349,8 @@
       "en": "Concentration"
      },
      "unit": "mol/L",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -1280,7 +1360,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "298.15"
+     "default": "298.15",
+     "range": "[0,)"
     }
    ],
    "keywords": "ósmosis",
@@ -1309,7 +1390,8 @@
       "es": "Fracción molar del disolvente",
       "en": "Mole fraction of solvent"
      },
-     "default": "0.95"
+     "default": "0.95",
+     "range": "[0,1]"
     },
     {
      "id": "P",
@@ -1319,7 +1401,8 @@
       "en": "Vapor pressure of pure solvent"
      },
      "unit": "Pa",
-     "default": "3169"
+     "default": "3169",
+     "range": "[0,)"
     }
    ],
    "keywords": "presión de vapor"
@@ -1344,7 +1427,8 @@
       "es": "Fracción molar del gas",
       "en": "Mole fraction of the gas"
      },
-     "default": "0.21"
+     "default": "0.21",
+     "range": "[0,1]"
     },
     {
      "id": "P",
@@ -1354,7 +1438,8 @@
       "en": "Total pressure"
      },
      "unit": "Pa",
-     "default": "101325"
+     "default": "101325",
+     "range": "[0,)"
     }
    ]
   },
@@ -1379,7 +1464,8 @@
       "en": "Molar mass 1"
      },
      "unit": "g/mol",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     },
     {
      "id": "M2",
@@ -1389,7 +1475,8 @@
       "en": "Molar mass 2"
      },
      "unit": "g/mol",
-     "default": "32"
+     "default": "32",
+     "range": "[0,)"
     }
    ],
    "keywords": "gas"
@@ -1414,7 +1501,8 @@
       "es": "Absorbancia",
       "en": "Absorbance"
      },
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "y",
@@ -1424,7 +1512,8 @@
       "en": "Molar absorptivity"
      },
      "unit": "L/(mol·cm)",
-     "default": "1000"
+     "default": "1000",
+     "range": "(0,)"
     },
     {
      "id": "l",
@@ -1434,7 +1523,8 @@
       "en": "Path length"
      },
      "unit": "cm",
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     }
    ],
    "keywords": "absorbancia espectrofotometría"
@@ -1459,7 +1549,9 @@
       "es": "Átomos de carbono",
       "en": "Carbon atoms"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "H",
@@ -1468,7 +1560,9 @@
       "es": "Átomos de hidrógeno",
       "en": "Hydrogen atoms"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "N",
@@ -1477,7 +1571,9 @@
       "es": "Átomos de nitrógeno",
       "en": "Nitrogen atoms"
      },
-     "default": "0"
+     "default": "0",
+     "range": "[0,)",
+     "integer": true
     },
     {
      "id": "X",
@@ -1486,10 +1582,18 @@
       "es": "Átomos de halógeno",
       "en": "Halogen atoms"
      },
-     "default": "0"
+     "default": "0",
+     "range": "[0,)",
+     "integer": true
     }
    ],
-   "keywords": "orgánica"
+   "keywords": "orgánica",
+   "conditions": [
+    {
+     "text": "H + X ≤ 2 · C + N + 2",
+     "expression": "2*C+2+N-H-X"
+    }
+   ]
   }
  ]
 }

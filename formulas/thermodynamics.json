@@ -30,7 +30,8 @@
       "en": "Temperature in °C"
      },
      "unit": "°C",
-     "default": "25"
+     "default": "25",
+     "range": "[-273.15,)"
     }
    ],
    "keywords": "temperatura conversión"
@@ -56,7 +57,8 @@
       "en": "Temperature in °F"
      },
      "unit": "°F",
-     "default": "77"
+     "default": "77",
+     "range": "[-459.67,)"
     }
    ],
    "keywords": "temperatura conversión"
@@ -82,7 +84,8 @@
       "en": "Temperature in °C"
      },
      "unit": "°C",
-     "default": "25"
+     "default": "25",
+     "range": "[-273.15,)"
     }
    ],
    "keywords": "temperatura conversión"
@@ -108,7 +111,8 @@
       "en": "Temperature in kelvin"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
    "keywords": "temperatura conversión"
@@ -134,7 +138,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -144,7 +149,8 @@
       "en": "Specific heat"
      },
      "unit": "J/(kg·K)",
-     "default": "4186"
+     "default": "4186",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -180,7 +186,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -216,7 +223,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "c1",
@@ -226,7 +234,8 @@
       "en": "Specific heat 1"
      },
      "unit": "J/(kg·K)",
-     "default": "4186"
+     "default": "4186",
+     "range": "[0,)"
     },
     {
      "id": "T1",
@@ -236,7 +245,8 @@
       "en": "Temperature 1"
      },
      "unit": "K",
-     "default": "293"
+     "default": "293",
+     "range": "[0,)"
     },
     {
      "id": "m2",
@@ -246,7 +256,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "c2",
@@ -256,7 +267,8 @@
       "en": "Specific heat 2"
      },
      "unit": "J/(kg·K)",
-     "default": "900"
+     "default": "900",
+     "range": "[0,)"
     },
     {
      "id": "T2",
@@ -266,7 +278,8 @@
       "en": "Temperature 2"
      },
      "unit": "K",
-     "default": "373"
+     "default": "373",
+     "range": "[0,)"
     }
    ],
    "keywords": "calorimetría"
@@ -292,7 +305,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -302,7 +316,8 @@
       "en": "Specific heat"
      },
      "unit": "J/(kg·K)",
-     "default": "4186"
+     "default": "4186",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -322,7 +337,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "2000"
+     "default": "2000",
+     "range": "(0,)"
     }
    ],
    "keywords": "agua hervidor kettle"
@@ -358,7 +374,8 @@
       "en": "Initial length"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -403,7 +420,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -448,7 +466,8 @@
       "en": "Initial volume"
      },
      "unit": "m³",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -483,7 +502,8 @@
       "en": "Thermal conductivity"
      },
      "unit": "W/(m·K)",
-     "default": "0.8"
+     "default": "0.8",
+     "range": "[0,)"
     },
     {
      "id": "S",
@@ -493,7 +513,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -513,7 +534,8 @@
       "en": "Thickness"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "(0,)"
     }
    ],
    "keywords": "aislamiento pared wall"
@@ -539,7 +561,8 @@
       "en": "Convection coefficient"
      },
      "unit": "W/(m²·K)",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "S",
@@ -549,7 +572,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "D",
@@ -583,7 +607,8 @@
       "es": "Emisividad",
       "en": "Emissivity"
      },
-     "default": "0.9"
+     "default": "0.9",
+     "range": "[0,1]"
     },
     {
      "id": "S",
@@ -593,7 +618,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -603,7 +629,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
    "note": {
@@ -632,7 +659,8 @@
       "en": "Thickness"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -642,7 +670,8 @@
       "en": "Thermal conductivity"
      },
      "unit": "W/(m·K)",
-     "default": "0.8"
+     "default": "0.8",
+     "range": "(0,)"
     },
     {
      "id": "S",
@@ -652,7 +681,8 @@
       "en": "Area"
      },
      "unit": "m²",
-     "default": "10"
+     "default": "10",
+     "range": "(0,)"
     }
    ],
    "keywords": "aislamiento"
@@ -678,7 +708,8 @@
       "en": "Pressure 1"
      },
      "unit": "Pa",
-     "default": "100000"
+     "default": "100000",
+     "range": "[0,)"
     },
     {
      "id": "V1",
@@ -688,7 +719,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "V2",
@@ -698,7 +730,8 @@
       "en": "Volume 2"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "(0,)"
     }
    ],
    "keywords": "gas"
@@ -724,7 +757,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "T1",
@@ -734,7 +768,8 @@
       "en": "Temperature 1"
      },
      "unit": "K",
-     "default": "293"
+     "default": "293",
+     "range": "(0,)"
     },
     {
      "id": "T2",
@@ -744,7 +779,8 @@
       "en": "Temperature 2"
      },
      "unit": "K",
-     "default": "373"
+     "default": "373",
+     "range": "[0,)"
     }
    ],
    "keywords": "gas"
@@ -770,7 +806,8 @@
       "en": "Pressure 1"
      },
      "unit": "Pa",
-     "default": "100000"
+     "default": "100000",
+     "range": "[0,)"
     },
     {
      "id": "T1",
@@ -780,7 +817,8 @@
       "en": "Temperature 1"
      },
      "unit": "K",
-     "default": "293"
+     "default": "293",
+     "range": "(0,)"
     },
     {
      "id": "T2",
@@ -790,7 +828,8 @@
       "en": "Temperature 2"
      },
      "unit": "K",
-     "default": "373"
+     "default": "373",
+     "range": "[0,)"
     }
    ],
    "keywords": "gas"
@@ -816,7 +855,8 @@
       "en": "Pressure 1"
      },
      "unit": "Pa",
-     "default": "100000"
+     "default": "100000",
+     "range": "[0,)"
     },
     {
      "id": "V1",
@@ -826,7 +866,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "T1",
@@ -836,7 +877,8 @@
       "en": "Temperature 1"
      },
      "unit": "K",
-     "default": "293"
+     "default": "293",
+     "range": "(0,)"
     },
     {
      "id": "V2",
@@ -846,7 +888,8 @@
       "en": "Volume 2"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "(0,)"
     },
     {
      "id": "T2",
@@ -856,7 +899,8 @@
       "en": "Temperature 2"
      },
      "unit": "K",
-     "default": "373"
+     "default": "373",
+     "range": "[0,)"
     }
    ],
    "keywords": "gas"
@@ -882,7 +926,8 @@
       "en": "Pressure"
      },
      "unit": "Pa",
-     "default": "100000"
+     "default": "100000",
+     "range": "[0,)"
     },
     {
      "id": "V1",
@@ -892,7 +937,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "V2",
@@ -902,7 +948,8 @@
       "en": "Volume 2"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "[0,)"
     }
    ],
    "keywords": "isobárico"
@@ -928,7 +975,8 @@
       "en": "Amount of gas"
      },
      "unit": "mol",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -938,7 +986,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "V1",
@@ -948,7 +997,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "(0,)"
     },
     {
      "id": "V2",
@@ -958,7 +1008,8 @@
       "en": "Volume 2"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "(0,)"
     }
    ],
    "keywords": "isotérmico",
@@ -988,7 +1039,8 @@
       "en": "Pressure 1"
      },
      "unit": "Pa",
-     "default": "100000"
+     "default": "100000",
+     "range": "[0,)"
     },
     {
      "id": "V1",
@@ -998,7 +1050,8 @@
       "en": "Volume 1"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "V2",
@@ -1008,7 +1061,8 @@
       "en": "Volume 2"
      },
      "unit": "m³",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -1017,7 +1071,8 @@
       "es": "Coeficiente adiabático",
       "en": "Heat capacity ratio"
      },
-     "default": "1.4"
+     "default": "1.4",
+     "range": "[1,)"
     }
    ]
   },
@@ -1078,7 +1133,8 @@
       "en": "Hot temperature"
      },
      "unit": "K",
-     "default": "600"
+     "default": "600",
+     "range": "(0,)"
     },
     {
      "id": "T2",
@@ -1088,10 +1144,17 @@
       "en": "Cold temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
-   "keywords": "máquina térmica"
+   "keywords": "máquina térmica",
+   "conditions": [
+    {
+     "text": "Tf ≤ Tc",
+     "expression": "T1-T2"
+    }
+   ]
   },
   {
    "id": "ideal_heat_pump_cop",
@@ -1114,7 +1177,8 @@
       "en": "Hot temperature"
      },
      "unit": "K",
-     "default": "293"
+     "default": "293",
+     "range": "[0,)"
     },
     {
      "id": "T2",
@@ -1124,10 +1188,18 @@
       "en": "Cold temperature"
      },
      "unit": "K",
-     "default": "273"
+     "default": "273",
+     "range": "[0,)"
     }
    ],
-   "keywords": "aerotermia calefacción"
+   "keywords": "aerotermia calefacción",
+   "conditions": [
+    {
+     "text": "Tf < Tc",
+     "expression": "T1-T2",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "ideal_refrigerator_cop",
@@ -1150,7 +1222,8 @@
       "en": "Hot temperature"
      },
      "unit": "K",
-     "default": "298"
+     "default": "298",
+     "range": "[0,)"
     },
     {
      "id": "T2",
@@ -1160,10 +1233,18 @@
       "en": "Cold temperature"
      },
      "unit": "K",
-     "default": "278"
+     "default": "278",
+     "range": "[0,)"
     }
    ],
-   "keywords": "nevera"
+   "keywords": "nevera",
+   "conditions": [
+    {
+     "text": "Tf < Tc",
+     "expression": "T1-T2",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "entropy_change",
@@ -1196,7 +1277,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "(0,)"
     }
    ]
   },
@@ -1221,7 +1303,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "M",
@@ -1231,7 +1314,8 @@
       "en": "Molar mass"
      },
      "unit": "kg/mol",
-     "default": "0.029"
+     "default": "0.029",
+     "range": "(0,)"
     }
    ],
    "keywords": "moléculas",
@@ -1261,7 +1345,8 @@
       "en": "Temperature"
      },
      "unit": "K",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
    "keywords": "boltzmann",
@@ -1291,7 +1376,8 @@
       "en": "Room temperature"
      },
      "unit": "°C",
-     "default": "20"
+     "default": "20",
+     "range": "[-273.15,)"
     },
     {
      "id": "T1",
@@ -1301,7 +1387,8 @@
       "en": "Initial temperature"
      },
      "unit": "°C",
-     "default": "90"
+     "default": "90",
+     "range": "[-273.15,)"
     },
     {
      "id": "r",
@@ -1321,7 +1408,8 @@
       "en": "Time"
      },
      "unit": "min",
-     "default": "15"
+     "default": "15",
+     "range": "[0,)"
     }
    ],
    "keywords": "café coffee"
@@ -1347,7 +1435,8 @@
       "en": "Temperature in °C"
      },
      "unit": "°C",
-     "default": "25"
+     "default": "25",
+     "range": "(-243.12,)"
     },
     {
      "id": "H",
@@ -1357,7 +1446,8 @@
       "en": "Relative humidity"
      },
      "unit": "%",
-     "default": "60"
+     "default": "60",
+     "range": "(0,100]"
     }
    ],
    "keywords": "humedad condensación"
@@ -1383,7 +1473,8 @@
       "en": "Temperature in °C"
      },
      "unit": "°C",
-     "default": "0"
+     "default": "0",
+     "range": "[-273.15,10]"
     },
     {
      "id": "v",
@@ -1393,7 +1484,8 @@
       "en": "Wind speed"
      },
      "unit": "km/h",
-     "default": "30"
+     "default": "30",
+     "range": "[4.8,)"
     }
    ],
    "keywords": "frío",

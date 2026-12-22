@@ -40,7 +40,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     }
    ],
    "keywords": "voltaje intensidad"
@@ -102,7 +103,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "r2",
@@ -112,7 +114,8 @@
       "en": "Resistor 2"
      },
      "unit": "Ω",
-     "default": "220"
+     "default": "220",
+     "range": "[0,)"
     }
    ]
   },
@@ -137,7 +140,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "1500"
+     "default": "1500",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -147,7 +151,8 @@
       "en": "Hours used"
      },
      "unit": "h",
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -156,7 +161,8 @@
       "es": "Precio del kWh",
       "en": "Price per kWh"
      },
-     "default": "0.15"
+     "default": "0.15",
+     "range": "[0,)"
     }
    ],
    "keywords": "factura luz consumo"
@@ -182,7 +188,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -192,7 +199,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "1E-5"
+     "default": "1E-5",
+     "range": "[0,)"
     }
    ],
    "keywords": "condensador"
@@ -228,7 +236,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "voltaje"
@@ -299,7 +308,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "joule"
@@ -335,7 +345,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     }
    ]
   },
@@ -360,7 +371,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "1500"
+     "default": "1500",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -396,7 +408,8 @@
       "en": "Power"
      },
      "unit": "W",
-     "default": "1500"
+     "default": "1500",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -406,7 +419,8 @@
       "en": "Hours of use"
      },
      "unit": "h",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "consumo luz"
@@ -442,7 +456,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -452,7 +467,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "60"
+     "default": "60",
+     "range": "[0,)"
     }
    ]
   },
@@ -487,7 +503,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ]
   },
@@ -512,7 +529,8 @@
       "en": "Resistivity"
      },
      "unit": "Ω·m",
-     "default": "1.68E-8"
+     "default": "1.68E-8",
+     "range": "[0,)"
     },
     {
      "id": "l",
@@ -522,7 +540,8 @@
       "en": "Wire length"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     },
     {
      "id": "S",
@@ -532,7 +551,8 @@
       "en": "Wire cross-section"
      },
      "unit": "m²",
-     "default": "0.0000025"
+     "default": "0.0000025",
+     "range": "(0,)"
     }
    ],
    "keywords": "cable cobre copper resistividad"
@@ -558,7 +578,8 @@
       "en": "Wire length"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     },
     {
      "id": "I",
@@ -578,7 +599,8 @@
       "en": "Wire cross-section"
      },
      "unit": "mm²",
-     "default": "2.5"
+     "default": "2.5",
+     "range": "(0,)"
     }
    ],
    "keywords": "instalación cobre"
@@ -604,7 +626,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "R2",
@@ -614,7 +637,8 @@
       "en": "Resistor 2"
      },
      "unit": "Ω",
-     "default": "2000"
+     "default": "2000",
+     "range": "[0,)"
     },
     {
      "id": "R3",
@@ -624,7 +648,8 @@
       "en": "Resistor 3"
      },
      "unit": "Ω",
-     "default": "3000"
+     "default": "3000",
+     "range": "[0,)"
     }
    ]
   },
@@ -649,7 +674,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "(0,)"
     },
     {
      "id": "R2",
@@ -659,7 +685,8 @@
       "en": "Resistor 2"
      },
      "unit": "Ω",
-     "default": "2000"
+     "default": "2000",
+     "range": "(0,)"
     },
     {
      "id": "R3",
@@ -669,7 +696,8 @@
       "en": "Resistor 3"
      },
      "unit": "Ω",
-     "default": "3000"
+     "default": "3000",
+     "range": "(0,)"
     }
    ]
   },
@@ -704,7 +732,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "R2",
@@ -714,7 +743,8 @@
       "en": "Resistor 2"
      },
      "unit": "Ω",
-     "default": "2000"
+     "default": "2000",
+     "range": "[0,)"
     }
    ]
   },
@@ -749,7 +779,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "[0,)"
     },
     {
      "id": "R2",
@@ -759,7 +790,8 @@
       "en": "Resistor 2"
      },
      "unit": "Ω",
-     "default": "2000"
+     "default": "2000",
+     "range": "[0,)"
     }
    ]
   },
@@ -804,10 +836,18 @@
       "en": "LED current"
      },
      "unit": "A",
-     "default": "0.02"
+     "default": "0.02",
+     "range": "(0,)"
     }
    ],
-   "keywords": "diodo electrónica"
+   "keywords": "diodo electrónica",
+   "conditions": [
+    {
+     "text": "Vₗ < V",
+     "expression": "V-V2",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "current_with_internal_resistance",
@@ -840,7 +880,8 @@
       "en": "Load resistance"
      },
      "unit": "Ω",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -850,7 +891,8 @@
       "en": "Internal resistance"
      },
      "unit": "Ω",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "pila batería battery"
@@ -876,7 +918,8 @@
       "en": "Battery capacity"
      },
      "unit": "mAh",
-     "default": "5000"
+     "default": "5000",
+     "range": "[0,)"
     },
     {
      "id": "I",
@@ -886,7 +929,8 @@
       "en": "Current draw"
      },
      "unit": "mA",
-     "default": "250"
+     "default": "250",
+     "range": "(0,)"
     }
    ],
    "keywords": "pila móvil"
@@ -932,7 +976,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "keywords": "carga",
@@ -972,7 +1017,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -1011,7 +1057,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -1074,7 +1121,8 @@
       "es": "Permitividad relativa",
       "en": "Relative permittivity"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[1,)"
     },
     {
      "id": "A",
@@ -1084,7 +1132,8 @@
       "en": "Plate area"
      },
      "unit": "m²",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -1094,7 +1143,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -1123,7 +1173,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -1158,7 +1209,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "[0,)"
     },
     {
      "id": "V",
@@ -1193,7 +1245,8 @@
       "en": "Capacitance 1"
      },
      "unit": "F",
-     "default": "0.00001"
+     "default": "0.00001",
+     "range": "[0,)"
     },
     {
      "id": "C2",
@@ -1203,7 +1256,8 @@
       "en": "Capacitance 2"
      },
      "unit": "F",
-     "default": "0.000022"
+     "default": "0.000022",
+     "range": "[0,)"
     }
    ]
   },
@@ -1228,7 +1282,8 @@
       "en": "Capacitance 1"
      },
      "unit": "F",
-     "default": "0.00001"
+     "default": "0.00001",
+     "range": "[0,)"
     },
     {
      "id": "C2",
@@ -1238,7 +1293,8 @@
       "en": "Capacitance 2"
      },
      "unit": "F",
-     "default": "0.000022"
+     "default": "0.000022",
+     "range": "[0,)"
     }
    ]
   },
@@ -1273,7 +1329,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "R",
@@ -1283,7 +1340,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "10000"
+     "default": "10000",
+     "range": "(0,)"
     },
     {
      "id": "C",
@@ -1293,7 +1351,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "(0,)"
     }
    ],
    "keywords": "rc"
@@ -1319,7 +1378,8 @@
       "en": "Inductance"
      },
      "unit": "H",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     },
     {
      "id": "I",
@@ -1354,7 +1414,8 @@
       "en": "Inductance"
      },
      "unit": "H",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     },
     {
      "id": "R",
@@ -1364,7 +1425,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "(0,)"
     }
    ]
   },
@@ -1389,7 +1451,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     },
     {
      "id": "L",
@@ -1399,7 +1462,8 @@
       "en": "Inductance"
      },
      "unit": "H",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "[0,)"
     }
    ],
    "keywords": "bobina"
@@ -1425,7 +1489,8 @@
       "en": "Frequency"
      },
      "unit": "Hz",
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     },
     {
      "id": "C",
@@ -1435,7 +1500,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "(0,)"
     }
    ],
    "keywords": "condensador"
@@ -1461,7 +1527,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "X1",
@@ -1471,7 +1538,8 @@
       "en": "Inductive reactance"
      },
      "unit": "Ω",
-     "default": "31.4"
+     "default": "31.4",
+     "range": "[0,)"
     },
     {
      "id": "X2",
@@ -1481,7 +1549,8 @@
       "en": "Capacitive reactance"
      },
      "unit": "Ω",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     }
    ],
    "keywords": "corriente alterna"
@@ -1507,7 +1576,8 @@
       "en": "Inductance"
      },
      "unit": "H",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     },
     {
      "id": "C",
@@ -1517,7 +1587,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0001"
+     "default": "0.0001",
+     "range": "(0,)"
     }
    ],
    "keywords": "radio"
@@ -1543,7 +1614,8 @@
       "en": "Resistance"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "(0,)"
     },
     {
      "id": "C",
@@ -1553,7 +1625,8 @@
       "en": "Capacitance"
      },
      "unit": "F",
-     "default": "0.0000001"
+     "default": "0.0000001",
+     "range": "(0,)"
     }
    ],
    "keywords": "filtro filter"
@@ -1624,7 +1697,8 @@
       "es": "Factor de potencia",
       "en": "Power factor"
      },
-     "default": "0.9"
+     "default": "0.9",
+     "range": "[0,1]"
     }
    ],
    "keywords": "coseno de phi"
@@ -1669,7 +1743,8 @@
       "es": "Factor de potencia",
       "en": "Power factor"
      },
-     "default": "0.9"
+     "default": "0.9",
+     "range": "[0,1]"
     }
    ],
    "keywords": "coseno de phi motor"
@@ -1704,7 +1779,9 @@
       "es": "Espiras del primario",
       "en": "Primary turns"
      },
-     "default": "1000"
+     "default": "1000",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "N2",
@@ -1713,7 +1790,9 @@
       "es": "Espiras del secundario",
       "en": "Secondary turns"
      },
-     "default": "100"
+     "default": "100",
+     "range": "[1,)",
+     "integer": true
     }
    ]
   },
@@ -1814,7 +1893,8 @@
       "en": "Conductor length"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "G",
@@ -1850,7 +1930,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "9.109E-31"
+     "default": "9.109E-31",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1916,7 +1997,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "keywords": "biot savart",
@@ -1945,7 +2027,9 @@
       "es": "Número de espiras",
       "en": "Number of turns"
      },
-     "default": "500"
+     "default": "500",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "I",
@@ -1965,7 +2049,8 @@
       "en": "Solenoid length"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "(0,)"
     }
    ],
    "keywords": "bobina electroimán",
@@ -1994,7 +2079,9 @@
       "es": "Número de espiras",
       "en": "Number of turns"
      },
-     "default": "500"
+     "default": "500",
+     "range": "[1,)",
+     "integer": true
     },
     {
      "id": "F",
@@ -2014,7 +2101,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "0.1"
+     "default": "0.1",
+     "range": "(0,)"
     }
    ],
    "keywords": "generador lenz"
@@ -2050,7 +2138,8 @@
       "en": "Loop area"
      },
      "unit": "m²",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "G",
@@ -2095,7 +2184,8 @@
       "en": "Resistor 1"
      },
      "unit": "Ω",
-     "default": "1000"
+     "default": "1000",
+     "range": "(0,)"
     },
     {
      "id": "R0",
@@ -2105,7 +2195,8 @@
       "en": "Feedback resistor"
      },
      "unit": "Ω",
-     "default": "10000"
+     "default": "10000",
+     "range": "[0,)"
     }
    ],
    "keywords": "operacional opamp"
@@ -2131,7 +2222,8 @@
       "en": "Input power"
      },
      "unit": "W",
-     "default": "0.001"
+     "default": "0.001",
+     "range": "(0,)"
     },
     {
      "id": "P2",
@@ -2141,7 +2233,8 @@
       "en": "Output power"
      },
      "unit": "W",
-     "default": "1"
+     "default": "1",
+     "range": "(0,)"
     }
    ],
    "keywords": "amplificador"

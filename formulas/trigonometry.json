@@ -29,7 +29,8 @@
       "es": "Cateto opuesto",
       "en": "Opposite leg"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -38,10 +39,17 @@
       "es": "Hipotenusa",
       "en": "Hypotenuse"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
-   "keywords": "arcoseno"
+   "keywords": "arcoseno",
+   "conditions": [
+    {
+     "text": "a ≤ c",
+     "expression": "c-a"
+    }
+   ]
   },
   {
    "id": "angle_from_the_cosine",
@@ -63,7 +71,8 @@
       "es": "Cateto contiguo",
       "en": "Adjacent leg"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -72,10 +81,17 @@
       "es": "Hipotenusa",
       "en": "Hypotenuse"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
-   "keywords": "arcocoseno"
+   "keywords": "arcocoseno",
+   "conditions": [
+    {
+     "text": "b ≤ c",
+     "expression": "c-b"
+    }
+   ]
   },
   {
    "id": "angle_from_the_tangent",
@@ -97,7 +113,8 @@
       "es": "Cateto opuesto",
       "en": "Opposite leg"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -106,7 +123,8 @@
       "es": "Cateto contiguo",
       "en": "Adjacent leg"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ],
    "keywords": "arcotangente"
@@ -131,7 +149,8 @@
       "es": "Hipotenusa",
       "en": "Hypotenuse"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -141,7 +160,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,90)"
     }
    ]
   },
@@ -165,7 +185,8 @@
       "es": "Hipotenusa",
       "en": "Hypotenuse"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -175,7 +196,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,90)"
     }
    ]
   },
@@ -199,7 +221,8 @@
       "es": "Cateto opuesto",
       "en": "Opposite leg"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -209,7 +232,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,90)"
     }
    ]
   },
@@ -233,7 +257,8 @@
       "es": "Hipotenusa",
       "en": "Hypotenuse"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     },
     {
      "id": "a",
@@ -242,7 +267,14 @@
       "es": "Cateto opuesto",
       "en": "Opposite leg"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "a ≤ c",
+     "expression": "c-a"
     }
    ]
   },
@@ -266,7 +298,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "7"
+     "default": "7",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -276,7 +309,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,180)"
     },
     {
      "id": "B",
@@ -286,7 +320,15 @@
       "en": "Angle β"
      },
      "unit": "°",
-     "default": "45"
+     "default": "45",
+     "range": "(0,180)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "α + β < 180°",
+     "expression": "180-A-B",
+     "strict": true
     }
    ]
   },
@@ -310,7 +352,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "7"
+     "default": "7",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -319,7 +362,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "8"
+     "default": "8",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -329,13 +373,20 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,180)"
     }
    ],
    "note": {
     "es": "Puede haber una segunda solución: 180° − β.",
     "en": "There may be a second solution: 180° − β."
-   }
+   },
+   "conditions": [
+    {
+     "text": "b · sin α ≤ a",
+     "expression": "a-b*sin(A*pi/180)"
+    }
+   ]
   },
   {
    "id": "law_of_cosines_angle",
@@ -357,7 +408,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "7"
+     "default": "7",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -366,7 +418,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "8"
+     "default": "8",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -375,7 +428,25 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "9"
+     "default": "9",
+     "range": "(0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "a < b + c",
+     "expression": "b+c-a",
+     "strict": true
+    },
+    {
+     "text": "b < a + c",
+     "expression": "a+c-b",
+     "strict": true
+    },
+    {
+     "text": "c < a + b",
+     "expression": "a+b-c",
+     "strict": true
     }
    ]
   },
@@ -400,7 +471,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,180)"
     },
     {
      "id": "B",
@@ -410,7 +482,15 @@
       "en": "Angle β"
      },
      "unit": "°",
-     "default": "45"
+     "default": "45",
+     "range": "(0,180)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "α + β < 180°",
+     "expression": "180-A-B",
+     "strict": true
     }
    ]
   },
@@ -434,7 +514,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "7"
+     "default": "7",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -444,7 +525,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,180)"
     },
     {
      "id": "B",
@@ -454,13 +536,21 @@
       "en": "Angle β"
      },
      "unit": "°",
-     "default": "45"
+     "default": "45",
+     "range": "(0,180)"
     }
    ],
    "note": {
     "es": "Los ángulos son los contiguos al lado.",
     "en": "The angles are the ones next to the side."
-   }
+   },
+   "conditions": [
+    {
+     "text": "α + β < 180°",
+     "expression": "180-A-B",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "building_height_from_an_angle",
@@ -482,7 +572,8 @@
       "es": "Altura de los ojos",
       "en": "Eye height"
      },
-     "default": "1.6"
+     "default": "1.6",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -491,7 +582,8 @@
       "es": "Distancia",
       "en": "Distance"
      },
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -501,7 +593,8 @@
       "en": "Angle α"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90)"
     }
    ],
    "keywords": "árbol torre tree tower"
@@ -526,7 +619,8 @@
       "es": "Distancia",
       "en": "Distance"
      },
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -536,7 +630,8 @@
       "en": "Angle from the farther point"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "(0,90)"
     },
     {
      "id": "B",
@@ -546,10 +641,18 @@
       "en": "Angle from the nearer point"
      },
      "unit": "°",
-     "default": "45"
+     "default": "45",
+     "range": "(0,90)"
     }
    ],
-   "keywords": "topografía montaña"
+   "keywords": "topografía montaña",
+   "conditions": [
+    {
+     "text": "α < β",
+     "expression": "B-A",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "sun_elevation_from_a_shadow",
@@ -571,7 +674,8 @@
       "es": "Altura del objeto",
       "en": "Object height"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "s",
@@ -580,7 +684,8 @@
       "es": "Longitud de la sombra",
       "en": "Shadow length"
      },
-     "default": "3"
+     "default": "3",
+     "range": "(0,)"
     }
    ]
   },
@@ -979,7 +1084,8 @@
       "en": "Minutes"
      },
      "unit": "′",
-     "default": "25"
+     "default": "25",
+     "range": "[0,)"
     },
     {
      "id": "s",
@@ -989,7 +1095,8 @@
       "en": "Seconds"
      },
      "unit": "″",
-     "default": "30"
+     "default": "30",
+     "range": "[0,)"
     }
    ],
    "keywords": "coordenadas gps"
@@ -1067,7 +1174,8 @@
       "en": "Latitude 1"
      },
      "unit": "°",
-     "default": "40.4168"
+     "default": "40.4168",
+     "range": "[-90,90]"
     },
     {
      "id": "o1",
@@ -1077,7 +1185,8 @@
       "en": "Longitude 1"
      },
      "unit": "°",
-     "default": "-3.7038"
+     "default": "-3.7038",
+     "range": "[-180,180]"
     },
     {
      "id": "l2",
@@ -1087,7 +1196,8 @@
       "en": "Latitude 2"
      },
      "unit": "°",
-     "default": "41.3874"
+     "default": "41.3874",
+     "range": "[-90,90]"
     },
     {
      "id": "o2",
@@ -1097,7 +1207,8 @@
       "en": "Longitude 2"
      },
      "unit": "°",
-     "default": "2.1686"
+     "default": "2.1686",
+     "range": "[-180,180]"
     }
    ],
    "keywords": "haversine gps mapa"

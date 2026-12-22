@@ -29,7 +29,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
    "keywords": "círculo redondo"
@@ -54,7 +55,8 @@
       "es": "Cateto",
       "en": "Leg"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -63,7 +65,8 @@
       "es": "Cateto",
       "en": "Leg"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "hipotenusa triángulo rectángulo"
@@ -88,7 +91,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -97,7 +101,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -106,14 +111,32 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
    "note": {
     "es": "Los tres lados tienen que poder formar un triángulo.",
     "en": "The three sides must be able to form a triangle."
    },
-   "keywords": "triángulo lados"
+   "keywords": "triángulo lados",
+   "conditions": [
+    {
+     "text": "a < b + c",
+     "expression": "b+c-a",
+     "strict": true
+    },
+    {
+     "text": "b < a + c",
+     "expression": "a+c-b",
+     "strict": true
+    },
+    {
+     "text": "c < a + b",
+     "expression": "a+b-c",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "sphere_volume",
@@ -135,7 +158,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     }
    ],
    "keywords": "bola ball"
@@ -160,7 +184,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -169,7 +194,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "cucurucho"
@@ -194,7 +220,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -203,7 +230,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "7"
+     "default": "7",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -213,7 +241,8 @@
       "en": "Angle γ"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "(0,180)"
     }
    ]
   },
@@ -288,7 +317,8 @@
       "es": "Base",
       "en": "Base"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -297,7 +327,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -321,7 +352,8 @@
       "es": "Base",
       "en": "Base"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -330,7 +362,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -354,7 +387,8 @@
       "es": "Base",
       "en": "Base"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -363,7 +397,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -387,7 +422,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -411,7 +447,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -435,7 +472,8 @@
       "es": "Base",
       "en": "Base"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -444,7 +482,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -468,7 +507,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -477,7 +517,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -487,7 +528,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "(0,180)"
     }
    ]
   },
@@ -511,7 +553,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -535,7 +578,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -559,7 +603,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -568,7 +613,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -577,10 +623,28 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
-   "keywords": "incentro"
+   "keywords": "incentro",
+   "conditions": [
+    {
+     "text": "a < b + c",
+     "expression": "b+c-a",
+     "strict": true
+    },
+    {
+     "text": "b < a + c",
+     "expression": "a+c-b",
+     "strict": true
+    },
+    {
+     "text": "c < a + b",
+     "expression": "a+b-c",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "circumradius_of_a_triangle",
@@ -602,7 +666,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "(0,)"
     },
     {
      "id": "b",
@@ -611,7 +676,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     },
     {
      "id": "c",
@@ -620,10 +686,28 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "(0,)"
     }
    ],
-   "keywords": "circuncentro"
+   "keywords": "circuncentro",
+   "conditions": [
+    {
+     "text": "a < b + c",
+     "expression": "b+c-a",
+     "strict": true
+    },
+    {
+     "text": "b < a + c",
+     "expression": "a+c-b",
+     "strict": true
+    },
+    {
+     "text": "c < a + b",
+     "expression": "a+b-c",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "area_of_a_parallelogram",
@@ -645,7 +729,8 @@
       "es": "Base",
       "en": "Base"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -654,7 +739,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "romboide"
@@ -679,7 +765,8 @@
       "es": "Diagonal mayor",
       "en": "Longer diagonal"
      },
-     "default": "8"
+     "default": "8",
+     "range": "[0,)"
     },
     {
      "id": "d",
@@ -688,7 +775,8 @@
       "es": "Diagonal menor",
       "en": "Shorter diagonal"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[0,)"
     }
    ]
   },
@@ -712,7 +800,8 @@
       "es": "Base mayor",
       "en": "Longer base"
      },
-     "default": "8"
+     "default": "8",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -721,7 +810,8 @@
       "es": "Base menor",
       "en": "Shorter base"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -730,7 +820,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "trapezium"
@@ -755,7 +846,9 @@
       "es": "Número de lados",
       "en": "Number of sides"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[3,)",
+     "integer": true
     },
     {
      "id": "a",
@@ -764,7 +857,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
    "keywords": "hexágono pentágono octógono hexagon"
@@ -789,7 +883,9 @@
       "es": "Número de lados",
       "en": "Number of sides"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[3,)",
+     "integer": true
     },
     {
      "id": "a",
@@ -798,7 +894,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -822,7 +919,9 @@
       "es": "Número de lados",
       "en": "Number of sides"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[3,)",
+     "integer": true
     }
    ]
   },
@@ -846,7 +945,9 @@
       "es": "Número de lados",
       "en": "Number of sides"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[3,)",
+     "integer": true
     }
    ]
   },
@@ -870,7 +971,9 @@
       "es": "Número de lados",
       "en": "Number of sides"
      },
-     "default": "6"
+     "default": "6",
+     "range": "[3,)",
+     "integer": true
     }
    ]
   },
@@ -894,7 +997,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
    "keywords": "perímetro círculo perimeter"
@@ -919,7 +1023,8 @@
       "es": "Radio mayor",
       "en": "Outer radius"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -928,10 +1033,17 @@
       "es": "Radio menor",
       "en": "Inner radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ],
-   "keywords": "anillo ring"
+   "keywords": "anillo ring",
+   "conditions": [
+    {
+     "text": "r ≤ R",
+     "expression": "R-r"
+    }
+   ]
   },
   {
    "id": "arc_length",
@@ -953,7 +1065,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -963,7 +1076,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "[0,360]"
     }
    ]
   },
@@ -987,7 +1101,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -997,7 +1112,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "[0,360]"
     }
    ]
   },
@@ -1021,7 +1137,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1031,7 +1148,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "[0,360]"
     }
    ]
   },
@@ -1055,7 +1173,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1065,7 +1184,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "60"
+     "default": "60",
+     "range": "[0,360]"
     }
    ]
   },
@@ -1089,7 +1209,8 @@
       "es": "Semieje a",
       "en": "Semi-axis a"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1098,7 +1219,8 @@
       "es": "Semieje b",
       "en": "Semi-axis b"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1122,7 +1244,8 @@
       "es": "Semieje a",
       "en": "Semi-axis a"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1131,7 +1254,8 @@
       "es": "Semieje b",
       "en": "Semi-axis b"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1155,7 +1279,8 @@
       "es": "Arista",
       "en": "Edge"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1179,7 +1304,8 @@
       "es": "Arista",
       "en": "Edge"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1203,7 +1329,8 @@
       "es": "Arista",
       "en": "Edge"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1227,7 +1354,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1236,7 +1364,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1245,7 +1374,8 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ],
    "keywords": "prisma rectangular"
@@ -1270,7 +1400,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1279,7 +1410,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1288,7 +1420,8 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ]
   },
@@ -1312,7 +1445,8 @@
       "es": "Lado a",
       "en": "Side a"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1321,7 +1455,8 @@
       "es": "Lado b",
       "en": "Side b"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1330,7 +1465,8 @@
       "es": "Lado c",
       "en": "Side c"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     }
    ]
   },
@@ -1354,7 +1490,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1363,7 +1500,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "depósito tank"
@@ -1388,7 +1526,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1397,7 +1536,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1421,7 +1561,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1430,7 +1571,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1454,7 +1596,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1478,7 +1621,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1487,7 +1631,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1511,7 +1656,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1520,7 +1666,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1544,7 +1691,8 @@
       "es": "Área de la base",
       "en": "Base area"
      },
-     "default": "12"
+     "default": "12",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1553,7 +1701,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1577,7 +1726,8 @@
       "es": "Área de la base",
       "en": "Base area"
      },
-     "default": "12"
+     "default": "12",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1586,7 +1736,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1610,7 +1761,8 @@
       "es": "Radio mayor",
       "en": "Outer radius"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1619,7 +1771,8 @@
       "es": "Radio menor",
       "en": "Inner radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1628,7 +1781,8 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "frustum cubo bucket"
@@ -1653,7 +1807,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1662,7 +1817,14 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "h ≤ 2 · r",
+     "expression": "2*r-h"
     }
    ]
   },
@@ -1686,7 +1848,8 @@
       "es": "Radio",
       "en": "Radius"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1695,7 +1858,14 @@
       "es": "Altura",
       "en": "Height"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "h ≤ 2 · r",
+     "expression": "2*r-h"
     }
    ]
   },
@@ -1719,7 +1889,8 @@
       "es": "Radio mayor",
       "en": "Outer radius"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1728,7 +1899,8 @@
       "es": "Radio menor",
       "en": "Inner radius"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ],
    "keywords": "rosquilla donut"
@@ -1753,7 +1925,8 @@
       "es": "Radio mayor",
       "en": "Outer radius"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1762,7 +1935,8 @@
       "es": "Radio menor",
       "en": "Inner radius"
      },
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ]
   },
@@ -1786,7 +1960,8 @@
       "es": "Semieje a",
       "en": "Semi-axis a"
      },
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "b",
@@ -1795,7 +1970,8 @@
       "es": "Semieje b",
       "en": "Semi-axis b"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "c",
@@ -1804,7 +1980,8 @@
       "es": "Semieje c",
       "en": "Semi-axis c"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     }
    ]
   },
@@ -1828,7 +2005,8 @@
       "es": "Arista",
       "en": "Edge"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   },
@@ -1852,7 +2030,8 @@
       "es": "Arista",
       "en": "Edge"
      },
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     }
    ]
   }

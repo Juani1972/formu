@@ -30,7 +30,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -66,7 +67,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -76,7 +78,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -86,7 +89,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     }
    ]
   },
@@ -131,7 +135,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     }
    ],
    "keywords": "mrua espacio"
@@ -157,7 +162,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "5"
+     "default": "5",
+     "range": "[0,)"
     },
     {
      "id": "a",
@@ -193,7 +199,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "5.972E24"
+     "default": "5.972E24",
+     "range": "[0,)"
     },
     {
      "id": "m2",
@@ -203,7 +210,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "70"
+     "default": "70",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -213,7 +221,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "6.371E6"
+     "default": "6.371E6",
+     "range": "(0,)"
     }
    ],
    "keywords": "gravedad planeta"
@@ -249,7 +258,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "45"
+     "default": "45",
+     "range": "[0,90]"
     },
     {
      "id": "g",
@@ -259,7 +269,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -289,7 +300,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -299,7 +311,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "note": {
@@ -329,7 +342,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -339,7 +353,8 @@
       "en": "Volume"
      },
      "unit": "m³",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "(0,)"
     }
    ],
    "keywords": "masa volumen"
@@ -365,7 +380,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -375,7 +391,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ]
   },
@@ -420,7 +437,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ],
    "keywords": "mrua"
@@ -466,7 +484,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ],
    "keywords": "mrua torricelli"
@@ -512,7 +531,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ]
   },
@@ -546,7 +566,8 @@
       "es": "Coeficiente de rozamiento",
       "en": "Friction coefficient"
      },
-     "default": "0.7"
+     "default": "0.7",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -556,7 +577,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "keywords": "coche car"
@@ -592,7 +614,8 @@
       "en": "Reaction time"
      },
      "unit": "s",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "u",
@@ -601,7 +624,8 @@
       "es": "Coeficiente de rozamiento",
       "en": "Friction coefficient"
      },
-     "default": "0.7"
+     "default": "0.7",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -611,7 +635,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "keywords": "coche car reacción"
@@ -637,7 +662,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -647,7 +673,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ]
   },
@@ -672,7 +699,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -682,7 +710,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     }
    ]
   },
@@ -717,7 +746,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ]
   },
@@ -752,7 +782,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90]"
     },
     {
      "id": "g",
@@ -762,7 +793,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "keywords": "tiro parabólico"
@@ -798,7 +830,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90]"
     },
     {
      "id": "g",
@@ -808,7 +841,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ],
    "keywords": "tiro parabólico"
@@ -844,7 +878,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -854,7 +889,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ]
   },
@@ -879,7 +915,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -925,7 +962,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -948,7 +986,14 @@
      "default": "9"
     }
    ],
-   "keywords": "persecución"
+   "keywords": "persecución",
+   "conditions": [
+    {
+     "text": "v₁ < v₂",
+     "expression": "v2-v1",
+     "strict": true
+    }
+   ]
   },
   {
    "id": "weight",
@@ -971,7 +1016,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "70"
+     "default": "70",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -981,7 +1027,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     }
    ]
   },
@@ -1005,7 +1052,8 @@
       "es": "Coeficiente de rozamiento",
       "en": "Friction coefficient"
      },
-     "default": "0.3"
+     "default": "0.3",
+     "range": "[0,)"
     },
     {
      "id": "N",
@@ -1015,7 +1063,8 @@
       "en": "Normal force"
      },
      "unit": "N",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     }
    ]
   },
@@ -1040,7 +1089,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1050,7 +1100,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -1060,7 +1111,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90]"
     }
    ],
    "keywords": "rampa"
@@ -1086,7 +1138,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1096,7 +1149,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -1106,7 +1160,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90]"
     }
    ],
    "keywords": "rampa"
@@ -1132,7 +1187,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -1142,7 +1198,8 @@
       "en": "Angle"
      },
      "unit": "°",
-     "default": "30"
+     "default": "30",
+     "range": "[0,90]"
     },
     {
      "id": "u",
@@ -1151,10 +1208,17 @@
       "es": "Coeficiente de rozamiento",
       "en": "Friction coefficient"
      },
-     "default": "0.3"
+     "default": "0.3",
+     "range": "[0,)"
     }
    ],
-   "keywords": "rampa"
+   "keywords": "rampa",
+   "conditions": [
+    {
+     "text": "μ · cos α ≤ sin α",
+     "expression": "sin(A*pi/180)-u*cos(A*pi/180)"
+    }
+   ]
   },
   {
    "id": "atwood_machine",
@@ -1177,7 +1241,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "m2",
@@ -1187,7 +1252,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1197,7 +1263,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     }
    ],
    "keywords": "polea"
@@ -1233,7 +1300,8 @@
       "en": "Curve radius"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     }
    ]
   },
@@ -1258,7 +1326,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1278,7 +1347,8 @@
       "en": "Curve radius"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     }
    ]
   },
@@ -1302,7 +1372,8 @@
       "es": "Coeficiente de rozamiento",
       "en": "Friction coefficient"
      },
-     "default": "0.7"
+     "default": "0.7",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1312,7 +1383,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -1322,7 +1394,8 @@
       "en": "Curve radius"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "[0,)"
     }
    ],
    "keywords": "coche car"
@@ -1358,7 +1431,8 @@
       "en": "Curve radius"
      },
      "unit": "m",
-     "default": "50"
+     "default": "50",
+     "range": "(0,)"
     },
     {
      "id": "g",
@@ -1368,7 +1442,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "(0,)"
     }
    ]
   },
@@ -1393,7 +1468,8 @@
       "en": "Period"
      },
      "unit": "s",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ]
   },
@@ -1428,7 +1504,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ]
   },
@@ -1453,7 +1530,8 @@
       "en": "Period"
      },
      "unit": "s",
-     "default": "2"
+     "default": "2",
+     "range": "(0,)"
     }
    ]
   },
@@ -1478,7 +1556,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1524,7 +1603,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     }
    ]
   },
@@ -1549,7 +1629,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -1569,7 +1650,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v2",
@@ -1605,7 +1687,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -1625,7 +1708,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v2",
@@ -1661,7 +1745,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -1681,7 +1766,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v2",
@@ -1717,7 +1803,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "0.01"
+     "default": "0.01",
+     "range": "[0,)"
     },
     {
      "id": "v1",
@@ -1737,7 +1824,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ]
   },
@@ -1772,7 +1860,8 @@
       "en": "Distance"
      },
      "unit": "m",
-     "default": "10"
+     "default": "10",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -1817,7 +1906,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ]
   },
@@ -1877,7 +1967,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "100"
+     "default": "100",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1887,7 +1978,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     },
     {
      "id": "h",
@@ -1897,7 +1989,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "t",
@@ -1907,7 +2000,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "(0,)"
     }
    ],
    "keywords": "ascensor grúa elevator crane"
@@ -1933,7 +2027,8 @@
       "en": "Useful energy"
      },
      "unit": "J",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     },
     {
      "id": "E0",
@@ -1943,7 +2038,14 @@
       "en": "Input energy"
      },
      "unit": "J",
-     "default": "400"
+     "default": "400",
+     "range": "(0,)"
+    }
+   ],
+   "conditions": [
+    {
+     "text": "E ≤ E₀",
+     "expression": "E0-E"
     }
    ]
   },
@@ -1968,7 +2070,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "v",
@@ -1988,7 +2091,8 @@
       "en": "Height"
      },
      "unit": "m",
-     "default": "20"
+     "default": "20",
+     "range": "[0,)"
     },
     {
      "id": "g",
@@ -1998,7 +2102,8 @@
       "en": "Gravity"
      },
      "unit": "m/s²",
-     "default": "9.81"
+     "default": "9.81",
+     "range": "[0,)"
     }
    ]
   },
@@ -2023,7 +2128,8 @@
       "en": "Spring constant"
      },
      "unit": "N/m",
-     "default": "200"
+     "default": "200",
+     "range": "[0,)"
     },
     {
      "id": "x",
@@ -2059,7 +2165,8 @@
       "en": "Spring constant"
      },
      "unit": "N/m",
-     "default": "200"
+     "default": "200",
+     "range": "[0,)"
     },
     {
      "id": "x",
@@ -2095,7 +2202,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "k",
@@ -2105,7 +2213,8 @@
       "en": "Spring constant"
      },
      "unit": "N/m",
-     "default": "200"
+     "default": "200",
+     "range": "(0,)"
     }
    ],
    "keywords": "resorte oscilador"
@@ -2131,7 +2240,8 @@
       "en": "Spring constant 1"
      },
      "unit": "N/m",
-     "default": "200"
+     "default": "200",
+     "range": "[0,)"
     },
     {
      "id": "k2",
@@ -2141,7 +2251,8 @@
       "en": "Spring constant 2"
      },
      "unit": "N/m",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
    "keywords": "resorte"
@@ -2167,7 +2278,8 @@
       "en": "Spring constant 1"
      },
      "unit": "N/m",
-     "default": "200"
+     "default": "200",
+     "range": "[0,)"
     },
     {
      "id": "k2",
@@ -2177,7 +2289,8 @@
       "en": "Spring constant 2"
      },
      "unit": "N/m",
-     "default": "300"
+     "default": "300",
+     "range": "[0,)"
     }
    ],
    "keywords": "resorte"
@@ -2203,7 +2316,8 @@
       "en": "Amplitude"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -2223,7 +2337,8 @@
       "en": "Time"
      },
      "unit": "s",
-     "default": "4"
+     "default": "4",
+     "range": "[0,)"
     },
     {
      "id": "f",
@@ -2259,7 +2374,8 @@
       "en": "Amplitude"
      },
      "unit": "m",
-     "default": "0.2"
+     "default": "0.2",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -2295,7 +2411,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     },
     {
      "id": "T",
@@ -2305,7 +2422,8 @@
       "en": "Period"
      },
      "unit": "s",
-     "default": "2.006"
+     "default": "2.006",
+     "range": "(0,)"
     }
    ]
   },
@@ -2340,7 +2458,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "A",
@@ -2386,7 +2505,8 @@
       "en": "Effort arm"
      },
      "unit": "m",
-     "default": "1.5"
+     "default": "1.5",
+     "range": "[0,)"
     },
     {
      "id": "d2",
@@ -2396,7 +2516,8 @@
       "en": "Load arm"
      },
      "unit": "m",
-     "default": "0.3"
+     "default": "0.3",
+     "range": "(0,)"
     }
    ]
   },
@@ -2421,7 +2542,8 @@
       "en": "Load weight"
      },
      "unit": "N",
-     "default": "800"
+     "default": "800",
+     "range": "[0,)"
     },
     {
      "id": "n",
@@ -2430,7 +2552,9 @@
       "es": "Número de poleas móviles",
       "en": "Number of movable pulleys"
      },
-     "default": "2"
+     "default": "2",
+     "range": "[1,)",
+     "integer": true
     }
    ],
    "keywords": "polipasto"
@@ -2456,7 +2580,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -2466,7 +2591,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ],
    "keywords": "cilindro"
@@ -2492,7 +2618,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "r",
@@ -2502,7 +2629,8 @@
       "en": "Radius"
      },
      "unit": "m",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     }
    ]
   },
@@ -2527,7 +2655,8 @@
       "en": "Mass"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "l",
@@ -2537,7 +2666,8 @@
       "en": "Length"
      },
      "unit": "m",
-     "default": "1"
+     "default": "1",
+     "range": "[0,)"
     }
    ]
   },
@@ -2562,7 +2692,8 @@
       "en": "Moment of inertia"
      },
      "unit": "kg·m²",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -2597,7 +2728,8 @@
       "en": "Moment of inertia"
      },
      "unit": "kg·m²",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "[0,)"
     },
     {
      "id": "w",
@@ -2642,7 +2774,8 @@
       "en": "Moment of inertia"
      },
      "unit": "kg·m²",
-     "default": "0.5"
+     "default": "0.5",
+     "range": "(0,)"
     }
    ]
   },
@@ -2667,7 +2800,8 @@
       "en": "Mass 1"
      },
      "unit": "kg",
-     "default": "3"
+     "default": "3",
+     "range": "[0,)"
     },
     {
      "id": "x1",
@@ -2687,7 +2821,8 @@
       "en": "Mass 2"
      },
      "unit": "kg",
-     "default": "2"
+     "default": "2",
+     "range": "[0,)"
     },
     {
      "id": "x2",

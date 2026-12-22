@@ -19,6 +19,9 @@
     "SISTEMA_DIMENSION": "The number of equations and unknowns doesn’t fit this method.",
     "SIN_CONVERGENCIA": "I found no real solution. There may not be one.",
     "RANGO_GRAFICA": "The graph range is not valid.",
+    "VALOR_IMPOSIBLE": "That value isn’t possible here. It has to meet this:",
+    "NO_ENTERO": "This has to be a whole number.",
+    "DATOS_INCOMPATIBLES": "These values can’t all be true at once. They have to meet this:",
     "INTERNO": "Something went wrong. Try writing it another way."
   }
 }

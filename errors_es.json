@@ -19,6 +19,9 @@
     "SISTEMA_DIMENSION": "El número de ecuaciones y el de incógnitas no encajan para este método.",
     "SIN_CONVERGENCIA": "No he encontrado ninguna solución real. Puede que no exista.",
     "RANGO_GRAFICA": "El intervalo de la gráfica no es válido.",
+    "VALOR_IMPOSIBLE": "Ese valor no es posible aquí. Tiene que cumplir esto:",
+    "NO_ENTERO": "Aquí tiene que ir un número entero.",
+    "DATOS_INCOMPATIBLES": "Estos datos no pueden darse a la vez. Tienen que cumplir esto:",
     "INTERNO": "Algo ha fallado al calcular. Prueba a escribirlo de otra forma."
   }
 }
