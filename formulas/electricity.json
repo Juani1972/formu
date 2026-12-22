@@ -1,186 +1,2150 @@
 {
-  "schema": 1,
-  "subject": {
-    "id": "electricity",
-    "icon": "bolt",
-    "title": {
-      "es": "Electricidad",
-      "en": "Electricity"
+ "schema": 1,
+ "subject": {
+  "id": "electricity",
+  "icon": "bolt",
+  "title": {
+   "es": "Electricidad",
+   "en": "Electricity"
+  }
+ },
+ "formulas": [
+  {
+   "id": "ohm",
+   "title": {
+    "es": "Ley de Ohm",
+    "en": "Ohm’s law"
+   },
+   "latex": "I=\\frac{V}{R}",
+   "expression": "v/r",
+   "result": {
+    "symbol": "I",
+    "unit": "A"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "230"
+    },
+    {
+     "id": "r",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
     }
+   ],
+   "keywords": "voltaje intensidad"
   },
-  "formulas": [
+  {
+   "id": "electric_power",
+   "title": {
+    "es": "Potencia eléctrica",
+    "en": "Electric power"
+   },
+   "latex": "P=VI",
+   "expression": "v*i",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
     {
-      "id": "ohm",
-      "title": {
-        "es": "Ley de Ohm",
-        "en": "Ohm’s law"
-      },
-      "latex": "I=\\frac{V}{R}",
-      "expression": "v/r",
-      "result": {
-        "symbol": "I",
-        "unit": "A"
-      },
-      "fields": [
-        {
-          "id": "v",
-          "label": {
-            "es": "Tensión",
-            "en": "Voltage"
-          },
-          "unit": "V",
-          "default": "230"
-        },
-        {
-          "id": "r",
-          "label": {
-            "es": "Resistencia",
-            "en": "Resistance"
-          },
-          "unit": "Ω",
-          "default": "100"
-        }
-      ]
+     "id": "v",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "230"
     },
     {
-      "id": "electric_power",
-      "title": {
-        "es": "Potencia eléctrica",
-        "en": "Electric power"
-      },
-      "latex": "P=VI",
-      "expression": "v*i",
-      "result": {
-        "symbol": "P",
-        "unit": "W"
-      },
-      "fields": [
-        {
-          "id": "v",
-          "label": {
-            "es": "Tensión",
-            "en": "Voltage"
-          },
-          "unit": "V",
-          "default": "230"
-        },
-        {
-          "id": "i",
-          "label": {
-            "es": "Intensidad",
-            "en": "Current"
-          },
-          "unit": "A",
-          "default": "10"
-        }
-      ]
-    },
-    {
-      "id": "parallel",
-      "title": {
-        "es": "Dos resistencias en paralelo",
-        "en": "Two resistors in parallel"
-      },
-      "latex": "R=\\frac{R_1R_2}{R_1+R_2}",
-      "expression": "r1*r2/(r1+r2)",
-      "result": {
-        "symbol": "R",
-        "unit": "Ω"
-      },
-      "fields": [
-        {
-          "id": "r1",
-          "label": {
-            "es": "Resistencia 1",
-            "en": "Resistor 1"
-          },
-          "unit": "Ω",
-          "default": "100"
-        },
-        {
-          "id": "r2",
-          "label": {
-            "es": "Resistencia 2",
-            "en": "Resistor 2"
-          },
-          "unit": "Ω",
-          "default": "220"
-        }
-      ]
-    },
-    {
-      "id": "energy_cost",
-      "title": {
-        "es": "Coste de la energía consumida",
-        "en": "Cost of energy used"
-      },
-      "latex": "C=\\frac{P\\,t}{1000}\\,p",
-      "expression": "p*t*c/1000",
-      "result": {
-        "symbol": "C",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "p",
-          "label": {
-            "es": "Potencia",
-            "en": "Power"
-          },
-          "unit": "W",
-          "default": "1500"
-        },
-        {
-          "id": "t",
-          "label": {
-            "es": "Horas de uso",
-            "en": "Hours used"
-          },
-          "unit": "h",
-          "default": "4"
-        },
-        {
-          "id": "c",
-          "label": {
-            "es": "Precio del kWh",
-            "en": "Price per kWh"
-          },
-          "default": "0.15"
-        }
-      ]
-    },
-    {
-      "id": "rc_time",
-      "title": {
-        "es": "Constante de tiempo RC",
-        "en": "RC time constant"
-      },
-      "latex": "\\tau=RC",
-      "expression": "r*c",
-      "result": {
-        "symbol": "τ",
-        "unit": "s"
-      },
-      "fields": [
-        {
-          "id": "r",
-          "label": {
-            "es": "Resistencia",
-            "en": "Resistance"
-          },
-          "unit": "Ω",
-          "default": "10000"
-        },
-        {
-          "id": "c",
-          "label": {
-            "es": "Capacidad",
-            "en": "Capacitance"
-          },
-          "unit": "F",
-          "default": "1E-5"
-        }
-      ]
+     "id": "i",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "10"
     }
-  ]
+   ],
+   "keywords": "vatios watts voltaje"
+  },
+  {
+   "id": "parallel",
+   "title": {
+    "es": "Dos resistencias en paralelo",
+    "en": "Two resistors in parallel"
+   },
+   "latex": "R=\\frac{R_1R_2}{R_1+R_2}",
+   "expression": "r1*r2/(r1+r2)",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "r1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "100"
+    },
+    {
+     "id": "r2",
+     "symbol": "R₂",
+     "label": {
+      "es": "Resistencia 2",
+      "en": "Resistor 2"
+     },
+     "unit": "Ω",
+     "default": "220"
+    }
+   ]
+  },
+  {
+   "id": "energy_cost",
+   "title": {
+    "es": "Coste de la energía consumida",
+    "en": "Cost of energy used"
+   },
+   "latex": "C=\\frac{P\\,t}{1000}\\,p",
+   "expression": "p*t*c/1000",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia",
+      "en": "Power"
+     },
+     "unit": "W",
+     "default": "1500"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Horas de uso",
+      "en": "Hours used"
+     },
+     "unit": "h",
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "p",
+     "label": {
+      "es": "Precio del kWh",
+      "en": "Price per kWh"
+     },
+     "default": "0.15"
+    }
+   ],
+   "keywords": "factura luz consumo"
+  },
+  {
+   "id": "rc_time",
+   "title": {
+    "es": "Constante de tiempo RC",
+    "en": "RC time constant"
+   },
+   "latex": "\\tau=RC",
+   "expression": "r*c",
+   "result": {
+    "symbol": "τ",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "10000"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "1E-5"
+    }
+   ],
+   "keywords": "condensador"
+  },
+  {
+   "id": "voltage_from_ohms_law",
+   "title": {
+    "es": "Tensión con la ley de Ohm",
+    "en": "Voltage from Ohm’s law"
+   },
+   "latex": "V=IR",
+   "expression": "I*R",
+   "result": {
+    "symbol": "V",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    }
+   ],
+   "keywords": "voltaje"
+  },
+  {
+   "id": "resistance_from_ohms_law",
+   "title": {
+    "es": "Resistencia con la ley de Ohm",
+    "en": "Resistance from Ohm’s law"
+   },
+   "latex": "R=\\frac{V}{I}",
+   "expression": "V/I",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "power_dissipated_in_a_resistor",
+   "title": {
+    "es": "Potencia disipada en una resistencia",
+    "en": "Power dissipated in a resistor"
+   },
+   "latex": "P={I}^{2}R",
+   "expression": "I^2*R",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    }
+   ],
+   "keywords": "joule"
+  },
+  {
+   "id": "power_from_voltage_and_resistance",
+   "title": {
+    "es": "Potencia con tensión y resistencia",
+    "en": "Power from voltage and resistance"
+   },
+   "latex": "P=\\frac{{V}^{2}}{R}",
+   "expression": "V^2/R",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "230"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "current_drawn_by_an_appliance",
+   "title": {
+    "es": "Intensidad que consume un aparato",
+    "en": "Current drawn by an appliance"
+   },
+   "latex": "I=\\frac{P}{V}",
+   "expression": "P/V",
+   "result": {
+    "symbol": "I",
+    "unit": "A"
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia",
+      "en": "Power"
+     },
+     "unit": "W",
+     "default": "1500"
+    },
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "230"
+    }
+   ],
+   "keywords": "fusible fuse magnetotérmico"
+  },
+  {
+   "id": "electrical_energy_used",
+   "title": {
+    "es": "Energía eléctrica consumida",
+    "en": "Electrical energy used"
+   },
+   "latex": "E=\\frac{Pt}{1000}",
+   "expression": "P*t/1000",
+   "result": {
+    "symbol": "E",
+    "unit": "kWh"
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia",
+      "en": "Power"
+     },
+     "unit": "W",
+     "default": "1500"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Horas de uso",
+      "en": "Hours of use"
+     },
+     "unit": "h",
+     "default": "5"
+    }
+   ],
+   "keywords": "consumo luz"
+  },
+  {
+   "id": "joule_heating",
+   "title": {
+    "es": "Calor por efecto Joule",
+    "en": "Joule heating"
+   },
+   "latex": "Q={I}^{2}Rt",
+   "expression": "I^2*R*t",
+   "result": {
+    "symbol": "Q",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "s",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "electric_current",
+   "title": {
+    "es": "Intensidad de corriente",
+    "en": "Electric current"
+   },
+   "latex": "I=\\frac{q}{t}",
+   "expression": "q/t",
+   "result": {
+    "symbol": "I",
+    "unit": "A"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga",
+      "en": "Charge"
+     },
+     "unit": "C",
+     "default": "0.001"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "s",
+     "default": "0.1"
+    }
+   ]
+  },
+  {
+   "id": "resistance_of_a_wire",
+   "title": {
+    "es": "Resistencia de un conductor",
+    "en": "Resistance of a wire"
+   },
+   "latex": "R=\\frac{\\rho L}{S}",
+   "expression": "r*l/S",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "ρ",
+     "label": {
+      "es": "Resistividad",
+      "en": "Resistivity"
+     },
+     "unit": "Ω·m",
+     "default": "1.68E-8"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del cable",
+      "en": "Wire length"
+     },
+     "unit": "m",
+     "default": "50"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Sección del cable",
+      "en": "Wire cross-section"
+     },
+     "unit": "m²",
+     "default": "0.0000025"
+    }
+   ],
+   "keywords": "cable cobre copper resistividad"
+  },
+  {
+   "id": "voltage_drop_in_a_single_phase_cable",
+   "title": {
+    "es": "Caída de tensión en un cable monofásico",
+    "en": "Voltage drop in a single-phase cable"
+   },
+   "latex": "\\Delta  V=\\frac{2 \\cdot 0.0178LI}{S}",
+   "expression": "2*0.0178*l*I/S",
+   "result": {
+    "symbol": "ΔV",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del cable",
+      "en": "Wire length"
+     },
+     "unit": "m",
+     "default": "50"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "16"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Sección del cable",
+      "en": "Wire cross-section"
+     },
+     "unit": "mm²",
+     "default": "2.5"
+    }
+   ],
+   "keywords": "instalación cobre"
+  },
+  {
+   "id": "resistors_in_series",
+   "title": {
+    "es": "Resistencias en serie",
+    "en": "Resistors in series"
+   },
+   "latex": "R=R_{1}+R_{2}+R_{3}",
+   "expression": "R1+R2+R3",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "R1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "R2",
+     "symbol": "R₂",
+     "label": {
+      "es": "Resistencia 2",
+      "en": "Resistor 2"
+     },
+     "unit": "Ω",
+     "default": "2000"
+    },
+    {
+     "id": "R3",
+     "symbol": "R₃",
+     "label": {
+      "es": "Resistencia 3",
+      "en": "Resistor 3"
+     },
+     "unit": "Ω",
+     "default": "3000"
+    }
+   ]
+  },
+  {
+   "id": "three_resistors_in_parallel",
+   "title": {
+    "es": "Tres resistencias en paralelo",
+    "en": "Three resistors in parallel"
+   },
+   "latex": "R=\\frac{1}{\\frac{1}{R_{1}}+\\frac{1}{R_{2}}+\\frac{1}{R_{3}}}",
+   "expression": "1/(1/R1+1/R2+1/R3)",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "R1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "R2",
+     "symbol": "R₂",
+     "label": {
+      "es": "Resistencia 2",
+      "en": "Resistor 2"
+     },
+     "unit": "Ω",
+     "default": "2000"
+    },
+    {
+     "id": "R3",
+     "symbol": "R₃",
+     "label": {
+      "es": "Resistencia 3",
+      "en": "Resistor 3"
+     },
+     "unit": "Ω",
+     "default": "3000"
+    }
+   ]
+  },
+  {
+   "id": "voltage_divider",
+   "title": {
+    "es": "Divisor de tensión",
+    "en": "Voltage divider"
+   },
+   "latex": "V_{2}=\\frac{VR_{2}}{R_{1}+R_{2}}",
+   "expression": "V*R2/(R1+R2)",
+   "result": {
+    "symbol": "V₂",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    },
+    {
+     "id": "R1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "R2",
+     "symbol": "R₂",
+     "label": {
+      "es": "Resistencia 2",
+      "en": "Resistor 2"
+     },
+     "unit": "Ω",
+     "default": "2000"
+    }
+   ]
+  },
+  {
+   "id": "current_divider",
+   "title": {
+    "es": "Divisor de corriente",
+    "en": "Current divider"
+   },
+   "latex": "I_{1}=\\frac{IR_{2}}{R_{1}+R_{2}}",
+   "expression": "I*R2/(R1+R2)",
+   "result": {
+    "symbol": "I₁",
+    "unit": "A"
+   },
+   "fields": [
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "R1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "R2",
+     "symbol": "R₂",
+     "label": {
+      "es": "Resistencia 2",
+      "en": "Resistor 2"
+     },
+     "unit": "Ω",
+     "default": "2000"
+    }
+   ]
+  },
+  {
+   "id": "resistor_for_an_led",
+   "title": {
+    "es": "Resistencia para un LED",
+    "en": "Resistor for an LED"
+   },
+   "latex": "R=\\frac{V-V_{L}}{I}",
+   "expression": "(V-V2)/I",
+   "result": {
+    "symbol": "R",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    },
+    {
+     "id": "V2",
+     "symbol": "Vₗ",
+     "label": {
+      "es": "Tensión del LED",
+      "en": "LED voltage"
+     },
+     "unit": "V",
+     "default": "2"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad del LED",
+      "en": "LED current"
+     },
+     "unit": "A",
+     "default": "0.02"
+    }
+   ],
+   "keywords": "diodo electrónica"
+  },
+  {
+   "id": "current_with_internal_resistance",
+   "title": {
+    "es": "Intensidad con resistencia interna",
+    "en": "Current with internal resistance"
+   },
+   "latex": "I=\\frac{V}{R+r}",
+   "expression": "V/(R+r)",
+   "result": {
+    "symbol": "I",
+    "unit": "A"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia de carga",
+      "en": "Load resistance"
+     },
+     "unit": "Ω",
+     "default": "10"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Resistencia interna",
+      "en": "Internal resistance"
+     },
+     "unit": "Ω",
+     "default": "0.5"
+    }
+   ],
+   "keywords": "pila batería battery"
+  },
+  {
+   "id": "battery_life",
+   "title": {
+    "es": "Duración de una batería",
+    "en": "Battery life"
+   },
+   "latex": "t=\\frac{Q}{I}",
+   "expression": "Q/I",
+   "result": {
+    "symbol": "t",
+    "unit": "h"
+   },
+   "fields": [
+    {
+     "id": "Q",
+     "symbol": "Q",
+     "label": {
+      "es": "Capacidad de la batería",
+      "en": "Battery capacity"
+     },
+     "unit": "mAh",
+     "default": "5000"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Consumo",
+      "en": "Current draw"
+     },
+     "unit": "mA",
+     "default": "250"
+    }
+   ],
+   "keywords": "pila móvil"
+  },
+  {
+   "id": "coulombs_law",
+   "title": {
+    "es": "Ley de Coulomb",
+    "en": "Coulomb’s law"
+   },
+   "latex": "F=\\frac{k_eq_{1}q_{2}}{{d}^{2}}",
+   "expression": "8.98755179E9*q1*q2/d^2",
+   "result": {
+    "symbol": "F",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "q1",
+     "symbol": "q₁",
+     "label": {
+      "es": "Carga 1",
+      "en": "Charge 1"
+     },
+     "unit": "C",
+     "default": "0.000001"
+    },
+    {
+     "id": "q2",
+     "symbol": "q₂",
+     "label": {
+      "es": "Carga 2",
+      "en": "Charge 2"
+     },
+     "unit": "C",
+     "default": "0.000002"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "m",
+     "default": "0.1"
+    }
+   ],
+   "keywords": "carga",
+   "note": {
+    "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+   }
+  },
+  {
+   "id": "electric_field_of_a_charge",
+   "title": {
+    "es": "Campo eléctrico de una carga",
+    "en": "Electric field of a charge"
+   },
+   "latex": "E=\\frac{k_eq}{{d}^{2}}",
+   "expression": "8.98755179E9*q/d^2",
+   "result": {
+    "symbol": "E",
+    "unit": "V/m"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga 1",
+      "en": "Charge 1"
+     },
+     "unit": "C",
+     "default": "0.000001"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "m",
+     "default": "0.1"
+    }
+   ],
+   "note": {
+    "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+   }
+  },
+  {
+   "id": "electric_potential_of_a_charge",
+   "title": {
+    "es": "Potencial de una carga",
+    "en": "Electric potential of a charge"
+   },
+   "latex": "V=\\frac{k_eq}{d}",
+   "expression": "8.98755179E9*q/d",
+   "result": {
+    "symbol": "V",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga 1",
+      "en": "Charge 1"
+     },
+     "unit": "C",
+     "default": "0.000001"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "m",
+     "default": "0.1"
+    }
+   ],
+   "note": {
+    "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+   }
+  },
+  {
+   "id": "force_in_an_electric_field",
+   "title": {
+    "es": "Fuerza en un campo eléctrico",
+    "en": "Force in an electric field"
+   },
+   "latex": "F=qE",
+   "expression": "q*E",
+   "result": {
+    "symbol": "F",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga",
+      "en": "Charge"
+     },
+     "unit": "C",
+     "default": "0.001"
+    },
+    {
+     "id": "E",
+     "symbol": "E",
+     "label": {
+      "es": "Campo eléctrico",
+      "en": "Electric field"
+     },
+     "unit": "V/m",
+     "default": "1000"
+    }
+   ]
+  },
+  {
+   "id": "capacitance_of_a_parallel_plate_capacitor",
+   "title": {
+    "es": "Capacidad de un condensador plano",
+    "en": "Capacitance of a parallel-plate capacitor"
+   },
+   "latex": "C=\\frac{\\varepsilon _{r}\\varepsilon_0A}{d}",
+   "expression": "k*8.8541878E-12*A/d",
+   "result": {
+    "symbol": "C",
+    "unit": "F"
+   },
+   "fields": [
+    {
+     "id": "k",
+     "symbol": "εᵣ",
+     "label": {
+      "es": "Permitividad relativa",
+      "en": "Relative permittivity"
+     },
+     "default": "1"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Área de las placas",
+      "en": "Plate area"
+     },
+     "unit": "m²",
+     "default": "0.01"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "m",
+     "default": "0.001"
+    }
+   ],
+   "note": {
+    "es": "ε₀: permitividad del vacío, 8,854·10⁻¹² F/m.",
+    "en": "ε₀: vacuum permittivity, 8.854·10⁻¹² F/m."
+   }
+  },
+  {
+   "id": "charge_on_a_capacitor",
+   "title": {
+    "es": "Carga de un condensador",
+    "en": "Charge on a capacitor"
+   },
+   "latex": "Q=CV",
+   "expression": "C*V",
+   "result": {
+    "symbol": "Q",
+    "unit": "C"
+   },
+   "fields": [
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0001"
+    },
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    }
+   ]
+  },
+  {
+   "id": "energy_stored_in_a_capacitor",
+   "title": {
+    "es": "Energía de un condensador",
+    "en": "Energy stored in a capacitor"
+   },
+   "latex": "E=\\frac{C{V}^{2}}{2}",
+   "expression": "C*V^2/2",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0001"
+    },
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    }
+   ]
+  },
+  {
+   "id": "capacitors_in_series",
+   "title": {
+    "es": "Condensadores en serie",
+    "en": "Capacitors in series"
+   },
+   "latex": "C=\\frac{C_{1}C_{2}}{C_{1}+C_{2}}",
+   "expression": "C1*C2/(C1+C2)",
+   "result": {
+    "symbol": "C",
+    "unit": "F"
+   },
+   "fields": [
+    {
+     "id": "C1",
+     "symbol": "C₁",
+     "label": {
+      "es": "Capacidad 1",
+      "en": "Capacitance 1"
+     },
+     "unit": "F",
+     "default": "0.00001"
+    },
+    {
+     "id": "C2",
+     "symbol": "C₂",
+     "label": {
+      "es": "Capacidad 2",
+      "en": "Capacitance 2"
+     },
+     "unit": "F",
+     "default": "0.000022"
+    }
+   ]
+  },
+  {
+   "id": "capacitors_in_parallel",
+   "title": {
+    "es": "Condensadores en paralelo",
+    "en": "Capacitors in parallel"
+   },
+   "latex": "C=C_{1}+C_{2}",
+   "expression": "C1+C2",
+   "result": {
+    "symbol": "C",
+    "unit": "F"
+   },
+   "fields": [
+    {
+     "id": "C1",
+     "symbol": "C₁",
+     "label": {
+      "es": "Capacidad 1",
+      "en": "Capacitance 1"
+     },
+     "unit": "F",
+     "default": "0.00001"
+    },
+    {
+     "id": "C2",
+     "symbol": "C₂",
+     "label": {
+      "es": "Capacidad 2",
+      "en": "Capacitance 2"
+     },
+     "unit": "F",
+     "default": "0.000022"
+    }
+   ]
+  },
+  {
+   "id": "capacitor_charging_voltage",
+   "title": {
+    "es": "Tensión durante la carga de un condensador",
+    "en": "Capacitor charging voltage"
+   },
+   "latex": "v=V\\left(1-{e}^{\\frac{-t}{RC}}\\right)",
+   "expression": "V*(1-exp(-t/(R*C)))",
+   "result": {
+    "symbol": "v",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "12"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "s",
+     "default": "1"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "10000"
+    },
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0001"
+    }
+   ],
+   "keywords": "rc"
+  },
+  {
+   "id": "energy_stored_in_an_inductor",
+   "title": {
+    "es": "Energía de una bobina",
+    "en": "Energy stored in an inductor"
+   },
+   "latex": "E=\\frac{L{I}^{2}}{2}",
+   "expression": "L*I^2/2",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Inductancia",
+      "en": "Inductance"
+     },
+     "unit": "H",
+     "default": "0.1"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "rl_time_constant",
+   "title": {
+    "es": "Constante de tiempo RL",
+    "en": "RL time constant"
+   },
+   "latex": "\\tau=\\frac{L}{R}",
+   "expression": "L/R",
+   "result": {
+    "symbol": "τ",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Inductancia",
+      "en": "Inductance"
+     },
+     "unit": "H",
+     "default": "0.1"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "inductive_reactance",
+   "title": {
+    "es": "Reactancia inductiva",
+    "en": "Inductive reactance"
+   },
+   "latex": "X_{L}=2\\pi fL",
+   "expression": "2*pi*f*L",
+   "result": {
+    "symbol": "Xₗ",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Frecuencia",
+      "en": "Frequency"
+     },
+     "unit": "Hz",
+     "default": "50"
+    },
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Inductancia",
+      "en": "Inductance"
+     },
+     "unit": "H",
+     "default": "0.1"
+    }
+   ],
+   "keywords": "bobina"
+  },
+  {
+   "id": "capacitive_reactance",
+   "title": {
+    "es": "Reactancia capacitiva",
+    "en": "Capacitive reactance"
+   },
+   "latex": "X=\\frac{1}{2\\pi fC}",
+   "expression": "1/(2*pi*f*C)",
+   "result": {
+    "symbol": "X",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Frecuencia",
+      "en": "Frequency"
+     },
+     "unit": "Hz",
+     "default": "50"
+    },
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0001"
+    }
+   ],
+   "keywords": "condensador"
+  },
+  {
+   "id": "series_rlc_impedance",
+   "title": {
+    "es": "Impedancia RLC en serie",
+    "en": "Series RLC impedance"
+   },
+   "latex": "Z=\\sqrt{{R}^{2}+\\left(X_{L}-X_C\\right)^{2}}",
+   "expression": "sqrt(R^2+(X1-X2)^2)",
+   "result": {
+    "symbol": "Z",
+    "unit": "Ω"
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "100"
+    },
+    {
+     "id": "X1",
+     "symbol": "Xₗ",
+     "label": {
+      "es": "Reactancia inductiva",
+      "en": "Inductive reactance"
+     },
+     "unit": "Ω",
+     "default": "31.4"
+    },
+    {
+     "id": "X2",
+     "symbol": "Xc",
+     "label": {
+      "es": "Reactancia capacitiva",
+      "en": "Capacitive reactance"
+     },
+     "unit": "Ω",
+     "default": "20"
+    }
+   ],
+   "keywords": "corriente alterna"
+  },
+  {
+   "id": "lc_resonant_frequency",
+   "title": {
+    "es": "Frecuencia de resonancia LC",
+    "en": "LC resonant frequency"
+   },
+   "latex": "f=\\frac{1}{2\\pi \\,\\sqrt{LC}}",
+   "expression": "1/(2*pi*sqrt(L*C))",
+   "result": {
+    "symbol": "f",
+    "unit": "Hz"
+   },
+   "fields": [
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Inductancia",
+      "en": "Inductance"
+     },
+     "unit": "H",
+     "default": "0.1"
+    },
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0001"
+    }
+   ],
+   "keywords": "radio"
+  },
+  {
+   "id": "rc_cutoff_frequency",
+   "title": {
+    "es": "Frecuencia de corte RC",
+    "en": "RC cutoff frequency"
+   },
+   "latex": "f=\\frac{1}{2\\pi RC}",
+   "expression": "1/(2*pi*R*C)",
+   "result": {
+    "symbol": "f",
+    "unit": "Hz"
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia",
+      "en": "Resistance"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "C",
+     "symbol": "C",
+     "label": {
+      "es": "Capacidad",
+      "en": "Capacitance"
+     },
+     "unit": "F",
+     "default": "0.0000001"
+    }
+   ],
+   "keywords": "filtro filter"
+  },
+  {
+   "id": "rms_voltage",
+   "title": {
+    "es": "Tensión eficaz",
+    "en": "RMS voltage"
+   },
+   "latex": "V=\\frac{V_{0}}{\\sqrt{2}}",
+   "expression": "V0/sqrt(2)",
+   "result": {
+    "symbol": "V",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "V0",
+     "symbol": "V₀",
+     "label": {
+      "es": "Tensión de pico",
+      "en": "Peak voltage"
+     },
+     "unit": "V",
+     "default": "325"
+    }
+   ],
+   "keywords": "corriente alterna rms"
+  },
+  {
+   "id": "single_phase_real_power",
+   "title": {
+    "es": "Potencia activa monofásica",
+    "en": "Single-phase real power"
+   },
+   "latex": "P=VIc",
+   "expression": "V*I*c",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "230"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "10"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Factor de potencia",
+      "en": "Power factor"
+     },
+     "default": "0.9"
+    }
+   ],
+   "keywords": "coseno de phi"
+  },
+  {
+   "id": "three_phase_real_power",
+   "title": {
+    "es": "Potencia activa trifásica",
+    "en": "Three-phase real power"
+   },
+   "latex": "P=\\sqrt{3}VIc",
+   "expression": "sqrt(3)*V*I*c",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Tensión",
+      "en": "Voltage"
+     },
+     "unit": "V",
+     "default": "400"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "10"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Factor de potencia",
+      "en": "Power factor"
+     },
+     "default": "0.9"
+    }
+   ],
+   "keywords": "coseno de phi motor"
+  },
+  {
+   "id": "transformer_ratio",
+   "title": {
+    "es": "Relación de un transformador",
+    "en": "Transformer ratio"
+   },
+   "latex": "V_{2}=\\frac{V_{1}N_{2}}{N_{1}}",
+   "expression": "V1*N2/N1",
+   "result": {
+    "symbol": "V₂",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Tensión del primario",
+      "en": "Primary voltage"
+     },
+     "unit": "V",
+     "default": "230"
+    },
+    {
+     "id": "N1",
+     "symbol": "N₁",
+     "label": {
+      "es": "Espiras del primario",
+      "en": "Primary turns"
+     },
+     "default": "1000"
+    },
+    {
+     "id": "N2",
+     "symbol": "N₂",
+     "label": {
+      "es": "Espiras del secundario",
+      "en": "Secondary turns"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "force_on_a_charge_in_a_magnetic_field",
+   "title": {
+    "es": "Fuerza sobre una carga en un campo magnético",
+    "en": "Force on a charge in a magnetic field"
+   },
+   "latex": "F=qvB\\,\\sin\\left(\\theta \\right)",
+   "expression": "q*v*B*sin(G*pi/180)",
+   "result": {
+    "symbol": "F",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga",
+      "en": "Charge"
+     },
+     "unit": "C",
+     "default": "0.001"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "10"
+    },
+    {
+     "id": "B",
+     "symbol": "B",
+     "label": {
+      "es": "Campo magnético",
+      "en": "Magnetic field"
+     },
+     "unit": "T",
+     "default": "0.5"
+    },
+    {
+     "id": "G",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "90"
+    }
+   ],
+   "keywords": "lorentz"
+  },
+  {
+   "id": "force_on_a_current_carrying_wire",
+   "title": {
+    "es": "Fuerza sobre un conductor",
+    "en": "Force on a current-carrying wire"
+   },
+   "latex": "F=BIL\\,\\sin\\left(\\theta \\right)",
+   "expression": "B*I*l*sin(G*pi/180)",
+   "result": {
+    "symbol": "F",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "B",
+     "symbol": "B",
+     "label": {
+      "es": "Campo magnético",
+      "en": "Magnetic field"
+     },
+     "unit": "T",
+     "default": "0.5"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del conductor",
+      "en": "Conductor length"
+     },
+     "unit": "m",
+     "default": "0.5"
+    },
+    {
+     "id": "G",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "90"
+    }
+   ],
+   "keywords": "laplace motor"
+  },
+  {
+   "id": "radius_of_a_charge_in_a_magnetic_field",
+   "title": {
+    "es": "Radio de giro en un campo magnético",
+    "en": "Radius of a charge in a magnetic field"
+   },
+   "latex": "r=\\frac{mv}{qB}",
+   "expression": "m*v/(q*B)",
+   "result": {
+    "symbol": "r",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "9.109E-31"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "1000000"
+    },
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga",
+      "en": "Charge"
+     },
+     "unit": "C",
+     "default": "1.602E-19"
+    },
+    {
+     "id": "B",
+     "symbol": "B",
+     "label": {
+      "es": "Campo magnético",
+      "en": "Magnetic field"
+     },
+     "unit": "T",
+     "default": "0.001"
+    }
+   ],
+   "keywords": "ciclotrón"
+  },
+  {
+   "id": "magnetic_field_of_a_wire",
+   "title": {
+    "es": "Campo magnético de un hilo",
+    "en": "Magnetic field of a wire"
+   },
+   "latex": "B=\\frac{\\mu_0I}{2\\pi d}",
+   "expression": "1.25663706E-6*I/(2*pi*d)",
+   "result": {
+    "symbol": "B",
+    "unit": "T"
+   },
+   "fields": [
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "m",
+     "default": "0.1"
+    }
+   ],
+   "keywords": "biot savart",
+   "note": {
+    "es": "μ₀: permeabilidad del vacío, 1,2566·10⁻⁶ N/A².",
+    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A²."
+   }
+  },
+  {
+   "id": "magnetic_field_of_a_solenoid",
+   "title": {
+    "es": "Campo magnético de un solenoide",
+    "en": "Magnetic field of a solenoid"
+   },
+   "latex": "B=\\frac{\\mu_0NI}{L}",
+   "expression": "1.25663706E-6*N*I/l",
+   "result": {
+    "symbol": "B",
+    "unit": "T"
+   },
+   "fields": [
+    {
+     "id": "N",
+     "symbol": "N",
+     "label": {
+      "es": "Número de espiras",
+      "en": "Number of turns"
+     },
+     "default": "500"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Intensidad",
+      "en": "Current"
+     },
+     "unit": "A",
+     "default": "2"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del conductor",
+      "en": "Conductor length"
+     },
+     "unit": "m",
+     "default": "0.5"
+    }
+   ],
+   "keywords": "bobina electroimán",
+   "note": {
+    "es": "μ₀: permeabilidad del vacío, 1,2566·10⁻⁶ N/A².",
+    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A²."
+   }
+  },
+  {
+   "id": "induced_emf_faraday",
+   "title": {
+    "es": "Fuerza electromotriz inducida (Faraday)",
+    "en": "Induced EMF (Faraday)"
+   },
+   "latex": "\\varepsilon=\\frac{-N\\Delta  \\Phi }{\\Delta  t}",
+   "expression": "-N*F/t",
+   "result": {
+    "symbol": "ε",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "N",
+     "symbol": "N",
+     "label": {
+      "es": "Número de espiras",
+      "en": "Number of turns"
+     },
+     "default": "500"
+    },
+    {
+     "id": "F",
+     "symbol": "ΔΦ",
+     "label": {
+      "es": "Variación del flujo",
+      "en": "Change in flux"
+     },
+     "unit": "Wb",
+     "default": "0.02"
+    },
+    {
+     "id": "t",
+     "symbol": "Δt",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "s",
+     "default": "0.1"
+    }
+   ],
+   "keywords": "generador lenz"
+  },
+  {
+   "id": "magnetic_flux",
+   "title": {
+    "es": "Flujo magnético",
+    "en": "Magnetic flux"
+   },
+   "latex": "\\Phi=BS\\,\\cos\\left(\\theta \\right)",
+   "expression": "B*S*cos(G*pi/180)",
+   "result": {
+    "symbol": "Φ",
+    "unit": "Wb"
+   },
+   "fields": [
+    {
+     "id": "B",
+     "symbol": "B",
+     "label": {
+      "es": "Campo magnético",
+      "en": "Magnetic field"
+     },
+     "unit": "T",
+     "default": "0.5"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Sección de la espira",
+      "en": "Loop area"
+     },
+     "unit": "m²",
+     "default": "0.01"
+    },
+    {
+     "id": "G",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "0"
+    }
+   ]
+  },
+  {
+   "id": "inverting_amplifier_output",
+   "title": {
+    "es": "Ganancia de un amplificador inversor",
+    "en": "Inverting amplifier output"
+   },
+   "latex": "V=\\frac{-V_{2}R_f}{R_{1}}",
+   "expression": "-V2*R0/R1",
+   "result": {
+    "symbol": "V",
+    "unit": "V"
+   },
+   "fields": [
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Tensión de entrada",
+      "en": "Input voltage"
+     },
+     "unit": "V",
+     "default": "0.5"
+    },
+    {
+     "id": "R1",
+     "symbol": "R₁",
+     "label": {
+      "es": "Resistencia 1",
+      "en": "Resistor 1"
+     },
+     "unit": "Ω",
+     "default": "1000"
+    },
+    {
+     "id": "R0",
+     "symbol": "Rf",
+     "label": {
+      "es": "Resistencia de realimentación",
+      "en": "Feedback resistor"
+     },
+     "unit": "Ω",
+     "default": "10000"
+    }
+   ],
+   "keywords": "operacional opamp"
+  },
+  {
+   "id": "gain_in_decibels",
+   "title": {
+    "es": "Ganancia en decibelios",
+    "en": "Gain in decibels"
+   },
+   "latex": "G=10\\,\\log_{10}\\left(\\frac{P_{2}}{P_{1}}\\right)",
+   "expression": "10*log(P2/P1)",
+   "result": {
+    "symbol": "G",
+    "unit": "dB"
+   },
+   "fields": [
+    {
+     "id": "P1",
+     "symbol": "P₁",
+     "label": {
+      "es": "Potencia de entrada",
+      "en": "Input power"
+     },
+     "unit": "W",
+     "default": "0.001"
+    },
+    {
+     "id": "P2",
+     "symbol": "P₂",
+     "label": {
+      "es": "Potencia de salida",
+      "en": "Output power"
+     },
+     "unit": "W",
+     "default": "1"
+    }
+   ],
+   "keywords": "amplificador"
+  }
+ ]
 }

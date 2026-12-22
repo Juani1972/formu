@@ -1,0 +1,819 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "everyday",
+  "icon": "home",
+  "title": {
+   "es": "Vida diaria, coche e informática",
+   "en": "Everyday, car and computing"
+  }
+ },
+ "formulas": [
+  {
+   "id": "fuel_consumption",
+   "title": {
+    "es": "Consumo de combustible",
+    "en": "Fuel consumption"
+   },
+   "latex": "c=\\frac{100l}{d}",
+   "expression": "100*l/d",
+   "result": {
+    "symbol": "c",
+    "unit": "L/100 km"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "l",
+     "label": {
+      "es": "Litros repostados",
+      "en": "Liters filled"
+     },
+     "unit": "L",
+     "default": "40"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia recorrida",
+      "en": "Distance driven"
+     },
+     "unit": "km",
+     "default": "650"
+    }
+   ],
+   "keywords": "gasolina coche diésel"
+  },
+  {
+   "id": "fuel_cost_of_a_trip",
+   "title": {
+    "es": "Coste de combustible de un viaje",
+    "en": "Fuel cost of a trip"
+   },
+   "latex": "C=\\frac{cdp}{100}",
+   "expression": "c*d*p/100",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Consumo",
+      "en": "Fuel consumption"
+     },
+     "unit": "L/100 km",
+     "default": "6"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia del viaje",
+      "en": "Trip distance"
+     },
+     "unit": "km",
+     "default": "300"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Precio del litro",
+      "en": "Price per liter"
+     },
+     "default": "1.5"
+    }
+   ],
+   "keywords": "gasolina coche"
+  },
+  {
+   "id": "travel_time",
+   "title": {
+    "es": "Tiempo de un viaje",
+    "en": "Travel time"
+   },
+   "latex": "t=\\frac{d}{v}",
+   "expression": "d/v",
+   "result": {
+    "symbol": "t",
+    "unit": "h"
+   },
+   "fields": [
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia del viaje",
+      "en": "Trip distance"
+     },
+     "unit": "km",
+     "default": "300"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "km/h",
+     "default": "100"
+    }
+   ],
+   "keywords": "coche"
+  },
+  {
+   "id": "trip_cost_per_person",
+   "title": {
+    "es": "Coste del viaje por persona",
+    "en": "Trip cost per person"
+   },
+   "latex": "C=\\frac{cdp}{100n}",
+   "expression": "c*d*p/(100*n)",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Consumo",
+      "en": "Fuel consumption"
+     },
+     "unit": "L/100 km",
+     "default": "6"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia del viaje",
+      "en": "Trip distance"
+     },
+     "unit": "km",
+     "default": "300"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Precio del litro",
+      "en": "Price per liter"
+     },
+     "default": "1.5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Personas",
+      "en": "People"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "compartir coche"
+  },
+  {
+   "id": "bill_with_tip_per_person",
+   "title": {
+    "es": "Cuenta con propina por persona",
+    "en": "Bill with tip per person"
+   },
+   "latex": "C=\\frac{t\\left(1+\\frac{q}{100}\\right)}{n}",
+   "expression": "t*(1+q/100)/n",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Total de la cuenta",
+      "en": "Bill total"
+     },
+     "default": "80"
+    },
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Propina",
+      "en": "Tip"
+     },
+     "unit": "%",
+     "default": "10"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Personas",
+      "en": "People"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "restaurante"
+  },
+  {
+   "id": "scale_a_recipe",
+   "title": {
+    "es": "Ajustar una receta",
+    "en": "Scale a recipe"
+   },
+   "latex": "x=\\frac{ar_{2}}{r_{1}}",
+   "expression": "a*r2/r1",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cantidad de la receta",
+      "en": "Amount in the recipe"
+     },
+     "default": "250"
+    },
+    {
+     "id": "r1",
+     "symbol": "r₁",
+     "label": {
+      "es": "Raciones de la receta",
+      "en": "Servings in the recipe"
+     },
+     "default": "4"
+    },
+    {
+     "id": "r2",
+     "symbol": "r₂",
+     "label": {
+      "es": "Raciones que quieres",
+      "en": "Servings you want"
+     },
+     "default": "6"
+    }
+   ],
+   "keywords": "cocina raciones cooking"
+  },
+  {
+   "id": "price_per_kilogram",
+   "title": {
+    "es": "Precio por kilo",
+    "en": "Price per kilogram"
+   },
+   "latex": "P=\\frac{1000x}{y}",
+   "expression": "1000*x/y",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Precio",
+      "en": "Price"
+     },
+     "default": "3.5"
+    },
+    {
+     "id": "y",
+     "symbol": "y",
+     "label": {
+      "es": "Cantidad del envase",
+      "en": "Package amount"
+     },
+     "unit": "g",
+     "default": "400"
+    }
+   ],
+   "keywords": "supermercado comparar"
+  },
+  {
+   "id": "body_mass_index",
+   "title": {
+    "es": "Índice de masa corporal",
+    "en": "Body mass index"
+   },
+   "latex": "\\mathrm{IMC}=\\frac{m}{{h}^{2}}",
+   "expression": "m/h^2",
+   "result": {
+    "symbol": "IMC",
+    "unit": "kg/m²"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Peso",
+      "en": "Weight"
+     },
+     "unit": "kg",
+     "default": "70"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "unit": "m",
+     "default": "1.75"
+    }
+   ],
+   "keywords": "bmi peso salud",
+   "note": {
+    "es": "Orientativo para adultos; no distingue músculo de grasa.",
+    "en": "A rough guide for adults; it does not separate muscle from fat."
+   }
+  },
+  {
+   "id": "running_pace_to_speed",
+   "title": {
+    "es": "Ritmo de carrera a velocidad",
+    "en": "Running pace to speed"
+   },
+   "latex": "v=\\frac{60}{T}",
+   "expression": "60/T",
+   "result": {
+    "symbol": "v",
+    "unit": "km/h"
+   },
+   "fields": [
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Ritmo por kilómetro",
+      "en": "Pace per kilometer"
+     },
+     "unit": "min",
+     "default": "5"
+    }
+   ],
+   "keywords": "correr running"
+  },
+  {
+   "id": "cost_of_running_an_appliance",
+   "title": {
+    "es": "Coste de un aparato eléctrico",
+    "en": "Cost of running an appliance"
+   },
+   "latex": "C=\\frac{PHDz}{1000}",
+   "expression": "P*H*D*z/1000",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia del aparato",
+      "en": "Appliance power"
+     },
+     "unit": "W",
+     "default": "100"
+    },
+    {
+     "id": "H",
+     "symbol": "H",
+     "label": {
+      "es": "Horas al día",
+      "en": "Hours per day"
+     },
+     "unit": "h",
+     "default": "5"
+    },
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Días",
+      "en": "Days"
+     },
+     "default": "30"
+    },
+    {
+     "id": "z",
+     "symbol": "z",
+     "label": {
+      "es": "Precio del kWh",
+      "en": "Price per kWh"
+     },
+     "default": "0.15"
+    }
+   ],
+   "keywords": "luz consumo"
+  },
+  {
+   "id": "download_time",
+   "title": {
+    "es": "Tiempo de descarga",
+    "en": "Download time"
+   },
+   "latex": "t=\\frac{8s}{b}",
+   "expression": "8*s/b",
+   "result": {
+    "symbol": "t",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "s",
+     "label": {
+      "es": "Tamaño del archivo",
+      "en": "File size"
+     },
+     "unit": "MB",
+     "default": "2000"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Velocidad de la conexión",
+      "en": "Connection speed"
+     },
+     "unit": "Mbit/s",
+     "default": "300"
+    }
+   ],
+   "keywords": "internet mega"
+  },
+  {
+   "id": "screen_pixel_density",
+   "title": {
+    "es": "Densidad de píxeles de una pantalla",
+    "en": "Screen pixel density"
+   },
+   "latex": "d=\\frac{\\sqrt{{w}^{2}+{h}^{2}}}{i}",
+   "expression": "sqrt(w^2+h^2)/i",
+   "result": {
+    "symbol": "d",
+    "unit": "ppi"
+   },
+   "fields": [
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Ancho en píxeles",
+      "en": "Width in pixels"
+     },
+     "default": "1920"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Alto en píxeles",
+      "en": "Height in pixels"
+     },
+     "default": "1080"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Diagonal en pulgadas",
+      "en": "Diagonal in inches"
+     },
+     "unit": "″",
+     "default": "24"
+    }
+   ],
+   "keywords": "monitor ppp"
+  },
+  {
+   "id": "uncompressed_image_size",
+   "title": {
+    "es": "Tamaño de una imagen sin comprimir",
+    "en": "Uncompressed image size"
+   },
+   "latex": "S=\\frac{whk}{8000000}",
+   "expression": "w*h*k/8000000",
+   "result": {
+    "symbol": "S",
+    "unit": "MB"
+   },
+   "fields": [
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Ancho en píxeles",
+      "en": "Width in pixels"
+     },
+     "default": "1920"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Alto en píxeles",
+      "en": "Height in pixels"
+     },
+     "default": "1080"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Bits por píxel",
+      "en": "Bits per pixel"
+     },
+     "default": "24"
+    }
+   ],
+   "keywords": "foto"
+  },
+  {
+   "id": "uncompressed_audio_size",
+   "title": {
+    "es": "Tamaño de un audio sin comprimir",
+    "en": "Uncompressed audio size"
+   },
+   "latex": "S=\\frac{fgot}{8000000}",
+   "expression": "f*g*o*t/8000000",
+   "result": {
+    "symbol": "S",
+    "unit": "MB"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Muestras por segundo",
+      "en": "Samples per second"
+     },
+     "unit": "Hz",
+     "default": "44100"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Bits por muestra",
+      "en": "Bits per sample"
+     },
+     "default": "16"
+    },
+    {
+     "id": "o",
+     "symbol": "o",
+     "label": {
+      "es": "Canales",
+      "en": "Channels"
+     },
+     "default": "2"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Duración",
+      "en": "Duration"
+     },
+     "unit": "s",
+     "default": "180"
+    }
+   ],
+   "keywords": "música wav"
+  },
+  {
+   "id": "password_entropy",
+   "title": {
+    "es": "Entropía de una contraseña",
+    "en": "Password entropy"
+   },
+   "latex": "E=\\frac{H\\,\\ln\\left(N\\right)}{\\ln\\left(2\\right)}",
+   "expression": "j1*ln(N)/ln(2)",
+   "result": {
+    "symbol": "E",
+    "unit": "bits"
+   },
+   "fields": [
+    {
+     "id": "j1",
+     "symbol": "H",
+     "label": {
+      "es": "Longitud de la contraseña",
+      "en": "Password length"
+     },
+     "default": "12"
+    },
+    {
+     "id": "N",
+     "symbol": "N",
+     "label": {
+      "es": "Símbolos posibles",
+      "en": "Possible symbols"
+     },
+     "default": "62"
+    }
+   ],
+   "keywords": "seguridad clave"
+  },
+  {
+   "id": "terabytes_to_tebibytes",
+   "title": {
+    "es": "TB del fabricante a TiB",
+    "en": "Terabytes to tebibytes"
+   },
+   "latex": "x=\\frac{t \\cdot {10}^{12}}{{2}^{40}}",
+   "expression": "t*10^12/2^40",
+   "result": {
+    "symbol": "x",
+    "unit": "TiB"
+   },
+   "fields": [
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Bytes en TB del fabricante",
+      "en": "Manufacturer terabytes"
+     },
+     "unit": "TB",
+     "default": "1"
+    }
+   ],
+   "keywords": "disco duro"
+  },
+  {
+   "id": "km_h_to_m_s",
+   "title": {
+    "es": "km/h a m/s",
+    "en": "km/h to m/s"
+   },
+   "latex": "v=\\frac{u}{3.6}",
+   "expression": "u/3.6",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Kilómetros por hora",
+      "en": "Kilometers per hour"
+     },
+     "unit": "km/h",
+     "default": "120"
+    }
+   ],
+   "keywords": "conversión velocidad"
+  },
+  {
+   "id": "miles_to_kilometers",
+   "title": {
+    "es": "Millas a kilómetros",
+    "en": "Miles to kilometers"
+   },
+   "latex": "x=u \\cdot 1.609344",
+   "expression": "u*1.609344",
+   "result": {
+    "symbol": "x",
+    "unit": "km"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Millas",
+      "en": "Miles"
+     },
+     "unit": "mi",
+     "default": "10"
+    }
+   ],
+   "keywords": "conversión"
+  },
+  {
+   "id": "kilometers_to_miles",
+   "title": {
+    "es": "Kilómetros a millas",
+    "en": "Kilometers to miles"
+   },
+   "latex": "x=\\frac{u}{1.609344}",
+   "expression": "u/1.609344",
+   "result": {
+    "symbol": "x",
+    "unit": "mi"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Kilómetros",
+      "en": "Kilometers"
+     },
+     "unit": "km",
+     "default": "10"
+    }
+   ],
+   "keywords": "conversión"
+  },
+  {
+   "id": "inches_to_centimeters",
+   "title": {
+    "es": "Pulgadas a centímetros",
+    "en": "Inches to centimeters"
+   },
+   "latex": "x=u \\cdot 2.54",
+   "expression": "u*2.54",
+   "result": {
+    "symbol": "x",
+    "unit": "cm"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Pulgadas",
+      "en": "Inches"
+     },
+     "unit": "in",
+     "default": "10"
+    }
+   ],
+   "keywords": "conversión"
+  },
+  {
+   "id": "pounds_to_kilograms",
+   "title": {
+    "es": "Libras a kilogramos",
+    "en": "Pounds to kilograms"
+   },
+   "latex": "x=u \\cdot 0.45359237",
+   "expression": "u*0.45359237",
+   "result": {
+    "symbol": "x",
+    "unit": "kg"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Libras",
+      "en": "Pounds"
+     },
+     "unit": "lb",
+     "default": "10"
+    }
+   ],
+   "keywords": "conversión peso"
+  },
+  {
+   "id": "metric_horsepower_to_kilowatts",
+   "title": {
+    "es": "Caballos de vapor a kilovatios",
+    "en": "Metric horsepower to kilowatts"
+   },
+   "latex": "P=u \\cdot 0.73549875",
+   "expression": "u*0.73549875",
+   "result": {
+    "symbol": "P",
+    "unit": "kW"
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Caballos de vapor (CV)",
+      "en": "Metric horsepower"
+     },
+     "unit": "CV",
+     "default": "100"
+    }
+   ],
+   "keywords": "conversión coche"
+  }
+ ]
+}

@@ -1,161 +1,1491 @@
 {
-  "schema": 1,
-  "subject": {
-    "id": "statistics",
-    "icon": "bar_chart",
-    "title": {
-      "es": "Estadística",
-      "en": "Statistics"
+ "schema": 1,
+ "subject": {
+  "id": "statistics",
+  "icon": "bar_chart",
+  "title": {
+   "es": "Estadística",
+   "en": "Statistics"
+  }
+ },
+ "formulas": [
+  {
+   "id": "z_score",
+   "title": {
+    "es": "Puntuación típica",
+    "en": "Standard score"
+   },
+   "latex": "z=\\frac{x-\\mu}{\\sigma}",
+   "expression": "(x-m)/s",
+   "result": {
+    "symbol": "z",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Valor",
+      "en": "Value"
+     },
+     "default": "130"
+    },
+    {
+     "id": "m",
+     "symbol": "μ",
+     "label": {
+      "es": "Media μ",
+      "en": "Mean μ"
+     },
+     "default": "100"
+    },
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica σ",
+      "en": "Standard deviation σ"
+     },
+     "default": "15"
     }
+   ],
+   "keywords": "normal tipificar"
   },
-  "formulas": [
+  {
+   "id": "normal_density",
+   "title": {
+    "es": "Densidad de la normal",
+    "en": "Normal density"
+   },
+   "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}}",
+   "expression": "e^(-(x-m)^2/(2*s^2))/(s*sqrt(2*pi))",
+   "result": {
+    "symbol": "f",
+    "unit": ""
+   },
+   "fields": [
     {
-      "id": "z_score",
-      "title": {
-        "es": "Puntuación típica",
-        "en": "Standard score"
-      },
-      "latex": "z=\\frac{x-\\mu}{\\sigma}",
-      "expression": "(x-m)/s",
-      "result": {
-        "symbol": "z",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "x",
-          "label": {
-            "es": "Valor",
-            "en": "Value"
-          },
-          "default": "130"
-        },
-        {
-          "id": "m",
-          "label": {
-            "es": "Media μ",
-            "en": "Mean μ"
-          },
-          "default": "100"
-        },
-        {
-          "id": "s",
-          "label": {
-            "es": "Desviación típica σ",
-            "en": "Standard deviation σ"
-          },
-          "default": "15"
-        }
-      ]
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Valor",
+      "en": "Value"
+     },
+     "default": "0"
     },
     {
-      "id": "normal_density",
-      "title": {
-        "es": "Densidad de la normal",
-        "en": "Normal density"
-      },
-      "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}}",
-      "expression": "e^(-(x-m)^2/(2*s^2))/(s*sqrt(2*pi))",
-      "result": {
-        "symbol": "f",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "x",
-          "label": {
-            "es": "Valor",
-            "en": "Value"
-          },
-          "default": "0"
-        },
-        {
-          "id": "m",
-          "label": {
-            "es": "Media μ",
-            "en": "Mean μ"
-          },
-          "default": "0"
-        },
-        {
-          "id": "s",
-          "label": {
-            "es": "Desviación típica σ",
-            "en": "Standard deviation σ"
-          },
-          "default": "1"
-        }
-      ]
+     "id": "m",
+     "symbol": "μ",
+     "label": {
+      "es": "Media μ",
+      "en": "Mean μ"
+     },
+     "default": "0"
     },
     {
-      "id": "binomial",
-      "title": {
-        "es": "Probabilidad binomial",
-        "en": "Binomial probability"
-      },
-      "latex": "P=\\binom{n}{k}p^{k}(1-p)^{n-k}",
-      "expression": "n!/(k!*(n-k)!)*p^k*(1-p)^(n-k)",
-      "result": {
-        "symbol": "P",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "n",
-          "label": {
-            "es": "Intentos n",
-            "en": "Trials n"
-          },
-          "default": "10"
-        },
-        {
-          "id": "k",
-          "label": {
-            "es": "Aciertos k",
-            "en": "Successes k"
-          },
-          "default": "3"
-        },
-        {
-          "id": "p",
-          "label": {
-            "es": "Probabilidad p",
-            "en": "Probability p"
-          },
-          "default": "0.5"
-        }
-      ]
-    },
-    {
-      "id": "margin_error",
-      "title": {
-        "es": "Margen de error de una encuesta (95 %)",
-        "en": "Survey margin of error (95%)"
-      },
-      "latex": "E=1{,}96\\sqrt{\\frac{p(1-p)}{n}}\\cdot 100",
-      "expression": "1.96*sqrt(p*(1-p)/n)*100",
-      "result": {
-        "symbol": "E",
-        "unit": "%"
-      },
-      "fields": [
-        {
-          "id": "p",
-          "label": {
-            "es": "Proporción p",
-            "en": "Proportion p"
-          },
-          "default": "0.5"
-        },
-        {
-          "id": "n",
-          "label": {
-            "es": "Tamaño de la muestra",
-            "en": "Sample size"
-          },
-          "default": "1000"
-        }
-      ]
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica σ",
+      "en": "Standard deviation σ"
+     },
+     "default": "1"
     }
-  ]
+   ],
+   "keywords": "gauss campana"
+  },
+  {
+   "id": "binomial",
+   "title": {
+    "es": "Probabilidad binomial",
+    "en": "Binomial probability"
+   },
+   "latex": "P=\\binom{n}{k}p^{k}(1-p)^{n-k}",
+   "expression": "n!/(k!*(n-k)!)*p^k*(1-p)^(n-k)",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Intentos n",
+      "en": "Trials n"
+     },
+     "default": "10"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Aciertos k",
+      "en": "Successes k"
+     },
+     "default": "3"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Probabilidad p",
+      "en": "Probability p"
+     },
+     "default": "0.5"
+    }
+   ],
+   "keywords": "moneda dados"
+  },
+  {
+   "id": "margin_error",
+   "title": {
+    "es": "Margen de error de una encuesta (95 %)",
+    "en": "Survey margin of error (95%)"
+   },
+   "latex": "E=1{,}96\\sqrt{\\frac{p(1-p)}{n}}\\cdot 100",
+   "expression": "1.96*sqrt(p*(1-p)/n)*100",
+   "result": {
+    "symbol": "E",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Tamaño de la muestra",
+      "en": "Sample size"
+     },
+     "default": "1000"
+    }
+   ],
+   "keywords": "elecciones sondeo"
+  },
+  {
+   "id": "mean_of_five_values",
+   "title": {
+    "es": "Media de cinco valores",
+    "en": "Mean of five values"
+   },
+   "latex": "\\bar{x}=\\frac{x_{1}+x_{2}+x_{3}+x_{4}+x_{5}}{5}",
+   "expression": "(a+b+c+d+f)/5",
+   "result": {
+    "symbol": "x̄",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "x₁",
+     "label": {
+      "es": "Valor 1",
+      "en": "Value 1"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "x₂",
+     "label": {
+      "es": "Valor 2",
+      "en": "Value 2"
+     },
+     "default": "7"
+    },
+    {
+     "id": "c",
+     "symbol": "x₃",
+     "label": {
+      "es": "Valor 3",
+      "en": "Value 3"
+     },
+     "default": "9"
+    },
+    {
+     "id": "d",
+     "symbol": "x₄",
+     "label": {
+      "es": "Valor 4",
+      "en": "Value 4"
+     },
+     "default": "5"
+    },
+    {
+     "id": "f",
+     "symbol": "x₅",
+     "label": {
+      "es": "Valor 5",
+      "en": "Value 5"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "promedio average"
+  },
+  {
+   "id": "weighted_mean",
+   "title": {
+    "es": "Media ponderada",
+    "en": "Weighted mean"
+   },
+   "latex": "\\bar{x}=\\frac{x_{1}w_{1}+x_{2}w_{2}+x_{3}w_{3}}{w_{1}+w_{2}+w_{3}}",
+   "expression": "(a*p1+b*p2+c*p3)/(p1+p2+p3)",
+   "result": {
+    "symbol": "x̄",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "x₁",
+     "label": {
+      "es": "Valor 1",
+      "en": "Value 1"
+     },
+     "default": "4"
+    },
+    {
+     "id": "p1",
+     "symbol": "w₁",
+     "label": {
+      "es": "Peso 1",
+      "en": "Weight 1"
+     },
+     "default": "30"
+    },
+    {
+     "id": "b",
+     "symbol": "x₂",
+     "label": {
+      "es": "Valor 2",
+      "en": "Value 2"
+     },
+     "default": "7"
+    },
+    {
+     "id": "p2",
+     "symbol": "w₂",
+     "label": {
+      "es": "Peso 2",
+      "en": "Weight 2"
+     },
+     "default": "30"
+    },
+    {
+     "id": "c",
+     "symbol": "x₃",
+     "label": {
+      "es": "Valor 3",
+      "en": "Value 3"
+     },
+     "default": "9"
+    },
+    {
+     "id": "p3",
+     "symbol": "w₃",
+     "label": {
+      "es": "Peso 3",
+      "en": "Weight 3"
+     },
+     "default": "40"
+    }
+   ],
+   "keywords": "promedio notas grades"
+  },
+  {
+   "id": "standard_deviation_of_five_values",
+   "title": {
+    "es": "Desviación típica de cinco valores",
+    "en": "Standard deviation of five values"
+   },
+   "latex": "\\sigma=\\sqrt{\\frac{{x_{1}}^{2}+{x_{2}}^{2}+{x_{3}}^{2}+{x_{4}}^{2}+{x_{5}}^{2}}{5}-\\left(\\frac{x_{1}+x_{2}+x_{3}+x_{4}+x_{5}}{5}\\right)^{2}}",
+   "expression": "sqrt((a^2+b^2+c^2+d^2+f^2)/5-((a+b+c+d+f)/5)^2)",
+   "result": {
+    "symbol": "σ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "x₁",
+     "label": {
+      "es": "Valor 1",
+      "en": "Value 1"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "x₂",
+     "label": {
+      "es": "Valor 2",
+      "en": "Value 2"
+     },
+     "default": "7"
+    },
+    {
+     "id": "c",
+     "symbol": "x₃",
+     "label": {
+      "es": "Valor 3",
+      "en": "Value 3"
+     },
+     "default": "9"
+    },
+    {
+     "id": "d",
+     "symbol": "x₄",
+     "label": {
+      "es": "Valor 4",
+      "en": "Value 4"
+     },
+     "default": "5"
+    },
+    {
+     "id": "f",
+     "symbol": "x₅",
+     "label": {
+      "es": "Valor 5",
+      "en": "Value 5"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "varianza"
+  },
+  {
+   "id": "coefficient_of_variation",
+   "title": {
+    "es": "Coeficiente de variación",
+    "en": "Coefficient of variation"
+   },
+   "latex": "\\mathrm{CV}=\\frac{100\\sigma }{\\bar{x}}",
+   "expression": "100*s/m",
+   "result": {
+    "symbol": "CV",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica",
+      "en": "Standard deviation"
+     },
+     "default": "15"
+    },
+    {
+     "id": "m",
+     "symbol": "x̄",
+     "label": {
+      "es": "Media",
+      "en": "Mean"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "title": {
+    "es": "Rango de los datos",
+    "en": "Range"
+   },
+   "latex": "R=M-L",
+   "expression": "M-L",
+   "result": {
+    "symbol": "R",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Máximo",
+      "en": "Maximum"
+     },
+     "default": "60"
+    },
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Mínimo",
+      "en": "Minimum"
+     },
+     "default": "12"
+    }
+   ],
+   "keywords": "recorrido"
+  },
+  {
+   "id": "interquartile_range",
+   "title": {
+    "es": "Rango intercuartílico",
+    "en": "Interquartile range"
+   },
+   "latex": "\\mathrm{IQR}=Q_{3}-Q_{1}",
+   "expression": "q3-q1",
+   "result": {
+    "symbol": "IQR",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q1",
+     "symbol": "Q₁",
+     "label": {
+      "es": "Primer cuartil",
+      "en": "First quartile"
+     },
+     "default": "20"
+    },
+    {
+     "id": "q3",
+     "symbol": "Q₃",
+     "label": {
+      "es": "Tercer cuartil",
+      "en": "Third quartile"
+     },
+     "default": "35"
+    }
+   ]
+  },
+  {
+   "id": "upper_outlier_limit",
+   "title": {
+    "es": "Límite superior de valores atípicos",
+    "en": "Upper outlier limit"
+   },
+   "latex": "L=Q_{3}+1.5\\left(Q_{3}-Q_{1}\\right)",
+   "expression": "q3+1.5*(q3-q1)",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q1",
+     "symbol": "Q₁",
+     "label": {
+      "es": "Primer cuartil",
+      "en": "First quartile"
+     },
+     "default": "20"
+    },
+    {
+     "id": "q3",
+     "symbol": "Q₃",
+     "label": {
+      "es": "Tercer cuartil",
+      "en": "Third quartile"
+     },
+     "default": "35"
+    }
+   ],
+   "keywords": "outlier diagrama caja"
+  },
+  {
+   "id": "lower_outlier_limit",
+   "title": {
+    "es": "Límite inferior de valores atípicos",
+    "en": "Lower outlier limit"
+   },
+   "latex": "L=Q_{1}-1.5\\left(Q_{3}-Q_{1}\\right)",
+   "expression": "q1-1.5*(q3-q1)",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q1",
+     "symbol": "Q₁",
+     "label": {
+      "es": "Primer cuartil",
+      "en": "First quartile"
+     },
+     "default": "20"
+    },
+    {
+     "id": "q3",
+     "symbol": "Q₃",
+     "label": {
+      "es": "Tercer cuartil",
+      "en": "Third quartile"
+     },
+     "default": "35"
+    }
+   ],
+   "keywords": "outlier diagrama caja"
+  },
+  {
+   "id": "standard_error_of_the_mean",
+   "title": {
+    "es": "Error estándar de la media",
+    "en": "Standard error of the mean"
+   },
+   "latex": "\\mathrm{SE}=\\frac{\\sigma }{\\sqrt{n}}",
+   "expression": "s/sqrt(n)",
+   "result": {
+    "symbol": "SE",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica",
+      "en": "Standard deviation"
+     },
+     "default": "15"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Tamaño de la muestra",
+      "en": "Sample size"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "confidence_interval_upper_limit",
+   "title": {
+    "es": "Intervalo de confianza (límite superior)",
+    "en": "Confidence interval (upper limit)"
+   },
+   "latex": "L=\\bar{x}+\\frac{z\\sigma }{\\sqrt{n}}",
+   "expression": "m+z*s/sqrt(n)",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "x̄",
+     "label": {
+      "es": "Media",
+      "en": "Mean"
+     },
+     "default": "100"
+    },
+    {
+     "id": "z",
+     "symbol": "z",
+     "label": {
+      "es": "Valor z",
+      "en": "z value"
+     },
+     "default": "1.96"
+    },
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica",
+      "en": "Standard deviation"
+     },
+     "default": "15"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Tamaño de la muestra",
+      "en": "Sample size"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "confidence_interval_lower_limit",
+   "title": {
+    "es": "Intervalo de confianza (límite inferior)",
+    "en": "Confidence interval (lower limit)"
+   },
+   "latex": "L=\\bar{x}-\\frac{z\\sigma }{\\sqrt{n}}",
+   "expression": "m-z*s/sqrt(n)",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "x̄",
+     "label": {
+      "es": "Media",
+      "en": "Mean"
+     },
+     "default": "100"
+    },
+    {
+     "id": "z",
+     "symbol": "z",
+     "label": {
+      "es": "Valor z",
+      "en": "z value"
+     },
+     "default": "1.96"
+    },
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica",
+      "en": "Standard deviation"
+     },
+     "default": "15"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Tamaño de la muestra",
+      "en": "Sample size"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "sample_size_for_a_survey",
+   "title": {
+    "es": "Tamaño de muestra para una encuesta",
+    "en": "Sample size for a survey"
+   },
+   "latex": "n=\\frac{{z}^{2}p\\left(1-p\\right)}{\\left(\\frac{E}{100}\\right)^{2}}",
+   "expression": "z^2*p*(1-p)/(j1/100)^2",
+   "result": {
+    "symbol": "n",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "z",
+     "symbol": "z",
+     "label": {
+      "es": "Valor z",
+      "en": "z value"
+     },
+     "default": "1.96"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.5"
+    },
+    {
+     "id": "j1",
+     "symbol": "E",
+     "label": {
+      "es": "Margen de error",
+      "en": "Margin of error"
+     },
+     "unit": "%",
+     "default": "3"
+    }
+   ],
+   "keywords": "elecciones"
+  },
+  {
+   "id": "one_sample_t_statistic",
+   "title": {
+    "es": "Estadístico t de una muestra",
+    "en": "One-sample t statistic"
+   },
+   "latex": "t=\\frac{\\bar{x}-\\mu _{0}}{\\frac{\\sigma }{\\sqrt{n}}}",
+   "expression": "(m-m0)/(s/sqrt(n))",
+   "result": {
+    "symbol": "t",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "x̄",
+     "label": {
+      "es": "Media",
+      "en": "Mean"
+     },
+     "default": "100"
+    },
+    {
+     "id": "m0",
+     "symbol": "μ₀",
+     "label": {
+      "es": "Media supuesta",
+      "en": "Hypothesized mean"
+     },
+     "default": "97"
+    },
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Desviación típica",
+      "en": "Standard deviation"
+     },
+     "default": "15"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Tamaño de la muestra",
+      "en": "Sample size"
+     },
+     "default": "100"
+    }
+   ],
+   "keywords": "contraste hipótesis student"
+  },
+  {
+   "id": "correlation_from_covariance_pearson",
+   "title": {
+    "es": "Covarianza a correlación (Pearson)",
+    "en": "Correlation from covariance (Pearson)"
+   },
+   "latex": "r=\\frac{v}{\\sigma _{x}\\sigma _{y}}",
+   "expression": "v/(s1*s2)",
+   "result": {
+    "symbol": "r",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Covarianza",
+      "en": "Covariance"
+     },
+     "default": "12"
+    },
+    {
+     "id": "s1",
+     "symbol": "σₓ",
+     "label": {
+      "es": "Desviación típica de x",
+      "en": "Standard deviation of x"
+     },
+     "default": "4"
+    },
+    {
+     "id": "s2",
+     "symbol": "σᵧ",
+     "label": {
+      "es": "Desviación típica de y",
+      "en": "Standard deviation of y"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "slope_of_the_regression_line",
+   "title": {
+    "es": "Pendiente de la recta de regresión",
+    "en": "Slope of the regression line"
+   },
+   "latex": "b=\\frac{r\\sigma _{y}}{\\sigma _{x}}",
+   "expression": "r*s2/s1",
+   "result": {
+    "symbol": "b",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Correlación",
+      "en": "Correlation"
+     },
+     "default": "0.6"
+    },
+    {
+     "id": "s1",
+     "symbol": "σₓ",
+     "label": {
+      "es": "Desviación típica de x",
+      "en": "Standard deviation of x"
+     },
+     "default": "4"
+    },
+    {
+     "id": "s2",
+     "symbol": "σᵧ",
+     "label": {
+      "es": "Desviación típica de y",
+      "en": "Standard deviation of y"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "mínimos cuadrados"
+  },
+  {
+   "id": "intercept_of_the_regression_line",
+   "title": {
+    "es": "Ordenada de la recta de regresión",
+    "en": "Intercept of the regression line"
+   },
+   "latex": "a=\\bar{y}-\\frac{r\\sigma _{y}\\bar{x}}{\\sigma _{x}}",
+   "expression": "m2-r*s2*m1/s1",
+   "result": {
+    "symbol": "a",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m2",
+     "symbol": "ȳ",
+     "label": {
+      "es": "Media de y",
+      "en": "Mean of y"
+     },
+     "default": "20"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Correlación",
+      "en": "Correlation"
+     },
+     "default": "0.6"
+    },
+    {
+     "id": "s2",
+     "symbol": "σᵧ",
+     "label": {
+      "es": "Desviación típica de y",
+      "en": "Standard deviation of y"
+     },
+     "default": "5"
+    },
+    {
+     "id": "s1",
+     "symbol": "σₓ",
+     "label": {
+      "es": "Desviación típica de x",
+      "en": "Standard deviation of x"
+     },
+     "default": "4"
+    },
+    {
+     "id": "m1",
+     "symbol": "x̄",
+     "label": {
+      "es": "Media de x",
+      "en": "Mean of x"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "mínimos cuadrados"
+  },
+  {
+   "id": "probability_of_a_or_b",
+   "title": {
+    "es": "Probabilidad de A o B",
+    "en": "Probability of A or B"
+   },
+   "latex": "P=P(A)+P(B)-P(A∩B)",
+   "expression": "A+B-C",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "P(A)",
+     "label": {
+      "es": "Probabilidad de A",
+      "en": "Probability of A"
+     },
+     "default": "0.3"
+    },
+    {
+     "id": "B",
+     "symbol": "P(B)",
+     "label": {
+      "es": "Probabilidad de B",
+      "en": "Probability of B"
+     },
+     "default": "0.4"
+    },
+    {
+     "id": "C",
+     "symbol": "P(A∩B)",
+     "label": {
+      "es": "Probabilidad de A y B",
+      "en": "Probability of A and B"
+     },
+     "default": "0.1"
+    }
+   ],
+   "keywords": "unión"
+  },
+  {
+   "id": "conditional_probability",
+   "title": {
+    "es": "Probabilidad condicionada",
+    "en": "Conditional probability"
+   },
+   "latex": "P=\\frac{P(A∩B)}{P(B)}",
+   "expression": "C/B",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "C",
+     "symbol": "P(A∩B)",
+     "label": {
+      "es": "Probabilidad de A y B",
+      "en": "Probability of A and B"
+     },
+     "default": "0.1"
+    },
+    {
+     "id": "B",
+     "symbol": "P(B)",
+     "label": {
+      "es": "Probabilidad de B",
+      "en": "Probability of B"
+     },
+     "default": "0.4"
+    }
+   ]
+  },
+  {
+   "id": "bayes_theorem",
+   "title": {
+    "es": "Teorema de Bayes",
+    "en": "Bayes’ theorem"
+   },
+   "latex": "P=\\frac{P(B|A)P(A)}{P(B)}",
+   "expression": "D*A/B",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "D",
+     "symbol": "P(B|A)",
+     "label": {
+      "es": "Probabilidad de B si ocurre A",
+      "en": "Probability of B given A"
+     },
+     "default": "0.8"
+    },
+    {
+     "id": "A",
+     "symbol": "P(A)",
+     "label": {
+      "es": "Probabilidad de A",
+      "en": "Probability of A"
+     },
+     "default": "0.3"
+    },
+    {
+     "id": "B",
+     "symbol": "P(B)",
+     "label": {
+      "es": "Probabilidad de B",
+      "en": "Probability of B"
+     },
+     "default": "0.4"
+    }
+   ]
+  },
+  {
+   "id": "probability_of_at_least_one_success",
+   "title": {
+    "es": "Probabilidad de al menos un acierto",
+    "en": "Probability of at least one success"
+   },
+   "latex": "P=1-\\left(1-p\\right)^{n}",
+   "expression": "1-(1-p)^n",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.1"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Intentos",
+      "en": "Trials"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "poisson_probability",
+   "title": {
+    "es": "Probabilidad de Poisson",
+    "en": "Poisson probability"
+   },
+   "latex": "P=\\frac{{\\lambda }^{k}{e}^{-\\lambda }}{k!}",
+   "expression": "l^k*e^(-l)/k!",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "λ",
+     "label": {
+      "es": "Media de sucesos",
+      "en": "Mean number of events"
+     },
+     "default": "3"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Número de sucesos",
+      "en": "Number of events"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "geometric_probability",
+   "title": {
+    "es": "Probabilidad geométrica",
+    "en": "Geometric probability"
+   },
+   "latex": "P=p\\left(1-p\\right)^{k-1}",
+   "expression": "p*(1-p)^(k-1)",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.2"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Intento del primer acierto",
+      "en": "Trial of the first success"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "exponential_distribution_cumulative",
+   "title": {
+    "es": "Distribución exponencial (acumulada)",
+    "en": "Exponential distribution (cumulative)"
+   },
+   "latex": "P=1-{e}^{-\\lambda t}",
+   "expression": "1-e^(-l*t)",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "λ",
+     "label": {
+      "es": "Media de sucesos",
+      "en": "Mean number of events"
+     },
+     "default": "3"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "default": "0.5"
+    }
+   ],
+   "keywords": "espera"
+  },
+  {
+   "id": "hypergeometric_probability",
+   "title": {
+    "es": "Probabilidad hipergeométrica",
+    "en": "Hypergeometric probability"
+   },
+   "latex": "P=\\frac{\\frac{K!}{k!\\,\\left(K-k\\right)!}\\left(\\frac{\\left(N-K\\right)!}{\\left(n-k\\right)!\\,\\left(N-K-n+k\\right)!}\\right)}{\\frac{N!}{n!\\,\\left(N-n\\right)!}}",
+   "expression": "(K!/(k!*(K-k)!))*((N-K)!/((n-k)!*(N-K-n+k)!))/(N!/(n!*(N-n)!))",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "N",
+     "symbol": "N",
+     "label": {
+      "es": "Tamaño de la población",
+      "en": "Population size"
+     },
+     "default": "50"
+    },
+    {
+     "id": "K",
+     "symbol": "K",
+     "label": {
+      "es": "Aciertos en la población",
+      "en": "Successes in the population"
+     },
+     "default": "5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Extracciones",
+      "en": "Draws"
+     },
+     "default": "10"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Aciertos buscados",
+      "en": "Successes wanted"
+     },
+     "default": "1"
+    }
+   ],
+   "keywords": "cartas lotería cards"
+  },
+  {
+   "id": "mean_of_a_binomial",
+   "title": {
+    "es": "Media de una binomial",
+    "en": "Mean of a binomial"
+   },
+   "latex": "\\mu=np",
+   "expression": "n*p",
+   "result": {
+    "symbol": "μ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Intentos",
+      "en": "Trials"
+     },
+     "default": "10"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.5"
+    }
+   ]
+  },
+  {
+   "id": "standard_deviation_of_a_binomial",
+   "title": {
+    "es": "Desviación típica de una binomial",
+    "en": "Standard deviation of a binomial"
+   },
+   "latex": "\\sigma=\\sqrt{np\\left(1-p\\right)}",
+   "expression": "sqrt(n*p*(1-p))",
+   "result": {
+    "symbol": "σ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Intentos",
+      "en": "Trials"
+     },
+     "default": "10"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Proporción p",
+      "en": "Proportion p"
+     },
+     "default": "0.5"
+    }
+   ]
+  },
+  {
+   "id": "classifier_precision",
+   "title": {
+    "es": "Precisión de un clasificador",
+    "en": "Classifier precision"
+   },
+   "latex": "P=\\frac{100\\mathrm{VP}}{\\mathrm{VP}+\\mathrm{FP}}",
+   "expression": "100*V/(V+W)",
+   "result": {
+    "symbol": "P",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "VP",
+     "label": {
+      "es": "Verdaderos positivos",
+      "en": "True positives"
+     },
+     "default": "90"
+    },
+    {
+     "id": "W",
+     "symbol": "FP",
+     "label": {
+      "es": "Falsos positivos",
+      "en": "False positives"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "machine learning"
+  },
+  {
+   "id": "classifier_recall",
+   "title": {
+    "es": "Exhaustividad de un clasificador",
+    "en": "Classifier recall"
+   },
+   "latex": "R=\\frac{100\\mathrm{VP}}{\\mathrm{VP}+\\mathrm{FN}}",
+   "expression": "100*V/(V+X)",
+   "result": {
+    "symbol": "R",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "VP",
+     "label": {
+      "es": "Verdaderos positivos",
+      "en": "True positives"
+     },
+     "default": "90"
+    },
+    {
+     "id": "X",
+     "symbol": "FN",
+     "label": {
+      "es": "Falsos negativos",
+      "en": "False negatives"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "machine learning sensibilidad"
+  },
+  {
+   "id": "classifier_accuracy",
+   "title": {
+    "es": "Exactitud de un clasificador",
+    "en": "Classifier accuracy"
+   },
+   "latex": "A=\\frac{100\\left(\\mathrm{VP}+\\mathrm{VN}\\right)}{\\mathrm{VP}+\\mathrm{FP}+\\mathrm{FN}+\\mathrm{VN}}",
+   "expression": "100*(V+Y)/(V+W+X+Y)",
+   "result": {
+    "symbol": "A",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "VP",
+     "label": {
+      "es": "Verdaderos positivos",
+      "en": "True positives"
+     },
+     "default": "90"
+    },
+    {
+     "id": "W",
+     "symbol": "FP",
+     "label": {
+      "es": "Falsos positivos",
+      "en": "False positives"
+     },
+     "default": "10"
+    },
+    {
+     "id": "X",
+     "symbol": "FN",
+     "label": {
+      "es": "Falsos negativos",
+      "en": "False negatives"
+     },
+     "default": "5"
+    },
+    {
+     "id": "Y",
+     "symbol": "VN",
+     "label": {
+      "es": "Verdaderos negativos",
+      "en": "True negatives"
+     },
+     "default": "95"
+    }
+   ],
+   "keywords": "machine learning"
+  },
+  {
+   "id": "f1_score",
+   "title": {
+    "es": "Valor F1",
+    "en": "F1 score"
+   },
+   "latex": "F=\\frac{2\\mathrm{VP}}{2\\mathrm{VP}+\\mathrm{FP}+\\mathrm{FN}}",
+   "expression": "2*V/(2*V+W+X)",
+   "result": {
+    "symbol": "F",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "VP",
+     "label": {
+      "es": "Verdaderos positivos",
+      "en": "True positives"
+     },
+     "default": "90"
+    },
+    {
+     "id": "W",
+     "symbol": "FP",
+     "label": {
+      "es": "Falsos positivos",
+      "en": "False positives"
+     },
+     "default": "10"
+    },
+    {
+     "id": "X",
+     "symbol": "FN",
+     "label": {
+      "es": "Falsos negativos",
+      "en": "False negatives"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "machine learning"
+  },
+  {
+   "id": "positive_predictive_value_of_a_test",
+   "title": {
+    "es": "Valor predictivo positivo de una prueba",
+    "en": "Positive predictive value of a test"
+   },
+   "latex": "\\mathrm{VPP}=\\frac{100SP}{SP+\\left(100-E\\right)\\left(100-P\\right)}",
+   "expression": "100*S*P/(S*P+(100-E)*(100-P))",
+   "result": {
+    "symbol": "VPP",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Sensibilidad",
+      "en": "Sensitivity"
+     },
+     "unit": "%",
+     "default": "95"
+    },
+    {
+     "id": "E",
+     "symbol": "E",
+     "label": {
+      "es": "Especificidad",
+      "en": "Specificity"
+     },
+     "unit": "%",
+     "default": "90"
+    },
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Prevalencia",
+      "en": "Prevalence"
+     },
+     "unit": "%",
+     "default": "2"
+    }
+   ],
+   "keywords": "bayes diagnóstico"
+  }
+ ]
 }

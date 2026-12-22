@@ -1,0 +1,1194 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "fluids",
+  "icon": "water_drop",
+  "title": {
+   "es": "Fluidos",
+   "en": "Fluids"
+  }
+ },
+ "formulas": [
+  {
+   "id": "pressure",
+   "title": {
+    "es": "Presión",
+    "en": "Pressure"
+   },
+   "latex": "p=\\frac{F}{S}",
+   "expression": "F/S",
+   "result": {
+    "symbol": "p",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "F",
+     "symbol": "F",
+     "label": {
+      "es": "Fuerza",
+      "en": "Force"
+     },
+     "unit": "N",
+     "default": "500"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "0.25"
+    }
+   ]
+  },
+  {
+   "id": "hydrostatic_pressure",
+   "title": {
+    "es": "Presión hidrostática",
+    "en": "Hydrostatic pressure"
+   },
+   "latex": "p=\\rho gh",
+   "expression": "p*g*h",
+   "result": {
+    "symbol": "p",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Profundidad",
+      "en": "Depth"
+     },
+     "unit": "m",
+     "default": "10"
+    }
+   ],
+   "keywords": "agua buceo diving"
+  },
+  {
+   "id": "total_pressure_at_a_depth",
+   "title": {
+    "es": "Presión total a una profundidad",
+    "en": "Total pressure at a depth"
+   },
+   "latex": "p=p_{0}+\\rho gh",
+   "expression": "p0+p*g*h",
+   "result": {
+    "symbol": "p",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "p0",
+     "symbol": "p₀",
+     "label": {
+      "es": "Presión en la superficie",
+      "en": "Surface pressure"
+     },
+     "unit": "Pa",
+     "default": "101325"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Profundidad",
+      "en": "Depth"
+     },
+     "unit": "m",
+     "default": "10"
+    }
+   ],
+   "keywords": "agua buceo diving"
+  },
+  {
+   "id": "buoyant_force_archimedes",
+   "title": {
+    "es": "Empuje de Arquímedes",
+    "en": "Buoyant force (Archimedes)"
+   },
+   "latex": "E=\\rho gV",
+   "expression": "p*g*V",
+   "result": {
+    "symbol": "E",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Volumen",
+      "en": "Volume"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    }
+   ],
+   "keywords": "flotar flotación"
+  },
+  {
+   "id": "submerged_part_of_a_floating_body",
+   "title": {
+    "es": "Parte sumergida de un cuerpo que flota",
+    "en": "Submerged part of a floating body"
+   },
+   "latex": "x=\\frac{100\\rho _{s}}{\\rho }",
+   "expression": "100*s/p",
+   "result": {
+    "symbol": "x",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "ρₛ",
+     "label": {
+      "es": "Densidad del cuerpo",
+      "en": "Body density"
+     },
+     "unit": "kg/m³",
+     "default": "917"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1025"
+    }
+   ],
+   "keywords": "iceberg barco"
+  },
+  {
+   "id": "flow_rate",
+   "title": {
+    "es": "Caudal",
+    "en": "Flow rate"
+   },
+   "latex": "Q=Sv",
+   "expression": "S*v",
+   "result": {
+    "symbol": "Q",
+    "unit": "m³/s"
+   },
+   "fields": [
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Sección 1",
+      "en": "Section 1"
+     },
+     "unit": "m²",
+     "default": "0.03"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "continuity_equation",
+   "title": {
+    "es": "Ecuación de continuidad",
+    "en": "Continuity equation"
+   },
+   "latex": "v_{2}=\\frac{S_{1}v_{1}}{S_{2}}",
+   "expression": "S1*v1/S2",
+   "result": {
+    "symbol": "v₂",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "S1",
+     "symbol": "S₁",
+     "label": {
+      "es": "Sección 1",
+      "en": "Section 1"
+     },
+     "unit": "m²",
+     "default": "0.03"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "Velocidad 1",
+      "en": "Speed 1"
+     },
+     "unit": "m/s",
+     "default": "2"
+    },
+    {
+     "id": "S2",
+     "symbol": "S₂",
+     "label": {
+      "es": "Sección 2",
+      "en": "Section 2"
+     },
+     "unit": "m²",
+     "default": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "bernoullis_equation",
+   "title": {
+    "es": "Ecuación de Bernoulli",
+    "en": "Bernoulli’s equation"
+   },
+   "latex": "p_{2}=p_{1}+\\frac{\\rho \\left({v_{1}}^{2}-{v_{2}}^{2}\\right)}{2}+\\rho g\\left(h_{1}-h_{2}\\right)",
+   "expression": "p1+p*(v1^2-v2^2)/2+p*g*(h1-h2)",
+   "result": {
+    "symbol": "p₂",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "p1",
+     "symbol": "p₁",
+     "label": {
+      "es": "Presión 1",
+      "en": "Pressure 1"
+     },
+     "unit": "Pa",
+     "default": "200000"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "Velocidad 1",
+      "en": "Speed 1"
+     },
+     "unit": "m/s",
+     "default": "2"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "Velocidad 2",
+      "en": "Speed 2"
+     },
+     "unit": "m/s",
+     "default": "6"
+    },
+    {
+     "id": "h1",
+     "symbol": "h₁",
+     "label": {
+      "es": "Altura 1",
+      "en": "Height 1"
+     },
+     "unit": "m",
+     "default": "0"
+    },
+    {
+     "id": "h2",
+     "symbol": "h₂",
+     "label": {
+      "es": "Altura 2",
+      "en": "Height 2"
+     },
+     "unit": "m",
+     "default": "2"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    }
+   ]
+  },
+  {
+   "id": "outflow_speed_torricelli",
+   "title": {
+    "es": "Velocidad de salida por un orificio (Torricelli)",
+    "en": "Outflow speed (Torricelli)"
+   },
+   "latex": "v=\\sqrt{2gh}",
+   "expression": "sqrt(2*g*h)",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "unit": "m",
+     "default": "5"
+    }
+   ],
+   "keywords": "depósito tank"
+  },
+  {
+   "id": "tank_filling_time",
+   "title": {
+    "es": "Tiempo de llenado de un depósito",
+    "en": "Tank filling time"
+   },
+   "latex": "t=\\frac{V}{Q}",
+   "expression": "V/Q",
+   "result": {
+    "symbol": "t",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Volumen",
+      "en": "Volume"
+     },
+     "unit": "m³",
+     "default": "1"
+    },
+    {
+     "id": "Q",
+     "symbol": "Q",
+     "label": {
+      "es": "Caudal",
+      "en": "Flow rate"
+     },
+     "unit": "m³/s",
+     "default": "0.005"
+    }
+   ],
+   "keywords": "piscina pool"
+  },
+  {
+   "id": "hydraulic_press",
+   "title": {
+    "es": "Prensa hidráulica",
+    "en": "Hydraulic press"
+   },
+   "latex": "F_{2}=\\frac{FS_{2}}{S_{1}}",
+   "expression": "F*S2/S1",
+   "result": {
+    "symbol": "F₂",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "F",
+     "symbol": "F",
+     "label": {
+      "es": "Fuerza",
+      "en": "Force"
+     },
+     "unit": "N",
+     "default": "500"
+    },
+    {
+     "id": "S1",
+     "symbol": "S₁",
+     "label": {
+      "es": "Sección 1",
+      "en": "Section 1"
+     },
+     "unit": "m²",
+     "default": "0.01"
+    },
+    {
+     "id": "S2",
+     "symbol": "S₂",
+     "label": {
+      "es": "Sección 2",
+      "en": "Section 2"
+     },
+     "unit": "m²",
+     "default": "0.5"
+    }
+   ],
+   "keywords": "pascal"
+  },
+  {
+   "id": "reynolds_number",
+   "title": {
+    "es": "Número de Reynolds",
+    "en": "Reynolds number"
+   },
+   "latex": "\\mathrm{Re}=\\frac{\\rho vD}{\\mu }",
+   "expression": "p*v*D/u",
+   "result": {
+    "symbol": "Re",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "2"
+    },
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Diámetro",
+      "en": "Diameter"
+     },
+     "unit": "m",
+     "default": "0.05"
+    },
+    {
+     "id": "u",
+     "symbol": "μ",
+     "label": {
+      "es": "Viscosidad",
+      "en": "Viscosity"
+     },
+     "unit": "Pa·s",
+     "default": "0.001"
+    }
+   ],
+   "keywords": "turbulento laminar"
+  },
+  {
+   "id": "pipe_flow_poiseuille",
+   "title": {
+    "es": "Caudal en un tubo (Poiseuille)",
+    "en": "Pipe flow (Poiseuille)"
+   },
+   "latex": "Q=\\frac{\\pi \\Delta  p{r}^{4}}{8\\mu L}",
+   "expression": "pi*P*r^4/(8*u*L)",
+   "result": {
+    "symbol": "Q",
+    "unit": "m³/s"
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "Δp",
+     "label": {
+      "es": "Diferencia de presión",
+      "en": "Pressure difference"
+     },
+     "unit": "Pa",
+     "default": "1000"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "unit": "m",
+     "default": "0.001"
+    },
+    {
+     "id": "u",
+     "symbol": "μ",
+     "label": {
+      "es": "Viscosidad",
+      "en": "Viscosity"
+     },
+     "unit": "Pa·s",
+     "default": "0.001"
+    },
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del tubo",
+      "en": "Pipe length"
+     },
+     "unit": "m",
+     "default": "1"
+    }
+   ]
+  },
+  {
+   "id": "head_loss_darcy_weisbach",
+   "title": {
+    "es": "Pérdida de carga (Darcy-Weisbach)",
+    "en": "Head loss (Darcy-Weisbach)"
+   },
+   "latex": "h=\\frac{fL{v}^{2}}{D \\cdot 2g}",
+   "expression": "f*L*v^2/(D*2*g)",
+   "result": {
+    "symbol": "h",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Factor de fricción",
+      "en": "Friction factor"
+     },
+     "default": "0.02"
+    },
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud del tubo",
+      "en": "Pipe length"
+     },
+     "unit": "m",
+     "default": "20"
+    },
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Diámetro",
+      "en": "Diameter"
+     },
+     "unit": "m",
+     "default": "0.05"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "2"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    }
+   ],
+   "keywords": "tubería pipe"
+  },
+  {
+   "id": "settling_velocity_stokes",
+   "title": {
+    "es": "Velocidad de sedimentación (Stokes)",
+    "en": "Settling velocity (Stokes)"
+   },
+   "latex": "v=\\frac{2{r}^{2}\\left(\\rho _{s}-\\rho \\right)g}{9\\mu }",
+   "expression": "2*r^2*(s-p)*g/(9*u)",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "unit": "m",
+     "default": "0.00005"
+    },
+    {
+     "id": "s",
+     "symbol": "ρₛ",
+     "label": {
+      "es": "Densidad del cuerpo",
+      "en": "Body density"
+     },
+     "unit": "kg/m³",
+     "default": "2650"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "u",
+     "symbol": "μ",
+     "label": {
+      "es": "Viscosidad",
+      "en": "Viscosity"
+     },
+     "unit": "Pa·s",
+     "default": "0.001"
+    }
+   ],
+   "keywords": "partícula"
+  },
+  {
+   "id": "drag_force",
+   "title": {
+    "es": "Resistencia aerodinámica",
+    "en": "Drag force"
+   },
+   "latex": "F=\\frac{\\rho {v}^{2}cA}{2}",
+   "expression": "p*v^2*c*A/2",
+   "result": {
+    "symbol": "F",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del aire",
+      "en": "Air density"
+     },
+     "unit": "kg/m³",
+     "default": "1.225"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "30"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente aerodinámico",
+      "en": "Drag coefficient"
+     },
+     "default": "0.3"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Área frontal",
+      "en": "Frontal area"
+     },
+     "unit": "m²",
+     "default": "2.2"
+    }
+   ],
+   "keywords": "aire air"
+  },
+  {
+   "id": "terminal_velocity",
+   "title": {
+    "es": "Velocidad límite de caída",
+    "en": "Terminal velocity"
+   },
+   "latex": "v=\\sqrt{\\frac{2mg}{\\rho cA}}",
+   "expression": "sqrt(2*m*g/(p*c*A))",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "80"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del aire",
+      "en": "Air density"
+     },
+     "unit": "kg/m³",
+     "default": "1.225"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente aerodinámico",
+      "en": "Drag coefficient"
+     },
+     "default": "1"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Área frontal",
+      "en": "Frontal area"
+     },
+     "unit": "m²",
+     "default": "0.7"
+    }
+   ],
+   "keywords": "paracaidista skydiver"
+  },
+  {
+   "id": "lift_force",
+   "title": {
+    "es": "Fuerza de sustentación",
+    "en": "Lift force"
+   },
+   "latex": "L=\\frac{\\rho {v}^{2}cA}{2}",
+   "expression": "p*v^2*c*A/2",
+   "result": {
+    "symbol": "L",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del aire",
+      "en": "Air density"
+     },
+     "unit": "kg/m³",
+     "default": "1.225"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "60"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente de sustentación",
+      "en": "Lift coefficient"
+     },
+     "default": "0.5"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Superficie del ala",
+      "en": "Wing area"
+     },
+     "unit": "m²",
+     "default": "16"
+    }
+   ],
+   "keywords": "avión ala airplane"
+  },
+  {
+   "id": "capillary_rise_jurin",
+   "title": {
+    "es": "Ascenso capilar (Jurin)",
+    "en": "Capillary rise (Jurin)"
+   },
+   "latex": "h=\\frac{2\\gamma \\,\\cos\\left(\\theta \\right)}{\\rho gr}",
+   "expression": "2*y*cos(t*pi/180)/(p*g*r)",
+   "result": {
+    "symbol": "h",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "y",
+     "symbol": "γ",
+     "label": {
+      "es": "Tensión superficial",
+      "en": "Surface tension"
+     },
+     "unit": "N/m",
+     "default": "0.0728"
+    },
+    {
+     "id": "t",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo de contacto",
+      "en": "Contact angle"
+     },
+     "unit": "°",
+     "default": "0"
+    },
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "unit": "m",
+     "default": "0.001"
+    }
+   ]
+  },
+  {
+   "id": "pressure_inside_a_drop_laplace",
+   "title": {
+    "es": "Presión dentro de una gota (Laplace)",
+    "en": "Pressure inside a drop (Laplace)"
+   },
+   "latex": "\\Delta  p=\\frac{2\\gamma }{r}",
+   "expression": "2*y/r",
+   "result": {
+    "symbol": "Δp",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "y",
+     "symbol": "γ",
+     "label": {
+      "es": "Tensión superficial",
+      "en": "Surface tension"
+     },
+     "unit": "N/m",
+     "default": "0.0728"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "unit": "m",
+     "default": "0.001"
+    }
+   ]
+  },
+  {
+   "id": "pump_power",
+   "title": {
+    "es": "Potencia de una bomba",
+    "en": "Pump power"
+   },
+   "latex": "P=\\frac{100\\rho gQh}{\\eta }",
+   "expression": "100*p*g*Q*h/n",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del fluido",
+      "en": "Fluid density"
+     },
+     "unit": "kg/m³",
+     "default": "1000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "Q",
+     "symbol": "Q",
+     "label": {
+      "es": "Caudal",
+      "en": "Flow rate"
+     },
+     "unit": "m³/s",
+     "default": "0.005"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Profundidad",
+      "en": "Depth"
+     },
+     "unit": "m",
+     "default": "10"
+    },
+    {
+     "id": "n",
+     "symbol": "η",
+     "label": {
+      "es": "Rendimiento",
+      "en": "Efficiency"
+     },
+     "unit": "%",
+     "default": "70"
+    }
+   ],
+   "keywords": "agua water"
+  },
+  {
+   "id": "mach_number",
+   "title": {
+    "es": "Número de Mach",
+    "en": "Mach number"
+   },
+   "latex": "M=\\frac{v}{a}",
+   "expression": "v/a",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "680"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Velocidad del sonido",
+      "en": "Speed of sound"
+     },
+     "unit": "m/s",
+     "default": "340"
+    }
+   ],
+   "keywords": "avión supersónico"
+  },
+  {
+   "id": "atmospheric_pressure_at_altitude",
+   "title": {
+    "es": "Presión atmosférica según la altitud",
+    "en": "Atmospheric pressure at altitude"
+   },
+   "latex": "p=p_{0}{e}^{\\frac{-0.0289644gh}{RT}}",
+   "expression": "p0*exp(-0.0289644*g*h/(8.314462618*T))",
+   "result": {
+    "symbol": "p",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "p0",
+     "symbol": "p₀",
+     "label": {
+      "es": "Presión en la superficie",
+      "en": "Surface pressure"
+     },
+     "unit": "Pa",
+     "default": "101325"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gravedad",
+      "en": "Gravity"
+     },
+     "unit": "m/s²",
+     "default": "9.81"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Profundidad",
+      "en": "Depth"
+     },
+     "unit": "m",
+     "default": "2000"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "288"
+    }
+   ],
+   "keywords": "barométrica montaña",
+   "note": {
+    "es": "R: constante de los gases, 8,3145 J/(mol·K).",
+    "en": "R: gas constant, 8.3145 J/(mol·K)."
+   }
+  }
+ ]
+}

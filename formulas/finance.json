@@ -1,160 +1,1982 @@
 {
-  "schema": 1,
-  "subject": {
-    "id": "finance",
-    "icon": "savings",
-    "title": {
-      "es": "Finanzas",
-      "en": "Finance"
+ "schema": 1,
+ "subject": {
+  "id": "finance",
+  "icon": "savings",
+  "title": {
+   "es": "Finanzas",
+   "en": "Finance"
+  }
+ },
+ "formulas": [
+  {
+   "id": "compound_interest",
+   "title": {
+    "es": "Interés compuesto",
+    "en": "Compound interest"
+   },
+   "latex": "C_f=C\\left(1+\\frac{i}{100}\\right)^{n}",
+   "expression": "c*(1+i/100)^n",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital inicial",
+      "en": "Initial capital"
+     },
+     "default": "1000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "10"
     }
+   ],
+   "keywords": "ahorro depósito capital"
   },
-  "formulas": [
+  {
+   "id": "loan_payment",
+   "title": {
+    "es": "Cuota mensual de un préstamo",
+    "en": "Monthly loan payment"
+   },
+   "latex": "M=\\frac{C\\,r}{1-(1+r)^{-12n}},\\; r=\\tfrac{i}{1200}",
+   "expression": "c*(i/1200)/(1-(1+i/1200)^(-12*n))",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
     {
-      "id": "compound_interest",
-      "title": {
-        "es": "Interés compuesto",
-        "en": "Compound interest"
-      },
-      "latex": "C_f=C\\left(1+\\frac{i}{100}\\right)^{n}",
-      "expression": "c*(1+i/100)^n",
-      "result": {
-        "symbol": "C",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "c",
-          "label": {
-            "es": "Capital inicial",
-            "en": "Initial capital"
-          },
-          "default": "1000"
-        },
-        {
-          "id": "i",
-          "label": {
-            "es": "Interés anual",
-            "en": "Annual rate"
-          },
-          "unit": "%",
-          "default": "3"
-        },
-        {
-          "id": "n",
-          "label": {
-            "es": "Años",
-            "en": "Years"
-          },
-          "default": "10"
-        }
-      ]
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Importe",
+      "en": "Amount"
+     },
+     "default": "150000"
     },
     {
-      "id": "loan_payment",
-      "title": {
-        "es": "Cuota mensual de un préstamo",
-        "en": "Monthly loan payment"
-      },
-      "latex": "M=\\frac{C\\,r}{1-(1+r)^{-12n}},\\; r=\\tfrac{i}{1200}",
-      "expression": "c*(i/1200)/(1-(1+i/1200)^(-12*n))",
-      "result": {
-        "symbol": "M",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "c",
-          "label": {
-            "es": "Importe",
-            "en": "Amount"
-          },
-          "default": "150000"
-        },
-        {
-          "id": "i",
-          "label": {
-            "es": "Interés anual (TIN)",
-            "en": "Annual nominal rate"
-          },
-          "unit": "%",
-          "default": "3"
-        },
-        {
-          "id": "n",
-          "label": {
-            "es": "Años",
-            "en": "Years"
-          },
-          "default": "25"
-        }
-      ],
-      "note": {
-        "es": "Cuota constante (sistema francés), sin comisiones ni seguros.",
-        "en": "Constant payment, without fees or insurance."
-      }
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual (TIN)",
+      "en": "Annual nominal rate"
+     },
+     "unit": "%",
+     "default": "3"
     },
     {
-      "id": "percent_change",
-      "title": {
-        "es": "Variación porcentual",
-        "en": "Percentage change"
-      },
-      "latex": "\\Delta=\\frac{b-a}{a}\\cdot 100",
-      "expression": "(b-a)/a*100",
-      "result": {
-        "symbol": "Δ",
-        "unit": "%"
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Valor inicial",
-            "en": "Initial value"
-          },
-          "default": "80"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Valor final",
-            "en": "Final value"
-          },
-          "default": "100"
-        }
-      ]
-    },
-    {
-      "id": "discount",
-      "title": {
-        "es": "Precio con descuento",
-        "en": "Discounted price"
-      },
-      "latex": "P_f=P\\left(1-\\frac{d}{100}\\right)",
-      "expression": "p*(1-d/100)",
-      "result": {
-        "symbol": "P",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "p",
-          "label": {
-            "es": "Precio",
-            "en": "Price"
-          },
-          "default": "60"
-        },
-        {
-          "id": "d",
-          "label": {
-            "es": "Descuento",
-            "en": "Discount"
-          },
-          "unit": "%",
-          "default": "20"
-        }
-      ]
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "25"
     }
-  ]
+   ],
+   "note": {
+    "es": "Cuota constante (sistema francés), sin comisiones ni seguros.",
+    "en": "Constant payment, without fees or insurance."
+   },
+   "keywords": "hipoteca mortgage cuota"
+  },
+  {
+   "id": "percent_change",
+   "title": {
+    "es": "Variación porcentual",
+    "en": "Percentage change"
+   },
+   "latex": "\\Delta=\\frac{b-a}{a}\\cdot 100",
+   "expression": "(b-a)/a*100",
+   "result": {
+    "symbol": "Δ",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Valor inicial",
+      "en": "Initial value"
+     },
+     "default": "80"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Valor final",
+      "en": "Final value"
+     },
+     "default": "100"
+    }
+   ],
+   "keywords": "porcentaje subida bajada"
+  },
+  {
+   "id": "discount",
+   "title": {
+    "es": "Precio con descuento",
+    "en": "Discounted price"
+   },
+   "latex": "P_f=P\\left(1-\\frac{d}{100}\\right)",
+   "expression": "p*(1-d/100)",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "P",
+     "label": {
+      "es": "Precio",
+      "en": "Price"
+     },
+     "default": "60"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Descuento",
+      "en": "Discount"
+     },
+     "unit": "%",
+     "default": "20"
+    }
+   ],
+   "keywords": "rebajas oferta sale"
+  },
+  {
+   "id": "simple_interest",
+   "title": {
+    "es": "Interés simple",
+    "en": "Simple interest"
+   },
+   "latex": "I=\\frac{Cin}{100}",
+   "expression": "c*i*n/100",
+   "result": {
+    "symbol": "I",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "final_capital_with_simple_interest",
+   "title": {
+    "es": "Capital final con interés simple",
+    "en": "Final capital with simple interest"
+   },
+   "latex": "M=C\\left(1+\\frac{in}{100}\\right)",
+   "expression": "c*(1+i*n/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "compound_interest_with_several_periods",
+   "title": {
+    "es": "Interés compuesto con varias capitalizaciones",
+    "en": "Compound interest with several periods"
+   },
+   "latex": "M=C\\left(1+\\frac{i}{100m}\\right)^{mn}",
+   "expression": "c*(1+i/(100*m))^(m*n)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Capitalizaciones al año",
+      "en": "Compounding periods per year"
+     },
+     "default": "12"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "depósito mensual"
+  },
+  {
+   "id": "continuous_compounding",
+   "title": {
+    "es": "Interés continuo",
+    "en": "Continuous compounding"
+   },
+   "latex": "M=C{e}^{\\frac{in}{100}}",
+   "expression": "c*e^(i*n/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "interest_earned_with_compounding",
+   "title": {
+    "es": "Intereses ganados con interés compuesto",
+    "en": "Interest earned with compounding"
+   },
+   "latex": "I=C\\left(\\left(1+\\frac{i}{100}\\right)^{n}-1\\right)",
+   "expression": "c*((1+i/100)^n-1)",
+   "result": {
+    "symbol": "I",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "depósito"
+  },
+  {
+   "id": "effective_annual_rate_from_nominal",
+   "title": {
+    "es": "TAE a partir del TIN",
+    "en": "Effective annual rate from nominal"
+   },
+   "latex": "\\mathrm{TAE}=100\\left(\\left(1+\\frac{i}{100m}\\right)^{m}-1\\right)",
+   "expression": "100*((1+i/(100*m))^m-1)",
+   "result": {
+    "symbol": "TAE",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Capitalizaciones al año",
+      "en": "Compounding periods per year"
+     },
+     "default": "12"
+    }
+   ],
+   "keywords": "apr apy"
+  },
+  {
+   "id": "present_value_of_a_future_amount",
+   "title": {
+    "es": "Valor actual de un capital futuro",
+    "en": "Present value of a future amount"
+   },
+   "latex": "M=\\frac{C_f}{\\left(1+\\frac{i}{100}\\right)^{n}}",
+   "expression": "f/(1+i/100)^n",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "Cf",
+     "label": {
+      "es": "Capital final",
+      "en": "Final capital"
+     },
+     "default": "15000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "descuento"
+  },
+  {
+   "id": "time_to_reach_a_target",
+   "title": {
+    "es": "Tiempo para alcanzar un capital",
+    "en": "Time to reach a target"
+   },
+   "latex": "n=\\frac{\\ln\\left(\\frac{C_f}{C}\\right)}{\\ln\\left(1+\\frac{i}{100}\\right)}",
+   "expression": "ln(f/c)/ln(1+i/100)",
+   "result": {
+    "symbol": "n",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "Cf",
+     "label": {
+      "es": "Capital final",
+      "en": "Final capital"
+     },
+     "default": "15000"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    }
+   ],
+   "keywords": "años"
+  },
+  {
+   "id": "rate_needed_to_reach_a_target",
+   "title": {
+    "es": "Interés necesario para alcanzar un capital",
+    "en": "Rate needed to reach a target"
+   },
+   "latex": "i=100\\left(\\left(\\frac{C_f}{C}\\right)^{\\frac{1}{n}}-1\\right)",
+   "expression": "100*((f/c)^(1/n)-1)",
+   "result": {
+    "symbol": "i",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "Cf",
+     "label": {
+      "es": "Capital final",
+      "en": "Final capital"
+     },
+     "default": "15000"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "rule_of_72",
+   "title": {
+    "es": "Regla del 72",
+    "en": "Rule of 72"
+   },
+   "latex": "n=\\frac{72}{i}",
+   "expression": "72/i",
+   "result": {
+    "symbol": "n",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "4"
+    }
+   ],
+   "keywords": "duplicar"
+  },
+  {
+   "id": "savings_with_monthly_contributions",
+   "title": {
+    "es": "Ahorro con aportaciones mensuales",
+    "en": "Savings with monthly contributions"
+   },
+   "latex": "M=\\frac{a\\left(\\left(1+\\frac{r}{1200}\\right)^{12n}-1\\right)}{\\frac{r}{1200}}",
+   "expression": "a*((1+r/1200)^(12*n)-1)/(r/1200)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Aportación mensual",
+      "en": "Monthly contribution"
+     },
+     "default": "200"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "20"
+    }
+   ],
+   "keywords": "plan pensiones fondo"
+  },
+  {
+   "id": "initial_amount_plus_monthly_savings",
+   "title": {
+    "es": "Ahorro inicial más aportaciones mensuales",
+    "en": "Initial amount plus monthly savings"
+   },
+   "latex": "M=C\\left(1+\\frac{r}{1200}\\right)^{12n}+\\frac{a\\left(\\left(1+\\frac{r}{1200}\\right)^{12n}-1\\right)}{\\frac{r}{1200}}",
+   "expression": "c*(1+r/1200)^(12*n)+a*((1+r/1200)^(12*n)-1)/(r/1200)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Aportación mensual",
+      "en": "Monthly contribution"
+     },
+     "default": "200"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "20"
+    }
+   ],
+   "keywords": "plan pensiones fondo"
+  },
+  {
+   "id": "monthly_saving_for_a_goal",
+   "title": {
+    "es": "Aportación mensual para un objetivo",
+    "en": "Monthly saving for a goal"
+   },
+   "latex": "a=\\frac{C_f\\left(\\frac{r}{1200}\\right)}{\\left(1+\\frac{r}{1200}\\right)^{12n}-1}",
+   "expression": "f*(r/1200)/((1+r/1200)^(12*n)-1)",
+   "result": {
+    "symbol": "a",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "Cf",
+     "label": {
+      "es": "Capital final",
+      "en": "Final capital"
+     },
+     "default": "15000"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "meta"
+  },
+  {
+   "id": "present_value_of_an_annuity",
+   "title": {
+    "es": "Valor actual de una renta anual",
+    "en": "Present value of an annuity"
+   },
+   "latex": "M=\\frac{a\\left(1-\\left(1+\\frac{r}{100}\\right)^{-n}\\right)}{\\frac{r}{100}}",
+   "expression": "a*(1-(1+r/100)^(-n))/(r/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Aportación anual",
+      "en": "Annual contribution"
+     },
+     "default": "2000"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "jubilación"
+  },
+  {
+   "id": "value_of_a_perpetuity",
+   "title": {
+    "es": "Valor de una renta perpetua",
+    "en": "Value of a perpetuity"
+   },
+   "latex": "M=\\frac{100a}{r}",
+   "expression": "100*a/r",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Aportación anual",
+      "en": "Annual contribution"
+     },
+     "default": "2000"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "total_interest_on_a_loan",
+   "title": {
+    "es": "Total de intereses de un préstamo",
+    "en": "Total interest on a loan"
+   },
+   "latex": "I=\\frac{12nC\\left(\\frac{i}{1200}\\right)}{1-\\left(1+\\frac{i}{1200}\\right)^{-12n}}-C",
+   "expression": "12*n*c*(i/1200)/(1-(1+i/1200)^(-12*n))-c",
+   "result": {
+    "symbol": "I",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "150000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "25"
+    }
+   ],
+   "keywords": "hipoteca mortgage"
+  },
+  {
+   "id": "outstanding_loan_balance",
+   "title": {
+    "es": "Capital pendiente de un préstamo",
+    "en": "Outstanding loan balance"
+   },
+   "latex": "M=\\frac{C\\left(\\left(1+\\frac{i}{1200}\\right)^{12n}-\\left(1+\\frac{i}{1200}\\right)^{k}\\right)}{\\left(1+\\frac{i}{1200}\\right)^{12n}-1}",
+   "expression": "c*((1+i/1200)^(12*n)-(1+i/1200)^k)/((1+i/1200)^(12*n)-1)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "150000"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "25"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Cuotas pagadas",
+      "en": "Payments made"
+     },
+     "default": "60"
+    }
+   ],
+   "keywords": "hipoteca mortgage"
+  },
+  {
+   "id": "loan_amount_from_the_payment",
+   "title": {
+    "es": "Importe de préstamo según la cuota",
+    "en": "Loan amount from the payment"
+   },
+   "latex": "M=\\frac{a\\left(1-\\left(1+\\frac{i}{1200}\\right)^{-12n}\\right)}{\\frac{i}{1200}}",
+   "expression": "a*(1-(1+i/1200)^(-12*n))/(i/1200)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Alquiler mensual",
+      "en": "Monthly rent"
+     },
+     "default": "700"
+    },
+    {
+     "id": "i",
+     "symbol": "i",
+     "label": {
+      "es": "Interés anual",
+      "en": "Annual rate"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "25"
+    }
+   ],
+   "keywords": "hipoteca mortgage"
+  },
+  {
+   "id": "debt_to_income_ratio",
+   "title": {
+    "es": "Porcentaje de endeudamiento",
+    "en": "Debt-to-income ratio"
+   },
+   "latex": "x=\\frac{100r_{2}}{r_{1}}",
+   "expression": "100*r2/r1",
+   "result": {
+    "symbol": "x",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "r2",
+     "symbol": "r₂",
+     "label": {
+      "es": "Cuotas mensuales de deudas",
+      "en": "Monthly debt payments"
+     },
+     "default": "700"
+    },
+    {
+     "id": "r1",
+     "symbol": "r₁",
+     "label": {
+      "es": "Ingresos mensuales",
+      "en": "Monthly income"
+     },
+     "default": "2500"
+    }
+   ],
+   "keywords": "hipoteca"
+  },
+  {
+   "id": "return_on_investment_roi",
+   "title": {
+    "es": "Rentabilidad de una inversión (ROI)",
+    "en": "Return on investment (ROI)"
+   },
+   "latex": "\\mathrm{ROI}=\\frac{100\\left(g-C\\right)}{C}",
+   "expression": "100*(g-c)/c",
+   "result": {
+    "symbol": "ROI",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Ganancia o valor final",
+      "en": "Final value"
+     },
+     "default": "13000"
+    }
+   ],
+   "keywords": "ganancia"
+  },
+  {
+   "id": "annualized_return",
+   "title": {
+    "es": "Rentabilidad anualizada",
+    "en": "Annualized return"
+   },
+   "latex": "r=100\\left(\\left(\\frac{g}{C}\\right)^{\\frac{1}{n}}-1\\right)",
+   "expression": "100*((g/c)^(1/n)-1)",
+   "result": {
+    "symbol": "r",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Ganancia o valor final",
+      "en": "Final value"
+     },
+     "default": "13000"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "cagr tae"
+  },
+  {
+   "id": "real_return_after_inflation",
+   "title": {
+    "es": "Rentabilidad real descontando la inflación",
+    "en": "Real return after inflation"
+   },
+   "latex": "r_{r}=100\\left(\\frac{1+\\frac{r}{100}}{1+\\frac{\\pi }{100}}-1\\right)",
+   "expression": "100*((1+r/100)/(1+p/100)-1)",
+   "result": {
+    "symbol": "rᵣ",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "5"
+    },
+    {
+     "id": "p",
+     "symbol": "π",
+     "label": {
+      "es": "Inflación anual",
+      "en": "Annual inflation"
+     },
+     "unit": "%",
+     "default": "3"
+    }
+   ],
+   "keywords": "fisher"
+  },
+  {
+   "id": "purchasing_power_after_inflation",
+   "title": {
+    "es": "Poder adquisitivo tras la inflación",
+    "en": "Purchasing power after inflation"
+   },
+   "latex": "M=\\frac{C}{\\left(1+\\frac{\\pi }{100}\\right)^{n}}",
+   "expression": "c/(1+p/100)^n",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Capital",
+      "en": "Capital"
+     },
+     "default": "10000"
+    },
+    {
+     "id": "p",
+     "symbol": "π",
+     "label": {
+      "es": "Inflación anual",
+      "en": "Annual inflation"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "ipc"
+  },
+  {
+   "id": "future_price_with_inflation",
+   "title": {
+    "es": "Precio futuro con inflación",
+    "en": "Future price with inflation"
+   },
+   "latex": "M=q\\left(1+\\frac{\\pi }{100}\\right)^{n}",
+   "expression": "q*(1+p/100)^n",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Precio sin IVA",
+      "en": "Price before VAT"
+     },
+     "default": "100"
+    },
+    {
+     "id": "p",
+     "symbol": "π",
+     "label": {
+      "es": "Inflación anual",
+      "en": "Annual inflation"
+     },
+     "unit": "%",
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Años",
+      "en": "Years"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "ipc"
+  },
+  {
+   "id": "price_with_vat",
+   "title": {
+    "es": "Precio con IVA",
+    "en": "Price with VAT"
+   },
+   "latex": "M=q\\left(1+\\frac{t}{100}\\right)",
+   "expression": "q*(1+t/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Precio sin IVA",
+      "en": "Price before VAT"
+     },
+     "default": "100"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tipo de IVA",
+      "en": "VAT rate"
+     },
+     "unit": "%",
+     "default": "21"
+    }
+   ],
+   "keywords": "impuesto tax"
+  },
+  {
+   "id": "price_before_vat",
+   "title": {
+    "es": "Precio sin IVA",
+    "en": "Price before VAT"
+   },
+   "latex": "M=\\frac{q}{1+\\frac{t}{100}}",
+   "expression": "q/(1+t/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Precio con IVA",
+      "en": "Price with VAT"
+     },
+     "default": "121"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tipo de IVA",
+      "en": "VAT rate"
+     },
+     "unit": "%",
+     "default": "21"
+    }
+   ],
+   "keywords": "impuesto tax base imponible"
+  },
+  {
+   "id": "two_successive_discounts",
+   "title": {
+    "es": "Dos descuentos seguidos",
+    "en": "Two successive discounts"
+   },
+   "latex": "d=100\\left(1-\\left(1-\\frac{d_{1}}{100}\\right)\\left(1-\\frac{d_{2}}{100}\\right)\\right)",
+   "expression": "100*(1-(1-d1/100)*(1-d2/100))",
+   "result": {
+    "symbol": "d",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "d1",
+     "symbol": "d₁",
+     "label": {
+      "es": "Descuento 1",
+      "en": "Discount 1"
+     },
+     "unit": "%",
+     "default": "20"
+    },
+    {
+     "id": "d2",
+     "symbol": "d₂",
+     "label": {
+      "es": "Descuento 2",
+      "en": "Discount 2"
+     },
+     "unit": "%",
+     "default": "10"
+    }
+   ],
+   "keywords": "rebajas"
+  },
+  {
+   "id": "original_price_before_the_discount",
+   "title": {
+    "es": "Precio original antes del descuento",
+    "en": "Original price before the discount"
+   },
+   "latex": "M=\\frac{v}{1-\\frac{d}{100}}",
+   "expression": "v/(1-d/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Precio de venta",
+      "en": "Selling price"
+     },
+     "default": "25"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Descuento 1",
+      "en": "Discount 1"
+     },
+     "unit": "%",
+     "default": "20"
+    }
+   ],
+   "keywords": "rebajas"
+  },
+  {
+   "id": "profit_margin",
+   "title": {
+    "es": "Margen sobre el precio de venta",
+    "en": "Profit margin"
+   },
+   "latex": "m=\\frac{100\\left(v-k\\right)}{v}",
+   "expression": "100*(v-k)/v",
+   "result": {
+    "symbol": "m",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Precio de venta",
+      "en": "Selling price"
+     },
+     "default": "25"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste variable por unidad",
+      "en": "Variable cost per unit"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "beneficio"
+  },
+  {
+   "id": "markup",
+   "title": {
+    "es": "Margen sobre el coste",
+    "en": "Markup"
+   },
+   "latex": "m=\\frac{100\\left(v-k\\right)}{k}",
+   "expression": "100*(v-k)/k",
+   "result": {
+    "symbol": "m",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Precio de venta",
+      "en": "Selling price"
+     },
+     "default": "25"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste variable por unidad",
+      "en": "Variable cost per unit"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "beneficio"
+  },
+  {
+   "id": "selling_price_for_a_margin",
+   "title": {
+    "es": "Precio de venta con un margen",
+    "en": "Selling price for a margin"
+   },
+   "latex": "M=\\frac{k}{1-\\frac{r}{100}}",
+   "expression": "k/(1-r/100)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste variable por unidad",
+      "en": "Variable cost per unit"
+     },
+     "default": "10"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Margen deseado",
+      "en": "Desired margin"
+     },
+     "unit": "%",
+     "default": "60"
+    }
+   ],
+   "keywords": "beneficio"
+  },
+  {
+   "id": "break_even_point_in_units",
+   "title": {
+    "es": "Punto de equilibrio en unidades",
+    "en": "Break-even point in units"
+   },
+   "latex": "u=\\frac{x}{v-k}",
+   "expression": "x/(v-k)",
+   "result": {
+    "symbol": "u",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Costes fijos",
+      "en": "Fixed costs"
+     },
+     "default": "6000"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Precio de venta",
+      "en": "Selling price"
+     },
+     "default": "25"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste variable por unidad",
+      "en": "Variable cost per unit"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "umbral rentabilidad"
+  },
+  {
+   "id": "profit_from_units_sold",
+   "title": {
+    "es": "Beneficio según las unidades vendidas",
+    "en": "Profit from units sold"
+   },
+   "latex": "B=u\\left(v-k\\right)-x",
+   "expression": "u*(v-k)-x",
+   "result": {
+    "symbol": "B",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u",
+     "symbol": "u",
+     "label": {
+      "es": "Unidades vendidas",
+      "en": "Units sold"
+     },
+     "default": "500"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Precio de venta",
+      "en": "Selling price"
+     },
+     "default": "25"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste variable por unidad",
+      "en": "Variable cost per unit"
+     },
+     "default": "10"
+    },
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Costes fijos",
+      "en": "Fixed costs"
+     },
+     "default": "6000"
+    }
+   ]
+  },
+  {
+   "id": "hourly_wage",
+   "title": {
+    "es": "Precio por hora de trabajo",
+    "en": "Hourly wage"
+   },
+   "latex": "w=\\frac{s}{h}",
+   "expression": "s/h",
+   "result": {
+    "symbol": "w",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "s",
+     "label": {
+      "es": "Salario bruto anual",
+      "en": "Gross annual salary"
+     },
+     "default": "24000"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Horas al año",
+      "en": "Hours per year"
+     },
+     "default": "1780"
+    }
+   ],
+   "keywords": "sueldo salario"
+  },
+  {
+   "id": "dividend_yield",
+   "title": {
+    "es": "Rentabilidad por dividendo",
+    "en": "Dividend yield"
+   },
+   "latex": "r=\\frac{100y}{w}",
+   "expression": "100*y/w",
+   "result": {
+    "symbol": "r",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "y",
+     "symbol": "y",
+     "label": {
+      "es": "Dividendo anual por acción",
+      "en": "Annual dividend per share"
+     },
+     "default": "2"
+    },
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Precio de la acción",
+      "en": "Share price"
+     },
+     "default": "50"
+    }
+   ],
+   "keywords": "acción bolsa"
+  },
+  {
+   "id": "price_to_earnings_ratio",
+   "title": {
+    "es": "PER de una acción",
+    "en": "Price-to-earnings ratio"
+   },
+   "latex": "\\mathrm{PER}=\\frac{w}{z}",
+   "expression": "w/z",
+   "result": {
+    "symbol": "PER",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Precio de la acción",
+      "en": "Share price"
+     },
+     "default": "50"
+    },
+    {
+     "id": "z",
+     "symbol": "z",
+     "label": {
+      "es": "Beneficio por acción",
+      "en": "Earnings per share"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "bolsa"
+  },
+  {
+   "id": "capm_expected_return",
+   "title": {
+    "es": "CAPM: rentabilidad esperada",
+    "en": "CAPM: expected return"
+   },
+   "latex": "r=r_f+\\beta \\left(r_m-r_f\\right)",
+   "expression": "f1+b1*(f2-f1)",
+   "result": {
+    "symbol": "r",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "f1",
+     "symbol": "rf",
+     "label": {
+      "es": "Tipo sin riesgo",
+      "en": "Risk-free rate"
+     },
+     "unit": "%",
+     "default": "2.5"
+    },
+    {
+     "id": "b1",
+     "symbol": "β",
+     "label": {
+      "es": "Beta",
+      "en": "Beta"
+     },
+     "default": "1.2"
+    },
+    {
+     "id": "f2",
+     "symbol": "rm",
+     "label": {
+      "es": "Rentabilidad del mercado",
+      "en": "Market return"
+     },
+     "unit": "%",
+     "default": "8"
+    }
+   ],
+   "keywords": "bolsa beta"
+  },
+  {
+   "id": "sharpe_ratio",
+   "title": {
+    "es": "Ratio de Sharpe",
+    "en": "Sharpe ratio"
+   },
+   "latex": "S=\\frac{r-r_f}{\\sigma }",
+   "expression": "(r-f1)/s1",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rentabilidad anual",
+      "en": "Annual return"
+     },
+     "unit": "%",
+     "default": "9"
+    },
+    {
+     "id": "f1",
+     "symbol": "rf",
+     "label": {
+      "es": "Tipo sin riesgo",
+      "en": "Risk-free rate"
+     },
+     "unit": "%",
+     "default": "2.5"
+    },
+    {
+     "id": "s1",
+     "symbol": "σ",
+     "label": {
+      "es": "Volatilidad",
+      "en": "Volatility"
+     },
+     "unit": "%",
+     "default": "15"
+    }
+   ],
+   "keywords": "bolsa riesgo"
+  },
+  {
+   "id": "straight_line_depreciation",
+   "title": {
+    "es": "Amortización lineal",
+    "en": "Straight-line depreciation"
+   },
+   "latex": "A=\\frac{o-l}{j}",
+   "expression": "(o-l)/j",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "o",
+     "symbol": "o",
+     "label": {
+      "es": "Valor de compra",
+      "en": "Purchase value"
+     },
+     "default": "20000"
+    },
+    {
+     "id": "l",
+     "symbol": "l",
+     "label": {
+      "es": "Valor residual",
+      "en": "Residual value"
+     },
+     "default": "2000"
+    },
+    {
+     "id": "j",
+     "symbol": "j",
+     "label": {
+      "es": "Vida útil en años",
+      "en": "Useful life in years"
+     },
+     "default": "8"
+    }
+   ],
+   "keywords": "contabilidad"
+  },
+  {
+   "id": "current_ratio",
+   "title": {
+    "es": "Ratio de liquidez",
+    "en": "Current ratio"
+   },
+   "latex": "L=\\frac{A}{P}",
+   "expression": "j1/j2",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "j1",
+     "symbol": "A",
+     "label": {
+      "es": "Activo corriente",
+      "en": "Current assets"
+     },
+     "default": "50000"
+    },
+    {
+     "id": "j2",
+     "symbol": "P",
+     "label": {
+      "es": "Pasivo corriente",
+      "en": "Current liabilities"
+     },
+     "default": "30000"
+    }
+   ],
+   "keywords": "contabilidad"
+  },
+  {
+   "id": "debt_to_equity_ratio",
+   "title": {
+    "es": "Ratio de endeudamiento",
+    "en": "Debt-to-equity ratio"
+   },
+   "latex": "x=\\frac{D}{\\mathrm{PN}}",
+   "expression": "j3/j4",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "j3",
+     "symbol": "D",
+     "label": {
+      "es": "Deuda total",
+      "en": "Total debt"
+     },
+     "default": "80000"
+    },
+    {
+     "id": "j4",
+     "symbol": "PN",
+     "label": {
+      "es": "Patrimonio neto",
+      "en": "Equity"
+     },
+     "default": "120000"
+    }
+   ],
+   "keywords": "contabilidad"
+  },
+  {
+   "id": "gross_rental_yield",
+   "title": {
+    "es": "Rentabilidad bruta de un alquiler",
+    "en": "Gross rental yield"
+   },
+   "latex": "r=\\frac{1200a}{c}",
+   "expression": "1200*a/c",
+   "result": {
+    "symbol": "r",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Alquiler mensual",
+      "en": "Monthly rent"
+     },
+     "default": "700"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Valor de la vivienda",
+      "en": "Property value"
+     },
+     "default": "150000"
+    }
+   ],
+   "keywords": "vivienda piso"
+  },
+  {
+   "id": "net_rental_yield",
+   "title": {
+    "es": "Rentabilidad neta de un alquiler",
+    "en": "Net rental yield"
+   },
+   "latex": "r=\\frac{100\\left(12a-g\\right)}{c}",
+   "expression": "100*(12*a-g)/c",
+   "result": {
+    "symbol": "r",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Alquiler mensual",
+      "en": "Monthly rent"
+     },
+     "default": "700"
+    },
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Gastos anuales",
+      "en": "Annual expenses"
+     },
+     "default": "1500"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Valor de la vivienda",
+      "en": "Property value"
+     },
+     "default": "150000"
+    }
+   ],
+   "keywords": "vivienda piso"
+  },
+  {
+   "id": "currency_conversion",
+   "title": {
+    "es": "Cambio de moneda",
+    "en": "Currency conversion"
+   },
+   "latex": "M=ck",
+   "expression": "c*k",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Importe en la moneda de origen",
+      "en": "Amount in original currency"
+     },
+     "default": "100"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Tipo de cambio",
+      "en": "Exchange rate"
+     },
+     "default": "1.08"
+    }
+   ],
+   "keywords": "divisa euro dólar"
+  },
+  {
+   "id": "economic_order_quantity_eoq",
+   "title": {
+    "es": "Pedido óptimo (Wilson)",
+    "en": "Economic order quantity (EOQ)"
+   },
+   "latex": "Q=\\sqrt{\\frac{2qk}{h}}",
+   "expression": "sqrt(2*q*k/h)",
+   "result": {
+    "symbol": "Q",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Demanda anual",
+      "en": "Annual demand"
+     },
+     "default": "5000"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Coste por pedido",
+      "en": "Cost per order"
+     },
+     "default": "40"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Coste de almacén por unidad y año",
+      "en": "Holding cost per unit per year"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "inventario stock"
+  }
+ ]
 }

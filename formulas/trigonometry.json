@@ -1,0 +1,1106 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "trigonometry",
+  "icon": "change_history",
+  "title": {
+   "es": "Trigonometría",
+   "en": "Trigonometry"
+  }
+ },
+ "formulas": [
+  {
+   "id": "angle_from_the_sine",
+   "title": {
+    "es": "Ángulo por el seno",
+    "en": "Angle from the sine"
+   },
+   "latex": "\\alpha=\\arcsin\\left(\\frac{a}{c}\\right)",
+   "expression": "(180/pi*(asin(a/c)))",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cateto opuesto",
+      "en": "Opposite leg"
+     },
+     "default": "3"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Hipotenusa",
+      "en": "Hypotenuse"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "arcoseno"
+  },
+  {
+   "id": "angle_from_the_cosine",
+   "title": {
+    "es": "Ángulo por el coseno",
+    "en": "Angle from the cosine"
+   },
+   "latex": "\\alpha=\\arccos\\left(\\frac{b}{c}\\right)",
+   "expression": "(180/pi*(acos(b/c)))",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Cateto contiguo",
+      "en": "Adjacent leg"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Hipotenusa",
+      "en": "Hypotenuse"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "arcocoseno"
+  },
+  {
+   "id": "angle_from_the_tangent",
+   "title": {
+    "es": "Ángulo por la tangente",
+    "en": "Angle from the tangent"
+   },
+   "latex": "\\alpha=\\arctan\\left(\\frac{a}{b}\\right)",
+   "expression": "(180/pi*(atan(a/b)))",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cateto opuesto",
+      "en": "Opposite leg"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Cateto contiguo",
+      "en": "Adjacent leg"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "arcotangente"
+  },
+  {
+   "id": "opposite_leg_from_the_hypotenuse",
+   "title": {
+    "es": "Cateto opuesto con la hipotenusa",
+    "en": "Opposite leg from the hypotenuse"
+   },
+   "latex": "a=c\\,\\sin\\left(\\alpha \\right)",
+   "expression": "c*sin(A*pi/180)",
+   "result": {
+    "symbol": "a",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Hipotenusa",
+      "en": "Hypotenuse"
+     },
+     "default": "5"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "adjacent_leg_from_the_hypotenuse",
+   "title": {
+    "es": "Cateto contiguo con la hipotenusa",
+    "en": "Adjacent leg from the hypotenuse"
+   },
+   "latex": "b=c\\,\\cos\\left(\\alpha \\right)",
+   "expression": "c*cos(A*pi/180)",
+   "result": {
+    "symbol": "b",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Hipotenusa",
+      "en": "Hypotenuse"
+     },
+     "default": "5"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "hypotenuse_from_a_leg_and_an_angle",
+   "title": {
+    "es": "Hipotenusa con un cateto y un ángulo",
+    "en": "Hypotenuse from a leg and an angle"
+   },
+   "latex": "c=\\frac{a}{\\sin\\left(\\alpha \\right)}",
+   "expression": "a/sin(A*pi/180)",
+   "result": {
+    "symbol": "c",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cateto opuesto",
+      "en": "Opposite leg"
+     },
+     "default": "3"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "leg_from_the_pythagorean_theorem",
+   "title": {
+    "es": "Cateto con el teorema de Pitágoras",
+    "en": "Leg from the Pythagorean theorem"
+   },
+   "latex": "b=\\sqrt{{c}^{2}-{a}^{2}}",
+   "expression": "sqrt(c^2-a^2)",
+   "result": {
+    "symbol": "b",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Hipotenusa",
+      "en": "Hypotenuse"
+     },
+     "default": "5"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cateto opuesto",
+      "en": "Opposite leg"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "law_of_sines_side",
+   "title": {
+    "es": "Teorema del seno (lado)",
+    "en": "Law of sines (side)"
+   },
+   "latex": "b=\\frac{a\\,\\sin\\left(\\beta \\right)}{\\sin\\left(\\alpha \\right)}",
+   "expression": "a*sin(B*pi/180)/sin(A*pi/180)",
+   "result": {
+    "symbol": "b",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "7"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ]
+  },
+  {
+   "id": "law_of_sines_angle",
+   "title": {
+    "es": "Teorema del seno (ángulo)",
+    "en": "Law of sines (angle)"
+   },
+   "latex": "\\beta=\\arcsin\\left(\\frac{b\\,\\sin\\left(\\alpha \\right)}{a}\\right)",
+   "expression": "(180/pi*(asin(b*sin(A*pi/180)/a)))",
+   "result": {
+    "symbol": "β",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "7"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "8"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "note": {
+    "es": "Puede haber una segunda solución: 180° − β.",
+    "en": "There may be a second solution: 180° − β."
+   }
+  },
+  {
+   "id": "law_of_cosines_angle",
+   "title": {
+    "es": "Teorema del coseno (ángulo)",
+    "en": "Law of cosines (angle)"
+   },
+   "latex": "\\gamma=\\arccos\\left(\\frac{{a}^{2}+{b}^{2}-{c}^{2}}{2ab}\\right)",
+   "expression": "(180/pi*(acos((a^2+b^2-c^2)/(2*a*b))))",
+   "result": {
+    "symbol": "γ",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "7"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "8"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "9"
+    }
+   ]
+  },
+  {
+   "id": "third_angle_of_a_triangle",
+   "title": {
+    "es": "Tercer ángulo de un triángulo",
+    "en": "Third angle of a triangle"
+   },
+   "latex": "\\gamma=180-\\alpha -\\beta ",
+   "expression": "180-A-B",
+   "result": {
+    "symbol": "γ",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ]
+  },
+  {
+   "id": "triangle_area_from_a_side_and_two_angles",
+   "title": {
+    "es": "Área del triángulo con un lado y dos ángulos",
+    "en": "Triangle area from a side and two angles"
+   },
+   "latex": "S=\\frac{{a}^{2}\\,\\sin\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)}{2\\,\\sin\\left(\\alpha +\\beta \\right)}",
+   "expression": "a^2*sin(A*pi/180)*sin(B*pi/180)/(2*sin(((A+B)*pi/180)))",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "7"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ],
+   "note": {
+    "es": "Los ángulos son los contiguos al lado.",
+    "en": "The angles are the ones next to the side."
+   }
+  },
+  {
+   "id": "building_height_from_an_angle",
+   "title": {
+    "es": "Altura de un edificio por su ángulo",
+    "en": "Building height from an angle"
+   },
+   "latex": "H=h+d\\,\\tan\\left(\\alpha \\right)",
+   "expression": "h+d*tan(A*pi/180)",
+   "result": {
+    "symbol": "H",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura de los ojos",
+      "en": "Eye height"
+     },
+     "default": "1.6"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "default": "20"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "árbol torre tree tower"
+  },
+  {
+   "id": "height_from_two_angles_unreachable_base",
+   "title": {
+    "es": "Altura con dos ángulos (pie inaccesible)",
+    "en": "Height from two angles (unreachable base)"
+   },
+   "latex": "H=\\frac{d}{\\frac{1}{\\tan\\left(\\alpha \\right)}-\\frac{1}{\\tan\\left(\\beta \\right)}}",
+   "expression": "d/(1/tan(A*pi/180)-1/tan(B*pi/180))",
+   "result": {
+    "symbol": "H",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "default": "20"
+    },
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo desde el punto lejano",
+      "en": "Angle from the farther point"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo desde el punto cercano",
+      "en": "Angle from the nearer point"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ],
+   "keywords": "topografía montaña"
+  },
+  {
+   "id": "sun_elevation_from_a_shadow",
+   "title": {
+    "es": "Altura del sol por la sombra",
+    "en": "Sun elevation from a shadow"
+   },
+   "latex": "\\alpha=\\arctan\\left(\\frac{h}{s}\\right)",
+   "expression": "(180/pi*(atan(h/s)))",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura del objeto",
+      "en": "Object height"
+     },
+     "default": "2"
+    },
+    {
+     "id": "s",
+     "symbol": "s",
+     "label": {
+      "es": "Longitud de la sombra",
+      "en": "Shadow length"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "sine_of_a_sum",
+   "title": {
+    "es": "Seno de la suma",
+    "en": "Sine of a sum"
+   },
+   "latex": "y=\\sin\\left(\\alpha \\right)\\,\\cos\\left(\\beta \\right)+\\cos\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)",
+   "expression": "sin(A*pi/180)*cos(B*pi/180)+cos(A*pi/180)*sin(B*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "cosine_of_a_sum",
+   "title": {
+    "es": "Coseno de la suma",
+    "en": "Cosine of a sum"
+   },
+   "latex": "y=\\cos\\left(\\alpha \\right)\\,\\cos\\left(\\beta \\right)-\\sin\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)",
+   "expression": "cos(A*pi/180)*cos(B*pi/180)-sin(A*pi/180)*sin(B*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "45"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "tangent_of_a_sum",
+   "title": {
+    "es": "Tangente de la suma",
+    "en": "Tangent of a sum"
+   },
+   "latex": "y=\\frac{\\tan\\left(\\alpha \\right)+\\tan\\left(\\beta \\right)}{1-\\tan\\left(\\alpha \\right)\\,\\tan\\left(\\beta \\right)}",
+   "expression": "(tan(A*pi/180)+tan(B*pi/180))/(1-tan(A*pi/180)*tan(B*pi/180))",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    },
+    {
+     "id": "B",
+     "symbol": "β",
+     "label": {
+      "es": "Ángulo β",
+      "en": "Angle β"
+     },
+     "unit": "°",
+     "default": "20"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "sine_of_a_double_angle",
+   "title": {
+    "es": "Seno del ángulo doble",
+    "en": "Sine of a double angle"
+   },
+   "latex": "y=2\\,\\sin\\left(\\alpha \\right)\\,\\cos\\left(\\alpha \\right)",
+   "expression": "2*sin(A*pi/180)*cos(A*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "cosine_of_a_double_angle",
+   "title": {
+    "es": "Coseno del ángulo doble",
+    "en": "Cosine of a double angle"
+   },
+   "latex": "y=\\cos^{2}\\left(\\alpha \\right)-\\sin^{2}\\left(\\alpha \\right)",
+   "expression": "cos(A*pi/180)^2-sin(A*pi/180)^2",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "tangent_of_a_double_angle",
+   "title": {
+    "es": "Tangente del ángulo doble",
+    "en": "Tangent of a double angle"
+   },
+   "latex": "y=\\frac{2\\,\\tan\\left(\\alpha \\right)}{1-\\tan^{2}\\left(\\alpha \\right)}",
+   "expression": "2*tan(A*pi/180)/(1-tan(A*pi/180)^2)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "sine_of_a_half_angle",
+   "title": {
+    "es": "Seno del ángulo mitad",
+    "en": "Sine of a half angle"
+   },
+   "latex": "y=\\sqrt{\\frac{1-\\cos\\left(\\alpha \\right)}{2}}",
+   "expression": "sqrt((1-cos(A*pi/180))/2)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "cosine_of_a_half_angle",
+   "title": {
+    "es": "Coseno del ángulo mitad",
+    "en": "Cosine of a half angle"
+   },
+   "latex": "y=\\sqrt{\\frac{1+\\cos\\left(\\alpha \\right)}{2}}",
+   "expression": "sqrt((1+cos(A*pi/180))/2)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "identidad"
+  },
+  {
+   "id": "secant",
+   "title": {
+    "es": "Secante",
+    "en": "Secant"
+   },
+   "latex": "y=\\frac{1}{\\cos\\left(\\alpha \\right)}",
+   "expression": "1/cos(A*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "cosecant",
+   "title": {
+    "es": "Cosecante",
+    "en": "Cosecant"
+   },
+   "latex": "y=\\frac{1}{\\sin\\left(\\alpha \\right)}",
+   "expression": "1/sin(A*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "cotangent",
+   "title": {
+    "es": "Cotangente",
+    "en": "Cotangent"
+   },
+   "latex": "y=\\frac{1}{\\tan\\left(\\alpha \\right)}",
+   "expression": "1/tan(A*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "degrees_to_radians",
+   "title": {
+    "es": "Grados a radianes",
+    "en": "Degrees to radians"
+   },
+   "latex": "x=\\frac{g\\pi }{180}",
+   "expression": "g*pi/180",
+   "result": {
+    "symbol": "x",
+    "unit": "rad"
+   },
+   "fields": [
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Grados",
+      "en": "Degrees"
+     },
+     "unit": "°",
+     "default": "40"
+    }
+   ],
+   "keywords": "conversión convertir"
+  },
+  {
+   "id": "radians_to_degrees",
+   "title": {
+    "es": "Radianes a grados",
+    "en": "Radians to degrees"
+   },
+   "latex": "\\alpha=\\frac{x \\cdot 180}{\\pi }",
+   "expression": "x*180/pi",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Ángulo en radianes",
+      "en": "Angle in radians"
+     },
+     "default": "1"
+    }
+   ],
+   "keywords": "conversión convertir"
+  },
+  {
+   "id": "degrees_minutes_seconds_to_decimal",
+   "title": {
+    "es": "Grados, minutos y segundos a decimal",
+    "en": "Degrees, minutes, seconds to decimal"
+   },
+   "latex": "\\alpha=g+\\frac{m}{60}+\\frac{s}{3600}",
+   "expression": "g+m/60+s/3600",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "g",
+     "symbol": "g",
+     "label": {
+      "es": "Grados",
+      "en": "Degrees"
+     },
+     "unit": "°",
+     "default": "40"
+    },
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Minutos",
+      "en": "Minutes"
+     },
+     "unit": "′",
+     "default": "25"
+    },
+    {
+     "id": "s",
+     "symbol": "s",
+     "label": {
+      "es": "Segundos",
+      "en": "Seconds"
+     },
+     "unit": "″",
+     "default": "30"
+    }
+   ],
+   "keywords": "coordenadas gps"
+  },
+  {
+   "id": "slope_to_angle",
+   "title": {
+    "es": "Pendiente en % a ángulo",
+    "en": "Slope % to angle"
+   },
+   "latex": "\\alpha=\\arctan\\left(\\frac{p}{100}\\right)",
+   "expression": "(180/pi*(atan(p/100)))",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Pendiente",
+      "en": "Slope"
+     },
+     "unit": "%",
+     "default": "12"
+    }
+   ],
+   "keywords": "cuesta rampa road"
+  },
+  {
+   "id": "angle_to_slope",
+   "title": {
+    "es": "Ángulo a pendiente en %",
+    "en": "Angle to slope %"
+   },
+   "latex": "p=100\\,\\tan\\left(\\alpha \\right)",
+   "expression": "100*tan(A*pi/180)",
+   "result": {
+    "symbol": "p",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo α",
+      "en": "Angle α"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ],
+   "keywords": "cuesta rampa road"
+  },
+  {
+   "id": "distance_between_two_points_on_earth",
+   "title": {
+    "es": "Distancia entre dos puntos de la Tierra",
+    "en": "Distance between two points on Earth"
+   },
+   "latex": "d=12742\\,\\arcsin\\left(\\sqrt{\\sin^{2}\\left(\\frac{\\varphi _{2}-\\varphi _{1}}{2}\\right)+\\cos\\left(\\varphi _{1}\\right)\\,\\cos\\left(\\varphi _{2}\\right)\\,\\sin^{2}\\left(\\frac{\\lambda _{2}-\\lambda _{1}}{2}\\right)}\\right)",
+   "expression": "12742*asin(sqrt(sin(((l2-l1)*pi/180)/2)^2+cos(l1*pi/180)*cos(l2*pi/180)*sin(((o2-o1)*pi/180)/2)^2))",
+   "result": {
+    "symbol": "d",
+    "unit": "km"
+   },
+   "fields": [
+    {
+     "id": "l1",
+     "symbol": "φ₁",
+     "label": {
+      "es": "Latitud 1",
+      "en": "Latitude 1"
+     },
+     "unit": "°",
+     "default": "40.4168"
+    },
+    {
+     "id": "o1",
+     "symbol": "λ₁",
+     "label": {
+      "es": "Longitud 1",
+      "en": "Longitude 1"
+     },
+     "unit": "°",
+     "default": "-3.7038"
+    },
+    {
+     "id": "l2",
+     "symbol": "φ₂",
+     "label": {
+      "es": "Latitud 2",
+      "en": "Latitude 2"
+     },
+     "unit": "°",
+     "default": "41.3874"
+    },
+    {
+     "id": "o2",
+     "symbol": "λ₂",
+     "label": {
+      "es": "Longitud 2",
+      "en": "Longitude 2"
+     },
+     "unit": "°",
+     "default": "2.1686"
+    }
+   ],
+   "keywords": "haversine gps mapa"
+  }
+ ]
+}

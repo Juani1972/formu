@@ -1,0 +1,1118 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "modern_astronomy",
+  "icon": "rocket_launch",
+  "title": {
+   "es": "Física moderna y astronomía",
+   "en": "Modern physics and astronomy"
+  }
+ },
+ "formulas": [
+  {
+   "id": "mass_energy_equivalence",
+   "title": {
+    "es": "Equivalencia masa-energía",
+    "en": "Mass-energy equivalence"
+   },
+   "latex": "E=m{c}^{2}",
+   "expression": "m*299792458^2",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "0.001"
+    }
+   ],
+   "keywords": "einstein relatividad",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "lorentz_factor",
+   "title": {
+    "es": "Factor de Lorentz",
+    "en": "Lorentz factor"
+   },
+   "latex": "\\gamma=\\frac{1}{\\sqrt{1-\\frac{{v}^{2}}{{c}^{2}}}}",
+   "expression": "1/sqrt(1-v^2/299792458^2)",
+   "result": {
+    "symbol": "γ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "1.5E8"
+    }
+   ],
+   "keywords": "relatividad",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "time_dilation",
+   "title": {
+    "es": "Dilatación del tiempo",
+    "en": "Time dilation"
+   },
+   "latex": "t=\\frac{t_{0}}{\\sqrt{1-\\frac{{v}^{2}}{{c}^{2}}}}",
+   "expression": "t/sqrt(1-v^2/299792458^2)",
+   "result": {
+    "symbol": "t",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "t",
+     "symbol": "t₀",
+     "label": {
+      "es": "Tiempo propio",
+      "en": "Proper time"
+     },
+     "unit": "s",
+     "default": "1"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "1.5E8"
+    }
+   ],
+   "keywords": "relatividad einstein",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "length_contraction",
+   "title": {
+    "es": "Contracción de longitudes",
+    "en": "Length contraction"
+   },
+   "latex": "L=L_{0}\\,\\sqrt{1-\\frac{{v}^{2}}{{c}^{2}}}",
+   "expression": "l*sqrt(1-v^2/299792458^2)",
+   "result": {
+    "symbol": "L",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "L₀",
+     "label": {
+      "es": "Longitud propia",
+      "en": "Proper length"
+     },
+     "unit": "m",
+     "default": "1"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "1.5E8"
+    }
+   ],
+   "keywords": "relatividad einstein",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "relativistic_kinetic_energy",
+   "title": {
+    "es": "Energía cinética relativista",
+    "en": "Relativistic kinetic energy"
+   },
+   "latex": "E=m{c}^{2}\\left(\\frac{1}{\\sqrt{1-\\frac{{v}^{2}}{{c}^{2}}}}-1\\right)",
+   "expression": "m*299792458^2*(1/sqrt(1-v^2/299792458^2)-1)",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "0.001"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad",
+      "en": "Speed"
+     },
+     "unit": "m/s",
+     "default": "1.5E8"
+    }
+   ],
+   "keywords": "relatividad",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "photon_energy_from_frequency",
+   "title": {
+    "es": "Energía de un fotón por su frecuencia",
+    "en": "Photon energy from frequency"
+   },
+   "latex": "E=hf",
+   "expression": "6.62607015E-34*f",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Frecuencia",
+      "en": "Frequency"
+     },
+     "unit": "Hz",
+     "default": "6E14"
+    }
+   ],
+   "keywords": "planck",
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s."
+   }
+  },
+  {
+   "id": "photon_energy_from_wavelength",
+   "title": {
+    "es": "Energía de un fotón por su longitud de onda",
+    "en": "Photon energy from wavelength"
+   },
+   "latex": "E=\\frac{hc}{\\lambda }",
+   "expression": "6.62607015E-34*299792458/w",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "w",
+     "symbol": "λ",
+     "label": {
+      "es": "Longitud de onda",
+      "en": "Wavelength"
+     },
+     "unit": "m",
+     "default": "5E-7"
+    }
+   ],
+   "keywords": "planck",
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s. c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s. c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "joules_to_electronvolts",
+   "title": {
+    "es": "Julios a electronvoltios",
+    "en": "Joules to electronvolts"
+   },
+   "latex": "E_{2}=\\frac{E_{1}}{1.602176634\\cdot 10^{-19}}",
+   "expression": "E/1.602176634E-19",
+   "result": {
+    "symbol": "E₂",
+    "unit": "eV"
+   },
+   "fields": [
+    {
+     "id": "E",
+     "symbol": "E₁",
+     "label": {
+      "es": "Energía en julios",
+      "en": "Energy in joules"
+     },
+     "unit": "J",
+     "default": "3.2E-19"
+    }
+   ],
+   "keywords": "conversión"
+  },
+  {
+   "id": "photoelectric_effect",
+   "title": {
+    "es": "Efecto fotoeléctrico",
+    "en": "Photoelectric effect"
+   },
+   "latex": "E=hf-\\varphi ",
+   "expression": "6.62607015E-34*f-W",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Frecuencia",
+      "en": "Frequency"
+     },
+     "unit": "Hz",
+     "default": "6E14"
+    },
+    {
+     "id": "W",
+     "symbol": "φ",
+     "label": {
+      "es": "Trabajo de extracción",
+      "en": "Work function"
+     },
+     "unit": "J",
+     "default": "3.2E-19"
+    }
+   ],
+   "keywords": "einstein",
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s."
+   }
+  },
+  {
+   "id": "de_broglie_wavelength",
+   "title": {
+    "es": "Longitud de onda de De Broglie",
+    "en": "De Broglie wavelength"
+   },
+   "latex": "\\lambda=\\frac{h}{mv}",
+   "expression": "6.62607015E-34/(m*v)",
+   "result": {
+    "symbol": "λ",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa de la partícula",
+      "en": "Particle mass"
+     },
+     "unit": "kg",
+     "default": "9.109E-31"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad de la partícula",
+      "en": "Particle speed"
+     },
+     "unit": "m/s",
+     "default": "1000000"
+    }
+   ],
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s."
+   }
+  },
+  {
+   "id": "heisenberg_uncertainty_principle",
+   "title": {
+    "es": "Principio de incertidumbre de Heisenberg",
+    "en": "Heisenberg uncertainty principle"
+   },
+   "latex": "\\Delta  p=\\frac{h}{4\\pi \\Delta  x}",
+   "expression": "6.62607015E-34/(4*pi*x)",
+   "result": {
+    "symbol": "Δp",
+    "unit": "kg·m/s"
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "Δx",
+     "label": {
+      "es": "Incertidumbre de posición",
+      "en": "Position uncertainty"
+     },
+     "unit": "m",
+     "default": "1E-10"
+    }
+   ],
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s."
+   }
+  },
+  {
+   "id": "compton_effect",
+   "title": {
+    "es": "Efecto Compton",
+    "en": "Compton effect"
+   },
+   "latex": "\\Delta  \\lambda=\\frac{h\\left(1-\\cos\\left(\\theta \\right)\\right)}{m_ec}",
+   "expression": "6.62607015E-34*(1-cos(A*pi/180))/(9.1093837E-31*299792458)",
+   "result": {
+    "symbol": "Δλ",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo de dispersión",
+      "en": "Scattering angle"
+     },
+     "unit": "°",
+     "default": "90"
+    }
+   ],
+   "note": {
+    "es": "h: constante de Planck, 6,626·10⁻³⁴ J·s. mₑ: masa del electrón, 9,109·10⁻³¹ kg. c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "h: Planck constant, 6.626·10⁻³⁴ J·s. mₑ: electron mass, 9.109·10⁻³¹ kg. c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "wiens_displacement_law",
+   "title": {
+    "es": "Ley de Wien",
+    "en": "Wien’s displacement law"
+   },
+   "latex": "\\lambda=\\frac{b}{T}",
+   "expression": "2.897771955E-3/T",
+   "result": {
+    "symbol": "λ",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "5778"
+    }
+   ],
+   "keywords": "estrella color",
+   "note": {
+    "es": "b: constante de Wien, 2,898·10⁻³ m·K.",
+    "en": "b: Wien constant, 2.898·10⁻³ m·K."
+   }
+  },
+  {
+   "id": "hydrogen_energy_levels",
+   "title": {
+    "es": "Niveles de energía del hidrógeno",
+    "en": "Hydrogen energy levels"
+   },
+   "latex": "E=\\frac{-13.6057{Z}^{2}}{{n}^{2}}",
+   "expression": "-13.6057*Z^2/n^2",
+   "result": {
+    "symbol": "E",
+    "unit": "eV"
+   },
+   "fields": [
+    {
+     "id": "Z",
+     "symbol": "Z",
+     "label": {
+      "es": "Número atómico",
+      "en": "Atomic number"
+     },
+     "default": "1"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Nivel",
+      "en": "Level"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "bohr átomo"
+  },
+  {
+   "id": "transition_wavelength_rydberg",
+   "title": {
+    "es": "Longitud de onda de una transición (Rydberg)",
+    "en": "Transition wavelength (Rydberg)"
+   },
+   "latex": "\\lambda=\\frac{1}{R_\\infty \\left(\\frac{1}{{n_{1}}^{2}}-\\frac{1}{{n_{2}}^{2}}\\right)}",
+   "expression": "1/(10973731.568*(1/n1^2-1/n2^2))",
+   "result": {
+    "symbol": "λ",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "n1",
+     "symbol": "n₁",
+     "label": {
+      "es": "Nivel inferior",
+      "en": "Lower level"
+     },
+     "default": "2"
+    },
+    {
+     "id": "n2",
+     "symbol": "n₂",
+     "label": {
+      "es": "Nivel superior",
+      "en": "Upper level"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "hidrógeno espectro",
+   "note": {
+    "es": "R∞: constante de Rydberg, 1,0974·10⁷ m⁻¹.",
+    "en": "R∞: Rydberg constant, 1.0974·10⁷ m⁻¹."
+   }
+  },
+  {
+   "id": "radioactive_decay",
+   "title": {
+    "es": "Desintegración radiactiva",
+    "en": "Radioactive decay"
+   },
+   "latex": "N=N_{0} \\cdot {2}^{\\frac{-t}{T_{1/2}}}",
+   "expression": "N*2^(-t/h)",
+   "result": {
+    "symbol": "N",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "N",
+     "symbol": "N₀",
+     "label": {
+      "es": "Cantidad inicial",
+      "en": "Initial amount"
+     },
+     "default": "1000"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "años",
+     "default": "10000"
+    },
+    {
+     "id": "h",
+     "symbol": "T½",
+     "label": {
+      "es": "Periodo de semidesintegración",
+      "en": "Half-life"
+     },
+     "unit": "años",
+     "default": "5730"
+    }
+   ],
+   "keywords": "carbono 14 semivida"
+  },
+  {
+   "id": "carbon_14_dating",
+   "title": {
+    "es": "Datación por carbono 14",
+    "en": "Carbon-14 dating"
+   },
+   "latex": "t=-\\frac{5730\\,\\ln\\left(\\frac{p}{100}\\right)}{\\ln\\left(2\\right)}",
+   "expression": "-5730*ln(p/100)/ln(2)",
+   "result": {
+    "symbol": "t",
+    "unit": "años"
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Porcentaje que queda",
+      "en": "Percentage left"
+     },
+     "unit": "%",
+     "default": "25"
+    }
+   ],
+   "keywords": "arqueología edad"
+  },
+  {
+   "id": "nuclear_binding_energy",
+   "title": {
+    "es": "Energía de enlace nuclear",
+    "en": "Nuclear binding energy"
+   },
+   "latex": "E=\\Delta  m{c}^{2}",
+   "expression": "D*299792458^2",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "D",
+     "symbol": "Δm",
+     "label": {
+      "es": "Defecto de masa",
+      "en": "Mass defect"
+     },
+     "unit": "kg",
+     "default": "5E-29"
+    }
+   ],
+   "keywords": "átomo",
+   "note": {
+    "es": "c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "surface_gravity_of_a_body",
+   "title": {
+    "es": "Gravedad en la superficie de un astro",
+    "en": "Surface gravity of a body"
+   },
+   "latex": "g=\\frac{GM}{{R}^{2}}",
+   "expression": "6.6743E-11*M/R^2",
+   "result": {
+    "symbol": "g",
+    "unit": "m/s²"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del astro",
+      "en": "Mass of the body"
+     },
+     "unit": "kg",
+     "default": "5.972E24"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio del astro",
+      "en": "Radius of the body"
+     },
+     "unit": "m",
+     "default": "6371000"
+    }
+   ],
+   "keywords": "planeta",
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg².",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg²."
+   }
+  },
+  {
+   "id": "escape_velocity",
+   "title": {
+    "es": "Velocidad de escape",
+    "en": "Escape velocity"
+   },
+   "latex": "v=\\sqrt{\\frac{2GM}{R}}",
+   "expression": "sqrt(2*6.6743E-11*M/R)",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del astro",
+      "en": "Mass of the body"
+     },
+     "unit": "kg",
+     "default": "5.972E24"
+    },
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio del astro",
+      "en": "Radius of the body"
+     },
+     "unit": "m",
+     "default": "6371000"
+    }
+   ],
+   "keywords": "cohete planeta",
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg².",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg²."
+   }
+  },
+  {
+   "id": "orbital_speed",
+   "title": {
+    "es": "Velocidad orbital",
+    "en": "Orbital speed"
+   },
+   "latex": "v=\\sqrt{\\frac{GM}{r}}",
+   "expression": "sqrt(6.6743E-11*M/r)",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del astro",
+      "en": "Mass of the body"
+     },
+     "unit": "kg",
+     "default": "5.972E24"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio de la órbita",
+      "en": "Orbit radius"
+     },
+     "unit": "m",
+     "default": "6778000"
+    }
+   ],
+   "keywords": "satélite",
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg².",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg²."
+   }
+  },
+  {
+   "id": "orbital_period_keplers_third_law",
+   "title": {
+    "es": "Periodo orbital (tercera ley de Kepler)",
+    "en": "Orbital period (Kepler’s third law)"
+   },
+   "latex": "T=2\\pi \\,\\sqrt{\\frac{{a}^{3}}{GM}}",
+   "expression": "2*pi*sqrt(a^3/(6.6743E-11*M))",
+   "result": {
+    "symbol": "T",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje mayor",
+      "en": "Semi-major axis"
+     },
+     "unit": "m",
+     "default": "1.496E11"
+    },
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del Sol o estrella",
+      "en": "Mass of the star"
+     },
+     "unit": "kg",
+     "default": "1.989E30"
+    }
+   ],
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg².",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg²."
+   }
+  },
+  {
+   "id": "period_of_a_planet_in_years",
+   "title": {
+    "es": "Periodo de un planeta en años",
+    "en": "Period of a planet in years"
+   },
+   "latex": "T={a}^{\\frac{3}{2}}",
+   "expression": "a^(3/2)",
+   "result": {
+    "symbol": "T",
+    "unit": "años"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje mayor",
+      "en": "Semi-major axis"
+     },
+     "unit": "UA",
+     "default": "5.2"
+    }
+   ],
+   "keywords": "kepler"
+  },
+  {
+   "id": "geostationary_orbit_radius",
+   "title": {
+    "es": "Radio de la órbita geoestacionaria",
+    "en": "Geostationary orbit radius"
+   },
+   "latex": "r=\\left(\\frac{GM{T}^{2}}{4{\\pi }^{2}}\\right)^{\\frac{1}{3}}",
+   "expression": "(6.6743E-11*M*T^2/(4*pi^2))^(1/3)",
+   "result": {
+    "symbol": "r",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del astro",
+      "en": "Mass of the body"
+     },
+     "unit": "kg",
+     "default": "5.972E24"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Periodo de rotación",
+      "en": "Rotation period"
+     },
+     "unit": "s",
+     "default": "86164"
+    }
+   ],
+   "keywords": "satélite",
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg².",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg²."
+   }
+  },
+  {
+   "id": "schwarzschild_radius",
+   "title": {
+    "es": "Radio de Schwarzschild",
+    "en": "Schwarzschild radius"
+   },
+   "latex": "r=\\frac{2GM}{{c}^{2}}",
+   "expression": "2*6.6743E-11*M/299792458^2",
+   "result": {
+    "symbol": "r",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa del Sol o estrella",
+      "en": "Mass of the star"
+     },
+     "unit": "kg",
+     "default": "1.989E30"
+    }
+   ],
+   "keywords": "agujero negro black hole",
+   "note": {
+    "es": "G: constante de gravitación, 6,6743·10⁻¹¹ N·m²/kg². c: velocidad de la luz, 299 792 458 m/s.",
+    "en": "G: gravitational constant, 6.6743·10⁻¹¹ N·m²/kg². c: speed of light, 299,792,458 m/s."
+   }
+  },
+  {
+   "id": "distance_from_parallax",
+   "title": {
+    "es": "Distancia por paralaje",
+    "en": "Distance from parallax"
+   },
+   "latex": "d=\\frac{1}{p}",
+   "expression": "1/q",
+   "result": {
+    "symbol": "d",
+    "unit": "pc"
+   },
+   "fields": [
+    {
+     "id": "q",
+     "symbol": "p",
+     "label": {
+      "es": "Paralaje",
+      "en": "Parallax"
+     },
+     "unit": "″",
+     "default": "0.1"
+    }
+   ],
+   "keywords": "estrella"
+  },
+  {
+   "id": "hubbles_law",
+   "title": {
+    "es": "Ley de Hubble",
+    "en": "Hubble’s law"
+   },
+   "latex": "d=\\frac{v}{H_{0}}",
+   "expression": "v/H",
+   "result": {
+    "symbol": "d",
+    "unit": "Mpc"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad de recesión",
+      "en": "Recession speed"
+     },
+     "unit": "km/s",
+     "default": "7000"
+    },
+    {
+     "id": "H",
+     "symbol": "H₀",
+     "label": {
+      "es": "Constante de Hubble",
+      "en": "Hubble constant"
+     },
+     "unit": "(km/s)/Mpc",
+     "default": "70"
+    }
+   ],
+   "keywords": "galaxia"
+  },
+  {
+   "id": "absolute_magnitude_of_a_star",
+   "title": {
+    "es": "Magnitud absoluta de una estrella",
+    "en": "Absolute magnitude of a star"
+   },
+   "latex": "M=m-5\\,\\log_{10}\\left(\\frac{d}{10}\\right)",
+   "expression": "m-5*log(d/10)",
+   "result": {
+    "symbol": "M",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Magnitud aparente",
+      "en": "Apparent magnitude"
+     },
+     "default": "1"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Distancia",
+      "en": "Distance"
+     },
+     "unit": "pc",
+     "default": "100"
+    }
+   ],
+   "keywords": "brillo"
+  },
+  {
+   "id": "luminosity_of_a_star",
+   "title": {
+    "es": "Luminosidad de una estrella",
+    "en": "Luminosity of a star"
+   },
+   "latex": "L=4\\pi {R}^{2}\\sigma {T}^{4}",
+   "expression": "4*pi*R^2*5.670374E-8*T^4",
+   "result": {
+    "symbol": "L",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio de la estrella",
+      "en": "Radius of the star"
+     },
+     "unit": "m",
+     "default": "6.957E8"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "5778"
+    }
+   ],
+   "note": {
+    "es": "σ: constante de Stefan-Boltzmann, 5,67·10⁻⁸ W/(m²·K⁴).",
+    "en": "σ: Stefan-Boltzmann constant, 5.67·10⁻⁸ W/(m²·K⁴)."
+   }
+  },
+  {
+   "id": "redshift",
+   "title": {
+    "es": "Corrimiento al rojo",
+    "en": "Redshift"
+   },
+   "latex": "z=\\frac{L-\\lambda _{0}}{\\lambda _{0}}",
+   "expression": "(L-L0)/L0",
+   "result": {
+    "symbol": "z",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud de onda observada",
+      "en": "Observed wavelength"
+     },
+     "unit": "nm",
+     "default": "670"
+    },
+    {
+     "id": "L0",
+     "symbol": "λ₀",
+     "label": {
+      "es": "Longitud de onda en reposo",
+      "en": "Rest wavelength"
+     },
+     "unit": "nm",
+     "default": "656.3"
+    }
+   ],
+   "keywords": "galaxia"
+  },
+  {
+   "id": "rocket_equation_tsiolkovsky",
+   "title": {
+    "es": "Ecuación del cohete (Tsiolkovski)",
+    "en": "Rocket equation (Tsiolkovsky)"
+   },
+   "latex": "\\Delta  v=v_{e}\\,\\ln\\left(\\frac{m_{0}}{m_{1}}\\right)",
+   "expression": "v*ln(m0/m1)",
+   "result": {
+    "symbol": "Δv",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "vₑ",
+     "label": {
+      "es": "Velocidad de los gases",
+      "en": "Exhaust speed"
+     },
+     "unit": "m/s",
+     "default": "3000"
+    },
+    {
+     "id": "m0",
+     "symbol": "m₀",
+     "label": {
+      "es": "Masa inicial",
+      "en": "Initial mass"
+     },
+     "unit": "kg",
+     "default": "100000"
+    },
+    {
+     "id": "m1",
+     "symbol": "m₁",
+     "label": {
+      "es": "Masa final",
+      "en": "Final mass"
+     },
+     "unit": "kg",
+     "default": "20000"
+    }
+   ],
+   "keywords": "espacio"
+  },
+  {
+   "id": "light_years_to_kilometers",
+   "title": {
+    "es": "Años luz a kilómetros",
+    "en": "Light-years to kilometers"
+   },
+   "latex": "d=l \\cdot 9.4607304725808\\cdot 10^{12}",
+   "expression": "l*9.4607304725808E12",
+   "result": {
+    "symbol": "d",
+    "unit": "km"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "l",
+     "label": {
+      "es": "Distancia en años luz",
+      "en": "Distance in light-years"
+     },
+     "unit": "al",
+     "default": "4.24"
+    }
+   ],
+   "keywords": "conversión"
+  }
+ ]
+}

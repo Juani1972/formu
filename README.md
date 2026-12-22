@@ -22,5 +22,6 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 
 - **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
 - **`id` de los campos de una fórmula:** una letra, o una letra y un número (`m`, `v0`), igual que en `expression`.
+- **Opcionales:** `symbol` en cada campo (la letra que sale en la fórmula, `λ`) y `keywords` en la fórmula (otras palabras para el buscador).
 - **`latex`:** en JSON la barra se escribe doble: `\\frac{a}{b}`.
 - **`minAppVersion`** (en el manifiesto): súbelo solo si el catálogo necesita una versión más nueva de la app.

@@ -1,251 +1,1860 @@
 {
-  "schema": 1,
-  "subject": {
-    "id": "geometry",
-    "icon": "shapes",
-    "title": {
-      "es": "Geometría",
-      "en": "Geometry"
+ "schema": 1,
+ "subject": {
+  "id": "geometry",
+  "icon": "shapes",
+  "title": {
+   "es": "Geometría",
+   "en": "Geometry"
+  }
+ },
+ "formulas": [
+  {
+   "id": "circle_area",
+   "title": {
+    "es": "Área del círculo",
+    "en": "Area of a circle"
+   },
+   "latex": "A=\\pi r^{2}",
+   "expression": "pi*r^2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
     }
+   ],
+   "keywords": "círculo redondo"
   },
-  "formulas": [
+  {
+   "id": "pythagoras",
+   "title": {
+    "es": "Teorema de Pitágoras",
+    "en": "Pythagorean theorem"
+   },
+   "latex": "c=\\sqrt{a^{2}+b^{2}}",
+   "expression": "sqrt(a^2+b^2)",
+   "result": {
+    "symbol": "c",
+    "unit": ""
+   },
+   "fields": [
     {
-      "id": "circle_area",
-      "title": {
-        "es": "Área del círculo",
-        "en": "Area of a circle"
-      },
-      "latex": "A=\\pi r^{2}",
-      "expression": "pi*r^2",
-      "result": {
-        "symbol": "A",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "r",
-          "label": {
-            "es": "Radio",
-            "en": "Radius"
-          },
-          "default": "3"
-        }
-      ]
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Cateto",
+      "en": "Leg"
+     },
+     "default": "3"
     },
     {
-      "id": "pythagoras",
-      "title": {
-        "es": "Teorema de Pitágoras",
-        "en": "Pythagorean theorem"
-      },
-      "latex": "c=\\sqrt{a^{2}+b^{2}}",
-      "expression": "sqrt(a^2+b^2)",
-      "result": {
-        "symbol": "c",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Cateto",
-            "en": "Leg"
-          },
-          "default": "3"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Cateto",
-            "en": "Leg"
-          },
-          "default": "4"
-        }
-      ]
-    },
-    {
-      "id": "triangle_heron",
-      "title": {
-        "es": "Área de un triángulo (Herón)",
-        "en": "Triangle area (Heron)"
-      },
-      "latex": "A=\\sqrt{s(s-a)(s-b)(s-c)},\\; s=\\tfrac{a+b+c}{2}",
-      "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/4",
-      "result": {
-        "symbol": "A",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Lado a",
-            "en": "Side a"
-          },
-          "default": "3"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Lado b",
-            "en": "Side b"
-          },
-          "default": "4"
-        },
-        {
-          "id": "c",
-          "label": {
-            "es": "Lado c",
-            "en": "Side c"
-          },
-          "default": "5"
-        }
-      ],
-      "note": {
-        "es": "Los tres lados tienen que poder formar un triángulo.",
-        "en": "The three sides must be able to form a triangle."
-      }
-    },
-    {
-      "id": "sphere_volume",
-      "title": {
-        "es": "Volumen de la esfera",
-        "en": "Volume of a sphere"
-      },
-      "latex": "V=\\frac{4}{3}\\pi r^{3}",
-      "expression": "4/3*pi*r^3",
-      "result": {
-        "symbol": "V",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "r",
-          "label": {
-            "es": "Radio",
-            "en": "Radius"
-          },
-          "default": "2"
-        }
-      ]
-    },
-    {
-      "id": "cone_volume",
-      "title": {
-        "es": "Volumen del cono",
-        "en": "Volume of a cone"
-      },
-      "latex": "V=\\frac{\\pi r^{2}h}{3}",
-      "expression": "pi*r^2*h/3",
-      "result": {
-        "symbol": "V",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "r",
-          "label": {
-            "es": "Radio",
-            "en": "Radius"
-          },
-          "default": "3"
-        },
-        {
-          "id": "h",
-          "label": {
-            "es": "Altura",
-            "en": "Height"
-          },
-          "default": "5"
-        }
-      ]
-    },
-    {
-      "id": "law_cosines",
-      "title": {
-        "es": "Teorema del coseno",
-        "en": "Law of cosines"
-      },
-      "latex": "c=\\sqrt{a^{2}+b^{2}-2ab\\cos\\gamma}",
-      "expression": "sqrt(a^2+b^2-2*a*b*cos(g*pi/180))",
-      "result": {
-        "symbol": "c",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Lado a",
-            "en": "Side a"
-          },
-          "default": "5"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Lado b",
-            "en": "Side b"
-          },
-          "default": "7"
-        },
-        {
-          "id": "g",
-          "label": {
-            "es": "Ángulo γ",
-            "en": "Angle γ"
-          },
-          "unit": "°",
-          "default": "60"
-        }
-      ]
-    },
-    {
-      "id": "distance",
-      "title": {
-        "es": "Distancia entre dos puntos",
-        "en": "Distance between two points"
-      },
-      "latex": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}",
-      "expression": "sqrt((x2-x1)^2+(y2-y1)^2)",
-      "result": {
-        "symbol": "d",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "x1",
-          "label": {
-            "es": "x₁",
-            "en": "x₁"
-          },
-          "default": "1"
-        },
-        {
-          "id": "y1",
-          "label": {
-            "es": "y₁",
-            "en": "y₁"
-          },
-          "default": "2"
-        },
-        {
-          "id": "x2",
-          "label": {
-            "es": "x₂",
-            "en": "x₂"
-          },
-          "default": "4"
-        },
-        {
-          "id": "y2",
-          "label": {
-            "es": "y₂",
-            "en": "y₂"
-          },
-          "default": "6"
-        }
-      ]
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Cateto",
+      "en": "Leg"
+     },
+     "default": "4"
     }
-  ]
+   ],
+   "keywords": "hipotenusa triángulo rectángulo"
+  },
+  {
+   "id": "triangle_heron",
+   "title": {
+    "es": "Área de un triángulo (Herón)",
+    "en": "Triangle area (Heron)"
+   },
+   "latex": "A=\\sqrt{s(s-a)(s-b)(s-c)},\\; s=\\tfrac{a+b+c}{2}",
+   "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/4",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ],
+   "note": {
+    "es": "Los tres lados tienen que poder formar un triángulo.",
+    "en": "The three sides must be able to form a triangle."
+   },
+   "keywords": "triángulo lados"
+  },
+  {
+   "id": "sphere_volume",
+   "title": {
+    "es": "Volumen de la esfera",
+    "en": "Volume of a sphere"
+   },
+   "latex": "V=\\frac{4}{3}\\pi r^{3}",
+   "expression": "4/3*pi*r^3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "bola ball"
+  },
+  {
+   "id": "cone_volume",
+   "title": {
+    "es": "Volumen del cono",
+    "en": "Volume of a cone"
+   },
+   "latex": "V=\\frac{\\pi r^{2}h}{3}",
+   "expression": "pi*r^2*h/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "cucurucho"
+  },
+  {
+   "id": "law_cosines",
+   "title": {
+    "es": "Teorema del coseno",
+    "en": "Law of cosines"
+   },
+   "latex": "c=\\sqrt{a^{2}+b^{2}-2ab\\cos\\gamma}",
+   "expression": "sqrt(a^2+b^2-2*a*b*cos(g*pi/180))",
+   "result": {
+    "symbol": "c",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "7"
+    },
+    {
+     "id": "g",
+     "symbol": "γ",
+     "label": {
+      "es": "Ángulo γ",
+      "en": "Angle γ"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "distance",
+   "title": {
+    "es": "Distancia entre dos puntos",
+    "en": "Distance between two points"
+   },
+   "latex": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}",
+   "expression": "sqrt((x2-x1)^2+(y2-y1)^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_rectangle",
+   "title": {
+    "es": "Área del rectángulo",
+    "en": "Area of a rectangle"
+   },
+   "latex": "A=bh",
+   "expression": "b*h",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base",
+      "en": "Base"
+     },
+     "default": "6"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "perimeter_of_a_rectangle",
+   "title": {
+    "es": "Perímetro del rectángulo",
+    "en": "Perimeter of a rectangle"
+   },
+   "latex": "P=2\\left(b+h\\right)",
+   "expression": "2*(b+h)",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base",
+      "en": "Base"
+     },
+     "default": "6"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "diagonal_of_a_rectangle",
+   "title": {
+    "es": "Diagonal del rectángulo",
+    "en": "Diagonal of a rectangle"
+   },
+   "latex": "d=\\sqrt{{b}^{2}+{h}^{2}}",
+   "expression": "sqrt(b^2+h^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base",
+      "en": "Base"
+     },
+     "default": "6"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_square",
+   "title": {
+    "es": "Área del cuadrado",
+    "en": "Area of a square"
+   },
+   "latex": "A={a}^{2}",
+   "expression": "a^2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "diagonal_of_a_square",
+   "title": {
+    "es": "Diagonal del cuadrado",
+    "en": "Diagonal of a square"
+   },
+   "latex": "d=a\\,\\sqrt{2}",
+   "expression": "a*sqrt(2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_triangle",
+   "title": {
+    "es": "Área del triángulo",
+    "en": "Area of a triangle"
+   },
+   "latex": "A=\\frac{bh}{2}",
+   "expression": "b*h/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base",
+      "en": "Base"
+     },
+     "default": "6"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "triangle_area_from_two_sides_and_the_angle",
+   "title": {
+    "es": "Área del triángulo con dos lados y su ángulo",
+    "en": "Triangle area from two sides and the angle"
+   },
+   "latex": "A=\\frac{ab\\,\\sin\\left(\\alpha \\right)}{2}",
+   "expression": "a*b*sin(g*pi/180)/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "g",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "area_of_an_equilateral_triangle",
+   "title": {
+    "es": "Área del triángulo equilátero",
+    "en": "Area of an equilateral triangle"
+   },
+   "latex": "A=\\frac{\\sqrt{3}{a}^{2}}{4}",
+   "expression": "sqrt(3)*a^2/4",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "height_of_an_equilateral_triangle",
+   "title": {
+    "es": "Altura del triángulo equilátero",
+    "en": "Height of an equilateral triangle"
+   },
+   "latex": "h=\\frac{\\sqrt{3}a}{2}",
+   "expression": "sqrt(3)*a/2",
+   "result": {
+    "symbol": "h",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "inradius_of_a_triangle",
+   "title": {
+    "es": "Radio de la circunferencia inscrita en un triángulo",
+    "en": "Inradius of a triangle"
+   },
+   "latex": "r=\\frac{\\sqrt{\\left(a+b+c\\right)\\left(-a+b+c\\right)\\left(a-b+c\\right)\\left(a+b-c\\right)}}{2\\left(a+b+c\\right)}",
+   "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/(2*(a+b+c))",
+   "result": {
+    "symbol": "r",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "incentro"
+  },
+  {
+   "id": "circumradius_of_a_triangle",
+   "title": {
+    "es": "Radio de la circunferencia circunscrita a un triángulo",
+    "en": "Circumradius of a triangle"
+   },
+   "latex": "R=\\frac{abc}{\\sqrt{\\left(a+b+c\\right)\\left(-a+b+c\\right)\\left(a-b+c\\right)\\left(a+b-c\\right)}}",
+   "expression": "a*b*c/sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))",
+   "result": {
+    "symbol": "R",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "circuncentro"
+  },
+  {
+   "id": "area_of_a_parallelogram",
+   "title": {
+    "es": "Área del paralelogramo",
+    "en": "Area of a parallelogram"
+   },
+   "latex": "A=bh",
+   "expression": "b*h",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base",
+      "en": "Base"
+     },
+     "default": "6"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "romboide"
+  },
+  {
+   "id": "area_of_a_rhombus",
+   "title": {
+    "es": "Área del rombo",
+    "en": "Area of a rhombus"
+   },
+   "latex": "A=\\frac{Dd}{2}",
+   "expression": "D*d/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Diagonal mayor",
+      "en": "Longer diagonal"
+     },
+     "default": "8"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Diagonal menor",
+      "en": "Shorter diagonal"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_trapezoid",
+   "title": {
+    "es": "Área del trapecio",
+    "en": "Area of a trapezoid"
+   },
+   "latex": "A=\\frac{\\left(B+b\\right)h}{2}",
+   "expression": "(B+b)*h/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "B",
+     "symbol": "B",
+     "label": {
+      "es": "Base mayor",
+      "en": "Longer base"
+     },
+     "default": "8"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base menor",
+      "en": "Shorter base"
+     },
+     "default": "5"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "trapezium"
+  },
+  {
+   "id": "area_of_a_regular_polygon",
+   "title": {
+    "es": "Área de un polígono regular",
+    "en": "Area of a regular polygon"
+   },
+   "latex": "A=\\frac{n{a}^{2}}{4\\,\\tan\\left(\\frac{\\pi }{n}\\right)}",
+   "expression": "n*a^2/(4*tan(pi/n))",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de lados",
+      "en": "Number of sides"
+     },
+     "default": "6"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "hexágono pentágono octógono hexagon"
+  },
+  {
+   "id": "apothem_of_a_regular_polygon",
+   "title": {
+    "es": "Apotema de un polígono regular",
+    "en": "Apothem of a regular polygon"
+   },
+   "latex": "p=\\frac{a}{2\\,\\tan\\left(\\frac{\\pi }{n}\\right)}",
+   "expression": "a/(2*tan(pi/n))",
+   "result": {
+    "symbol": "p",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de lados",
+      "en": "Number of sides"
+     },
+     "default": "6"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "interior_angle_of_a_regular_polygon",
+   "title": {
+    "es": "Ángulo interior de un polígono regular",
+    "en": "Interior angle of a regular polygon"
+   },
+   "latex": "\\alpha=\\frac{180\\left(n-2\\right)}{n}",
+   "expression": "180*(n-2)/n",
+   "result": {
+    "symbol": "α",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de lados",
+      "en": "Number of sides"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "sum_of_interior_angles",
+   "title": {
+    "es": "Suma de los ángulos interiores",
+    "en": "Sum of interior angles"
+   },
+   "latex": "S=180\\left(n-2\\right)",
+   "expression": "180*(n-2)",
+   "result": {
+    "symbol": "S",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de lados",
+      "en": "Number of sides"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "number_of_diagonals_of_a_polygon",
+   "title": {
+    "es": "Número de diagonales de un polígono",
+    "en": "Number of diagonals of a polygon"
+   },
+   "latex": "N=\\frac{n\\left(n-3\\right)}{2}",
+   "expression": "n*(n-3)/2",
+   "result": {
+    "symbol": "N",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de lados",
+      "en": "Number of sides"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "circumference_of_a_circle",
+   "title": {
+    "es": "Longitud de la circunferencia",
+    "en": "Circumference of a circle"
+   },
+   "latex": "L=2\\pi r",
+   "expression": "2*pi*r",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "perímetro círculo perimeter"
+  },
+  {
+   "id": "area_of_an_annulus",
+   "title": {
+    "es": "Área de la corona circular",
+    "en": "Area of an annulus"
+   },
+   "latex": "A=\\pi \\left({R}^{2}-{r}^{2}\\right)",
+   "expression": "pi*(R^2-r^2)",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio mayor",
+      "en": "Outer radius"
+     },
+     "default": "5"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio menor",
+      "en": "Inner radius"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "anillo ring"
+  },
+  {
+   "id": "arc_length",
+   "title": {
+    "es": "Longitud de un arco",
+    "en": "Arc length"
+   },
+   "latex": "L=r\\alpha ",
+   "expression": "r*(g*pi/180)",
+   "result": {
+    "symbol": "L",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "g",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_circular_sector",
+   "title": {
+    "es": "Área del sector circular",
+    "en": "Area of a circular sector"
+   },
+   "latex": "A=\\frac{{r}^{2}\\alpha }{2}",
+   "expression": "r^2*(g*pi/180)/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "g",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_circular_segment",
+   "title": {
+    "es": "Área del segmento circular",
+    "en": "Area of a circular segment"
+   },
+   "latex": "A=\\frac{{r}^{2}\\left(\\alpha -\\sin\\left(\\alpha \\right)\\right)}{2}",
+   "expression": "r^2*((g*pi/180)-sin(g*pi/180))/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "g",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "chord_length",
+   "title": {
+    "es": "Longitud de una cuerda",
+    "en": "Chord length"
+   },
+   "latex": "c=2r\\,\\sin\\left(\\frac{\\alpha }{2}\\right)",
+   "expression": "2*r*sin((g*pi/180)/2)",
+   "result": {
+    "symbol": "c",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "g",
+     "symbol": "α",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "60"
+    }
+   ]
+  },
+  {
+   "id": "area_of_an_ellipse",
+   "title": {
+    "es": "Área de la elipse",
+    "en": "Area of an ellipse"
+   },
+   "latex": "A=\\pi ab",
+   "expression": "pi*a*b",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje a",
+      "en": "Semi-axis a"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Semieje b",
+      "en": "Semi-axis b"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "perimeter_of_an_ellipse_ramanujan",
+   "title": {
+    "es": "Perímetro de la elipse (Ramanujan)",
+    "en": "Perimeter of an ellipse (Ramanujan)"
+   },
+   "latex": "P=\\pi \\left(3\\left(a+b\\right)-\\sqrt{\\left(3a+b\\right)\\left(a+3b\\right)}\\right)",
+   "expression": "pi*(3*(a+b)-sqrt((3*a+b)*(a+3*b)))",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje a",
+      "en": "Semi-axis a"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Semieje b",
+      "en": "Semi-axis b"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_cube",
+   "title": {
+    "es": "Volumen del cubo",
+    "en": "Volume of a cube"
+   },
+   "latex": "V={a}^{3}",
+   "expression": "a^3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Arista",
+      "en": "Edge"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "surface_area_of_a_cube",
+   "title": {
+    "es": "Superficie del cubo",
+    "en": "Surface area of a cube"
+   },
+   "latex": "A=6{a}^{2}",
+   "expression": "6*a^2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Arista",
+      "en": "Edge"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "diagonal_of_a_cube",
+   "title": {
+    "es": "Diagonal del cubo",
+    "en": "Diagonal of a cube"
+   },
+   "latex": "d=a\\,\\sqrt{3}",
+   "expression": "a*sqrt(3)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Arista",
+      "en": "Edge"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_box_cuboid",
+   "title": {
+    "es": "Volumen de una caja (ortoedro)",
+    "en": "Volume of a box (cuboid)"
+   },
+   "latex": "V=abc",
+   "expression": "a*b*c",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "prisma rectangular"
+  },
+  {
+   "id": "surface_area_of_a_box_cuboid",
+   "title": {
+    "es": "Superficie de una caja (ortoedro)",
+    "en": "Surface area of a box (cuboid)"
+   },
+   "latex": "A=2\\left(ab+ac+bc\\right)",
+   "expression": "2*(a*b+a*c+b*c)",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "diagonal_of_a_box_cuboid",
+   "title": {
+    "es": "Diagonal de una caja (ortoedro)",
+    "en": "Diagonal of a box (cuboid)"
+   },
+   "latex": "d=\\sqrt{{a}^{2}+{b}^{2}+{c}^{2}}",
+   "expression": "sqrt(a^2+b^2+c^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Lado a",
+      "en": "Side a"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Lado b",
+      "en": "Side b"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Lado c",
+      "en": "Side c"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_cylinder",
+   "title": {
+    "es": "Volumen del cilindro",
+    "en": "Volume of a cylinder"
+   },
+   "latex": "V=\\pi {r}^{2}h",
+   "expression": "pi*r^2*h",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "depósito tank"
+  },
+  {
+   "id": "total_surface_area_of_a_cylinder",
+   "title": {
+    "es": "Superficie total del cilindro",
+    "en": "Total surface area of a cylinder"
+   },
+   "latex": "A=2\\pi r\\left(r+h\\right)",
+   "expression": "2*pi*r*(r+h)",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "lateral_surface_area_of_a_cylinder",
+   "title": {
+    "es": "Superficie lateral del cilindro",
+    "en": "Lateral surface area of a cylinder"
+   },
+   "latex": "A=2\\pi rh",
+   "expression": "2*pi*r*h",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "surface_area_of_a_sphere",
+   "title": {
+    "es": "Superficie de la esfera",
+    "en": "Surface area of a sphere"
+   },
+   "latex": "A=4\\pi {r}^{2}",
+   "expression": "4*pi*r^2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "total_surface_area_of_a_cone",
+   "title": {
+    "es": "Superficie total del cono",
+    "en": "Total surface area of a cone"
+   },
+   "latex": "A=\\pi r\\left(r+\\sqrt{{r}^{2}+{h}^{2}}\\right)",
+   "expression": "pi*r*(r+sqrt(r^2+h^2))",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "slant_height_of_a_cone",
+   "title": {
+    "es": "Generatriz del cono",
+    "en": "Slant height of a cone"
+   },
+   "latex": "g=\\sqrt{{r}^{2}+{h}^{2}}",
+   "expression": "sqrt(r^2+h^2)",
+   "result": {
+    "symbol": "g",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_pyramid",
+   "title": {
+    "es": "Volumen de la pirámide",
+    "en": "Volume of a pyramid"
+   },
+   "latex": "V=\\frac{Ah}{3}",
+   "expression": "A*h/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Área de la base",
+      "en": "Base area"
+     },
+     "default": "12"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_prism",
+   "title": {
+    "es": "Volumen del prisma",
+    "en": "Volume of a prism"
+   },
+   "latex": "V=Ah",
+   "expression": "A*h",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Área de la base",
+      "en": "Base area"
+     },
+     "default": "12"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_truncated_cone",
+   "title": {
+    "es": "Volumen del tronco de cono",
+    "en": "Volume of a truncated cone"
+   },
+   "latex": "V=\\frac{\\pi h\\left({R}^{2}+Rr+{r}^{2}\\right)}{3}",
+   "expression": "pi*h*(R^2+R*r+r^2)/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio mayor",
+      "en": "Outer radius"
+     },
+     "default": "5"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio menor",
+      "en": "Inner radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "4"
+    }
+   ],
+   "keywords": "frustum cubo bucket"
+  },
+  {
+   "id": "volume_of_a_spherical_cap",
+   "title": {
+    "es": "Volumen del casquete esférico",
+    "en": "Volume of a spherical cap"
+   },
+   "latex": "V=\\frac{\\pi {h}^{2}\\left(3r-h\\right)}{3}",
+   "expression": "pi*h^2*(3*r-h)/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "area_of_a_spherical_cap",
+   "title": {
+    "es": "Área del casquete esférico",
+    "en": "Area of a spherical cap"
+   },
+   "latex": "A=2\\pi rh",
+   "expression": "2*pi*r*h",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio",
+      "en": "Radius"
+     },
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura",
+      "en": "Height"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_torus",
+   "title": {
+    "es": "Volumen del toro",
+    "en": "Volume of a torus"
+   },
+   "latex": "V=2{\\pi }^{2}R{r}^{2}",
+   "expression": "2*pi^2*R*r^2",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio mayor",
+      "en": "Outer radius"
+     },
+     "default": "5"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio menor",
+      "en": "Inner radius"
+     },
+     "default": "1"
+    }
+   ],
+   "keywords": "rosquilla donut"
+  },
+  {
+   "id": "surface_area_of_a_torus",
+   "title": {
+    "es": "Superficie del toro",
+    "en": "Surface area of a torus"
+   },
+   "latex": "A=4{\\pi }^{2}Rr",
+   "expression": "4*pi^2*R*r",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Radio mayor",
+      "en": "Outer radius"
+     },
+     "default": "5"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio menor",
+      "en": "Inner radius"
+     },
+     "default": "1"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_an_ellipsoid",
+   "title": {
+    "es": "Volumen del elipsoide",
+    "en": "Volume of an ellipsoid"
+   },
+   "latex": "V=\\frac{4\\pi abc}{3}",
+   "expression": "4*pi*a*b*c/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje a",
+      "en": "Semi-axis a"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Semieje b",
+      "en": "Semi-axis b"
+     },
+     "default": "3"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Semieje c",
+      "en": "Semi-axis c"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_regular_tetrahedron",
+   "title": {
+    "es": "Volumen del tetraedro regular",
+    "en": "Volume of a regular tetrahedron"
+   },
+   "latex": "V=\\frac{{a}^{3}}{6\\,\\sqrt{2}}",
+   "expression": "a^3/(6*sqrt(2))",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Arista",
+      "en": "Edge"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "volume_of_a_regular_octahedron",
+   "title": {
+    "es": "Volumen del octaedro regular",
+    "en": "Volume of a regular octahedron"
+   },
+   "latex": "V=\\frac{\\sqrt{2}{a}^{3}}{3}",
+   "expression": "sqrt(2)*a^3/3",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Arista",
+      "en": "Edge"
+     },
+     "default": "3"
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,1384 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "analytic_geometry",
+  "icon": "shapes",
+  "title": {
+   "es": "Geometría analítica y vectores",
+   "en": "Analytic geometry and vectors"
+  }
+ },
+ "formulas": [
+  {
+   "id": "midpoint_x",
+   "title": {
+    "es": "Punto medio (x)",
+    "en": "Midpoint (x)"
+   },
+   "latex": "x=\\frac{x_{1}+x_{2}}{2}",
+   "expression": "(x1+x2)/2",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    }
+   ]
+  },
+  {
+   "id": "midpoint_y",
+   "title": {
+    "es": "Punto medio (y)",
+    "en": "Midpoint (y)"
+   },
+   "latex": "y=\\frac{y_{1}+y_{2}}{2}",
+   "expression": "(y1+y2)/2",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "slope_of_the_line_through_two_points",
+   "title": {
+    "es": "Pendiente de la recta por dos puntos",
+    "en": "Slope of the line through two points"
+   },
+   "latex": "m=\\frac{y_{2}-y_{1}}{x_{2}-x_{1}}",
+   "expression": "(y2-y1)/(x2-x1)",
+   "result": {
+    "symbol": "m",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "intercept_of_the_line_through_two_points",
+   "title": {
+    "es": "Ordenada en el origen de la recta por dos puntos",
+    "en": "Intercept of the line through two points"
+   },
+   "latex": "n=y_{1}-\\frac{x_{1}\\left(y_{2}-y_{1}\\right)}{x_{2}-x_{1}}",
+   "expression": "y1-x1*(y2-y1)/(x2-x1)",
+   "result": {
+    "symbol": "n",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    }
+   ]
+  },
+  {
+   "id": "slope_of_the_perpendicular_line",
+   "title": {
+    "es": "Pendiente de la recta perpendicular",
+    "en": "Slope of the perpendicular line"
+   },
+   "latex": "m_{2}=-\\frac{1}{m_{1}}",
+   "expression": "-1/m",
+   "result": {
+    "symbol": "m₂",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m₁",
+     "label": {
+      "es": "Pendiente de la primera recta",
+      "en": "Slope of the first line"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "angle_between_two_lines",
+   "title": {
+    "es": "Ángulo entre dos rectas",
+    "en": "Angle between two lines"
+   },
+   "latex": "\\theta=\\arctan\\left(\\left|\\frac{m_{1}-m_{2}}{1+m_{1}m_{2}}\\right|\\right)",
+   "expression": "(180/pi*(atan(abs((m-n)/(1+m*n)))))",
+   "result": {
+    "symbol": "θ",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m₁",
+     "label": {
+      "es": "Pendiente de la primera recta",
+      "en": "Slope of the first line"
+     },
+     "default": "2"
+    },
+    {
+     "id": "n",
+     "symbol": "m₂",
+     "label": {
+      "es": "Pendiente de la segunda recta",
+      "en": "Slope of the second line"
+     },
+     "default": "0.5"
+    }
+   ]
+  },
+  {
+   "id": "distance_from_a_point_to_a_line",
+   "title": {
+    "es": "Distancia de un punto a una recta",
+    "en": "Distance from a point to a line"
+   },
+   "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+C\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
+   "expression": "abs(a*x0+b*y0+c)/sqrt(a^2+b^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "A",
+     "label": {
+      "es": "Coeficiente A",
+      "en": "Coefficient A"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "B",
+     "label": {
+      "es": "Coeficiente B",
+      "en": "Coefficient B"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Coeficiente C",
+      "en": "Coefficient C"
+     },
+     "default": "-10"
+    },
+    {
+     "id": "x0",
+     "symbol": "x₀",
+     "label": {
+      "es": "x del punto",
+      "en": "x of the point"
+     },
+     "default": "5"
+    },
+    {
+     "id": "y0",
+     "symbol": "y₀",
+     "label": {
+      "es": "y del punto",
+      "en": "y of the point"
+     },
+     "default": "6"
+    }
+   ],
+   "note": {
+    "es": "Recta escrita como Ax + By + C = 0.",
+    "en": "Line written as Ax + By + C = 0."
+   }
+  },
+  {
+   "id": "distance_between_parallel_lines",
+   "title": {
+    "es": "Distancia entre rectas paralelas",
+    "en": "Distance between parallel lines"
+   },
+   "latex": "d=\\frac{\\left|C-C'\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
+   "expression": "abs(c-d)/sqrt(a^2+b^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "A",
+     "label": {
+      "es": "Coeficiente A",
+      "en": "Coefficient A"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "B",
+     "label": {
+      "es": "Coeficiente B",
+      "en": "Coefficient B"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Coeficiente C",
+      "en": "Coefficient C"
+     },
+     "default": "-10"
+    },
+    {
+     "id": "d",
+     "symbol": "C′",
+     "label": {
+      "es": "Coeficiente C de la segunda recta",
+      "en": "Coefficient C of the second line"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "distance_from_a_point_to_a_plane",
+   "title": {
+    "es": "Distancia de un punto a un plano",
+    "en": "Distance from a point to a plane"
+   },
+   "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+Cz_{0}+D\\right|}{\\sqrt{{A}^{2}+{B}^{2}+{C}^{2}}}",
+   "expression": "abs(a*x0+b*y0+c*z0+d)/sqrt(a^2+b^2+c^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "A",
+     "label": {
+      "es": "Coeficiente A",
+      "en": "Coefficient A"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b",
+     "symbol": "B",
+     "label": {
+      "es": "Coeficiente B",
+      "en": "Coefficient B"
+     },
+     "default": "4"
+    },
+    {
+     "id": "c",
+     "symbol": "C",
+     "label": {
+      "es": "Coeficiente C",
+      "en": "Coefficient C"
+     },
+     "default": "-10"
+    },
+    {
+     "id": "d",
+     "symbol": "D",
+     "label": {
+      "es": "Coeficiente D",
+      "en": "Coefficient D"
+     },
+     "default": "5"
+    },
+    {
+     "id": "x0",
+     "symbol": "x₀",
+     "label": {
+      "es": "x del punto",
+      "en": "x of the point"
+     },
+     "default": "5"
+    },
+    {
+     "id": "y0",
+     "symbol": "y₀",
+     "label": {
+      "es": "y del punto",
+      "en": "y of the point"
+     },
+     "default": "6"
+    },
+    {
+     "id": "z0",
+     "symbol": "z₀",
+     "label": {
+      "es": "z del punto",
+      "en": "z of the point"
+     },
+     "default": "2"
+    }
+   ],
+   "note": {
+    "es": "Plano escrito como Ax + By + Cz + D = 0.",
+    "en": "Plane written as Ax + By + Cz + D = 0."
+   }
+  },
+  {
+   "id": "distance_between_two_points_in_space",
+   "title": {
+    "es": "Distancia entre dos puntos en el espacio",
+    "en": "Distance between two points in space"
+   },
+   "latex": "d=\\sqrt{\\left(x_{2}-x_{1}\\right)^{2}+\\left(y_{2}-y_{1}\\right)^{2}+\\left(z_{2}-z_{1}\\right)^{2}}",
+   "expression": "sqrt((x2-x1)^2+(y2-y1)^2+(z2-z1)^2)",
+   "result": {
+    "symbol": "d",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "z1",
+     "symbol": "z₁",
+     "label": {
+      "es": "z₁",
+      "en": "z₁"
+     },
+     "default": "0"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    },
+    {
+     "id": "z2",
+     "symbol": "z₂",
+     "label": {
+      "es": "z₂",
+      "en": "z₂"
+     },
+     "default": "12"
+    }
+   ],
+   "keywords": "3d"
+  },
+  {
+   "id": "triangle_area_from_its_vertices",
+   "title": {
+    "es": "Área del triángulo por sus vértices",
+    "en": "Triangle area from its vertices"
+   },
+   "latex": "A=\\frac{\\left|x_{1}\\left(y_{2}-y_{3}\\right)+x_{2}\\left(y_{3}-y_{1}\\right)+x_{3}\\left(y_{1}-y_{2}\\right)\\right|}{2}",
+   "expression": "abs(x1*(y2-y3)+x2*(y3-y1)+x3*(y1-y2))/2",
+   "result": {
+    "symbol": "A",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "1"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "4"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "6"
+    },
+    {
+     "id": "x3",
+     "symbol": "x₃",
+     "label": {
+      "es": "x₃",
+      "en": "x₃"
+     },
+     "default": "5"
+    },
+    {
+     "id": "y3",
+     "symbol": "y₃",
+     "label": {
+      "es": "y₃",
+      "en": "y₃"
+     },
+     "default": "1"
+    }
+   ]
+  },
+  {
+   "id": "magnitude_of_a_2d_vector",
+   "title": {
+    "es": "Módulo de un vector en el plano",
+    "en": "Magnitude of a 2D vector"
+   },
+   "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}}",
+   "expression": "sqrt(u1^2+u2^2)",
+   "result": {
+    "symbol": "u",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "norma"
+  },
+  {
+   "id": "magnitude_of_a_3d_vector",
+   "title": {
+    "es": "Módulo de un vector en el espacio",
+    "en": "Magnitude of a 3D vector"
+   },
+   "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}}",
+   "expression": "sqrt(u1^2+u2^2+u3^2)",
+   "result": {
+    "symbol": "u",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "norma"
+  },
+  {
+   "id": "2d_dot_product",
+   "title": {
+    "es": "Producto escalar en el plano",
+    "en": "2D dot product"
+   },
+   "latex": "p=u_{1}v_{1}+u_{2}v_{2}",
+   "expression": "u1*v1+u2*v2",
+   "result": {
+    "symbol": "p",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    }
+   ]
+  },
+  {
+   "id": "3d_dot_product",
+   "title": {
+    "es": "Producto escalar en el espacio",
+    "en": "3D dot product"
+   },
+   "latex": "p=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}",
+   "expression": "u1*v1+u2*v2+u3*v3",
+   "result": {
+    "symbol": "p",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    },
+    {
+     "id": "v3",
+     "symbol": "v₃",
+     "label": {
+      "es": "v, componente z",
+      "en": "v, z component"
+     },
+     "default": "-1"
+    }
+   ]
+  },
+  {
+   "id": "angle_between_two_2d_vectors",
+   "title": {
+    "es": "Ángulo entre dos vectores (plano)",
+    "en": "Angle between two 2D vectors"
+   },
+   "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}\\right)}}\\right)",
+   "expression": "(180/pi*(acos((u1*v1+u2*v2)/sqrt((u1^2+u2^2)*(v1^2+v2^2)))))",
+   "result": {
+    "symbol": "θ",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    }
+   ]
+  },
+  {
+   "id": "angle_between_two_3d_vectors",
+   "title": {
+    "es": "Ángulo entre dos vectores (espacio)",
+    "en": "Angle between two 3D vectors"
+   },
+   "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}+{v_{3}}^{2}\\right)}}\\right)",
+   "expression": "(180/pi*(acos((u1*v1+u2*v2+u3*v3)/sqrt((u1^2+u2^2+u3^2)*(v1^2+v2^2+v3^2)))))",
+   "result": {
+    "symbol": "θ",
+    "unit": "°"
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    },
+    {
+     "id": "v3",
+     "symbol": "v₃",
+     "label": {
+      "es": "v, componente z",
+      "en": "v, z component"
+     },
+     "default": "-1"
+    }
+   ]
+  },
+  {
+   "id": "cross_product_x_component",
+   "title": {
+    "es": "Producto vectorial (componente x)",
+    "en": "Cross product (x component)"
+   },
+   "latex": "x=u_{2}v_{3}-u_{3}v_{2}",
+   "expression": "u2*v3-u3*v2",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    },
+    {
+     "id": "v3",
+     "symbol": "v₃",
+     "label": {
+      "es": "v, componente z",
+      "en": "v, z component"
+     },
+     "default": "-1"
+    }
+   ]
+  },
+  {
+   "id": "cross_product_y_component",
+   "title": {
+    "es": "Producto vectorial (componente y)",
+    "en": "Cross product (y component)"
+   },
+   "latex": "y=u_{3}v_{1}-u_{1}v_{3}",
+   "expression": "u3*v1-u1*v3",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v3",
+     "symbol": "v₃",
+     "label": {
+      "es": "v, componente z",
+      "en": "v, z component"
+     },
+     "default": "-1"
+    }
+   ]
+  },
+  {
+   "id": "cross_product_z_component",
+   "title": {
+    "es": "Producto vectorial (componente z)",
+    "en": "Cross product (z component)"
+   },
+   "latex": "z=u_{1}v_{2}-u_{2}v_{1}",
+   "expression": "u1*v2-u2*v1",
+   "result": {
+    "symbol": "z",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    }
+   ]
+  },
+  {
+   "id": "scalar_triple_product",
+   "title": {
+    "es": "Producto mixto de tres vectores",
+    "en": "Scalar triple product"
+   },
+   "latex": "p=u_{1}\\left(v_{2}w_{3}-v_{3}w_{2}\\right)-u_{2}\\left(v_{1}w_{3}-v_{3}w_{1}\\right)+u_{3}\\left(v_{1}w_{2}-v_{2}w_{1}\\right)",
+   "expression": "u1*(v2*w3-v3*w2)-u2*(v1*w3-v3*w1)+u3*(v1*w2-v2*w1)",
+   "result": {
+    "symbol": "p",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "u3",
+     "symbol": "u₃",
+     "label": {
+      "es": "u, componente z",
+      "en": "u, z component"
+     },
+     "default": "3"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    },
+    {
+     "id": "v3",
+     "symbol": "v₃",
+     "label": {
+      "es": "v, componente z",
+      "en": "v, z component"
+     },
+     "default": "-1"
+    },
+    {
+     "id": "w1",
+     "symbol": "w₁",
+     "label": {
+      "es": "w, componente x",
+      "en": "w, x component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "w2",
+     "symbol": "w₂",
+     "label": {
+      "es": "w, componente y",
+      "en": "w, y component"
+     },
+     "default": "5"
+    },
+    {
+     "id": "w3",
+     "symbol": "w₃",
+     "label": {
+      "es": "w, componente z",
+      "en": "w, z component"
+     },
+     "default": "1"
+    }
+   ],
+   "keywords": "volumen paralelepípedo"
+  },
+  {
+   "id": "projection_of_u_onto_v",
+   "title": {
+    "es": "Proyección de u sobre v",
+    "en": "Projection of u onto v"
+   },
+   "latex": "p=\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{{v_{1}}^{2}+{v_{2}}^{2}}}",
+   "expression": "(u1*v1+u2*v2)/sqrt(v1^2+v2^2)",
+   "result": {
+    "symbol": "p",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "u1",
+     "symbol": "u₁",
+     "label": {
+      "es": "u, componente x",
+      "en": "u, x component"
+     },
+     "default": "1"
+    },
+    {
+     "id": "u2",
+     "symbol": "u₂",
+     "label": {
+      "es": "u, componente y",
+      "en": "u, y component"
+     },
+     "default": "2"
+    },
+    {
+     "id": "v1",
+     "symbol": "v₁",
+     "label": {
+      "es": "v, componente x",
+      "en": "v, x component"
+     },
+     "default": "4"
+    },
+    {
+     "id": "v2",
+     "symbol": "v₂",
+     "label": {
+      "es": "v, componente y",
+      "en": "v, y component"
+     },
+     "default": "0"
+    }
+   ]
+  },
+  {
+   "id": "eccentricity_of_an_ellipse",
+   "title": {
+    "es": "Excentricidad de la elipse",
+    "en": "Eccentricity of an ellipse"
+   },
+   "latex": "\\varepsilon=\\sqrt{1-\\frac{{b}^{2}}{{a}^{2}}}",
+   "expression": "sqrt(1-b^2/a^2)",
+   "result": {
+    "symbol": "ε",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje mayor",
+      "en": "Semi-major axis"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Semieje menor",
+      "en": "Semi-minor axis"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "eccentricity_of_a_hyperbola",
+   "title": {
+    "es": "Excentricidad de la hipérbola",
+    "en": "Eccentricity of a hyperbola"
+   },
+   "latex": "\\varepsilon=\\sqrt{1+\\frac{{b}^{2}}{{a}^{2}}}",
+   "expression": "sqrt(1+b^2/a^2)",
+   "result": {
+    "symbol": "ε",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Semieje mayor",
+      "en": "Semi-major axis"
+     },
+     "default": "5"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Semieje menor",
+      "en": "Semi-minor axis"
+     },
+     "default": "3"
+    }
+   ]
+  },
+  {
+   "id": "focal_length_of_a_parabola",
+   "title": {
+    "es": "Distancia focal de una parábola",
+    "en": "Focal length of a parabola"
+   },
+   "latex": "f=\\frac{1}{4a}",
+   "expression": "1/(4*a)",
+   "result": {
+    "symbol": "f",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente de x²",
+      "en": "Coefficient of x²"
+     },
+     "default": "0.25"
+    }
+   ],
+   "keywords": "antena antenna"
+  },
+  {
+   "id": "polar_to_cartesian_x",
+   "title": {
+    "es": "Polares a cartesianas (x)",
+    "en": "Polar to Cartesian (x)"
+   },
+   "latex": "x=r\\,\\cos\\left(\\theta \\right)",
+   "expression": "r*cos(t*pi/180)",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio r",
+      "en": "Radius r"
+     },
+     "default": "2"
+    },
+    {
+     "id": "t",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "polar_to_cartesian_y",
+   "title": {
+    "es": "Polares a cartesianas (y)",
+    "en": "Polar to Cartesian (y)"
+   },
+   "latex": "y=r\\,\\sin\\left(\\theta \\right)",
+   "expression": "r*sin(t*pi/180)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Radio r",
+      "en": "Radius r"
+     },
+     "default": "2"
+    },
+    {
+     "id": "t",
+     "symbol": "θ",
+     "label": {
+      "es": "Ángulo",
+      "en": "Angle"
+     },
+     "unit": "°",
+     "default": "30"
+    }
+   ]
+  },
+  {
+   "id": "cartesian_to_polar_radius",
+   "title": {
+    "es": "Cartesianas a polares (radio)",
+    "en": "Cartesian to polar (radius)"
+   },
+   "latex": "r=\\sqrt{{x}^{2}+{y}^{2}}",
+   "expression": "sqrt(x^2+y^2)",
+   "result": {
+    "symbol": "r",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "x",
+      "en": "x"
+     },
+     "default": "3"
+    },
+    {
+     "id": "y",
+     "symbol": "y",
+     "label": {
+      "es": "y",
+      "en": "y"
+     },
+     "default": "4"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1406 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "thermodynamics",
+  "icon": "thermostat",
+  "title": {
+   "es": "Termodinámica",
+   "en": "Thermodynamics"
+  }
+ },
+ "formulas": [
+  {
+   "id": "celsius_to_fahrenheit",
+   "title": {
+    "es": "Celsius a Fahrenheit",
+    "en": "Celsius to Fahrenheit"
+   },
+   "latex": "F=\\frac{9c}{5}+32",
+   "expression": "9*c/5+32",
+   "result": {
+    "symbol": "F",
+    "unit": "°F"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Temperatura en °C",
+      "en": "Temperature in °C"
+     },
+     "unit": "°C",
+     "default": "25"
+    }
+   ],
+   "keywords": "temperatura conversión"
+  },
+  {
+   "id": "fahrenheit_to_celsius",
+   "title": {
+    "es": "Fahrenheit a Celsius",
+    "en": "Fahrenheit to Celsius"
+   },
+   "latex": "C=\\frac{5\\left(f-32\\right)}{9}",
+   "expression": "5*(f-32)/9",
+   "result": {
+    "symbol": "C",
+    "unit": "°C"
+   },
+   "fields": [
+    {
+     "id": "f",
+     "symbol": "f",
+     "label": {
+      "es": "Temperatura en °F",
+      "en": "Temperature in °F"
+     },
+     "unit": "°F",
+     "default": "77"
+    }
+   ],
+   "keywords": "temperatura conversión"
+  },
+  {
+   "id": "celsius_to_kelvin",
+   "title": {
+    "es": "Celsius a kelvin",
+    "en": "Celsius to kelvin"
+   },
+   "latex": "K=c+273.15",
+   "expression": "c+273.15",
+   "result": {
+    "symbol": "K",
+    "unit": "K"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Temperatura en °C",
+      "en": "Temperature in °C"
+     },
+     "unit": "°C",
+     "default": "25"
+    }
+   ],
+   "keywords": "temperatura conversión"
+  },
+  {
+   "id": "kelvin_to_celsius",
+   "title": {
+    "es": "Kelvin a Celsius",
+    "en": "Kelvin to Celsius"
+   },
+   "latex": "C=K-273.15",
+   "expression": "k-273.15",
+   "result": {
+    "symbol": "C",
+    "unit": "°C"
+   },
+   "fields": [
+    {
+     "id": "k",
+     "symbol": "K",
+     "label": {
+      "es": "Temperatura en kelvin",
+      "en": "Temperature in kelvin"
+     },
+     "unit": "K",
+     "default": "300"
+    }
+   ],
+   "keywords": "temperatura conversión"
+  },
+  {
+   "id": "heat_to_change_temperature",
+   "title": {
+    "es": "Calor para cambiar la temperatura",
+    "en": "Heat to change temperature"
+   },
+   "latex": "Q=mc\\Delta  T",
+   "expression": "m*c*D",
+   "result": {
+    "symbol": "Q",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "1"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Calor específico",
+      "en": "Specific heat"
+     },
+     "unit": "J/(kg·K)",
+     "default": "4186"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    }
+   ],
+   "keywords": "calorimetría"
+  },
+  {
+   "id": "heat_of_phase_change",
+   "title": {
+    "es": "Calor de cambio de estado",
+    "en": "Heat of phase change"
+   },
+   "latex": "Q=mL",
+   "expression": "m*L",
+   "result": {
+    "symbol": "Q",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "1"
+    },
+    {
+     "id": "L",
+     "symbol": "L",
+     "label": {
+      "es": "Calor latente",
+      "en": "Latent heat"
+     },
+     "unit": "J/kg",
+     "default": "334000"
+    }
+   ],
+   "keywords": "fusión vaporización hielo ice"
+  },
+  {
+   "id": "equilibrium_temperature_of_a_mixture",
+   "title": {
+    "es": "Temperatura de equilibrio de una mezcla",
+    "en": "Equilibrium temperature of a mixture"
+   },
+   "latex": "T=\\frac{m_{1}c_{1}T_{1}+m_{2}c_{2}T_{2}}{m_{1}c_{1}+m_{2}c_{2}}",
+   "expression": "(m1*c1*T1+m2*c2*T2)/(m1*c1+m2*c2)",
+   "result": {
+    "symbol": "T",
+    "unit": "K"
+   },
+   "fields": [
+    {
+     "id": "m1",
+     "symbol": "m₁",
+     "label": {
+      "es": "Masa 1",
+      "en": "Mass 1"
+     },
+     "unit": "kg",
+     "default": "1"
+    },
+    {
+     "id": "c1",
+     "symbol": "c₁",
+     "label": {
+      "es": "Calor específico 1",
+      "en": "Specific heat 1"
+     },
+     "unit": "J/(kg·K)",
+     "default": "4186"
+    },
+    {
+     "id": "T1",
+     "symbol": "T₁",
+     "label": {
+      "es": "Temperatura 1",
+      "en": "Temperature 1"
+     },
+     "unit": "K",
+     "default": "293"
+    },
+    {
+     "id": "m2",
+     "symbol": "m₂",
+     "label": {
+      "es": "Masa 2",
+      "en": "Mass 2"
+     },
+     "unit": "kg",
+     "default": "0.5"
+    },
+    {
+     "id": "c2",
+     "symbol": "c₂",
+     "label": {
+      "es": "Calor específico 2",
+      "en": "Specific heat 2"
+     },
+     "unit": "J/(kg·K)",
+     "default": "900"
+    },
+    {
+     "id": "T2",
+     "symbol": "T₂",
+     "label": {
+      "es": "Temperatura 2",
+      "en": "Temperature 2"
+     },
+     "unit": "K",
+     "default": "373"
+    }
+   ],
+   "keywords": "calorimetría"
+  },
+  {
+   "id": "heating_time",
+   "title": {
+    "es": "Tiempo para calentar",
+    "en": "Heating time"
+   },
+   "latex": "t=\\frac{mc\\Delta  T}{P}",
+   "expression": "m*c*D/P",
+   "result": {
+    "symbol": "t",
+    "unit": "s"
+   },
+   "fields": [
+    {
+     "id": "m",
+     "symbol": "m",
+     "label": {
+      "es": "Masa",
+      "en": "Mass"
+     },
+     "unit": "kg",
+     "default": "1"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Calor específico",
+      "en": "Specific heat"
+     },
+     "unit": "J/(kg·K)",
+     "default": "4186"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "80"
+    },
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia",
+      "en": "Power"
+     },
+     "unit": "W",
+     "default": "2000"
+    }
+   ],
+   "keywords": "agua hervidor kettle"
+  },
+  {
+   "id": "linear_thermal_expansion",
+   "title": {
+    "es": "Dilatación lineal",
+    "en": "Linear thermal expansion"
+   },
+   "latex": "\\Delta  L=\\alpha L\\Delta  T",
+   "expression": "a*l*D",
+   "result": {
+    "symbol": "ΔL",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "α",
+     "label": {
+      "es": "Coeficiente de dilatación lineal",
+      "en": "Linear expansion coefficient"
+     },
+     "unit": "1/K",
+     "default": "0.000012"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud inicial",
+      "en": "Initial length"
+     },
+     "unit": "m",
+     "default": "10"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    }
+   ]
+  },
+  {
+   "id": "area_thermal_expansion",
+   "title": {
+    "es": "Dilatación superficial",
+    "en": "Area thermal expansion"
+   },
+   "latex": "\\Delta  S=2\\alpha S\\Delta  T",
+   "expression": "2*a*S*D",
+   "result": {
+    "symbol": "ΔS",
+    "unit": "m²"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "α",
+     "label": {
+      "es": "Coeficiente de dilatación lineal",
+      "en": "Linear expansion coefficient"
+     },
+     "unit": "1/K",
+     "default": "0.000012"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "10"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    }
+   ]
+  },
+  {
+   "id": "volume_thermal_expansion",
+   "title": {
+    "es": "Dilatación volumétrica",
+    "en": "Volume thermal expansion"
+   },
+   "latex": "\\Delta  V=3\\alpha V\\Delta  T",
+   "expression": "3*a*V*D",
+   "result": {
+    "symbol": "ΔV",
+    "unit": "m³"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "α",
+     "label": {
+      "es": "Coeficiente de dilatación lineal",
+      "en": "Linear expansion coefficient"
+     },
+     "unit": "1/K",
+     "default": "0.000012"
+    },
+    {
+     "id": "V",
+     "symbol": "V",
+     "label": {
+      "es": "Volumen inicial",
+      "en": "Initial volume"
+     },
+     "unit": "m³",
+     "default": "1"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    }
+   ]
+  },
+  {
+   "id": "heat_conduction_fourier",
+   "title": {
+    "es": "Conducción de calor (Fourier)",
+    "en": "Heat conduction (Fourier)"
+   },
+   "latex": "P=\\frac{\\lambda S\\Delta  T}{e}",
+   "expression": "k*S*D/s",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "k",
+     "symbol": "λ",
+     "label": {
+      "es": "Conductividad térmica",
+      "en": "Thermal conductivity"
+     },
+     "unit": "W/(m·K)",
+     "default": "0.8"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "10"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    },
+    {
+     "id": "s",
+     "symbol": "e",
+     "label": {
+      "es": "Espesor",
+      "en": "Thickness"
+     },
+     "unit": "m",
+     "default": "0.2"
+    }
+   ],
+   "keywords": "aislamiento pared wall"
+  },
+  {
+   "id": "heat_convection",
+   "title": {
+    "es": "Convección de calor",
+    "en": "Heat convection"
+   },
+   "latex": "P=hS\\Delta  T",
+   "expression": "h*S*D",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Coeficiente de convección",
+      "en": "Convection coefficient"
+     },
+     "unit": "W/(m²·K)",
+     "default": "10"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "10"
+    },
+    {
+     "id": "D",
+     "symbol": "ΔT",
+     "label": {
+      "es": "Diferencia de temperatura",
+      "en": "Temperature difference"
+     },
+     "unit": "K",
+     "default": "20"
+    }
+   ]
+  },
+  {
+   "id": "thermal_radiation_stefan_boltzmann",
+   "title": {
+    "es": "Radiación térmica (Stefan-Boltzmann)",
+    "en": "Thermal radiation (Stefan-Boltzmann)"
+   },
+   "latex": "P=\\varepsilon \\sigma S{T}^{4}",
+   "expression": "y*5.670374E-8*S*T^4",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "y",
+     "symbol": "ε",
+     "label": {
+      "es": "Emisividad",
+      "en": "Emissivity"
+     },
+     "default": "0.9"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "1"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    }
+   ],
+   "note": {
+    "es": "σ: constante de Stefan-Boltzmann, 5,67·10⁻⁸ W/(m²·K⁴).",
+    "en": "σ: Stefan-Boltzmann constant, 5.67·10⁻⁸ W/(m²·K⁴)."
+   }
+  },
+  {
+   "id": "thermal_resistance",
+   "title": {
+    "es": "Resistencia térmica",
+    "en": "Thermal resistance"
+   },
+   "latex": "R=\\frac{e}{\\lambda S}",
+   "expression": "s/(k*S)",
+   "result": {
+    "symbol": "R",
+    "unit": "K/W"
+   },
+   "fields": [
+    {
+     "id": "s",
+     "symbol": "e",
+     "label": {
+      "es": "Espesor",
+      "en": "Thickness"
+     },
+     "unit": "m",
+     "default": "0.2"
+    },
+    {
+     "id": "k",
+     "symbol": "λ",
+     "label": {
+      "es": "Conductividad térmica",
+      "en": "Thermal conductivity"
+     },
+     "unit": "W/(m·K)",
+     "default": "0.8"
+    },
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "10"
+    }
+   ],
+   "keywords": "aislamiento"
+  },
+  {
+   "id": "boyles_law",
+   "title": {
+    "es": "Ley de Boyle",
+    "en": "Boyle’s law"
+   },
+   "latex": "P_{2}=\\frac{P_{1}V_{1}}{V_{2}}",
+   "expression": "P1*V1/V2",
+   "result": {
+    "symbol": "P₂",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "P1",
+     "symbol": "P₁",
+     "label": {
+      "es": "Presión 1",
+      "en": "Pressure 1"
+     },
+     "unit": "Pa",
+     "default": "100000"
+    },
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Volumen 2",
+      "en": "Volume 2"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    }
+   ],
+   "keywords": "gas"
+  },
+  {
+   "id": "charless_law",
+   "title": {
+    "es": "Ley de Charles",
+    "en": "Charles’s law"
+   },
+   "latex": "V_{2}=\\frac{V_{1}T_{2}}{T_{1}}",
+   "expression": "V1*T2/T1",
+   "result": {
+    "symbol": "V₂",
+    "unit": "m³"
+   },
+   "fields": [
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "T1",
+     "symbol": "T₁",
+     "label": {
+      "es": "Temperatura 1",
+      "en": "Temperature 1"
+     },
+     "unit": "K",
+     "default": "293"
+    },
+    {
+     "id": "T2",
+     "symbol": "T₂",
+     "label": {
+      "es": "Temperatura 2",
+      "en": "Temperature 2"
+     },
+     "unit": "K",
+     "default": "373"
+    }
+   ],
+   "keywords": "gas"
+  },
+  {
+   "id": "gay_lussacs_law",
+   "title": {
+    "es": "Ley de Gay-Lussac",
+    "en": "Gay-Lussac’s law"
+   },
+   "latex": "P_{2}=\\frac{P_{1}T_{2}}{T_{1}}",
+   "expression": "P1*T2/T1",
+   "result": {
+    "symbol": "P₂",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "P1",
+     "symbol": "P₁",
+     "label": {
+      "es": "Presión 1",
+      "en": "Pressure 1"
+     },
+     "unit": "Pa",
+     "default": "100000"
+    },
+    {
+     "id": "T1",
+     "symbol": "T₁",
+     "label": {
+      "es": "Temperatura 1",
+      "en": "Temperature 1"
+     },
+     "unit": "K",
+     "default": "293"
+    },
+    {
+     "id": "T2",
+     "symbol": "T₂",
+     "label": {
+      "es": "Temperatura 2",
+      "en": "Temperature 2"
+     },
+     "unit": "K",
+     "default": "373"
+    }
+   ],
+   "keywords": "gas"
+  },
+  {
+   "id": "combined_gas_law",
+   "title": {
+    "es": "Ley combinada de los gases",
+    "en": "Combined gas law"
+   },
+   "latex": "P_{2}=\\frac{P_{1}V_{1}T_{2}}{T_{1}V_{2}}",
+   "expression": "P1*V1*T2/(T1*V2)",
+   "result": {
+    "symbol": "P₂",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "P1",
+     "symbol": "P₁",
+     "label": {
+      "es": "Presión 1",
+      "en": "Pressure 1"
+     },
+     "unit": "Pa",
+     "default": "100000"
+    },
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "T1",
+     "symbol": "T₁",
+     "label": {
+      "es": "Temperatura 1",
+      "en": "Temperature 1"
+     },
+     "unit": "K",
+     "default": "293"
+    },
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Volumen 2",
+      "en": "Volume 2"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    },
+    {
+     "id": "T2",
+     "symbol": "T₂",
+     "label": {
+      "es": "Temperatura 2",
+      "en": "Temperature 2"
+     },
+     "unit": "K",
+     "default": "373"
+    }
+   ],
+   "keywords": "gas"
+  },
+  {
+   "id": "work_at_constant_pressure",
+   "title": {
+    "es": "Trabajo a presión constante",
+    "en": "Work at constant pressure"
+   },
+   "latex": "W=P\\left(V_{2}-V_{1}\\right)",
+   "expression": "P*(V2-V1)",
+   "result": {
+    "symbol": "W",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Presión",
+      "en": "Pressure"
+     },
+     "unit": "Pa",
+     "default": "100000"
+    },
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Volumen 2",
+      "en": "Volume 2"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    }
+   ],
+   "keywords": "isobárico"
+  },
+  {
+   "id": "work_at_constant_temperature",
+   "title": {
+    "es": "Trabajo a temperatura constante",
+    "en": "Work at constant temperature"
+   },
+   "latex": "W=nRT\\,\\ln\\left(\\frac{V_{2}}{V_{1}}\\right)",
+   "expression": "n*8.314462618*T*ln(V2/V1)",
+   "result": {
+    "symbol": "W",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Cantidad de gas",
+      "en": "Amount of gas"
+     },
+     "unit": "mol",
+     "default": "1"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    },
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Volumen 2",
+      "en": "Volume 2"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    }
+   ],
+   "keywords": "isotérmico",
+   "note": {
+    "es": "R: constante de los gases, 8,3145 J/(mol·K).",
+    "en": "R: gas constant, 8.3145 J/(mol·K)."
+   }
+  },
+  {
+   "id": "final_pressure_in_an_adiabatic_process",
+   "title": {
+    "es": "Presión final en un proceso adiabático",
+    "en": "Final pressure in an adiabatic process"
+   },
+   "latex": "P_{2}=P_{1}\\left(\\frac{V_{1}}{V_{2}}\\right)^{\\gamma }",
+   "expression": "P1*(V1/V2)^g",
+   "result": {
+    "symbol": "P₂",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "P1",
+     "symbol": "P₁",
+     "label": {
+      "es": "Presión 1",
+      "en": "Pressure 1"
+     },
+     "unit": "Pa",
+     "default": "100000"
+    },
+    {
+     "id": "V1",
+     "symbol": "V₁",
+     "label": {
+      "es": "Volumen 1",
+      "en": "Volume 1"
+     },
+     "unit": "m³",
+     "default": "0.01"
+    },
+    {
+     "id": "V2",
+     "symbol": "V₂",
+     "label": {
+      "es": "Volumen 2",
+      "en": "Volume 2"
+     },
+     "unit": "m³",
+     "default": "0.02"
+    },
+    {
+     "id": "g",
+     "symbol": "γ",
+     "label": {
+      "es": "Coeficiente adiabático",
+      "en": "Heat capacity ratio"
+     },
+     "default": "1.4"
+    }
+   ]
+  },
+  {
+   "id": "first_law_of_thermodynamics",
+   "title": {
+    "es": "Primer principio de la termodinámica",
+    "en": "First law of thermodynamics"
+   },
+   "latex": "\\Delta  U=Q-W",
+   "expression": "Q-W",
+   "result": {
+    "symbol": "ΔU",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "Q",
+     "symbol": "Q",
+     "label": {
+      "es": "Calor recibido",
+      "en": "Heat received"
+     },
+     "unit": "J",
+     "default": "1000"
+    },
+    {
+     "id": "W",
+     "symbol": "W",
+     "label": {
+      "es": "Trabajo realizado",
+      "en": "Work done"
+     },
+     "unit": "J",
+     "default": "400"
+    }
+   ],
+   "keywords": "energía interna"
+  },
+  {
+   "id": "carnot_efficiency",
+   "title": {
+    "es": "Rendimiento de Carnot",
+    "en": "Carnot efficiency"
+   },
+   "latex": "\\eta=100\\left(1-\\frac{T_f}{T_c}\\right)",
+   "expression": "100*(1-T2/T1)",
+   "result": {
+    "symbol": "η",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "T1",
+     "symbol": "Tc",
+     "label": {
+      "es": "Temperatura caliente",
+      "en": "Hot temperature"
+     },
+     "unit": "K",
+     "default": "600"
+    },
+    {
+     "id": "T2",
+     "symbol": "Tf",
+     "label": {
+      "es": "Temperatura fría",
+      "en": "Cold temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    }
+   ],
+   "keywords": "máquina térmica"
+  },
+  {
+   "id": "ideal_heat_pump_cop",
+   "title": {
+    "es": "Eficiencia ideal de una bomba de calor",
+    "en": "Ideal heat pump COP"
+   },
+   "latex": "\\mathrm{COP}=\\frac{T_c}{T_c-T_f}",
+   "expression": "T1/(T1-T2)",
+   "result": {
+    "symbol": "COP",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "T1",
+     "symbol": "Tc",
+     "label": {
+      "es": "Temperatura caliente",
+      "en": "Hot temperature"
+     },
+     "unit": "K",
+     "default": "293"
+    },
+    {
+     "id": "T2",
+     "symbol": "Tf",
+     "label": {
+      "es": "Temperatura fría",
+      "en": "Cold temperature"
+     },
+     "unit": "K",
+     "default": "273"
+    }
+   ],
+   "keywords": "aerotermia calefacción"
+  },
+  {
+   "id": "ideal_refrigerator_cop",
+   "title": {
+    "es": "Eficiencia ideal de un frigorífico",
+    "en": "Ideal refrigerator COP"
+   },
+   "latex": "\\mathrm{COP}=\\frac{T_f}{T_c-T_f}",
+   "expression": "T2/(T1-T2)",
+   "result": {
+    "symbol": "COP",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "T1",
+     "symbol": "Tc",
+     "label": {
+      "es": "Temperatura caliente",
+      "en": "Hot temperature"
+     },
+     "unit": "K",
+     "default": "298"
+    },
+    {
+     "id": "T2",
+     "symbol": "Tf",
+     "label": {
+      "es": "Temperatura fría",
+      "en": "Cold temperature"
+     },
+     "unit": "K",
+     "default": "278"
+    }
+   ],
+   "keywords": "nevera"
+  },
+  {
+   "id": "entropy_change",
+   "title": {
+    "es": "Variación de entropía",
+    "en": "Entropy change"
+   },
+   "latex": "\\Delta  S=\\frac{Q}{T}",
+   "expression": "Q/T",
+   "result": {
+    "symbol": "ΔS",
+    "unit": "J/K"
+   },
+   "fields": [
+    {
+     "id": "Q",
+     "symbol": "Q",
+     "label": {
+      "es": "Calor recibido",
+      "en": "Heat received"
+     },
+     "unit": "J",
+     "default": "1000"
+    },
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    }
+   ]
+  },
+  {
+   "id": "root_mean_square_speed_of_a_gas",
+   "title": {
+    "es": "Velocidad cuadrática media de un gas",
+    "en": "Root-mean-square speed of a gas"
+   },
+   "latex": "v=\\sqrt{\\frac{3RT}{M}}",
+   "expression": "sqrt(3*8.314462618*T/M)",
+   "result": {
+    "symbol": "v",
+    "unit": "m/s"
+   },
+   "fields": [
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    },
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Masa molar",
+      "en": "Molar mass"
+     },
+     "unit": "kg/mol",
+     "default": "0.029"
+    }
+   ],
+   "keywords": "moléculas",
+   "note": {
+    "es": "R: constante de los gases, 8,3145 J/(mol·K).",
+    "en": "R: gas constant, 8.3145 J/(mol·K)."
+   }
+  },
+  {
+   "id": "mean_kinetic_energy_of_a_molecule",
+   "title": {
+    "es": "Energía cinética media de una molécula",
+    "en": "Mean kinetic energy of a molecule"
+   },
+   "latex": "E=\\frac{3k_BT}{2}",
+   "expression": "3*1.380649E-23*T/2",
+   "result": {
+    "symbol": "E",
+    "unit": "J"
+   },
+   "fields": [
+    {
+     "id": "T",
+     "symbol": "T",
+     "label": {
+      "es": "Temperatura",
+      "en": "Temperature"
+     },
+     "unit": "K",
+     "default": "300"
+    }
+   ],
+   "keywords": "boltzmann",
+   "note": {
+    "es": "k_B: constante de Boltzmann, 1,3806·10⁻²³ J/K.",
+    "en": "k_B: Boltzmann constant, 1.3806·10⁻²³ J/K."
+   }
+  },
+  {
+   "id": "newtons_law_of_cooling",
+   "title": {
+    "es": "Enfriamiento de Newton",
+    "en": "Newton’s law of cooling"
+   },
+   "latex": "T=T_{a}+\\left(T_{0}-T_{a}\\right){e}^{-rt}",
+   "expression": "T0+(T1-T0)*exp(-r*t)",
+   "result": {
+    "symbol": "T",
+    "unit": "°C"
+   },
+   "fields": [
+    {
+     "id": "T0",
+     "symbol": "Tₐ",
+     "label": {
+      "es": "Temperatura ambiente",
+      "en": "Room temperature"
+     },
+     "unit": "°C",
+     "default": "20"
+    },
+    {
+     "id": "T1",
+     "symbol": "T₀",
+     "label": {
+      "es": "Temperatura inicial",
+      "en": "Initial temperature"
+     },
+     "unit": "°C",
+     "default": "90"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Constante de enfriamiento",
+      "en": "Cooling constant"
+     },
+     "unit": "1/min",
+     "default": "0.05"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "unit": "min",
+     "default": "15"
+    }
+   ],
+   "keywords": "café coffee"
+  },
+  {
+   "id": "dew_point_magnus",
+   "title": {
+    "es": "Punto de rocío (Magnus)",
+    "en": "Dew point (Magnus)"
+   },
+   "latex": "T=\\frac{243.12\\left(\\ln\\left(\\frac{H}{100}\\right)+\\frac{17.62c}{243.12+c}\\right)}{17.62-\\ln\\left(\\frac{H}{100}\\right)-\\frac{17.62c}{243.12+c}}",
+   "expression": "243.12*(ln(H/100)+17.62*c/(243.12+c))/(17.62-ln(H/100)-17.62*c/(243.12+c))",
+   "result": {
+    "symbol": "T",
+    "unit": "°C"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Temperatura en °C",
+      "en": "Temperature in °C"
+     },
+     "unit": "°C",
+     "default": "25"
+    },
+    {
+     "id": "H",
+     "symbol": "H",
+     "label": {
+      "es": "Humedad relativa",
+      "en": "Relative humidity"
+     },
+     "unit": "%",
+     "default": "60"
+    }
+   ],
+   "keywords": "humedad condensación"
+  },
+  {
+   "id": "wind_chill",
+   "title": {
+    "es": "Sensación térmica por viento",
+    "en": "Wind chill"
+   },
+   "latex": "T=13.12+0.6215c-11.37{v}^{0.16}+0.3965c{v}^{0.16}",
+   "expression": "13.12+0.6215*c-11.37*v^0.16+0.3965*c*v^0.16",
+   "result": {
+    "symbol": "T",
+    "unit": "°C"
+   },
+   "fields": [
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Temperatura en °C",
+      "en": "Temperature in °C"
+     },
+     "unit": "°C",
+     "default": "0"
+    },
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad del viento",
+      "en": "Wind speed"
+     },
+     "unit": "km/h",
+     "default": "30"
+    }
+   ],
+   "keywords": "frío",
+   "note": {
+    "es": "Válida por debajo de 10 °C y con viento de más de 4,8 km/h.",
+    "en": "Valid below 10 °C and with wind above 4.8 km/h."
+   }
+  }
+ ]
+}

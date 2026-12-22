@@ -1,235 +1,1305 @@
 {
-  "schema": 1,
-  "subject": {
-    "id": "algebra",
-    "icon": "functions",
-    "title": {
-      "es": "Álgebra",
-      "en": "Algebra"
+ "schema": 1,
+ "subject": {
+  "id": "algebra",
+  "icon": "functions",
+  "title": {
+   "es": "Álgebra",
+   "en": "Algebra"
+  }
+ },
+ "formulas": [
+  {
+   "id": "quadratic_plus",
+   "title": {
+    "es": "Ecuación de segundo grado (raíz +)",
+    "en": "Quadratic formula (+ root)"
+   },
+   "latex": "x=\\frac{-b+\\sqrt{b^{2}-4ac}}{2a}",
+   "expression": "(-b+sqrt(b^2-4*a*c))/(2*a)",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-5"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente c",
+      "en": "Coefficient c"
+     },
+     "default": "6"
     }
+   ],
+   "note": {
+    "es": "Si b² − 4ac es negativo no hay soluciones reales.",
+    "en": "If b² − 4ac is negative there are no real solutions."
+   },
+   "keywords": "cuadrática raíces"
   },
-  "formulas": [
+  {
+   "id": "quadratic_minus",
+   "title": {
+    "es": "Ecuación de segundo grado (raíz −)",
+    "en": "Quadratic formula (− root)"
+   },
+   "latex": "x=\\frac{-b-\\sqrt{b^{2}-4ac}}{2a}",
+   "expression": "(-b-sqrt(b^2-4*a*c))/(2*a)",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
     {
-      "id": "quadratic_plus",
-      "title": {
-        "es": "Ecuación de segundo grado (raíz +)",
-        "en": "Quadratic formula (+ root)"
-      },
-      "latex": "x=\\frac{-b+\\sqrt{b^{2}-4ac}}{2a}",
-      "expression": "(-b+sqrt(b^2-4*a*c))/(2*a)",
-      "result": {
-        "symbol": "x",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Coeficiente a",
-            "en": "Coefficient a"
-          },
-          "default": "1"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Coeficiente b",
-            "en": "Coefficient b"
-          },
-          "default": "-5"
-        },
-        {
-          "id": "c",
-          "label": {
-            "es": "Coeficiente c",
-            "en": "Coefficient c"
-          },
-          "default": "6"
-        }
-      ],
-      "note": {
-        "es": "Si b² − 4ac es negativo no hay soluciones reales.",
-        "en": "If b² − 4ac is negative there are no real solutions."
-      }
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
     },
     {
-      "id": "quadratic_minus",
-      "title": {
-        "es": "Ecuación de segundo grado (raíz −)",
-        "en": "Quadratic formula (− root)"
-      },
-      "latex": "x=\\frac{-b-\\sqrt{b^{2}-4ac}}{2a}",
-      "expression": "(-b-sqrt(b^2-4*a*c))/(2*a)",
-      "result": {
-        "symbol": "x",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a",
-          "label": {
-            "es": "Coeficiente a",
-            "en": "Coefficient a"
-          },
-          "default": "1"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Coeficiente b",
-            "en": "Coefficient b"
-          },
-          "default": "-5"
-        },
-        {
-          "id": "c",
-          "label": {
-            "es": "Coeficiente c",
-            "en": "Coefficient c"
-          },
-          "default": "6"
-        }
-      ]
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-5"
     },
     {
-      "id": "arithmetic_sum",
-      "title": {
-        "es": "Suma de una progresión aritmética",
-        "en": "Sum of an arithmetic sequence"
-      },
-      "latex": "S_n=\\frac{n(a_1+a_n)}{2}",
-      "expression": "n*(a1+a2)/2",
-      "result": {
-        "symbol": "S",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "n",
-          "label": {
-            "es": "Número de términos",
-            "en": "Number of terms"
-          },
-          "default": "100"
-        },
-        {
-          "id": "a1",
-          "label": {
-            "es": "Primer término",
-            "en": "First term"
-          },
-          "default": "1"
-        },
-        {
-          "id": "a2",
-          "label": {
-            "es": "Último término",
-            "en": "Last term"
-          },
-          "default": "100"
-        }
-      ]
-    },
-    {
-      "id": "geometric_sum",
-      "title": {
-        "es": "Suma de una progresión geométrica",
-        "en": "Sum of a geometric sequence"
-      },
-      "latex": "S_n=a_1\\frac{r^{n}-1}{r-1}",
-      "expression": "a1*(r^n-1)/(r-1)",
-      "result": {
-        "symbol": "S",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "a1",
-          "label": {
-            "es": "Primer término",
-            "en": "First term"
-          },
-          "default": "1"
-        },
-        {
-          "id": "r",
-          "label": {
-            "es": "Razón (≠ 1)",
-            "en": "Ratio (≠ 1)"
-          },
-          "default": "2"
-        },
-        {
-          "id": "n",
-          "label": {
-            "es": "Número de términos",
-            "en": "Number of terms"
-          },
-          "default": "10"
-        }
-      ]
-    },
-    {
-      "id": "log_base",
-      "title": {
-        "es": "Cambio de base de un logaritmo",
-        "en": "Logarithm change of base"
-      },
-      "latex": "\\log_b x=\\frac{\\ln x}{\\ln b}",
-      "expression": "ln(x)/ln(b)",
-      "result": {
-        "symbol": "y",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "x",
-          "label": {
-            "es": "Número x",
-            "en": "Number x"
-          },
-          "default": "8"
-        },
-        {
-          "id": "b",
-          "label": {
-            "es": "Base b",
-            "en": "Base b"
-          },
-          "default": "2"
-        }
-      ]
-    },
-    {
-      "id": "combinations",
-      "title": {
-        "es": "Combinaciones",
-        "en": "Combinations"
-      },
-      "latex": "\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}",
-      "expression": "n!/(k!*(n-k)!)",
-      "result": {
-        "symbol": "C",
-        "unit": ""
-      },
-      "fields": [
-        {
-          "id": "n",
-          "label": {
-            "es": "Elementos n",
-            "en": "Items n"
-          },
-          "default": "10"
-        },
-        {
-          "id": "k",
-          "label": {
-            "es": "Elegidos k",
-            "en": "Chosen k"
-          },
-          "default": "3"
-        }
-      ]
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente c",
+      "en": "Coefficient c"
+     },
+     "default": "6"
     }
-  ]
+   ],
+   "keywords": "cuadrática raíces"
+  },
+  {
+   "id": "arithmetic_sum",
+   "title": {
+    "es": "Suma de una progresión aritmética",
+    "en": "Sum of an arithmetic sequence"
+   },
+   "latex": "S_n=\\frac{n(a_1+a_n)}{2}",
+   "expression": "n*(a1+a2)/2",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "100"
+    },
+    {
+     "id": "a1",
+     "symbol": "a₁",
+     "label": {
+      "es": "Primer término",
+      "en": "First term"
+     },
+     "default": "1"
+    },
+    {
+     "id": "a2",
+     "symbol": "aₙ",
+     "label": {
+      "es": "Último término",
+      "en": "Last term"
+     },
+     "default": "100"
+    }
+   ]
+  },
+  {
+   "id": "geometric_sum",
+   "title": {
+    "es": "Suma de una progresión geométrica",
+    "en": "Sum of a geometric sequence"
+   },
+   "latex": "S_n=a_1\\frac{r^{n}-1}{r-1}",
+   "expression": "a1*(r^n-1)/(r-1)",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a1",
+     "symbol": "a₁",
+     "label": {
+      "es": "Primer término",
+      "en": "First term"
+     },
+     "default": "1"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Razón (≠ 1)",
+      "en": "Ratio (≠ 1)"
+     },
+     "default": "2"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "log_base",
+   "title": {
+    "es": "Cambio de base de un logaritmo",
+    "en": "Logarithm change of base"
+   },
+   "latex": "\\log_b x=\\frac{\\ln x}{\\ln b}",
+   "expression": "ln(x)/ln(b)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Número x",
+      "en": "Number x"
+     },
+     "default": "8"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Base b",
+      "en": "Base b"
+     },
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "combinations",
+   "title": {
+    "es": "Combinaciones",
+    "en": "Combinations"
+   },
+   "latex": "\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}",
+   "expression": "n!/(k!*(n-k)!)",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Elementos n",
+      "en": "Items n"
+     },
+     "default": "10"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Elegidos k",
+      "en": "Chosen k"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "combinatoria lotería"
+  },
+  {
+   "id": "discriminant_of_a_quadratic",
+   "title": {
+    "es": "Discriminante de una ecuación de segundo grado",
+    "en": "Discriminant of a quadratic"
+   },
+   "latex": "\\Delta={b}^{2}-4ac",
+   "expression": "b^2-4*a*c",
+   "result": {
+    "symbol": "Δ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-6"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente c",
+      "en": "Coefficient c"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "vertex_of_a_parabola_x",
+   "title": {
+    "es": "Vértice de la parábola (x)",
+    "en": "Vertex of a parabola (x)"
+   },
+   "latex": "x=\\frac{-b}{2a}",
+   "expression": "-b/(2*a)",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-6"
+    }
+   ]
+  },
+  {
+   "id": "vertex_of_a_parabola_y",
+   "title": {
+    "es": "Vértice de la parábola (y)",
+    "en": "Vertex of a parabola (y)"
+   },
+   "latex": "y=c-\\frac{{b}^{2}}{4a}",
+   "expression": "c-b^2/(4*a)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-6"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente c",
+      "en": "Coefficient c"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "sum_of_the_roots_vieta",
+   "title": {
+    "es": "Suma de las raíces (Vieta)",
+    "en": "Sum of the roots (Vieta)"
+   },
+   "latex": "S=\\frac{-b}{a}",
+   "expression": "-b/a",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Coeficiente b",
+      "en": "Coefficient b"
+     },
+     "default": "-6"
+    }
+   ]
+  },
+  {
+   "id": "product_of_the_roots_vieta",
+   "title": {
+    "es": "Producto de las raíces (Vieta)",
+    "en": "Product of the roots (Vieta)"
+   },
+   "latex": "P=\\frac{c}{a}",
+   "expression": "c/a",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Coeficiente a",
+      "en": "Coefficient a"
+     },
+     "default": "1"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Coeficiente c",
+      "en": "Coefficient c"
+     },
+     "default": "5"
+    }
+   ]
+  },
+  {
+   "id": "general_term_of_an_arithmetic_sequence",
+   "title": {
+    "es": "Término general de una progresión aritmética",
+    "en": "General term of an arithmetic sequence"
+   },
+   "latex": "a_{n}=a_{1}+\\left(n-1\\right)d",
+   "expression": "a1+(n-1)*d",
+   "result": {
+    "symbol": "aₙ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a1",
+     "symbol": "a₁",
+     "label": {
+      "es": "Primer término",
+      "en": "First term"
+     },
+     "default": "2"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Diferencia",
+      "en": "Common difference"
+     },
+     "default": "3"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "general_term_of_a_geometric_sequence",
+   "title": {
+    "es": "Término general de una progresión geométrica",
+    "en": "General term of a geometric sequence"
+   },
+   "latex": "a_{n}=a_{1}{r}^{n-1}",
+   "expression": "a1*r^(n-1)",
+   "result": {
+    "symbol": "aₙ",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a1",
+     "symbol": "a₁",
+     "label": {
+      "es": "Primer término",
+      "en": "First term"
+     },
+     "default": "2"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Razón",
+      "en": "Common ratio"
+     },
+     "default": "0.5"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "sum_of_an_infinite_geometric_series",
+   "title": {
+    "es": "Suma de infinitos términos geométricos",
+    "en": "Sum of an infinite geometric series"
+   },
+   "latex": "S=\\frac{a_{1}}{1-r}",
+   "expression": "a1/(1-r)",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a1",
+     "symbol": "a₁",
+     "label": {
+      "es": "Primer término",
+      "en": "First term"
+     },
+     "default": "2"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Razón",
+      "en": "Common ratio"
+     },
+     "default": "0.5"
+    }
+   ],
+   "keywords": "serie",
+   "note": {
+    "es": "La razón tiene que estar entre −1 y 1.",
+    "en": "The ratio must be between −1 and 1."
+   }
+  },
+  {
+   "id": "sum_of_the_first_n_numbers",
+   "title": {
+    "es": "Suma de los primeros n números",
+    "en": "Sum of the first n numbers"
+   },
+   "latex": "S=\\frac{n\\left(n+1\\right)}{2}",
+   "expression": "n*(n+1)/2",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "gauss"
+  },
+  {
+   "id": "sum_of_the_first_n_odd_numbers",
+   "title": {
+    "es": "Suma de los primeros n impares",
+    "en": "Sum of the first n odd numbers"
+   },
+   "latex": "S={n}^{2}",
+   "expression": "n^2",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "sum_of_the_first_n_squares",
+   "title": {
+    "es": "Suma de los primeros n cuadrados",
+    "en": "Sum of the first n squares"
+   },
+   "latex": "S=\\frac{n\\left(n+1\\right)\\left(2n+1\\right)}{6}",
+   "expression": "n*(n+1)*(2*n+1)/6",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "sum_of_the_first_n_cubes",
+   "title": {
+    "es": "Suma de los primeros n cubos",
+    "en": "Sum of the first n cubes"
+   },
+   "latex": "S=\\left(\\frac{n\\left(n+1\\right)}{2}\\right)^{2}",
+   "expression": "(n*(n+1)/2)^2",
+   "result": {
+    "symbol": "S",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ]
+  },
+  {
+   "id": "permutations",
+   "title": {
+    "es": "Permutaciones",
+    "en": "Permutations"
+   },
+   "latex": "P=n!",
+   "expression": "n!",
+   "result": {
+    "symbol": "P",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Elementos",
+      "en": "Items"
+     },
+     "default": "5"
+    }
+   ],
+   "keywords": "factorial ordenar combinatoria"
+  },
+  {
+   "id": "permutations_of_k_items",
+   "title": {
+    "es": "Variaciones sin repetición",
+    "en": "Permutations of k items"
+   },
+   "latex": "V=\\frac{n!}{\\left(n-k\\right)!}",
+   "expression": "n!/(n-k)!",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Elementos",
+      "en": "Items"
+     },
+     "default": "5"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Elegidos",
+      "en": "Chosen"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "combinatoria"
+  },
+  {
+   "id": "permutations_with_repetition",
+   "title": {
+    "es": "Variaciones con repetición",
+    "en": "Permutations with repetition"
+   },
+   "latex": "V={n}^{k}",
+   "expression": "n^k",
+   "result": {
+    "symbol": "V",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Elementos",
+      "en": "Items"
+     },
+     "default": "5"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Elegidos",
+      "en": "Chosen"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "combinatoria contraseñas passwords"
+  },
+  {
+   "id": "combinations_with_repetition",
+   "title": {
+    "es": "Combinaciones con repetición",
+    "en": "Combinations with repetition"
+   },
+   "latex": "C=\\frac{\\left(n+k-1\\right)!}{k!\\,\\left(n-1\\right)!}",
+   "expression": "(n+k-1)!/(k!*(n-1)!)",
+   "result": {
+    "symbol": "C",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Elementos",
+      "en": "Items"
+     },
+     "default": "5"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Elegidos",
+      "en": "Chosen"
+     },
+     "default": "2"
+    }
+   ],
+   "keywords": "combinatoria"
+  },
+  {
+   "id": "direct_proportion",
+   "title": {
+    "es": "Regla de tres directa",
+    "en": "Direct proportion"
+   },
+   "latex": "x=\\frac{bc}{a}",
+   "expression": "b*c/a",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Número a",
+      "en": "Number a"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Número b",
+      "en": "Number b"
+     },
+     "default": "9"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Número c",
+      "en": "Number c"
+     },
+     "default": "6"
+    }
+   ],
+   "keywords": "proporcionalidad rule of three"
+  },
+  {
+   "id": "inverse_proportion",
+   "title": {
+    "es": "Regla de tres inversa",
+    "en": "Inverse proportion"
+   },
+   "latex": "x=\\frac{ab}{c}",
+   "expression": "a*b/c",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Número a",
+      "en": "Number a"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Número b",
+      "en": "Number b"
+     },
+     "default": "9"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Número c",
+      "en": "Number c"
+     },
+     "default": "6"
+    }
+   ],
+   "keywords": "proporcionalidad rule of three"
+  },
+  {
+   "id": "percentage_of_an_amount",
+   "title": {
+    "es": "Porcentaje de una cantidad",
+    "en": "Percentage of an amount"
+   },
+   "latex": "x=\\frac{pn}{100}",
+   "expression": "p*n/100",
+   "result": {
+    "symbol": "x",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Porcentaje",
+      "en": "Percentage"
+     },
+     "unit": "%",
+     "default": "15"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Cantidad",
+      "en": "Amount"
+     },
+     "default": "240"
+    }
+   ],
+   "keywords": "tanto por ciento"
+  },
+  {
+   "id": "what_percentage_is_a_part",
+   "title": {
+    "es": "Qué porcentaje es una parte",
+    "en": "What percentage is a part"
+   },
+   "latex": "p=\\frac{100a}{b}",
+   "expression": "100*a/b",
+   "result": {
+    "symbol": "p",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Parte",
+      "en": "Part"
+     },
+     "default": "30"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Total",
+      "en": "Total"
+     },
+     "default": "120"
+    }
+   ],
+   "keywords": "tanto por ciento"
+  },
+  {
+   "id": "geometric_mean_of_two_numbers",
+   "title": {
+    "es": "Media geométrica de dos números",
+    "en": "Geometric mean of two numbers"
+   },
+   "latex": "G=\\sqrt{ab}",
+   "expression": "sqrt(a*b)",
+   "result": {
+    "symbol": "G",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Número a",
+      "en": "Number a"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Número b",
+      "en": "Number b"
+     },
+     "default": "9"
+    }
+   ]
+  },
+  {
+   "id": "harmonic_mean_of_two_numbers",
+   "title": {
+    "es": "Media armónica de dos números",
+    "en": "Harmonic mean of two numbers"
+   },
+   "latex": "H=\\frac{2ab}{a+b}",
+   "expression": "2*a*b/(a+b)",
+   "result": {
+    "symbol": "H",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Número a",
+      "en": "Number a"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Número b",
+      "en": "Number b"
+     },
+     "default": "9"
+    }
+   ]
+  },
+  {
+   "id": "22_determinant",
+   "title": {
+    "es": "Determinante 2×2",
+    "en": "2×2 determinant"
+   },
+   "latex": "D=ad-bc",
+   "expression": "a*d-b*c",
+   "result": {
+    "symbol": "D",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Número a",
+      "en": "Number a"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Número b",
+      "en": "Number b"
+     },
+     "default": "9"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Número c",
+      "en": "Number c"
+     },
+     "default": "6"
+    },
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Número d",
+      "en": "Number d"
+     },
+     "default": "3"
+    }
+   ],
+   "keywords": "matriz matrix"
+  },
+  {
+   "id": "33_determinant_sarrus",
+   "title": {
+    "es": "Determinante 3×3 (Sarrus)",
+    "en": "3×3 determinant (Sarrus)"
+   },
+   "latex": "D=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{12}a_{21}a_{33}-a_{11}a_{23}a_{32}",
+   "expression": "a1*b2*c3+a2*b3*c1+a3*b1*c2-a3*b2*c1-a2*b1*c3-a1*b3*c2",
+   "result": {
+    "symbol": "D",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a1",
+     "symbol": "a₁₁",
+     "label": {
+      "es": "Fila 1, columna 1",
+      "en": "Row 1, column 1"
+     },
+     "default": "2"
+    },
+    {
+     "id": "a2",
+     "symbol": "a₁₂",
+     "label": {
+      "es": "Fila 1, columna 2",
+      "en": "Row 1, column 2"
+     },
+     "default": "1"
+    },
+    {
+     "id": "a3",
+     "symbol": "a₁₃",
+     "label": {
+      "es": "Fila 1, columna 3",
+      "en": "Row 1, column 3"
+     },
+     "default": "3"
+    },
+    {
+     "id": "b1",
+     "symbol": "a₂₁",
+     "label": {
+      "es": "Fila 2, columna 1",
+      "en": "Row 2, column 1"
+     },
+     "default": "0"
+    },
+    {
+     "id": "b2",
+     "symbol": "a₂₂",
+     "label": {
+      "es": "Fila 2, columna 2",
+      "en": "Row 2, column 2"
+     },
+     "default": "4"
+    },
+    {
+     "id": "b3",
+     "symbol": "a₂₃",
+     "label": {
+      "es": "Fila 2, columna 3",
+      "en": "Row 2, column 3"
+     },
+     "default": "1"
+    },
+    {
+     "id": "c1",
+     "symbol": "a₃₁",
+     "label": {
+      "es": "Fila 3, columna 1",
+      "en": "Row 3, column 1"
+     },
+     "default": "5"
+    },
+    {
+     "id": "c2",
+     "symbol": "a₃₂",
+     "label": {
+      "es": "Fila 3, columna 2",
+      "en": "Row 3, column 2"
+     },
+     "default": "2"
+    },
+    {
+     "id": "c3",
+     "symbol": "a₃₃",
+     "label": {
+      "es": "Fila 3, columna 3",
+      "en": "Row 3, column 3"
+     },
+     "default": "6"
+    }
+   ],
+   "keywords": "matriz matrix"
+  },
+  {
+   "id": "exponential_growth",
+   "title": {
+    "es": "Crecimiento exponencial",
+    "en": "Exponential growth"
+   },
+   "latex": "N=a{e}^{kt}",
+   "expression": "a*e^(k*t)",
+   "result": {
+    "symbol": "N",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Valor inicial",
+      "en": "Initial value"
+     },
+     "default": "100"
+    },
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Tasa de crecimiento",
+      "en": "Growth rate"
+     },
+     "default": "0.05"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Tiempo",
+      "en": "Time"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "población population bacterias"
+  },
+  {
+   "id": "doubling_time",
+   "title": {
+    "es": "Tiempo de duplicación",
+    "en": "Doubling time"
+   },
+   "latex": "T=\\frac{\\ln\\left(2\\right)}{k}",
+   "expression": "ln(2)/k",
+   "result": {
+    "symbol": "T",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "k",
+     "symbol": "k",
+     "label": {
+      "es": "Tasa de crecimiento",
+      "en": "Growth rate"
+     },
+     "default": "0.05"
+    }
+   ]
+  },
+  {
+   "id": "linear_interpolation",
+   "title": {
+    "es": "Interpolación lineal",
+    "en": "Linear interpolation"
+   },
+   "latex": "y=y_{1}+\\frac{\\left(x-x_{1}\\right)\\left(y_{2}-y_{1}\\right)}{x_{2}-x_{1}}",
+   "expression": "y1+(x-x1)*(y2-y1)/(x2-x1)",
+   "result": {
+    "symbol": "y",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "x",
+     "symbol": "x",
+     "label": {
+      "es": "Valor x",
+      "en": "Value x"
+     },
+     "default": "2.5"
+    },
+    {
+     "id": "x1",
+     "symbol": "x₁",
+     "label": {
+      "es": "x₁",
+      "en": "x₁"
+     },
+     "default": "2"
+    },
+    {
+     "id": "y1",
+     "symbol": "y₁",
+     "label": {
+      "es": "y₁",
+      "en": "y₁"
+     },
+     "default": "10"
+    },
+    {
+     "id": "x2",
+     "symbol": "x₂",
+     "label": {
+      "es": "x₂",
+      "en": "x₂"
+     },
+     "default": "3"
+    },
+    {
+     "id": "y2",
+     "symbol": "y₂",
+     "label": {
+      "es": "y₂",
+      "en": "y₂"
+     },
+     "default": "14"
+    }
+   ]
+  },
+  {
+   "id": "fibonacci_number_binet",
+   "title": {
+    "es": "Número de Fibonacci (Binet)",
+    "en": "Fibonacci number (Binet)"
+   },
+   "latex": "F=\\frac{\\left(\\frac{1+\\sqrt{5}}{2}\\right)^{n}-\\left(\\frac{1-\\sqrt{5}}{2}\\right)^{n}}{\\sqrt{5}}",
+   "expression": "(((1+sqrt(5))/2)^n-((1-sqrt(5))/2)^n)/sqrt(5)",
+   "result": {
+    "symbol": "F",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de términos",
+      "en": "Number of terms"
+     },
+     "default": "10"
+    }
+   ],
+   "keywords": "áurea golden"
+  }
+ ]
 }

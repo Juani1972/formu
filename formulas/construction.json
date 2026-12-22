@@ -1,0 +1,999 @@
+{
+ "schema": 1,
+ "subject": {
+  "id": "construction",
+  "icon": "construction",
+  "title": {
+   "es": "Construcción e ingeniería",
+   "en": "Construction and engineering"
+  }
+ },
+ "formulas": [
+  {
+   "id": "concrete_volume_for_a_slab",
+   "title": {
+    "es": "Volumen de hormigón de una losa",
+    "en": "Concrete volume for a slab"
+   },
+   "latex": "V=Lwh",
+   "expression": "l*w*h",
+   "result": {
+    "symbol": "V",
+    "unit": "m³"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    },
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Anchura",
+      "en": "Width"
+     },
+     "unit": "m",
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura o espesor",
+      "en": "Height or thickness"
+     },
+     "unit": "m",
+     "default": "0.15"
+    }
+   ],
+   "keywords": "cemento obra"
+  },
+  {
+   "id": "wall_area_of_a_room",
+   "title": {
+    "es": "Superficie de las paredes de una habitación",
+    "en": "Wall area of a room"
+   },
+   "latex": "S=2\\left(L+w\\right)h",
+   "expression": "2*(l+w)*h",
+   "result": {
+    "symbol": "S",
+    "unit": "m²"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    },
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Anchura",
+      "en": "Width"
+     },
+     "unit": "m",
+     "default": "3"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura de la pared",
+      "en": "Wall height"
+     },
+     "unit": "m",
+     "default": "2.5"
+    }
+   ],
+   "keywords": "pintar"
+  },
+  {
+   "id": "liters_of_paint",
+   "title": {
+    "es": "Litros de pintura",
+    "en": "Liters of paint"
+   },
+   "latex": "V=\\frac{Sn}{r}",
+   "expression": "S*n/r",
+   "result": {
+    "symbol": "V",
+    "unit": "L"
+   },
+   "fields": [
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "20"
+    },
+    {
+     "id": "n",
+     "symbol": "n",
+     "label": {
+      "es": "Número de manos",
+      "en": "Number of coats"
+     },
+     "default": "2"
+    },
+    {
+     "id": "r",
+     "symbol": "r",
+     "label": {
+      "es": "Rendimiento de la pintura",
+      "en": "Paint coverage"
+     },
+     "unit": "m²/L",
+     "default": "10"
+    }
+   ],
+   "keywords": "pintar pared"
+  },
+  {
+   "id": "number_of_tiles",
+   "title": {
+    "es": "Número de baldosas",
+    "en": "Number of tiles"
+   },
+   "latex": "N=\\frac{S\\left(1+\\frac{p}{100}\\right)}{ab}",
+   "expression": "S*(1+p/100)/(a*b)",
+   "result": {
+    "symbol": "N",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie",
+      "en": "Area"
+     },
+     "unit": "m²",
+     "default": "20"
+    },
+    {
+     "id": "p",
+     "symbol": "p",
+     "label": {
+      "es": "Desperdicio",
+      "en": "Waste"
+     },
+     "unit": "%",
+     "default": "10"
+    },
+    {
+     "id": "a",
+     "symbol": "a",
+     "label": {
+      "es": "Largo de la baldosa",
+      "en": "Tile length"
+     },
+     "unit": "m",
+     "default": "0.6"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Ancho de la baldosa",
+      "en": "Tile width"
+     },
+     "unit": "m",
+     "default": "0.3"
+    }
+   ],
+   "keywords": "azulejos suelo alicatar"
+  },
+  {
+   "id": "number_of_steps",
+   "title": {
+    "es": "Número de peldaños",
+    "en": "Number of steps"
+   },
+   "latex": "N=\\frac{H}{c}",
+   "expression": "H/c",
+   "result": {
+    "symbol": "N",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "H",
+     "symbol": "H",
+     "label": {
+      "es": "Altura total de la escalera",
+      "en": "Total stair height"
+     },
+     "unit": "m",
+     "default": "2.8"
+    },
+    {
+     "id": "c",
+     "symbol": "c",
+     "label": {
+      "es": "Altura de cada peldaño",
+      "en": "Riser height"
+     },
+     "unit": "m",
+     "default": "0.175"
+    }
+   ],
+   "keywords": "escalera stairs"
+  },
+  {
+   "id": "stair_comfort_blondel",
+   "title": {
+    "es": "Comodidad de una escalera (Blondel)",
+    "en": "Stair comfort (Blondel)"
+   },
+   "latex": "B=2h+t",
+   "expression": "2*h+t",
+   "result": {
+    "symbol": "B",
+    "unit": "cm"
+   },
+   "fields": [
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura del peldaño",
+      "en": "Riser height"
+     },
+     "unit": "cm",
+     "default": "17.5"
+    },
+    {
+     "id": "t",
+     "symbol": "t",
+     "label": {
+      "es": "Huella del peldaño",
+      "en": "Tread depth"
+     },
+     "unit": "cm",
+     "default": "28"
+    }
+   ],
+   "keywords": "peldaño huella",
+   "note": {
+    "es": "Cómoda entre 63 y 65 cm.",
+    "en": "Comfortable between 63 and 65 cm."
+   }
+  },
+  {
+   "id": "ramp_slope",
+   "title": {
+    "es": "Pendiente de una rampa",
+    "en": "Ramp slope"
+   },
+   "latex": "p=\\frac{100d}{q}",
+   "expression": "100*d/q",
+   "result": {
+    "symbol": "p",
+    "unit": "%"
+   },
+   "fields": [
+    {
+     "id": "d",
+     "symbol": "d",
+     "label": {
+      "es": "Desnivel",
+      "en": "Rise"
+     },
+     "unit": "m",
+     "default": "0.5"
+    },
+    {
+     "id": "q",
+     "symbol": "q",
+     "label": {
+      "es": "Longitud horizontal",
+      "en": "Horizontal length"
+     },
+     "unit": "m",
+     "default": "6"
+    }
+   ],
+   "keywords": "accesibilidad"
+  },
+  {
+   "id": "weight_of_a_round_bar",
+   "title": {
+    "es": "Peso de una barra redonda",
+    "en": "Weight of a round bar"
+   },
+   "latex": "m=\\frac{\\pi {D}^{2}L\\rho }{4}",
+   "expression": "pi*D^2*l*m/4",
+   "result": {
+    "symbol": "m",
+    "unit": "kg"
+   },
+   "fields": [
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Diámetro",
+      "en": "Diameter"
+     },
+     "unit": "m",
+     "default": "0.012"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    },
+    {
+     "id": "m",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del material",
+      "en": "Material density"
+     },
+     "unit": "kg/m³",
+     "default": "7850"
+    }
+   ],
+   "keywords": "acero steel varilla"
+  },
+  {
+   "id": "weight_of_a_sheet",
+   "title": {
+    "es": "Peso de una chapa",
+    "en": "Weight of a sheet"
+   },
+   "latex": "m=Lwh\\rho ",
+   "expression": "l*w*h*m",
+   "result": {
+    "symbol": "m",
+    "unit": "kg"
+   },
+   "fields": [
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "2"
+    },
+    {
+     "id": "w",
+     "symbol": "w",
+     "label": {
+      "es": "Anchura",
+      "en": "Width"
+     },
+     "unit": "m",
+     "default": "1"
+    },
+    {
+     "id": "h",
+     "symbol": "h",
+     "label": {
+      "es": "Altura o espesor",
+      "en": "Height or thickness"
+     },
+     "unit": "m",
+     "default": "0.003"
+    },
+    {
+     "id": "m",
+     "symbol": "ρ",
+     "label": {
+      "es": "Densidad del material",
+      "en": "Material density"
+     },
+     "unit": "kg/m³",
+     "default": "7850"
+    }
+   ],
+   "keywords": "acero steel"
+  },
+  {
+   "id": "mechanical_stress",
+   "title": {
+    "es": "Tensión mecánica",
+    "en": "Mechanical stress"
+   },
+   "latex": "\\sigma=\\frac{F}{A}",
+   "expression": "F/A",
+   "result": {
+    "symbol": "σ",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "F",
+     "symbol": "F",
+     "label": {
+      "es": "Fuerza",
+      "en": "Force"
+     },
+     "unit": "N",
+     "default": "10000"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Sección",
+      "en": "Cross-section"
+     },
+     "unit": "m²",
+     "default": "0.0001"
+    }
+   ],
+   "keywords": "esfuerzo"
+  },
+  {
+   "id": "strain",
+   "title": {
+    "es": "Deformación unitaria",
+    "en": "Strain"
+   },
+   "latex": "\\varepsilon=\\frac{\\Delta  L}{L_{0}}",
+   "expression": "j1/L0",
+   "result": {
+    "symbol": "ε",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "j1",
+     "symbol": "ΔL",
+     "label": {
+      "es": "Alargamiento",
+      "en": "Elongation"
+     },
+     "unit": "m",
+     "default": "0.001"
+    },
+    {
+     "id": "L0",
+     "symbol": "L₀",
+     "label": {
+      "es": "Longitud inicial",
+      "en": "Original length"
+     },
+     "unit": "m",
+     "default": "2"
+    }
+   ]
+  },
+  {
+   "id": "elongation_of_a_bar",
+   "title": {
+    "es": "Alargamiento de una barra",
+    "en": "Elongation of a bar"
+   },
+   "latex": "\\Delta  L=\\frac{FL}{AE}",
+   "expression": "F*l/(A*E)",
+   "result": {
+    "symbol": "ΔL",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "F",
+     "symbol": "F",
+     "label": {
+      "es": "Fuerza",
+      "en": "Force"
+     },
+     "unit": "N",
+     "default": "10000"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    },
+    {
+     "id": "A",
+     "symbol": "A",
+     "label": {
+      "es": "Sección",
+      "en": "Cross-section"
+     },
+     "unit": "m²",
+     "default": "0.0001"
+    },
+    {
+     "id": "E",
+     "symbol": "E",
+     "label": {
+      "es": "Módulo de Young",
+      "en": "Young’s modulus"
+     },
+     "unit": "Pa",
+     "default": "2.1E11"
+    }
+   ],
+   "keywords": "hooke young"
+  },
+  {
+   "id": "safety_factor",
+   "title": {
+    "es": "Coeficiente de seguridad",
+    "en": "Safety factor"
+   },
+   "latex": "n=\\frac{R}{\\sigma }",
+   "expression": "R/s",
+   "result": {
+    "symbol": "n",
+    "unit": ""
+   },
+   "fields": [
+    {
+     "id": "R",
+     "symbol": "R",
+     "label": {
+      "es": "Resistencia del material",
+      "en": "Material strength"
+     },
+     "unit": "Pa",
+     "default": "2.5E8"
+    },
+    {
+     "id": "s",
+     "symbol": "σ",
+     "label": {
+      "es": "Tensión de trabajo",
+      "en": "Working stress"
+     },
+     "unit": "Pa",
+     "default": "1E8"
+    }
+   ]
+  },
+  {
+   "id": "second_moment_of_area_of_a_rectangle",
+   "title": {
+    "es": "Momento de inercia de una sección rectangular",
+    "en": "Second moment of area of a rectangle"
+   },
+   "latex": "I=\\frac{b{h}^{3}}{12}",
+   "expression": "b*k^3/12",
+   "result": {
+    "symbol": "I",
+    "unit": "m⁴"
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Ancho de la sección",
+      "en": "Section width"
+     },
+     "unit": "m",
+     "default": "0.1"
+    },
+    {
+     "id": "k",
+     "symbol": "h",
+     "label": {
+      "es": "Canto de la sección",
+      "en": "Section depth"
+     },
+     "unit": "m",
+     "default": "0.2"
+    }
+   ],
+   "keywords": "viga beam"
+  },
+  {
+   "id": "section_modulus_of_a_rectangle",
+   "title": {
+    "es": "Módulo resistente de una sección rectangular",
+    "en": "Section modulus of a rectangle"
+   },
+   "latex": "W=\\frac{b{h}^{2}}{6}",
+   "expression": "b*k^2/6",
+   "result": {
+    "symbol": "W",
+    "unit": "m³"
+   },
+   "fields": [
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Ancho de la sección",
+      "en": "Section width"
+     },
+     "unit": "m",
+     "default": "0.1"
+    },
+    {
+     "id": "k",
+     "symbol": "h",
+     "label": {
+      "es": "Canto de la sección",
+      "en": "Section depth"
+     },
+     "unit": "m",
+     "default": "0.2"
+    }
+   ],
+   "keywords": "viga beam"
+  },
+  {
+   "id": "maximum_moment_in_a_simply_supported_beam",
+   "title": {
+    "es": "Momento máximo en una viga apoyada",
+    "en": "Maximum moment in a simply supported beam"
+   },
+   "latex": "M=\\frac{q{L}^{2}}{8}",
+   "expression": "Q*l^2/8",
+   "result": {
+    "symbol": "M",
+    "unit": "N·m"
+   },
+   "fields": [
+    {
+     "id": "Q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga repartida",
+      "en": "Distributed load"
+     },
+     "unit": "N/m",
+     "default": "5000"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    }
+   ],
+   "keywords": "flexión beam"
+  },
+  {
+   "id": "deflection_of_a_simply_supported_beam",
+   "title": {
+    "es": "Flecha de una viga apoyada",
+    "en": "Deflection of a simply supported beam"
+   },
+   "latex": "f=\\frac{5q{L}^{4}}{384EI}",
+   "expression": "5*Q*l^4/(384*E*I)",
+   "result": {
+    "symbol": "f",
+    "unit": "m"
+   },
+   "fields": [
+    {
+     "id": "Q",
+     "symbol": "q",
+     "label": {
+      "es": "Carga repartida",
+      "en": "Distributed load"
+     },
+     "unit": "N/m",
+     "default": "5000"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    },
+    {
+     "id": "E",
+     "symbol": "E",
+     "label": {
+      "es": "Módulo de Young",
+      "en": "Young’s modulus"
+     },
+     "unit": "Pa",
+     "default": "2.1E11"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Momento de inercia de la sección",
+      "en": "Second moment of area"
+     },
+     "unit": "m⁴",
+     "default": "0.00001"
+    }
+   ],
+   "keywords": "flexión beam"
+  },
+  {
+   "id": "bending_stress",
+   "title": {
+    "es": "Tensión por flexión",
+    "en": "Bending stress"
+   },
+   "latex": "\\sigma=\\frac{6M}{b{h}^{2}}",
+   "expression": "6*M/(b*k^2)",
+   "result": {
+    "symbol": "σ",
+    "unit": "Pa"
+   },
+   "fields": [
+    {
+     "id": "M",
+     "symbol": "M",
+     "label": {
+      "es": "Momento flector",
+      "en": "Bending moment"
+     },
+     "unit": "N·m",
+     "default": "10000"
+    },
+    {
+     "id": "b",
+     "symbol": "b",
+     "label": {
+      "es": "Ancho de la sección",
+      "en": "Section width"
+     },
+     "unit": "m",
+     "default": "0.1"
+    },
+    {
+     "id": "k",
+     "symbol": "h",
+     "label": {
+      "es": "Canto de la sección",
+      "en": "Section depth"
+     },
+     "unit": "m",
+     "default": "0.2"
+    }
+   ],
+   "keywords": "viga beam"
+  },
+  {
+   "id": "critical_buckling_load_euler",
+   "title": {
+    "es": "Carga crítica de pandeo (Euler)",
+    "en": "Critical buckling load (Euler)"
+   },
+   "latex": "P=\\frac{{\\pi }^{2}EI}{\\left(KL\\right)^{2}}",
+   "expression": "pi^2*E*I/(K*l)^2",
+   "result": {
+    "symbol": "P",
+    "unit": "N"
+   },
+   "fields": [
+    {
+     "id": "E",
+     "symbol": "E",
+     "label": {
+      "es": "Módulo de Young",
+      "en": "Young’s modulus"
+     },
+     "unit": "Pa",
+     "default": "2.1E11"
+    },
+    {
+     "id": "I",
+     "symbol": "I",
+     "label": {
+      "es": "Momento de inercia de la sección",
+      "en": "Second moment of area"
+     },
+     "unit": "m⁴",
+     "default": "0.00001"
+    },
+    {
+     "id": "K",
+     "symbol": "K",
+     "label": {
+      "es": "Factor de longitud efectiva",
+      "en": "Effective length factor"
+     },
+     "default": "1"
+    },
+    {
+     "id": "l",
+     "symbol": "L",
+     "label": {
+      "es": "Longitud",
+      "en": "Length"
+     },
+     "unit": "m",
+     "default": "5"
+    }
+   ],
+   "keywords": "columna pilar"
+  },
+  {
+   "id": "gear_speed",
+   "title": {
+    "es": "Velocidad de un engranaje",
+    "en": "Gear speed"
+   },
+   "latex": "n_{2}=\\frac{n_{1}z_{1}}{z_{2}}",
+   "expression": "n1*z1/z2",
+   "result": {
+    "symbol": "n₂",
+    "unit": "rpm"
+   },
+   "fields": [
+    {
+     "id": "n1",
+     "symbol": "n₁",
+     "label": {
+      "es": "Velocidad del piñón",
+      "en": "Driver speed"
+     },
+     "unit": "rpm",
+     "default": "1500"
+    },
+    {
+     "id": "z1",
+     "symbol": "z₁",
+     "label": {
+      "es": "Dientes del piñón",
+      "en": "Driver teeth"
+     },
+     "default": "20"
+    },
+    {
+     "id": "z2",
+     "symbol": "z₂",
+     "label": {
+      "es": "Dientes de la rueda",
+      "en": "Driven teeth"
+     },
+     "default": "60"
+    }
+   ],
+   "keywords": "transmisión"
+  },
+  {
+   "id": "torque_from_power",
+   "title": {
+    "es": "Par motor a partir de la potencia",
+    "en": "Torque from power"
+   },
+   "latex": "M=\\frac{60P}{2\\pi N}",
+   "expression": "60*P/(2*pi*N)",
+   "result": {
+    "symbol": "M",
+    "unit": "N·m"
+   },
+   "fields": [
+    {
+     "id": "P",
+     "symbol": "P",
+     "label": {
+      "es": "Potencia",
+      "en": "Power"
+     },
+     "unit": "W",
+     "default": "5000"
+    },
+    {
+     "id": "N",
+     "symbol": "N",
+     "label": {
+      "es": "Velocidad de giro",
+      "en": "Rotation speed"
+     },
+     "unit": "rpm",
+     "default": "1500"
+    }
+   ],
+   "keywords": "motor"
+  },
+  {
+   "id": "spindle_speed",
+   "title": {
+    "es": "Velocidad de giro para mecanizar",
+    "en": "Spindle speed"
+   },
+   "latex": "N=\\frac{1000v}{\\pi D}",
+   "expression": "1000*v/(pi*D)",
+   "result": {
+    "symbol": "N",
+    "unit": "rpm"
+   },
+   "fields": [
+    {
+     "id": "v",
+     "symbol": "v",
+     "label": {
+      "es": "Velocidad de corte",
+      "en": "Cutting speed"
+     },
+     "unit": "m/min",
+     "default": "30"
+    },
+    {
+     "id": "D",
+     "symbol": "D",
+     "label": {
+      "es": "Diámetro de la broca o pieza",
+      "en": "Drill or workpiece diameter"
+     },
+     "unit": "mm",
+     "default": "10"
+    }
+   ],
+   "keywords": "taladro torno fresadora"
+  },
+  {
+   "id": "heating_power_for_a_room",
+   "title": {
+    "es": "Potencia de calefacción de una habitación",
+    "en": "Heating power for a room"
+   },
+   "latex": "P=Sj",
+   "expression": "S*j",
+   "result": {
+    "symbol": "P",
+    "unit": "W"
+   },
+   "fields": [
+    {
+     "id": "S",
+     "symbol": "S",
+     "label": {
+      "es": "Superficie de la habitación",
+      "en": "Room area"
+     },
+     "unit": "m²",
+     "default": "20"
+    },
+    {
+     "id": "j",
+     "symbol": "j",
+     "label": {
+      "es": "Potencia por metro cuadrado",
+      "en": "Power per square meter"
+     },
+     "unit": "W/m²",
+     "default": "100"
+    }
+   ],
+   "keywords": "radiador aire acondicionado"
+  }
+ ]
+}
