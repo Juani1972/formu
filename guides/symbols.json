@@ -20,7 +20,17 @@
     "bg": "Интеграл: непрекъсната сума; с граници е лицето между кривата и оста.",
     "pl": "Całka: ciągła suma; z granicami to pole między krzywą a osią.",
     "cs": "Integrál: spojitý součet; s mezemi obsah mezi křivkou a osou.",
-    "sk": "Integrál: spojitý súčet; s hranicami obsah medzi krivkou a osou."
+    "sk": "Integrál: spojitý súčet; s hranicami obsah medzi krivkou a osou.",
+    "hr": "Integral: neprekidni zbroj; s granicama površina između krivulje i osi.",
+    "sr": "Интеграл: непрекидни збир; са границама површина између криве и осе.",
+    "ro": "Integrală: sumă continuă; cu limite, aria dintre curbă și axă.",
+    "hu": "Integrál: folytonos összeg; határokkal a görbe és a tengely közti terület.",
+    "fi": "Integraali: jatkuva summa; rajojen kanssa käyrän ja akselin välinen pinta-ala.",
+    "el": "Ολοκλήρωμα: συνεχές άθροισμα· με όρια, το εμβαδόν μεταξύ καμπύλης και άξονα.",
+    "tr": "İntegral: sürekli toplam; sınırlarla, eğri ile eksen arasındaki alan.",
+    "id": "Integral: jumlah kontinu; dengan batas, luas antara kurva dan sumbu.",
+    "hi": "समाकल: सतत योग; सीमाओं के साथ, वक्र और अक्ष के बीच का क्षेत्रफल।",
+    "th": "ปริพันธ์: ผลรวมต่อเนื่อง เมื่อมีขอบเขตคือพื้นที่ระหว่างเส้นโค้งกับแกน"
    }
   },
   {
@@ -42,7 +52,17 @@
     "bg": "Производна: наклонът на кривата във всяка точка.",
     "pl": "Pochodna: nachylenie krzywej w każdym punkcie.",
     "cs": "Derivace: sklon křivky v každém bodě.",
-    "sk": "Derivácia: sklon krivky v každom bode."
+    "sk": "Derivácia: sklon krivky v každom bode.",
+    "hr": "Derivacija: nagib krivulje u svakoj točki.",
+    "sr": "Извод: нагиб криве у свакој тачки.",
+    "ro": "Derivată: panta curbei în fiecare punct.",
+    "hu": "Derivált: a görbe meredeksége minden pontban.",
+    "fi": "Derivaatta: käyrän kulmakerroin kussakin pisteessä.",
+    "el": "Παράγωγος: η κλίση της καμπύλης σε κάθε σημείο.",
+    "tr": "Türev: eğrinin her noktadaki eğimi.",
+    "id": "Turunan: gradien kurva di setiap titik.",
+    "hi": "अवकलज: हर बिंदु पर वक्र की ढाल।",
+    "th": "อนุพันธ์: ความชันของเส้นโค้งที่แต่ละจุด"
    }
   },
   {
@@ -64,7 +84,17 @@
     "bg": "Квадратен корен. Отрицателните числа нямат реален квадратен корен.",
     "pl": "Pierwiastek kwadratowy. Liczby ujemne nie mają pierwiastka rzeczywistego.",
     "cs": "Druhá odmocnina. Záporná čísla nemají reálnou odmocninu.",
-    "sk": "Druhá odmocnina. Záporné čísla nemajú reálnu odmocninu."
+    "sk": "Druhá odmocnina. Záporné čísla nemajú reálnu odmocninu.",
+    "hr": "Kvadratni korijen. Negativni brojevi nemaju realni korijen.",
+    "sr": "Квадратни корен. Негативни бројеви немају реалан корен.",
+    "ro": "Rădăcină pătrată. Numerele negative nu au rădăcină pătrată reală.",
+    "hu": "Négyzetgyök. Negatív számnak nincs valós négyzetgyöke.",
+    "fi": "Neliöjuuri. Negatiivisilla luvuilla ei ole reaalista neliöjuurta.",
+    "el": "Τετραγωνική ρίζα. Οι αρνητικοί αριθμοί δεν έχουν πραγματική τετραγωνική ρίζα.",
+    "tr": "Karekök. Negatif sayıların gerçek karekökü yoktur.",
+    "id": "Akar kuadrat. Bilangan negatif tidak punya akar kuadrat real.",
+    "hi": "वर्गमूल। ऋणात्मक संख्याओं का वास्तविक वर्गमूल नहीं होता।",
+    "th": "รากที่สอง จำนวนลบไม่มีรากที่สองจริง"
    }
   },
   {
@@ -86,7 +116,17 @@
     "bg": "Степен: 2^3 е 8. Слагай отрицателните показатели в скоби.",
     "pl": "Potęga: 2^3 to 8. Ujemne wykładniki bierz w nawias.",
     "cs": "Mocnina: 2^3 je 8. Záporné exponenty dávej do závorek.",
-    "sk": "Mocnina: 2^3 je 8. Záporné exponenty dávaj do zátvoriek."
+    "sk": "Mocnina: 2^3 je 8. Záporné exponenty dávaj do zátvoriek.",
+    "hr": "Potencija: 2^3 je 8. Negativne eksponente stavi u zagrade.",
+    "sr": "Степен: 2^3 је 8. Негативне изложиоце стави у заграде.",
+    "ro": "Putere: 2^3 este 8. Pune exponenții negativi în paranteze.",
+    "hu": "Hatvány: 2^3 értéke 8. A negatív kitevőt tedd zárójelbe.",
+    "fi": "Potenssi: 2^3 on 8. Kirjoita negatiiviset eksponentit sulkeisiin.",
+    "el": "Δύναμη: 2^3 είναι 8. Βάλε τους αρνητικούς εκθέτες σε παρένθεση.",
+    "tr": "Kuvvet: 2^3, 8 eder. Negatif üsleri parantez içine al.",
+    "id": "Pangkat: 2^3 adalah 8. Tulis pangkat negatif dalam tanda kurung.",
+    "hi": "घात: 2^3 यानी 8। ऋणात्मक घातांक कोष्ठक में लिखें।",
+    "th": "ยกกำลัง: 2^3 คือ 8 ใส่เลขชี้กำลังที่เป็นลบไว้ในวงเล็บ"
    }
   },
   {
@@ -108,7 +148,17 @@
     "bg": "Числото пи: 3,14159…",
     "pl": "Liczba pi: 3,14159…",
     "cs": "Číslo pí: 3,14159…",
-    "sk": "Číslo pí: 3,14159…"
+    "sk": "Číslo pí: 3,14159…",
+    "hr": "Broj pi: 3,14159…",
+    "sr": "Број пи: 3,14159…",
+    "ro": "Numărul pi: 3,14159…",
+    "hu": "A pi szám: 3,14159…",
+    "fi": "Luku pii: 3,14159…",
+    "el": "Ο αριθμός π: 3,14159…",
+    "tr": "Pi sayısı: 3,14159…",
+    "id": "Bilangan pi: 3,14159…",
+    "hi": "संख्या पाई: 3.14159…",
+    "th": "จำนวนพาย: 3.14159…"
    }
   },
   {
@@ -130,7 +180,17 @@
     "bg": "Числото e, основа на натуралните логаритми: 2,71828…",
     "pl": "Liczba e, podstawa logarytmów naturalnych: 2,71828…",
     "cs": "Číslo e, základ přirozených logaritmů: 2,71828…",
-    "sk": "Číslo e, základ prirodzených logaritmov: 2,71828…"
+    "sk": "Číslo e, základ prirodzených logaritmov: 2,71828…",
+    "hr": "Broj e, baza prirodnih logaritama: 2,71828…",
+    "sr": "Број e, основа природних логаритама: 2,71828…",
+    "ro": "Numărul e, baza logaritmilor naturali: 2,71828…",
+    "hu": "Az e szám, a természetes logaritmus alapja: 2,71828…",
+    "fi": "Luku e, luonnollisen logaritmin kanta: 2,71828…",
+    "el": "Ο αριθμός e, βάση των φυσικών λογαρίθμων: 2,71828…",
+    "tr": "e sayısı, doğal logaritmanın tabanı: 2,71828…",
+    "id": "Bilangan e, basis logaritma natural: 2,71828…",
+    "hi": "संख्या e, प्राकृतिक लघुगणक का आधार: 2.71828…",
+    "th": "จำนวน e ฐานของลอการิทึมธรรมชาติ: 2.71828…"
    }
   },
   {
@@ -152,7 +212,17 @@
     "bg": "Безкрайност: само за граници на интегриране.",
     "pl": "Nieskończoność: tylko w granicach całkowania.",
     "cs": "Nekonečno: jen pro meze integrálu.",
-    "sk": "Nekonečno: len pre hranice integrálu."
+    "sk": "Nekonečno: len pre hranice integrálu.",
+    "hr": "Beskonačnost: samo za granice integriranja.",
+    "sr": "Бесконачност: само за границе интеграције.",
+    "ro": "Infinit: doar pentru limitele de integrare.",
+    "hu": "Végtelen: csak integrálási határokhoz.",
+    "fi": "Ääretön: vain integroinnin rajoihin.",
+    "el": "Άπειρο: μόνο για όρια ολοκλήρωσης.",
+    "tr": "Sonsuz: yalnızca integral sınırları için.",
+    "id": "Tak hingga: hanya untuk batas integral.",
+    "hi": "अनंत: केवल समाकलन की सीमाओं के लिए।",
+    "th": "อนันต์: ใช้กับขอบเขตของปริพันธ์เท่านั้น"
    }
   },
   {
@@ -174,7 +244,17 @@
     "bg": "Натурален логаритъм (основа e). Само положителни числа.",
     "pl": "Logarytm naturalny (podstawa e). Tylko liczby dodatnie.",
     "cs": "Přirozený logaritmus (základ e). Jen kladná čísla.",
-    "sk": "Prirodzený logaritmus (základ e). Len kladné čísla."
+    "sk": "Prirodzený logaritmus (základ e). Len kladné čísla.",
+    "hr": "Prirodni logaritam (baza e). Samo pozitivni brojevi.",
+    "sr": "Природни логаритам (основа e). Само позитивни бројеви.",
+    "ro": "Logaritm natural (baza e). Doar numere pozitive.",
+    "hu": "Természetes logaritmus (e alapú). Csak pozitív számok.",
+    "fi": "Luonnollinen logaritmi (kanta e). Vain positiiviset luvut.",
+    "el": "Φυσικός λογάριθμος (βάση e). Μόνο θετικοί αριθμοί.",
+    "tr": "Doğal logaritma (e tabanı). Yalnızca pozitif sayılar.",
+    "id": "Logaritma natural (basis e). Hanya bilangan positif.",
+    "hi": "प्राकृतिक लघुगणक (आधार e)। केवल धनात्मक संख्याएँ।",
+    "th": "ลอการิทึมธรรมชาติ (ฐาน e) เฉพาะจำนวนบวก"
    }
   },
   {
@@ -196,7 +276,17 @@
     "bg": "Десетичен логаритъм (основа 10).",
     "pl": "Logarytm dziesiętny (podstawa 10).",
     "cs": "Dekadický logaritmus (základ 10).",
-    "sk": "Dekadický logaritmus (základ 10)."
+    "sk": "Dekadický logaritmus (základ 10).",
+    "hr": "Dekadski logaritam (baza 10).",
+    "sr": "Декадни логаритам (основа 10).",
+    "ro": "Logaritm zecimal (baza 10).",
+    "hu": "Tízes alapú logaritmus (10).",
+    "fi": "Kymmenkantainen logaritmi (kanta 10).",
+    "el": "Δεκαδικός λογάριθμος (βάση 10).",
+    "tr": "10 tabanında logaritma.",
+    "id": "Logaritma desimal (basis 10).",
+    "hi": "दशमलव लघुगणक (आधार 10)।",
+    "th": "ลอการิทึมสามัญ (ฐาน 10)"
    }
   },
   {
@@ -218,7 +308,17 @@
     "bg": "Синус. Калкулаторът приема градуси или радиани; интегралите и графиките винаги са в радиани.",
     "pl": "Sinus. Kalkulator przyjmuje stopnie lub radiany; całki i wykresy zawsze w radianach.",
     "cs": "Sinus. Kalkulačka bere stupně i radiány; integrály a grafy vždy používají radiány.",
-    "sk": "Sínus. Kalkulačka berie stupne aj radiány; integrály a grafy vždy používajú radiány."
+    "sk": "Sínus. Kalkulačka berie stupne aj radiány; integrály a grafy vždy používajú radiány.",
+    "hr": "Sinus. Kalkulator prima stupnjeve ili radijane; integrali i grafovi uvijek koriste radijane.",
+    "sr": "Синус. Калкулатор прима степене или радијане; интеграли и графици увек користе радијане.",
+    "ro": "Sinus. Calculatorul acceptă grade sau radiani; integralele și graficele folosesc mereu radiani.",
+    "hu": "Szinusz. A számológép fokot vagy radiánt fogad; az integrálok és a grafikonok mindig radiánt használnak.",
+    "fi": "Sini. Laskin käyttää asteita tai radiaaneja; integraalit ja kuvaajat käyttävät aina radiaaneja.",
+    "el": "Ημίτονο. Η αριθμομηχανή δέχεται μοίρες ή ακτίνια· ολοκληρώματα και γραφήματα χρησιμοποιούν πάντα ακτίνια.",
+    "tr": "Sinüs. Hesap makinesi derece veya radyan alır; integraller ve grafikler hep radyan kullanır.",
+    "id": "Sinus. Kalkulator menerima derajat atau radian; integral dan grafik selalu memakai radian.",
+    "hi": "ज्या। कैलकुलेटर डिग्री या रेडियन लेता है; समाकल और ग्राफ़ हमेशा रेडियन लेते हैं।",
+    "th": "ไซน์ เครื่องคิดเลขรับองศาหรือเรเดียน ส่วนปริพันธ์และกราฟใช้เรเดียนเสมอ"
    }
   },
   {
@@ -240,7 +340,17 @@
     "bg": "Аркуссинус: ъгълът, чийто синус е x (между −1 и 1).",
     "pl": "Arcus sinus: kąt, którego sinus to x (między −1 a 1).",
     "cs": "Arkussinus: úhel, jehož sinus je x (mezi −1 a 1).",
-    "sk": "Arkussínus: uhol, ktorého sínus je x (medzi −1 a 1)."
+    "sk": "Arkussínus: uhol, ktorého sínus je x (medzi −1 a 1).",
+    "hr": "Arkus sinus: kut čiji je sinus x (između −1 i 1).",
+    "sr": "Аркус синус: угао чији је синус x (између −1 и 1).",
+    "ro": "Arcsinus: unghiul al cărui sinus este x (între −1 și 1).",
+    "hu": "Arkusz szinusz: az a szög, amelynek szinusza x (−1 és 1 között).",
+    "fi": "Arkussini: kulma, jonka sini on x (välillä −1 ja 1).",
+    "el": "Τόξο ημιτόνου: η γωνία με ημίτονο x (μεταξύ −1 και 1).",
+    "tr": "Ters sinüs: sinüsü x olan açı (−1 ile 1 arası).",
+    "id": "Arcsinus: sudut yang sinusnya x (antara −1 dan 1).",
+    "hi": "प्रतिलोम ज्या: वह कोण जिसकी ज्या x है (−1 और 1 के बीच)।",
+    "th": "อาร์กไซน์: มุมที่มีไซน์เท่ากับ x (ระหว่าง −1 กับ 1)"
    }
   },
   {
@@ -262,7 +372,17 @@
     "bg": "Абсолютна стойност: числото без знака.",
     "pl": "Wartość bezwzględna: liczba bez znaku.",
     "cs": "Absolutní hodnota: číslo bez znaménka.",
-    "sk": "Absolútna hodnota: číslo bez znamienka."
+    "sk": "Absolútna hodnota: číslo bez znamienka.",
+    "hr": "Apsolutna vrijednost: broj bez predznaka.",
+    "sr": "Апсолутна вредност: број без знака.",
+    "ro": "Valoare absolută: numărul fără semn.",
+    "hu": "Abszolút érték: a szám előjel nélkül.",
+    "fi": "Itseisarvo: luku ilman etumerkkiä.",
+    "el": "Απόλυτη τιμή: ο αριθμός χωρίς πρόσημο.",
+    "tr": "Mutlak değer: sayının işaretsiz hâli.",
+    "id": "Nilai mutlak: bilangan tanpa tandanya.",
+    "hi": "निरपेक्ष मान: चिह्न के बिना संख्या।",
+    "th": "ค่าสัมบูรณ์: จำนวนที่ไม่คิดเครื่องหมาย"
    }
   },
   {
@@ -284,7 +404,17 @@
     "bg": "Факториел: 5! = 5·4·3·2·1. Само положителни цели числа.",
     "pl": "Silnia: 5! = 5·4·3·2·1. Tylko dodatnie liczby całkowite.",
     "cs": "Faktoriál: 5! = 5·4·3·2·1. Jen kladná celá čísla.",
-    "sk": "Faktoriál: 5! = 5·4·3·2·1. Len kladné celé čísla."
+    "sk": "Faktoriál: 5! = 5·4·3·2·1. Len kladné celé čísla.",
+    "hr": "Faktorijel: 5! = 5·4·3·2·1. Samo pozitivni cijeli brojevi.",
+    "sr": "Факторијел: 5! = 5·4·3·2·1. Само позитивни цели бројеви.",
+    "ro": "Factorial: 5! = 5·4·3·2·1. Doar întregi pozitivi.",
+    "hu": "Faktoriális: 5! = 5·4·3·2·1. Csak pozitív egészek.",
+    "fi": "Kertoma: 5! = 5·4·3·2·1. Vain positiiviset kokonaisluvut.",
+    "el": "Παραγοντικό: 5! = 5·4·3·2·1. Μόνο θετικοί ακέραιοι.",
+    "tr": "Faktöriyel: 5! = 5·4·3·2·1. Yalnızca pozitif tam sayılar.",
+    "id": "Faktorial: 5! = 5·4·3·2·1. Hanya bilangan bulat positif.",
+    "hi": "क्रमगुणित: 5! = 5·4·3·2·1. केवल धनात्मक पूर्णांक।",
+    "th": "แฟกทอเรียล: 5! = 5·4·3·2·1. เฉพาะจำนวนเต็มบวก"
    }
   }
  ]

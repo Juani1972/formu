@@ -20,7 +20,17 @@
     "bg": "Как да избереш метод за интегриране",
     "pl": "Jak wybrać metodę całkowania",
     "cs": "Jak vybrat metodu integrace",
-    "sk": "Ako vybrať metódu integrovania"
+    "sk": "Ako vybrať metódu integrovania",
+    "hr": "Kako odabrati metodu integriranja",
+    "sr": "Како изабрати методу интеграције",
+    "ro": "Cum alegi o metodă de integrare",
+    "hu": "Hogyan válassz integrálási módszert?",
+    "fi": "Näin valitset integrointimenetelmän",
+    "el": "Πώς επιλέγεις μέθοδο ολοκλήρωσης",
+    "tr": "İntegral yöntemi nasıl seçilir",
+    "id": "Cara memilih metode integrasi",
+    "hi": "समाकलन की विधि कैसे चुनें",
+    "th": "วิธีเลือกเทคนิคการหาปริพันธ์"
    },
    "steps": [
     {
@@ -40,7 +50,17 @@
       "bg": "Погледни таблицата",
       "pl": "Sprawdź tabelę",
       "cs": "Podívej se do tabulky",
-      "sk": "Pozri sa do tabuľky"
+      "sk": "Pozri sa do tabuľky",
+      "hr": "Pogledaj tablicu",
+      "sr": "Погледај табелу",
+      "ro": "Uită-te în tabel",
+      "hu": "Nézd meg a táblázatot",
+      "fi": "Katso taulukkoa",
+      "el": "Δες τον πίνακα",
+      "tr": "Tabloya bak",
+      "id": "Lihat tabel",
+      "hi": "सारणी देखें",
+      "th": "ดูในตาราง"
      },
      "text": {
       "es": "Potencias, exponenciales, senos y cosenos salen directamente.",
@@ -58,7 +78,17 @@
       "bg": "Степени, експоненти, синуси и косинуси се вземат направо от таблицата.",
       "pl": "Potęgi, funkcje wykładnicze, sinusy i cosinusy są wprost w tabeli.",
       "cs": "Mocniny, exponenciály, siny a kosiny jsou přímo v tabulce.",
-      "sk": "Mocniny, exponenciály, sínusy a kosínusy sú priamo v tabuľke."
+      "sk": "Mocniny, exponenciály, sínusy a kosínusy sú priamo v tabuľke.",
+      "hr": "Potencije, eksponencijalne funkcije, sinusi i kosinusi su izravno u tablici.",
+      "sr": "Степени, експоненцијалне функције, синуси и косинуси су директно у табели.",
+      "ro": "Puterile, exponențialele, sinusurile și cosinusurile se iau direct din tabel.",
+      "hu": "A hatványok, exponenciálisok, szinuszok és koszinuszok közvetlenül a táblázatból jönnek.",
+      "fi": "Potenssit, eksponenttifunktiot, sinit ja kosinit saa suoraan taulukosta.",
+      "el": "Δυνάμεις, εκθετικές, ημίτονα και συνημίτονα βγαίνουν κατευθείαν από τον πίνακα.",
+      "tr": "Kuvvetler, üsteller, sinüsler ve kosinüsler doğrudan tablodan çıkar.",
+      "id": "Pangkat, eksponensial, sinus, dan kosinus langsung diperoleh dari tabel.",
+      "hi": "घात, चरघातांकी, ज्या और कोज्या सीधे सारणी से मिल जाते हैं।",
+      "th": "ยกกำลัง เลขชี้กำลัง ไซน์ และโคไซน์ หาได้จากตารางโดยตรง"
      },
      "latex": "\\int x^{n}\\,dx=\\frac{x^{n+1}}{n+1}+C"
     },
@@ -79,7 +109,17 @@
       "bg": "Има ли функция и нейната производна?",
       "pl": "Czy jest funkcja i jej pochodna?",
       "cs": "Je tam funkce a její derivace?",
-      "sk": "Je tam funkcia a jej derivácia?"
+      "sk": "Je tam funkcia a jej derivácia?",
+      "hr": "Postoji li funkcija i njezina derivacija?",
+      "sr": "Постоји ли функција и њен извод?",
+      "ro": "Există o funcție și derivata ei?",
+      "hu": "Van benne egy függvény és a deriváltja?",
+      "fi": "Onko mukana funktio ja sen derivaatta?",
+      "el": "Υπάρχει συνάρτηση και η παράγωγός της;",
+      "tr": "Bir fonksiyon ve türevi var mı?",
+      "id": "Ada fungsi beserta turunannya?",
+      "hi": "क्या कोई फलन और उसका अवकलज है?",
+      "th": "มีฟังก์ชันพร้อมอนุพันธ์ของมันหรือไม่"
      },
      "text": {
       "es": "Entonces prueba un cambio de variable.",
@@ -97,7 +137,17 @@
       "bg": "Тогава опитай субституция.",
       "pl": "Spróbuj podstawienia.",
       "cs": "Pak zkus substituci.",
-      "sk": "Potom skús substitúciu."
+      "sk": "Potom skús substitúciu.",
+      "hr": "Onda pokušaj supstituciju.",
+      "sr": "Онда пробај смену.",
+      "ro": "Atunci încearcă o substituție.",
+      "hu": "Akkor próbálj helyettesítést.",
+      "fi": "Kokeile silloin sijoitusta.",
+      "el": "Τότε δοκίμασε αντικατάσταση.",
+      "tr": "O zaman değişken değiştirmeyi dene.",
+      "id": "Kalau begitu coba substitusi.",
+      "hi": "तब प्रतिस्थापन आज़माएँ।",
+      "th": "ถ้ามี ให้ลองการแทนค่า"
      },
      "latex": "\\int f(g(x))\\,g\\'(x)\\,dx=\\int f(u)\\,du"
     },
@@ -118,7 +168,17 @@
       "bg": "Произведение ли е?",
       "pl": "Czy to iloczyn?",
       "cs": "Je to součin?",
-      "sk": "Je to súčin?"
+      "sk": "Je to súčin?",
+      "hr": "Je li to umnožak?",
+      "sr": "Да ли је то производ?",
+      "ro": "Este un produs?",
+      "hu": "Szorzat?",
+      "fi": "Onko se tulo?",
+      "el": "Είναι γινόμενο;",
+      "tr": "Çarpım mı?",
+      "id": "Apakah hasil kali?",
+      "hi": "क्या यह गुणनफल है?",
+      "th": "เป็นผลคูณหรือไม่"
      },
      "text": {
       "es": "Polinomio por exponencial, seno o logaritmo: por partes.",
@@ -136,7 +196,17 @@
       "bg": "Полином по експонента, синус или логаритъм: по части.",
       "pl": "Wielomian razy funkcja wykładnicza, sinus lub logarytm: przez części.",
       "cs": "Polynom krát exponenciála, sinus nebo logaritmus: per partes.",
-      "sk": "Polynóm krát exponenciála, sínus alebo logaritmus: per partes."
+      "sk": "Polynóm krát exponenciála, sínus alebo logaritmus: per partes.",
+      "hr": "Polinom puta eksponencijalna, sinus ili logaritam: parcijalno.",
+      "sr": "Полином пута експоненцијална, синус или логаритам: парцијално.",
+      "ro": "Polinom ori exponențială, sinus sau logaritm: prin părți.",
+      "hu": "Polinom szorozva exponenciálissal, szinusszal vagy logaritmussal: parciálisan.",
+      "fi": "Polynomi kertaa eksponenttifunktio, sini tai logaritmi: osittaisintegrointi.",
+      "el": "Πολυώνυμο επί εκθετική, ημίτονο ή λογάριθμο: κατά παράγοντες.",
+      "tr": "Polinom çarpı üstel, sinüs veya logaritma: kısmi integral.",
+      "id": "Polinomial kali eksponensial, sinus, atau logaritma: secara parsial.",
+      "hi": "बहुपद गुणा चरघातांकी, ज्या या लघुगणक: खंडशः।",
+      "th": "พหุนามคูณเลขชี้กำลัง ไซน์ หรือลอการิทึม: ทำทีละส่วน"
      },
      "latex": "\\int f\\,g'\\,dx=f\\,g-\\int f'g\\,dx"
     },
@@ -157,7 +227,17 @@
       "bg": "Дроб от полиноми ли е?",
       "pl": "Czy to ułamek wielomianów?",
       "cs": "Je to podíl polynomů?",
-      "sk": "Je to podiel polynómov?"
+      "sk": "Je to podiel polynómov?",
+      "hr": "Je li to razlomak polinoma?",
+      "sr": "Да ли је то разломак полинома?",
+      "ro": "Este o fracție de polinoame?",
+      "hu": "Polinomok hányadosa?",
+      "fi": "Onko se polynomien osamäärä?",
+      "el": "Είναι κλάσμα πολυωνύμων;",
+      "tr": "Polinomların bölümü mü?",
+      "id": "Apakah pecahan polinomial?",
+      "hi": "क्या यह बहुपदों का भिन्न है?",
+      "th": "เป็นเศษส่วนของพหุนามหรือไม่"
      },
      "text": {
       "es": "Divide si hace falta y descompón en fracciones simples.",
@@ -175,7 +255,17 @@
       "bg": "Раздели, ако трябва, и разложи на елементарни дроби.",
       "pl": "Podziel, jeśli trzeba, i rozłóż na ułamki proste.",
       "cs": "Podle potřeby vyděl a rozlož na parciální zlomky.",
-      "sk": "Podľa potreby vydeľ a rozlož na parciálne zlomky."
+      "sk": "Podľa potreby vydeľ a rozlož na parciálne zlomky.",
+      "hr": "Podijeli ako treba i rastavi na parcijalne razlomke.",
+      "sr": "Подели ако треба и растави на парцијалне разломке.",
+      "ro": "Împarte dacă e nevoie și descompune în fracții simple.",
+      "hu": "Ha kell, oszd el, és bontsd parciális törtekre.",
+      "fi": "Jaa tarvittaessa ja hajota osamurtoihin.",
+      "el": "Διαίρεσε αν χρειάζεται και ανάλυσε σε απλά κλάσματα.",
+      "tr": "Gerekirse böl ve basit kesirlere ayır.",
+      "id": "Bagi jika perlu dan uraikan menjadi pecahan parsial.",
+      "hi": "ज़रूरत हो तो भाग दें और आंशिक भिन्नों में तोड़ें।",
+      "th": "หารก่อนถ้าจำเป็น แล้วแยกเป็นเศษส่วนย่อย"
      },
      "latex": "\\frac{1}{x^{2}-1}=\\frac{1}{2(x-1)}-\\frac{1}{2(x+1)}"
     },
@@ -196,7 +286,17 @@
       "bg": "Нищо не помага?",
       "pl": "Nic nie działa?",
       "cs": "Nic nefunguje?",
-      "sk": "Nič nefunguje?"
+      "sk": "Nič nefunguje?",
+      "hr": "Ništa ne pomaže?",
+      "sr": "Ништа не помаже?",
+      "ro": "Nu merge nimic?",
+      "hu": "Semmi sem működik?",
+      "fi": "Eikö mikään toimi?",
+      "el": "Δεν πετυχαίνει τίποτα;",
+      "tr": "Hiçbiri olmuyor mu?",
+      "id": "Tidak ada yang berhasil?",
+      "hi": "कुछ काम नहीं कर रहा?",
+      "th": "ไม่มีวิธีใดได้ผลหรือ"
      },
      "text": {
       "es": "Algunas funciones no tienen primitiva elemental. Pon límites y calcula el valor aproximado.",
@@ -214,7 +314,17 @@
       "bg": "Някои функции нямат елементарна примитивна. Задай граници и пресметни приближена стойност.",
       "pl": "Niektóre funkcje nie mają elementarnej funkcji pierwotnej. Podaj granice i oblicz wartość przybliżoną.",
       "cs": "Některé funkce nemají elementární primitivní funkci. Zadej meze a spočítej přibližnou hodnotu.",
-      "sk": "Niektoré funkcie nemajú elementárnu primitívnu funkciu. Zadaj hranice a vypočítaj približnú hodnotu."
+      "sk": "Niektoré funkcie nemajú elementárnu primitívnu funkciu. Zadaj hranice a vypočítaj približnú hodnotu.",
+      "hr": "Neke funkcije nemaju elementarnu primitivnu funkciju. Zadaj granice i izračunaj približnu vrijednost.",
+      "sr": "Неке функције немају елементарну примитивну функцију. Задај границе и израчунај приближну вредност.",
+      "ro": "Unele funcții nu au primitivă elementară. Pune limite și calculează o valoare aproximativă.",
+      "hu": "Egyes függvényeknek nincs elemi primitív függvényük. Adj meg határokat, és számolj közelítő értéket.",
+      "fi": "Joillakin funktioilla ei ole alkeisfunktiona esitettävää integraalifunktiota. Anna rajat ja laske likiarvo.",
+      "el": "Μερικές συναρτήσεις δεν έχουν στοιχειώδη παράγουσα. Βάλε όρια και υπολόγισε προσεγγιστική τιμή.",
+      "tr": "Bazı fonksiyonların temel bir ilkeli yoktur. Sınır koy ve yaklaşık değer hesapla.",
+      "id": "Beberapa fungsi tidak punya antiturunan elementer. Beri batas dan hitung nilai pendekatannya.",
+      "hi": "कुछ फलनों का प्रारंभिक प्रतिअवकलज नहीं होता। सीमाएँ दें और सन्निकट मान निकालें।",
+      "th": "บางฟังก์ชันไม่มีปฏิยานุพันธ์ในรูปฟังก์ชันพื้นฐาน ให้ใส่ขอบเขตแล้วคำนวณค่าประมาณ"
      },
      "latex": "\\int e^{-x^{2}}dx"
     }
@@ -239,7 +349,17 @@
     "bg": "Несобствени интеграли",
     "pl": "Całki niewłaściwe",
     "cs": "Nevlastní integrály",
-    "sk": "Nevlastné integrály"
+    "sk": "Nevlastné integrály",
+    "hr": "Nepravi integrali",
+    "sr": "Несвојствени интеграли",
+    "ro": "Integrale improprii",
+    "hu": "Improprius integrálok",
+    "fi": "Epäoleelliset integraalit",
+    "el": "Γενικευμένα ολοκληρώματα",
+    "tr": "Genelleştirilmiş integraller",
+    "id": "Integral tak wajar",
+    "hi": "अनंत समाकल",
+    "th": "ปริพันธ์ไม่ตรงแบบ"
    },
    "steps": [
     {
@@ -259,7 +379,17 @@
       "bg": "Безкрайна граница",
       "pl": "Nieskończona granica",
       "cs": "Nekonečná mez",
-      "sk": "Nekonečná hranica"
+      "sk": "Nekonečná hranica",
+      "hr": "Beskonačna granica",
+      "sr": "Бесконачна граница",
+      "ro": "Limită infinită",
+      "hu": "Végtelen határ",
+      "fi": "Ääretön raja",
+      "el": "Άπειρο όριο",
+      "tr": "Sonsuz sınır",
+      "id": "Batas tak hingga",
+      "hi": "अनंत सीमा",
+      "th": "ขอบเขตอนันต์"
      },
      "text": {
       "es": "Escribe ∞ en el límite. La integral converge si la función baja lo bastante rápido.",
@@ -277,7 +407,17 @@
       "bg": "Въведи ∞ като граница. Интегралът е сходящ, ако функцията намалява достатъчно бързо.",
       "pl": "Wpisz ∞ jako granicę. Całka jest zbieżna, jeśli funkcja maleje dość szybko.",
       "cs": "Zadej ∞ jako mez. Integrál konverguje, když funkce klesá dost rychle.",
-      "sk": "Zadaj ∞ ako hranicu. Integrál konverguje, ak funkcia klesá dosť rýchlo."
+      "sk": "Zadaj ∞ ako hranicu. Integrál konverguje, ak funkcia klesá dosť rýchlo.",
+      "hr": "Upiši ∞ kao granicu. Konvergira ako funkcija dovoljno brzo pada.",
+      "sr": "Унеси ∞ као границу. Конвергира ако функција довољно брзо опада.",
+      "ro": "Scrie ∞ ca limită. Converge dacă funcția scade destul de repede.",
+      "hu": "Írj ∞ jelet határnak. Konvergál, ha a függvény elég gyorsan csökken.",
+      "fi": "Kirjoita ∞ rajaksi. Integraali suppenee, jos funktio pienenee riittävän nopeasti.",
+      "el": "Γράψε ∞ ως όριο. Συγκλίνει αν η συνάρτηση μειώνεται αρκετά γρήγορα.",
+      "tr": "Sınır olarak ∞ yaz. Fonksiyon yeterince hızlı azalıyorsa yakınsar.",
+      "id": "Tulis ∞ sebagai batas. Konvergen jika fungsi turun cukup cepat.",
+      "hi": "सीमा के रूप में ∞ लिखें। फलन पर्याप्त तेज़ी से घटे तो यह अभिसारी होता है।",
+      "th": "เขียน ∞ เป็นขอบเขต ปริพันธ์ลู่เข้าถ้าฟังก์ชันลดลงเร็วพอ"
      },
      "latex": "\\int_{1}^{\\infty}\\frac{dx}{x^{2}}=1"
     },
@@ -298,7 +438,17 @@
       "bg": "Точка, в която функцията клони към безкрайност",
       "pl": "Punkt, w którym funkcja ucieka do nieskończoności",
       "cs": "Bod, kde funkce roste do nekonečna",
-      "sk": "Bod, kde funkcia rastie do nekonečna"
+      "sk": "Bod, kde funkcia rastie do nekonečna",
+      "hr": "Točka u kojoj funkcija ide u beskonačnost",
+      "sr": "Тачка у којој функција иде у бесконачност",
+      "ro": "Punct în care funcția explodează",
+      "hu": "Pont, ahol a függvény végtelenbe tart",
+      "fi": "Piste, jossa funktio kasvaa rajatta",
+      "el": "Σημείο όπου η συνάρτηση απειρίζεται",
+      "tr": "Fonksiyonun sonsuza gittiği nokta",
+      "id": "Titik tempat fungsi menuju tak hingga",
+      "hi": "वह बिंदु जहाँ फलन अनंत हो जाता है",
+      "th": "จุดที่ฟังก์ชันพุ่งสู่อนันต์"
      },
      "text": {
       "es": "La app parte el intervalo en ese punto y comprueba cada trozo.",
@@ -316,7 +466,17 @@
       "bg": "Приложението дели интервала в тази точка и проверява всяка част.",
       "pl": "Aplikacja dzieli przedział w tym punkcie i sprawdza każdą część.",
       "cs": "Aplikace v tom bodě rozdělí interval a ověří každou část.",
-      "sk": "Aplikácia v tom bode rozdelí interval a overí každú časť."
+      "sk": "Aplikácia v tom bode rozdelí interval a overí každú časť.",
+      "hr": "Aplikacija dijeli interval u toj točki i provjerava svaki dio.",
+      "sr": "Апликација дели интервал у тој тачки и проверава сваки део.",
+      "ro": "Aplicația împarte intervalul în acel punct și verifică fiecare parte.",
+      "hu": "Az app ott kettéosztja az intervallumot, és minden részt ellenőriz.",
+      "fi": "Sovellus jakaa välin siinä kohdassa ja tarkistaa kummankin osan.",
+      "el": "Η εφαρμογή χωρίζει εκεί το διάστημα και ελέγχει κάθε μέρος.",
+      "tr": "Uygulama aralığı orada böler ve her parçayı denetler.",
+      "id": "Aplikasi membagi selang di titik itu dan memeriksa setiap bagian.",
+      "hi": "ऐप अंतराल को वहीं बाँटता है और हर भाग जाँचता है।",
+      "th": "แอปจะแบ่งช่วงที่จุดนั้นและตรวจแต่ละส่วน"
      },
      "latex": "\\int_{0}^{1}\\frac{dx}{\\sqrt{x}}=2"
     },
@@ -337,7 +497,17 @@
       "bg": "Разходящ",
       "pl": "Rozbieżna",
       "cs": "Divergentní",
-      "sk": "Divergentný"
+      "sk": "Divergentný",
+      "hr": "Divergira",
+      "sr": "Дивергира",
+      "ro": "Divergentă",
+      "hu": "Divergens",
+      "fi": "Hajaantuva",
+      "el": "Αποκλίνει",
+      "tr": "Iraksak",
+      "id": "Divergen",
+      "hi": "अपसारी",
+      "th": "ลู่ออก"
      },
      "text": {
       "es": "Si el área crece sin límite, no hay resultado, aunque las dos mitades parezcan anularse.",
@@ -355,7 +525,17 @@
       "bg": "Ако лицето расте неограничено, няма резултат, дори двете половини да изглежда, че се съкращават.",
       "pl": "Jeśli pole rośnie bez ograniczeń, nie ma wyniku, nawet gdy obie połowy zdają się znosić.",
       "cs": "Pokud obsah roste bez omezení, výsledek neexistuje, i když se obě poloviny zdánlivě ruší.",
-      "sk": "Ak obsah rastie bez obmedzenia, výsledok neexistuje, aj keď sa obe polovice zdanlivo rušia."
+      "sk": "Ak obsah rastie bez obmedzenia, výsledok neexistuje, aj keď sa obe polovice zdanlivo rušia.",
+      "hr": "Ako površina raste bez granice, nema rezultata, čak i ako se polovice naizgled poništavaju.",
+      "sr": "Ако површина расте без границе, нема резултата, чак и ако се половине наизглед поништавају.",
+      "ro": "Dacă aria crește fără limită, nu există rezultat, chiar dacă cele două jumătăți par să se anuleze.",
+      "hu": "Ha a terület korlátlanul nő, nincs eredmény, még ha a két fél látszólag ki is oltja egymást.",
+      "fi": "Jos pinta-ala kasvaa rajatta, tulosta ei ole, vaikka puoliskot näyttäisivät kumoavan toisensa.",
+      "el": "Αν το εμβαδόν μεγαλώνει χωρίς όριο, δεν υπάρχει αποτέλεσμα, ακόμη κι αν τα δύο μισά φαίνεται να αλληλοαναιρούνται.",
+      "tr": "Alan sınırsız büyüyorsa sonuç yoktur; iki yarı birbirini götürüyor gibi görünse bile.",
+      "id": "Jika luasnya bertambah tanpa batas, tidak ada hasil, meskipun kedua paruh tampak saling meniadakan.",
+      "hi": "यदि क्षेत्रफल असीमित बढ़ता है तो कोई परिणाम नहीं होता, भले ही दोनों आधे एक-दूसरे को काटते दिखें।",
+      "th": "ถ้าพื้นที่เพิ่มขึ้นไม่จำกัดจะไม่มีผลลัพธ์ แม้สองส่วนจะดูเหมือนหักล้างกัน"
      },
      "latex": "\\int_{-1}^{1}\\frac{dx}{x}"
     }
@@ -380,7 +560,17 @@
     "bg": "Как да четеш решението на система",
     "pl": "Jak czytać rozwiązanie układu",
     "cs": "Jak číst řešení soustavy",
-    "sk": "Ako čítať riešenie sústavy"
+    "sk": "Ako čítať riešenie sústavy",
+    "hr": "Kako čitati rješenje sustava",
+    "sr": "Како читати решење система",
+    "ro": "Cum citești soluția unui sistem",
+    "hu": "Egyenletrendszer megoldásának olvasása",
+    "fi": "Näin luet yhtälöryhmän ratkaisun",
+    "el": "Πώς διαβάζεις τη λύση ενός συστήματος",
+    "tr": "Sistemin çözümü nasıl okunur",
+    "id": "Cara membaca solusi sistem",
+    "hi": "निकाय का हल कैसे पढ़ें",
+    "th": "วิธีอ่านคำตอบของระบบสมการ"
    },
    "steps": [
     {
@@ -400,7 +590,17 @@
       "bg": "Едно решение",
       "pl": "Jedno rozwiązanie",
       "cs": "Jedno řešení",
-      "sk": "Jedno riešenie"
+      "sk": "Jedno riešenie",
+      "hr": "Jedno rješenje",
+      "sr": "Једно решење",
+      "ro": "O soluție",
+      "hu": "Egy megoldás",
+      "fi": "Yksi ratkaisu",
+      "el": "Μία λύση",
+      "tr": "Tek çözüm",
+      "id": "Satu solusi",
+      "hi": "एक हल",
+      "th": "มีคำตอบเดียว"
      },
      "text": {
       "es": "Hay tantas ecuaciones independientes como incógnitas.",
@@ -418,7 +618,17 @@
       "bg": "Има толкова независими уравнения, колкото и неизвестни.",
       "pl": "Niezależnych równań jest tyle, ile niewiadomych.",
       "cs": "Nezávislých rovnic je tolik co neznámých.",
-      "sk": "Nezávislých rovníc je toľko, koľko neznámych."
+      "sk": "Nezávislých rovníc je toľko, koľko neznámych.",
+      "hr": "Nezavisnih jednadžbi ima koliko i nepoznanica.",
+      "sr": "Независних једначина има колико и непознатих.",
+      "ro": "Sunt tot atâtea ecuații independente câte necunoscute.",
+      "hu": "Annyi független egyenlet van, ahány ismeretlen.",
+      "fi": "Riippumattomia yhtälöitä on yhtä monta kuin tuntemattomia.",
+      "el": "Υπάρχουν τόσες ανεξάρτητες εξισώσεις όσοι και οι άγνωστοι.",
+      "tr": "Bilinmeyen sayısı kadar bağımsız denklem vardır.",
+      "id": "Banyak persamaan yang saling bebas sama dengan banyak variabel.",
+      "hi": "जितने अज्ञात हैं, उतने ही स्वतंत्र समीकरण हैं।",
+      "th": "มีสมการอิสระเท่ากับจำนวนตัวแปร"
      },
      "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)=n"
     },
@@ -439,7 +649,17 @@
       "bg": "Безкрайно много решения",
       "pl": "Nieskończenie wiele rozwiązań",
       "cs": "Nekonečně mnoho řešení",
-      "sk": "Nekonečne veľa riešení"
+      "sk": "Nekonečne veľa riešení",
+      "hr": "Beskonačno mnogo rješenja",
+      "sr": "Бесконачно много решења",
+      "ro": "O infinitate de soluții",
+      "hu": "Végtelen sok megoldás",
+      "fi": "Äärettömän monta ratkaisua",
+      "el": "Άπειρες λύσεις",
+      "tr": "Sonsuz çözüm",
+      "id": "Tak hingga solusi",
+      "hi": "अनंत हल",
+      "th": "มีคำตอบไม่จำกัด"
      },
      "text": {
       "es": "Sobra alguna incógnita: queda en función de un parámetro t.",
@@ -457,7 +677,17 @@
       "bg": "Някое неизвестно е свободно: зависи от параметър t.",
       "pl": "Któraś niewiadoma jest dowolna: zależy od parametru t.",
       "cs": "Některá neznámá je volná: závisí na parametru t.",
-      "sk": "Niektorá neznáma je voľná: závisí od parametra t."
+      "sk": "Niektorá neznáma je voľná: závisí od parametra t.",
+      "hr": "Neka je nepoznanica slobodna: ovisi o parametru t.",
+      "sr": "Нека непозната је слободна: зависи од параметра t.",
+      "ro": "O necunoscută este liberă: depinde de un parametru t.",
+      "hu": "Valamelyik ismeretlen szabad: egy t paramétertől függ.",
+      "fi": "Jokin tuntematon on vapaa: se riippuu parametrista t.",
+      "el": "Κάποιος άγνωστος είναι ελεύθερος: εξαρτάται από μια παράμετρο t.",
+      "tr": "Bir bilinmeyen serbesttir: bir t parametresine bağlıdır.",
+      "id": "Ada variabel bebas: bergantung pada parameter t.",
+      "hi": "कोई अज्ञात मुक्त है: वह प्राचल t पर निर्भर है।",
+      "th": "มีตัวแปรอิสระ: ขึ้นกับพารามิเตอร์ t"
      },
      "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)<n"
     },
@@ -478,7 +708,17 @@
       "bg": "Няма решение",
       "pl": "Brak rozwiązań",
       "cs": "Žádné řešení",
-      "sk": "Žiadne riešenie"
+      "sk": "Žiadne riešenie",
+      "hr": "Nema rješenja",
+      "sr": "Нема решења",
+      "ro": "Fără soluție",
+      "hu": "Nincs megoldás",
+      "fi": "Ei ratkaisua",
+      "el": "Καμία λύση",
+      "tr": "Çözüm yok",
+      "id": "Tidak ada solusi",
+      "hi": "कोई हल नहीं",
+      "th": "ไม่มีคำตอบ"
      },
      "text": {
       "es": "Las ecuaciones se contradicen.",
@@ -496,7 +736,17 @@
       "bg": "Уравненията си противоречат.",
       "pl": "Równania są ze sobą sprzeczne.",
       "cs": "Rovnice si odporují.",
-      "sk": "Rovnice si odporujú."
+      "sk": "Rovnice si odporujú.",
+      "hr": "Jednadžbe su u proturječju.",
+      "sr": "Једначине су противречне.",
+      "ro": "Ecuațiile se contrazic.",
+      "hu": "Az egyenletek ellentmondanak egymásnak.",
+      "fi": "Yhtälöt ovat ristiriidassa.",
+      "el": "Οι εξισώσεις αντιφάσκουν.",
+      "tr": "Denklemler birbiriyle çelişir.",
+      "id": "Persamaan-persamaannya saling bertentangan.",
+      "hi": "समीकरण एक-दूसरे के विरोधी हैं।",
+      "th": "สมการขัดแย้งกัน"
      },
      "latex": "\\operatorname{rg}(A)<\\operatorname{rg}(A|b)"
     },
@@ -517,7 +767,17 @@
       "bg": "Лошо обусловена",
       "pl": "Źle uwarunkowany",
       "cs": "Špatně podmíněná",
-      "sk": "Zle podmienená"
+      "sk": "Zle podmienená",
+      "hr": "Loše uvjetovan",
+      "sr": "Лоше условљен",
+      "ro": "Prost condiționat",
+      "hu": "Rosszul kondicionált",
+      "fi": "Häiriöaltis",
+      "el": "Κακή κατάσταση",
+      "tr": "Kötü koşullu",
+      "id": "Kondisi buruk",
+      "hi": "अस्थिर निकाय",
+      "th": "ระบบไวต่อความคลาดเคลื่อน"
      },
      "text": {
       "es": "Un cambio mínimo en los datos cambia mucho la solución: no te fíes de los últimos decimales.",
@@ -535,7 +795,17 @@
       "bg": "Съвсем малка промяна в данните променя много решението: не вярвай на последните знаци.",
       "pl": "Drobna zmiana danych bardzo zmienia rozwiązanie: nie ufaj ostatnim cyfrom.",
       "cs": "Nepatrná změna dat hodně změní řešení: nevěř posledním číslicím.",
-      "sk": "Nepatrná zmena údajov veľmi zmení riešenie: never posledným čísliciam."
+      "sk": "Nepatrná zmena údajov veľmi zmení riešenie: never posledným čísliciam.",
+      "hr": "Sitna promjena podataka jako mijenja rješenje: ne vjeruj zadnjim decimalama.",
+      "sr": "Сићушна промена података много мења решење: не веруј последњим децималама.",
+      "ro": "O schimbare minusculă a datelor schimbă mult soluția: nu te încrede în ultimele zecimale.",
+      "hu": "Az adatok apró változása nagyon módosítja a megoldást: ne bízz az utolsó tizedesekben.",
+      "fi": "Pieni muutos tiedoissa muuttaa ratkaisua paljon: älä luota viimeisiin desimaaleihin.",
+      "el": "Μια μικρή αλλαγή στα δεδομένα αλλάζει πολύ τη λύση: μην εμπιστεύεσαι τα τελευταία δεκαδικά.",
+      "tr": "Verilerdeki küçük bir değişiklik çözümü çok değiştirir: son ondalıklara güvenme.",
+      "id": "Perubahan kecil pada data sangat mengubah solusi: jangan percaya desimal terakhir.",
+      "hi": "आँकड़ों में छोटा बदलाव हल को बहुत बदल देता है: अंतिम दशमलव अंकों पर भरोसा न करें।",
+      "th": "ข้อมูลเปลี่ยนเพียงเล็กน้อยก็ทำให้คำตอบเปลี่ยนมาก อย่าเชื่อทศนิยมตำแหน่งท้าย ๆ"
      }
     }
    ]
@@ -559,7 +829,17 @@
     "bg": "Как да използваш графиката докрай",
     "pl": "Jak w pełni wykorzystać wykres",
     "cs": "Jak z grafu vytěžit maximum",
-    "sk": "Ako z grafu vyťažiť maximum"
+    "sk": "Ako z grafu vyťažiť maximum",
+    "hr": "Kako iskoristiti graf do kraja",
+    "sr": "Како искористити график до краја",
+    "ro": "Profită la maximum de grafic",
+    "hu": "Hozd ki a legtöbbet a grafikonból",
+    "fi": "Ota kuvaajasta kaikki irti",
+    "el": "Αξιοποίησε στο έπακρο το γράφημα",
+    "tr": "Grafikten en iyi şekilde yararlan",
+    "id": "Manfaatkan grafik sepenuhnya",
+    "hi": "ग्राफ़ का पूरा लाभ उठाएँ",
+    "th": "ใช้กราฟให้คุ้มค่าที่สุด"
    },
    "steps": [
     {
@@ -579,7 +859,17 @@
       "bg": "Придвижване",
       "pl": "Przesuwanie",
       "cs": "Pohyb",
-      "sk": "Pohyb"
+      "sk": "Pohyb",
+      "hr": "Pomicanje",
+      "sr": "Померање",
+      "ro": "Deplasare",
+      "hu": "Mozgatás",
+      "fi": "Siirrä",
+      "el": "Μετακίνηση",
+      "tr": "Taşıma",
+      "id": "Geser",
+      "hi": "खिसकाना",
+      "th": "เลื่อน"
      },
      "text": {
       "es": "Arrastra con un dedo y usa dos para acercar o alejar.",
@@ -597,7 +887,17 @@
       "bg": "Плъзгай с един пръст и щипни с два за мащабиране.",
       "pl": "Przeciągaj jednym palcem, a dwoma powiększaj.",
       "cs": "Posouvej jedním prstem, dvěma přibližuj.",
-      "sk": "Posúvaj jedným prstom, dvoma približuj."
+      "sk": "Posúvaj jedným prstom, dvoma približuj.",
+      "hr": "Povlači jednim prstom, a s dva zumiraj.",
+      "sr": "Превлачи једним прстом, а са два зумирај.",
+      "ro": "Trage cu un deget și ciupește cu două pentru zoom.",
+      "hu": "Egy ujjal húzd, kettővel nagyíts.",
+      "fi": "Vedä yhdellä sormella ja zoomaa nipistämällä kahdella.",
+      "el": "Σύρε με ένα δάχτυλο και τσίμπησε με δύο για ζουμ.",
+      "tr": "Tek parmakla sürükle, iki parmakla yakınlaştır.",
+      "id": "Seret dengan satu jari dan cubit dengan dua jari untuk zoom.",
+      "hi": "एक उँगली से खींचें और दो से पिंच करके ज़ूम करें।",
+      "th": "ลากด้วยนิ้วเดียว และใช้สองนิ้วเพื่อซูม"
      }
     },
     {
@@ -617,7 +917,17 @@
       "bg": "Докосни кривата",
       "pl": "Dotknij krzywej",
       "cs": "Klepni na křivku",
-      "sk": "Ťukni na krivku"
+      "sk": "Ťukni na krivku",
+      "hr": "Dodirni krivulju",
+      "sr": "Додирни криву",
+      "ro": "Atinge curba",
+      "hu": "Koppints a görbére",
+      "fi": "Napauta käyrää",
+      "el": "Άγγιξε την καμπύλη",
+      "tr": "Eğriye dokun",
+      "id": "Ketuk kurva",
+      "hi": "वक्र पर टैप करें",
+      "th": "แตะเส้นโค้ง"
      },
      "text": {
       "es": "Verás las coordenadas del punto.",
@@ -635,7 +945,17 @@
       "bg": "Ще видиш координатите на точката.",
       "pl": "Zobaczysz współrzędne punktu.",
       "cs": "Uvidíš souřadnice bodu.",
-      "sk": "Uvidíš súradnice bodu."
+      "sk": "Uvidíš súradnice bodu.",
+      "hr": "Vidjet ćeš koordinate točke.",
+      "sr": "Видећеш координате тачке.",
+      "ro": "Vei vedea coordonatele punctului.",
+      "hu": "Látni fogod a pont koordinátáit.",
+      "fi": "Näet pisteen koordinaatit.",
+      "el": "Θα δεις τις συντεταγμένες του σημείου.",
+      "tr": "Noktanın koordinatlarını görürsün.",
+      "id": "Koordinat titik akan terlihat.",
+      "hi": "आपको बिंदु के निर्देशांक दिखेंगे।",
+      "th": "จะเห็นพิกัดของจุดนั้น"
      }
     },
     {
@@ -655,7 +975,17 @@
       "bg": "Важни точки",
       "pl": "Ważne punkty",
       "cs": "Důležité body",
-      "sk": "Dôležité body"
+      "sk": "Dôležité body",
+      "hr": "Važne točke",
+      "sr": "Важне тачке",
+      "ro": "Puncte importante",
+      "hu": "Fontos pontok",
+      "fi": "Tärkeät pisteet",
+      "el": "Σημαντικά σημεία",
+      "tr": "Önemli noktalar",
+      "id": "Titik penting",
+      "hi": "महत्वपूर्ण बिंदु",
+      "th": "จุดสำคัญ"
      },
      "text": {
       "es": "Raíces, máximos y mínimos se marcan solos dentro de lo que se ve.",
@@ -673,7 +1003,17 @@
       "bg": "Корените, максимумите и минимумите са отбелязани във видимата област.",
       "pl": "Miejsca zerowe, maksima i minima są zaznaczone w widocznym obszarze.",
       "cs": "Kořeny, maxima a minima jsou vyznačeny ve viditelné oblasti.",
-      "sk": "Korene, maximá a minimá sú vyznačené vo viditeľnej oblasti."
+      "sk": "Korene, maximá a minimá sú vyznačené vo viditeľnej oblasti.",
+      "hr": "Nultočke, maksimumi i minimumi označeni su u vidljivom području.",
+      "sr": "Нуле, максимуми и минимуми означени су у видљивој области.",
+      "ro": "Rădăcinile, maximele și minimele sunt marcate în zona vizibilă.",
+      "hu": "A gyökök, maximumok és minimumok jelölve vannak a látható részen.",
+      "fi": "Nollakohdat, maksimit ja minimit on merkitty näkyvälle alueelle.",
+      "el": "Ρίζες, μέγιστα και ελάχιστα σημειώνονται στην ορατή περιοχή.",
+      "tr": "Kökler, en büyük ve en küçük noktalar görünen alanda işaretlenir.",
+      "id": "Akar, maksimum, dan minimum ditandai di area yang terlihat.",
+      "hi": "दिख रहे भाग में मूल, अधिकतम और न्यूनतम चिह्नित रहते हैं।",
+      "th": "ราก ค่าสูงสุด และค่าต่ำสุดจะถูกทำเครื่องหมายในบริเวณที่มองเห็น"
      }
     }
    ]
@@ -697,7 +1037,17 @@
     "bg": "Как се пишат изрази",
     "pl": "Jak zapisywać wyrażenia",
     "cs": "Jak psát výrazy",
-    "sk": "Ako písať výrazy"
+    "sk": "Ako písať výrazy",
+    "hr": "Kako pisati izraze",
+    "sr": "Како писати изразе",
+    "ro": "Cum scrii expresii",
+    "hu": "Hogyan írj kifejezéseket?",
+    "fi": "Näin kirjoitat lausekkeita",
+    "el": "Πώς γράφεις παραστάσεις",
+    "tr": "İfadeler nasıl yazılır",
+    "id": "Cara menulis ekspresi",
+    "hi": "व्यंजक कैसे लिखें",
+    "th": "วิธีเขียนนิพจน์"
    },
    "steps": [
     {
@@ -717,7 +1067,17 @@
       "bg": "Може да пропуснеш знака за умножение",
       "pl": "Znak mnożenia można pominąć",
       "cs": "Znak násobení můžeš vynechat",
-      "sk": "Znak násobenia môžeš vynechať"
+      "sk": "Znak násobenia môžeš vynechať",
+      "hr": "Znak množenja možeš izostaviti",
+      "sr": "Знак множења можеш да изоставиш",
+      "ro": "Poți omite semnul înmulțirii",
+      "hu": "A szorzásjel elhagyható",
+      "fi": "Kertomerkin voi jättää pois",
+      "el": "Μπορείς να παραλείψεις το επί",
+      "tr": "Çarpma işaretini atlayabilirsin",
+      "id": "Tanda kali boleh dihilangkan",
+      "hi": "गुणा का चिह्न छोड़ सकते हैं",
+      "th": "ละเครื่องหมายคูณได้"
      },
      "text": {
       "es": "2x es 2·x y x sen x es x·sen(x).",
@@ -735,7 +1095,17 @@
       "bg": "2x е 2·x, а x sin x е x·sin(x).",
       "pl": "2x to 2·x, a x sin x to x·sin(x).",
       "cs": "2x je 2·x a x sin x je x·sin(x).",
-      "sk": "2x je 2·x a x sin x je x·sin(x)."
+      "sk": "2x je 2·x a x sin x je x·sin(x).",
+      "hr": "2x je 2·x, a x sin x je x·sin(x).",
+      "sr": "2x је 2·x, а x sin x је x·sin(x).",
+      "ro": "2x este 2·x, iar x sin x este x·sin(x).",
+      "hu": "2x jelentése 2·x, x sin x jelentése x·sin(x).",
+      "fi": "2x on 2·x, ja x sin x on x·sin(x).",
+      "el": "Το 2x είναι 2·x και το x sin x είναι x·sin(x).",
+      "tr": "2x, 2·x demektir; x sin x ise x·sin(x) demektir.",
+      "id": "2x berarti 2·x, dan x sin x berarti x·sin(x).",
+      "hi": "2x यानी 2·x, और x sin x यानी x·sin(x)।",
+      "th": "2x คือ 2·x และ x sin x คือ x·sin(x)"
      },
      "latex": "2x\\,\\sin x"
     },
@@ -756,7 +1126,17 @@
       "bg": "Слагай скоби в дробите",
       "pl": "Używaj nawiasów w ułamkach",
       "cs": "Ve zlomcích používej závorky",
-      "sk": "V zlomkoch používaj zátvorky"
+      "sk": "V zlomkoch používaj zátvorky",
+      "hr": "U razlomcima koristi zagrade",
+      "sr": "У разломцима користи заграде",
+      "ro": "Folosește paranteze în fracții",
+      "hu": "Törtekben használj zárójelet",
+      "fi": "Käytä sulkeita murtoluvuissa",
+      "el": "Βάζε παρενθέσεις στα κλάσματα",
+      "tr": "Kesirlerde parantez kullan",
+      "id": "Gunakan tanda kurung pada pecahan",
+      "hi": "भिन्नों में कोष्ठक लगाएँ",
+      "th": "ใช้วงเล็บในเศษส่วน"
      },
      "text": {
       "es": "1/2x se lee como (1/2)·x. Para dividir entre 2x escribe 1/(2x).",
@@ -774,7 +1154,17 @@
       "bg": "1/2x се чете като (1/2)·x. За да делиш на 2x, въведи 1/(2x).",
       "pl": "1/2x czyta się jako (1/2)·x. Aby dzielić przez 2x, wpisz 1/(2x).",
       "cs": "1/2x se čte jako (1/2)·x. Chceš-li dělit 2x, napiš 1/(2x).",
-      "sk": "1/2x sa číta ako (1/2)·x. Ak chceš deliť 2x, napíš 1/(2x)."
+      "sk": "1/2x sa číta ako (1/2)·x. Ak chceš deliť 2x, napíš 1/(2x).",
+      "hr": "1/2x čita se kao (1/2)·x. Za dijeljenje s 2x upiši 1/(2x).",
+      "sr": "1/2x се чита као (1/2)·x. За дељење са 2x унеси 1/(2x).",
+      "ro": "1/2x se citește (1/2)·x. Ca să împarți la 2x, scrie 1/(2x).",
+      "hu": "1/2x jelentése (1/2)·x. Ha 2x-szel osztasz, írd így: 1/(2x).",
+      "fi": "1/2x luetaan (1/2)·x. Kun jaat luvulla 2x, kirjoita 1/(2x).",
+      "el": "Το 1/2x διαβάζεται (1/2)·x. Για διαίρεση με 2x γράψε 1/(2x).",
+      "tr": "1/2x, (1/2)·x olarak okunur. 2x ile bölmek için 1/(2x) yaz.",
+      "id": "1/2x dibaca (1/2)·x. Untuk membagi dengan 2x, tulis 1/(2x).",
+      "hi": "1/2x को (1/2)·x पढ़ा जाता है। 2x से भाग देने के लिए 1/(2x) लिखें।",
+      "th": "1/2x อ่านว่า (1/2)·x ถ้าจะหารด้วย 2x ให้เขียน 1/(2x)"
      },
      "latex": "\\frac{1}{2x}"
     },
@@ -795,7 +1185,17 @@
       "bg": "Запетая или точка",
       "pl": "Przecinek czy kropka",
       "cs": "Čárka nebo tečka",
-      "sk": "Čiarka alebo bodka"
+      "sk": "Čiarka alebo bodka",
+      "hr": "Zarez ili točka",
+      "sr": "Зарез или тачка",
+      "ro": "Virgulă sau punct",
+      "hu": "Vessző vagy pont",
+      "fi": "Pilkku tai piste",
+      "el": "Κόμμα ή τελεία",
+      "tr": "Virgül veya nokta",
+      "id": "Koma atau titik",
+      "hi": "अल्पविराम या बिंदु",
+      "th": "จุลภาคหรือจุด"
      },
      "text": {
       "es": "Para los decimales valen los dos: 0,5 o 0.5.",
@@ -813,7 +1213,17 @@
       "bg": "И двете работят за десетични: 0,5 или 0.5.",
       "pl": "Oba działają w ułamkach dziesiętnych: 0,5 lub 0.5.",
       "cs": "Pro desetinná čísla funguje obojí: 0,5 nebo 0.5.",
-      "sk": "Pri desatinných číslach funguje oboje: 0,5 alebo 0.5."
+      "sk": "Pri desatinných číslach funguje oboje: 0,5 alebo 0.5.",
+      "hr": "Za decimale vrijedi oboje: 0,5 ili 0.5.",
+      "sr": "За децимале важи обоје: 0,5 или 0.5.",
+      "ro": "Merg amândouă pentru zecimale: 0,5 sau 0.5.",
+      "hu": "Tizedeseknél mindkettő jó: 0,5 vagy 0.5.",
+      "fi": "Kumpikin käy desimaaleihin: 0,5 tai 0.5.",
+      "el": "Και τα δύο κάνουν για δεκαδικά: 0,5 ή 0.5.",
+      "tr": "Ondalıklarda ikisi de olur: 0,5 veya 0.5.",
+      "id": "Keduanya bisa untuk desimal: 0,5 atau 0.5.",
+      "hi": "दशमलव के लिए दोनों चलते हैं: 0,5 या 0.5।",
+      "th": "ใช้ได้ทั้งสองแบบสำหรับทศนิยม: 0,5 หรือ 0.5"
      }
     }
    ]

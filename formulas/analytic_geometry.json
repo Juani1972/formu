@@ -19,7 +19,17 @@
    "bg": "Аналитична геометрия и вектори",
    "pl": "Geometria analityczna i wektory",
    "cs": "Analytická geometrie a vektory",
-   "sk": "Analytická geometria a vektory"
+   "sk": "Analytická geometria a vektory",
+   "hr": "Analitička geometrija i vektori",
+   "sr": "Аналитичка геометрија и вектори",
+   "ro": "Geometrie analitică și vectori",
+   "hu": "Analitikus geometria és vektorok",
+   "fi": "Analyyttinen geometria ja vektorit",
+   "el": "Αναλυτική γεωμετρία και διανύσματα",
+   "tr": "Analitik geometri ve vektörler",
+   "id": "Geometri analitik dan vektor",
+   "hi": "निर्देशांक ज्यामिति और सदिश",
+   "th": "เรขาคณิตวิเคราะห์และเวกเตอร์"
   }
  },
  "formulas": [
@@ -41,7 +51,17 @@
     "bg": "Среда на отсечка (x)",
     "pl": "Środek odcinka (x)",
     "cs": "Střed úsečky (x)",
-    "sk": "Stred úsečky (x)"
+    "sk": "Stred úsečky (x)",
+    "hr": "Polovište (x)",
+    "sr": "Средина дужи (x)",
+    "ro": "Mijlocul segmentului (x)",
+    "hu": "Felezőpont (x)",
+    "fi": "Janan keskipiste (x)",
+    "el": "Μέσο τμήματος (x)",
+    "tr": "Orta nokta (x)",
+    "id": "Titik tengah (x)",
+    "hi": "मध्यबिंदु (x)",
+    "th": "จุดกึ่งกลาง (x)"
    },
    "latex": "x=\\frac{x_{1}+x_{2}}{2}",
    "expression": "(x1+x2)/2",
@@ -69,7 +89,17 @@
       "bg": "x₁",
       "pl": "x₁",
       "cs": "x₁",
-      "sk": "x₁"
+      "sk": "x₁",
+      "hr": "x₁",
+      "sr": "x₁",
+      "ro": "x₁",
+      "hu": "x₁",
+      "fi": "x₁",
+      "el": "x₁",
+      "tr": "x₁",
+      "id": "x₁",
+      "hi": "x₁",
+      "th": "x₁"
      },
      "default": "1"
     },
@@ -92,7 +122,17 @@
       "bg": "x₂",
       "pl": "x₂",
       "cs": "x₂",
-      "sk": "x₂"
+      "sk": "x₂",
+      "hr": "x₂",
+      "sr": "x₂",
+      "ro": "x₂",
+      "hu": "x₂",
+      "fi": "x₂",
+      "el": "x₂",
+      "tr": "x₂",
+      "id": "x₂",
+      "hi": "x₂",
+      "th": "x₂"
      },
      "default": "4"
     }
@@ -116,7 +156,17 @@
     "bg": "Среда на отсечка (y)",
     "pl": "Środek odcinka (y)",
     "cs": "Střed úsečky (y)",
-    "sk": "Stred úsečky (y)"
+    "sk": "Stred úsečky (y)",
+    "hr": "Polovište (y)",
+    "sr": "Средина дужи (y)",
+    "ro": "Mijlocul segmentului (y)",
+    "hu": "Felezőpont (y)",
+    "fi": "Janan keskipiste (y)",
+    "el": "Μέσο τμήματος (y)",
+    "tr": "Orta nokta (y)",
+    "id": "Titik tengah (y)",
+    "hi": "मध्यबिंदु (y)",
+    "th": "จุดกึ่งกลาง (y)"
    },
    "latex": "y=\\frac{y_{1}+y_{2}}{2}",
    "expression": "(y1+y2)/2",
@@ -144,7 +194,17 @@
       "bg": "y₁",
       "pl": "y₁",
       "cs": "y₁",
-      "sk": "y₁"
+      "sk": "y₁",
+      "hr": "y₁",
+      "sr": "y₁",
+      "ro": "y₁",
+      "hu": "y₁",
+      "fi": "y₁",
+      "el": "y₁",
+      "tr": "y₁",
+      "id": "y₁",
+      "hi": "y₁",
+      "th": "y₁"
      },
      "default": "2"
     },
@@ -167,7 +227,17 @@
       "bg": "y₂",
       "pl": "y₂",
       "cs": "y₂",
-      "sk": "y₂"
+      "sk": "y₂",
+      "hr": "y₂",
+      "sr": "y₂",
+      "ro": "y₂",
+      "hu": "y₂",
+      "fi": "y₂",
+      "el": "y₂",
+      "tr": "y₂",
+      "id": "y₂",
+      "hi": "y₂",
+      "th": "y₂"
      },
      "default": "6"
     }
@@ -191,7 +261,17 @@
     "bg": "Наклон на правата през две точки",
     "pl": "Nachylenie prostej przez dwa punkty",
     "cs": "Směrnice přímky dvěma body",
-    "sk": "Smernica priamky cez dva body"
+    "sk": "Smernica priamky cez dva body",
+    "hr": "Nagib pravca kroz dvije točke",
+    "sr": "Нагиб праве кроз две тачке",
+    "ro": "Panta dreptei prin două puncte",
+    "hu": "Két ponton átmenő egyenes meredeksége",
+    "fi": "Kahden pisteen kautta kulkevan suoran kulmakerroin",
+    "el": "Κλίση ευθείας από δύο σημεία",
+    "tr": "İki noktadan geçen doğrunun eğimi",
+    "id": "Gradien garis melalui dua titik",
+    "hi": "दो बिंदुओं से जाने वाली रेखा की ढाल",
+    "th": "ความชันของเส้นตรงที่ผ่านสองจุด"
    },
    "latex": "m=\\frac{y_{2}-y_{1}}{x_{2}-x_{1}}",
    "expression": "(y2-y1)/(x2-x1)",
@@ -219,7 +299,17 @@
       "bg": "x₁",
       "pl": "x₁",
       "cs": "x₁",
-      "sk": "x₁"
+      "sk": "x₁",
+      "hr": "x₁",
+      "sr": "x₁",
+      "ro": "x₁",
+      "hu": "x₁",
+      "fi": "x₁",
+      "el": "x₁",
+      "tr": "x₁",
+      "id": "x₁",
+      "hi": "x₁",
+      "th": "x₁"
      },
      "default": "1"
     },
@@ -242,7 +332,17 @@
       "bg": "y₁",
       "pl": "y₁",
       "cs": "y₁",
-      "sk": "y₁"
+      "sk": "y₁",
+      "hr": "y₁",
+      "sr": "y₁",
+      "ro": "y₁",
+      "hu": "y₁",
+      "fi": "y₁",
+      "el": "y₁",
+      "tr": "y₁",
+      "id": "y₁",
+      "hi": "y₁",
+      "th": "y₁"
      },
      "default": "2"
     },
@@ -265,7 +365,17 @@
       "bg": "x₂",
       "pl": "x₂",
       "cs": "x₂",
-      "sk": "x₂"
+      "sk": "x₂",
+      "hr": "x₂",
+      "sr": "x₂",
+      "ro": "x₂",
+      "hu": "x₂",
+      "fi": "x₂",
+      "el": "x₂",
+      "tr": "x₂",
+      "id": "x₂",
+      "hi": "x₂",
+      "th": "x₂"
      },
      "default": "4"
     },
@@ -288,7 +398,17 @@
       "bg": "y₂",
       "pl": "y₂",
       "cs": "y₂",
-      "sk": "y₂"
+      "sk": "y₂",
+      "hr": "y₂",
+      "sr": "y₂",
+      "ro": "y₂",
+      "hu": "y₂",
+      "fi": "y₂",
+      "el": "y₂",
+      "tr": "y₂",
+      "id": "y₂",
+      "hi": "y₂",
+      "th": "y₂"
      },
      "default": "6"
     }
@@ -312,7 +432,17 @@
     "bg": "Отрез на правата през две точки",
     "pl": "Wyraz wolny prostej przez dwa punkty",
     "cs": "Úsek na ose y přímky dvěma body",
-    "sk": "Úsek na osi y priamky cez dva body"
+    "sk": "Úsek na osi y priamky cez dva body",
+    "hr": "Odsječak pravca kroz dvije točke",
+    "sr": "Одсечак праве кроз две тачке",
+    "ro": "Ordonata la origine a dreptei prin două puncte",
+    "hu": "Két ponton átmenő egyenes tengelymetszete",
+    "fi": "Kahden pisteen kautta kulkevan suoran vakiotermi",
+    "el": "Τεταγμένη στην αρχή ευθείας από δύο σημεία",
+    "tr": "İki noktadan geçen doğrunun y keseni",
+    "id": "Titik potong sumbu y garis melalui dua titik",
+    "hi": "दो बिंदुओं से जाने वाली रेखा का y-अंतःखंड",
+    "th": "ระยะตัดแกน y ของเส้นตรงที่ผ่านสองจุด"
    },
    "latex": "n=y_{1}-\\frac{x_{1}\\left(y_{2}-y_{1}\\right)}{x_{2}-x_{1}}",
    "expression": "y1-x1*(y2-y1)/(x2-x1)",
@@ -340,7 +470,17 @@
       "bg": "x₁",
       "pl": "x₁",
       "cs": "x₁",
-      "sk": "x₁"
+      "sk": "x₁",
+      "hr": "x₁",
+      "sr": "x₁",
+      "ro": "x₁",
+      "hu": "x₁",
+      "fi": "x₁",
+      "el": "x₁",
+      "tr": "x₁",
+      "id": "x₁",
+      "hi": "x₁",
+      "th": "x₁"
      },
      "default": "1"
     },
@@ -363,7 +503,17 @@
       "bg": "y₁",
       "pl": "y₁",
       "cs": "y₁",
-      "sk": "y₁"
+      "sk": "y₁",
+      "hr": "y₁",
+      "sr": "y₁",
+      "ro": "y₁",
+      "hu": "y₁",
+      "fi": "y₁",
+      "el": "y₁",
+      "tr": "y₁",
+      "id": "y₁",
+      "hi": "y₁",
+      "th": "y₁"
      },
      "default": "2"
     },
@@ -386,7 +536,17 @@
       "bg": "x₂",
       "pl": "x₂",
       "cs": "x₂",
-      "sk": "x₂"
+      "sk": "x₂",
+      "hr": "x₂",
+      "sr": "x₂",
+      "ro": "x₂",
+      "hu": "x₂",
+      "fi": "x₂",
+      "el": "x₂",
+      "tr": "x₂",
+      "id": "x₂",
+      "hi": "x₂",
+      "th": "x₂"
      },
      "default": "4"
     },
@@ -409,7 +569,17 @@
       "bg": "y₂",
       "pl": "y₂",
       "cs": "y₂",
-      "sk": "y₂"
+      "sk": "y₂",
+      "hr": "y₂",
+      "sr": "y₂",
+      "ro": "y₂",
+      "hu": "y₂",
+      "fi": "y₂",
+      "el": "y₂",
+      "tr": "y₂",
+      "id": "y₂",
+      "hi": "y₂",
+      "th": "y₂"
      },
      "default": "6"
     }
@@ -433,7 +603,17 @@
     "bg": "Наклон на перпендикулярната права",
     "pl": "Nachylenie prostej prostopadłej",
     "cs": "Směrnice kolmice",
-    "sk": "Smernica kolmice"
+    "sk": "Smernica kolmice",
+    "hr": "Nagib okomitog pravca",
+    "sr": "Нагиб нормалне праве",
+    "ro": "Panta dreptei perpendiculare",
+    "hu": "A merőleges egyenes meredeksége",
+    "fi": "Kohtisuoran suoran kulmakerroin",
+    "el": "Κλίση της κάθετης ευθείας",
+    "tr": "Dik doğrunun eğimi",
+    "id": "Gradien garis tegak lurus",
+    "hi": "लंब रेखा की ढाल",
+    "th": "ความชันของเส้นตั้งฉาก"
    },
    "latex": "m_{2}=-\\frac{1}{m_{1}}",
    "expression": "-1/m",
@@ -461,7 +641,17 @@
       "bg": "Наклон на първата права",
       "pl": "Nachylenie pierwszej prostej",
       "cs": "Směrnice první přímky",
-      "sk": "Smernica prvej priamky"
+      "sk": "Smernica prvej priamky",
+      "hr": "Nagib prvog pravca",
+      "sr": "Нагиб прве праве",
+      "ro": "Panta primei drepte",
+      "hu": "Az első egyenes meredeksége",
+      "fi": "Ensimmäisen suoran kulmakerroin",
+      "el": "Κλίση της πρώτης ευθείας",
+      "tr": "Birinci doğrunun eğimi",
+      "id": "Gradien garis pertama",
+      "hi": "पहली रेखा की ढाल",
+      "th": "ความชันของเส้นที่หนึ่ง"
      },
      "default": "2"
     }
@@ -485,7 +675,17 @@
     "bg": "Ъгъл между две прави",
     "pl": "Kąt między dwiema prostymi",
     "cs": "Úhel dvou přímek",
-    "sk": "Uhol dvoch priamok"
+    "sk": "Uhol dvoch priamok",
+    "hr": "Kut između dvaju pravaca",
+    "sr": "Угао између две праве",
+    "ro": "Unghiul dintre două drepte",
+    "hu": "Két egyenes szöge",
+    "fi": "Kahden suoran välinen kulma",
+    "el": "Γωνία δύο ευθειών",
+    "tr": "İki doğru arasındaki açı",
+    "id": "Sudut antara dua garis",
+    "hi": "दो रेखाओं के बीच का कोण",
+    "th": "มุมระหว่างเส้นตรงสองเส้น"
    },
    "latex": "\\theta=\\arctan\\left(\\left|\\frac{m_{1}-m_{2}}{1+m_{1}m_{2}}\\right|\\right)",
    "expression": "(180/pi*(atan(abs((m-n)/(1+m*n)))))",
@@ -513,7 +713,17 @@
       "bg": "Наклон на първата права",
       "pl": "Nachylenie pierwszej prostej",
       "cs": "Směrnice první přímky",
-      "sk": "Smernica prvej priamky"
+      "sk": "Smernica prvej priamky",
+      "hr": "Nagib prvog pravca",
+      "sr": "Нагиб прве праве",
+      "ro": "Panta primei drepte",
+      "hu": "Az első egyenes meredeksége",
+      "fi": "Ensimmäisen suoran kulmakerroin",
+      "el": "Κλίση της πρώτης ευθείας",
+      "tr": "Birinci doğrunun eğimi",
+      "id": "Gradien garis pertama",
+      "hi": "पहली रेखा की ढाल",
+      "th": "ความชันของเส้นที่หนึ่ง"
      },
      "default": "2"
     },
@@ -536,7 +746,17 @@
       "bg": "Наклон на втората права",
       "pl": "Nachylenie drugiej prostej",
       "cs": "Směrnice druhé přímky",
-      "sk": "Smernica druhej priamky"
+      "sk": "Smernica druhej priamky",
+      "hr": "Nagib drugog pravca",
+      "sr": "Нагиб друге праве",
+      "ro": "Panta celei de-a doua drepte",
+      "hu": "A második egyenes meredeksége",
+      "fi": "Toisen suoran kulmakerroin",
+      "el": "Κλίση της δεύτερης ευθείας",
+      "tr": "İkinci doğrunun eğimi",
+      "id": "Gradien garis kedua",
+      "hi": "दूसरी रेखा की ढाल",
+      "th": "ความชันของเส้นที่สอง"
      },
      "default": "0.5"
     }
@@ -560,7 +780,17 @@
     "bg": "Разстояние от точка до права",
     "pl": "Odległość punktu od prostej",
     "cs": "Vzdálenost bodu od přímky",
-    "sk": "Vzdialenosť bodu od priamky"
+    "sk": "Vzdialenosť bodu od priamky",
+    "hr": "Udaljenost točke od pravca",
+    "sr": "Растојање тачке од праве",
+    "ro": "Distanța de la un punct la o dreaptă",
+    "hu": "Pont és egyenes távolsága",
+    "fi": "Pisteen etäisyys suorasta",
+    "el": "Απόσταση σημείου από ευθεία",
+    "tr": "Noktanın doğruya uzaklığı",
+    "id": "Jarak titik ke garis",
+    "hi": "बिंदु से रेखा की दूरी",
+    "th": "ระยะจากจุดถึงเส้นตรง"
    },
    "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+C\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
    "expression": "abs(a*x0+b*y0+c)/sqrt(a^2+b^2)",
@@ -588,7 +818,17 @@
       "bg": "Коефициент A",
       "pl": "Współczynnik A",
       "cs": "Koeficient A",
-      "sk": "Koeficient A"
+      "sk": "Koeficient A",
+      "hr": "Koeficijent A",
+      "sr": "Коефицијент A",
+      "ro": "Coeficientul A",
+      "hu": "Együttható A",
+      "fi": "Kerroin A",
+      "el": "Συντελεστής A",
+      "tr": "Katsayı A",
+      "id": "Koefisien A",
+      "hi": "गुणांक A",
+      "th": "สัมประสิทธิ์ A"
      },
      "default": "3"
     },
@@ -611,7 +851,17 @@
       "bg": "Коефициент B",
       "pl": "Współczynnik B",
       "cs": "Koeficient B",
-      "sk": "Koeficient B"
+      "sk": "Koeficient B",
+      "hr": "Koeficijent B",
+      "sr": "Коефицијент B",
+      "ro": "Coeficientul B",
+      "hu": "Együttható B",
+      "fi": "Kerroin B",
+      "el": "Συντελεστής B",
+      "tr": "Katsayı B",
+      "id": "Koefisien B",
+      "hi": "गुणांक B",
+      "th": "สัมประสิทธิ์ B"
      },
      "default": "4"
     },
@@ -634,7 +884,17 @@
       "bg": "Коефициент C",
       "pl": "Współczynnik C",
       "cs": "Koeficient C",
-      "sk": "Koeficient C"
+      "sk": "Koeficient C",
+      "hr": "Koeficijent C",
+      "sr": "Коефицијент C",
+      "ro": "Coeficientul C",
+      "hu": "Együttható C",
+      "fi": "Kerroin C",
+      "el": "Συντελεστής C",
+      "tr": "Katsayı C",
+      "id": "Koefisien C",
+      "hi": "गुणांक C",
+      "th": "สัมประสิทธิ์ C"
      },
      "default": "-10"
     },
@@ -657,7 +917,17 @@
       "bg": "x на точката",
       "pl": "x punktu",
       "cs": "x bodu",
-      "sk": "x bodu"
+      "sk": "x bodu",
+      "hr": "x točke",
+      "sr": "x тачке",
+      "ro": "x al punctului",
+      "hu": "A pont x koordinátája",
+      "fi": "Pisteen x",
+      "el": "x του σημείου",
+      "tr": "Noktanın x değeri",
+      "id": "x dari titik",
+      "hi": "बिंदु का x",
+      "th": "x ของจุด"
      },
      "default": "5"
     },
@@ -680,7 +950,17 @@
       "bg": "y на точката",
       "pl": "y punktu",
       "cs": "y bodu",
-      "sk": "y bodu"
+      "sk": "y bodu",
+      "hr": "y točke",
+      "sr": "y тачке",
+      "ro": "y al punctului",
+      "hu": "A pont y koordinátája",
+      "fi": "Pisteen y",
+      "el": "y του σημείου",
+      "tr": "Noktanın y değeri",
+      "id": "y dari titik",
+      "hi": "बिंदु का y",
+      "th": "y ของจุด"
      },
      "default": "6"
     }
@@ -701,7 +981,17 @@
     "bg": "Правата е записана като Ax + By + C = 0.",
     "pl": "Prosta zapisana jako Ax + By + C = 0.",
     "cs": "Přímka zapsaná jako Ax + By + C = 0.",
-    "sk": "Priamka zapísaná ako Ax + By + C = 0."
+    "sk": "Priamka zapísaná ako Ax + By + C = 0.",
+    "hr": "Pravac zapisan kao Ax + By + C = 0.",
+    "sr": "Права записана као Ax + By + C = 0.",
+    "ro": "Dreapta scrisă ca Ax + By + C = 0.",
+    "hu": "Az egyenes alakja: Ax + By + C = 0.",
+    "fi": "Suora muodossa Ax + By + C = 0.",
+    "el": "Ευθεία στη μορφή Ax + By + C = 0.",
+    "tr": "Doğru, Ax + By + C = 0 biçiminde.",
+    "id": "Garis ditulis sebagai Ax + By + C = 0.",
+    "hi": "रेखा Ax + By + C = 0 के रूप में।",
+    "th": "เส้นตรงเขียนในรูป Ax + By + C = 0"
    }
   },
   {
@@ -722,7 +1012,17 @@
     "bg": "Разстояние между успоредни прави",
     "pl": "Odległość między prostymi równoległymi",
     "cs": "Vzdálenost rovnoběžek",
-    "sk": "Vzdialenosť rovnobežiek"
+    "sk": "Vzdialenosť rovnobežiek",
+    "hr": "Udaljenost usporednih pravaca",
+    "sr": "Растојање паралелних правих",
+    "ro": "Distanța dintre drepte paralele",
+    "hu": "Párhuzamos egyenesek távolsága",
+    "fi": "Yhdensuuntaisten suorien etäisyys",
+    "el": "Απόσταση παράλληλων ευθειών",
+    "tr": "Paralel doğrular arası uzaklık",
+    "id": "Jarak antara garis sejajar",
+    "hi": "समांतर रेखाओं के बीच की दूरी",
+    "th": "ระยะระหว่างเส้นขนาน"
    },
    "latex": "d=\\frac{\\left|C-C'\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
    "expression": "abs(c-d)/sqrt(a^2+b^2)",
@@ -750,7 +1050,17 @@
       "bg": "Коефициент A",
       "pl": "Współczynnik A",
       "cs": "Koeficient A",
-      "sk": "Koeficient A"
+      "sk": "Koeficient A",
+      "hr": "Koeficijent A",
+      "sr": "Коефицијент A",
+      "ro": "Coeficientul A",
+      "hu": "Együttható A",
+      "fi": "Kerroin A",
+      "el": "Συντελεστής A",
+      "tr": "Katsayı A",
+      "id": "Koefisien A",
+      "hi": "गुणांक A",
+      "th": "สัมประสิทธิ์ A"
      },
      "default": "3"
     },
@@ -773,7 +1083,17 @@
       "bg": "Коефициент B",
       "pl": "Współczynnik B",
       "cs": "Koeficient B",
-      "sk": "Koeficient B"
+      "sk": "Koeficient B",
+      "hr": "Koeficijent B",
+      "sr": "Коефицијент B",
+      "ro": "Coeficientul B",
+      "hu": "Együttható B",
+      "fi": "Kerroin B",
+      "el": "Συντελεστής B",
+      "tr": "Katsayı B",
+      "id": "Koefisien B",
+      "hi": "गुणांक B",
+      "th": "สัมประสิทธิ์ B"
      },
      "default": "4"
     },
@@ -796,7 +1116,17 @@
       "bg": "Коефициент C",
       "pl": "Współczynnik C",
       "cs": "Koeficient C",
-      "sk": "Koeficient C"
+      "sk": "Koeficient C",
+      "hr": "Koeficijent C",
+      "sr": "Коефицијент C",
+      "ro": "Coeficientul C",
+      "hu": "Együttható C",
+      "fi": "Kerroin C",
+      "el": "Συντελεστής C",
+      "tr": "Katsayı C",
+      "id": "Koefisien C",
+      "hi": "गुणांक C",
+      "th": "สัมประสิทธิ์ C"
      },
      "default": "-10"
     },
@@ -819,7 +1149,17 @@
       "bg": "Коефициент C на втората права",
       "pl": "Współczynnik C drugiej prostej",
       "cs": "Koeficient C druhé přímky",
-      "sk": "Koeficient C druhej priamky"
+      "sk": "Koeficient C druhej priamky",
+      "hr": "Koeficijent C drugog pravca",
+      "sr": "Коефицијент C друге праве",
+      "ro": "Coeficientul C al celei de-a doua drepte",
+      "hu": "A második egyenes C együtthatója",
+      "fi": "Toisen suoran kerroin C",
+      "el": "Συντελεστής C της δεύτερης ευθείας",
+      "tr": "İkinci doğrunun C katsayısı",
+      "id": "Koefisien C garis kedua",
+      "hi": "दूसरी रेखा का गुणांक C",
+      "th": "สัมประสิทธิ์ C ของเส้นที่สอง"
      },
      "default": "5"
     }
@@ -843,7 +1183,17 @@
     "bg": "Разстояние от точка до равнина",
     "pl": "Odległość punktu od płaszczyzny",
     "cs": "Vzdálenost bodu od roviny",
-    "sk": "Vzdialenosť bodu od roviny"
+    "sk": "Vzdialenosť bodu od roviny",
+    "hr": "Udaljenost točke od ravnine",
+    "sr": "Растојање тачке од равни",
+    "ro": "Distanța de la un punct la un plan",
+    "hu": "Pont és sík távolsága",
+    "fi": "Pisteen etäisyys tasosta",
+    "el": "Απόσταση σημείου από επίπεδο",
+    "tr": "Noktanın düzleme uzaklığı",
+    "id": "Jarak titik ke bidang",
+    "hi": "बिंदु से समतल की दूरी",
+    "th": "ระยะจากจุดถึงระนาบ"
    },
    "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+Cz_{0}+D\\right|}{\\sqrt{{A}^{2}+{B}^{2}+{C}^{2}}}",
    "expression": "abs(a*x0+b*y0+c*z0+d)/sqrt(a^2+b^2+c^2)",
@@ -871,7 +1221,17 @@
       "bg": "Коефициент A",
       "pl": "Współczynnik A",
       "cs": "Koeficient A",
-      "sk": "Koeficient A"
+      "sk": "Koeficient A",
+      "hr": "Koeficijent A",
+      "sr": "Коефицијент A",
+      "ro": "Coeficientul A",
+      "hu": "Együttható A",
+      "fi": "Kerroin A",
+      "el": "Συντελεστής A",
+      "tr": "Katsayı A",
+      "id": "Koefisien A",
+      "hi": "गुणांक A",
+      "th": "สัมประสิทธิ์ A"
      },
      "default": "3"
     },
@@ -894,7 +1254,17 @@
       "bg": "Коефициент B",
       "pl": "Współczynnik B",
       "cs": "Koeficient B",
-      "sk": "Koeficient B"
+      "sk": "Koeficient B",
+      "hr": "Koeficijent B",
+      "sr": "Коефицијент B",
+      "ro": "Coeficientul B",
+      "hu": "Együttható B",
+      "fi": "Kerroin B",
+      "el": "Συντελεστής B",
+      "tr": "Katsayı B",
+      "id": "Koefisien B",
+      "hi": "गुणांक B",
+      "th": "สัมประสิทธิ์ B"
      },
      "default": "4"
     },
@@ -917,7 +1287,17 @@
       "bg": "Коефициент C",
       "pl": "Współczynnik C",
       "cs": "Koeficient C",
-      "sk": "Koeficient C"
+      "sk": "Koeficient C",
+      "hr": "Koeficijent C",
+      "sr": "Коефицијент C",
+      "ro": "Coeficientul C",
+      "hu": "Együttható C",
+      "fi": "Kerroin C",
+      "el": "Συντελεστής C",
+      "tr": "Katsayı C",
+      "id": "Koefisien C",
+      "hi": "गुणांक C",
+      "th": "สัมประสิทธิ์ C"
      },
      "default": "-10"
     },
@@ -940,7 +1320,17 @@
       "bg": "Коефициент D",
       "pl": "Współczynnik D",
       "cs": "Koeficient D",
-      "sk": "Koeficient D"
+      "sk": "Koeficient D",
+      "hr": "Koeficijent D",
+      "sr": "Коефицијент D",
+      "ro": "Coeficientul D",
+      "hu": "Együttható D",
+      "fi": "Kerroin D",
+      "el": "Συντελεστής D",
+      "tr": "Katsayı D",
+      "id": "Koefisien D",
+      "hi": "गुणांक D",
+      "th": "สัมประสิทธิ์ D"
      },
      "default": "5"
     },
@@ -963,7 +1353,17 @@
       "bg": "x на точката",
       "pl": "x punktu",
       "cs": "x bodu",
-      "sk": "x bodu"
+      "sk": "x bodu",
+      "hr": "x točke",
+      "sr": "x тачке",
+      "ro": "x al punctului",
+      "hu": "A pont x koordinátája",
+      "fi": "Pisteen x",
+      "el": "x του σημείου",
+      "tr": "Noktanın x değeri",
+      "id": "x dari titik",
+      "hi": "बिंदु का x",
+      "th": "x ของจุด"
      },
      "default": "5"
     },
@@ -986,7 +1386,17 @@
       "bg": "y на точката",
       "pl": "y punktu",
       "cs": "y bodu",
-      "sk": "y bodu"
+      "sk": "y bodu",
+      "hr": "y točke",
+      "sr": "y тачке",
+      "ro": "y al punctului",
+      "hu": "A pont y koordinátája",
+      "fi": "Pisteen y",
+      "el": "y του σημείου",
+      "tr": "Noktanın y değeri",
+      "id": "y dari titik",
+      "hi": "बिंदु का y",
+      "th": "y ของจุด"
      },
      "default": "6"
     },
@@ -1009,7 +1419,17 @@
       "bg": "z на точката",
       "pl": "z punktu",
       "cs": "z bodu",
-      "sk": "z bodu"
+      "sk": "z bodu",
+      "hr": "z točke",
+      "sr": "z тачке",
+      "ro": "z al punctului",
+      "hu": "A pont z koordinátája",
+      "fi": "Pisteen z",
+      "el": "z του σημείου",
+      "tr": "Noktanın z değeri",
+      "id": "z dari titik",
+      "hi": "बिंदु का z",
+      "th": "z ของจุด"
      },
      "default": "2"
     }
@@ -1030,7 +1450,17 @@
     "bg": "Равнината е записана като Ax + By + Cz + D = 0.",
     "pl": "Płaszczyzna zapisana jako Ax + By + Cz + D = 0.",
     "cs": "Rovina zapsaná jako Ax + By + Cz + D = 0.",
-    "sk": "Rovina zapísaná ako Ax + By + Cz + D = 0."
+    "sk": "Rovina zapísaná ako Ax + By + Cz + D = 0.",
+    "hr": "Ravnina zapisana kao Ax + By + Cz + D = 0.",
+    "sr": "Раван записана као Ax + By + Cz + D = 0.",
+    "ro": "Planul scris ca Ax + By + Cz + D = 0.",
+    "hu": "A sík alakja: Ax + By + Cz + D = 0.",
+    "fi": "Taso muodossa Ax + By + Cz + D = 0.",
+    "el": "Επίπεδο στη μορφή Ax + By + Cz + D = 0.",
+    "tr": "Düzlem, Ax + By + Cz + D = 0 biçiminde.",
+    "id": "Bidang ditulis sebagai Ax + By + Cz + D = 0.",
+    "hi": "समतल Ax + By + Cz + D = 0 के रूप में।",
+    "th": "ระนาบเขียนในรูป Ax + By + Cz + D = 0"
    }
   },
   {
@@ -1051,7 +1481,17 @@
     "bg": "Разстояние между две точки в пространството",
     "pl": "Odległość dwóch punktów w przestrzeni",
     "cs": "Vzdálenost dvou bodů v prostoru",
-    "sk": "Vzdialenosť dvoch bodov v priestore"
+    "sk": "Vzdialenosť dvoch bodov v priestore",
+    "hr": "Udaljenost dviju točaka u prostoru",
+    "sr": "Растојање две тачке у простору",
+    "ro": "Distanța dintre două puncte din spațiu",
+    "hu": "Két pont távolsága a térben",
+    "fi": "Kahden pisteen etäisyys avaruudessa",
+    "el": "Απόσταση δύο σημείων στον χώρο",
+    "tr": "Uzayda iki nokta arası uzaklık",
+    "id": "Jarak dua titik di ruang",
+    "hi": "त्रिविम में दो बिंदुओं की दूरी",
+    "th": "ระยะระหว่างสองจุดในปริภูมิ"
    },
    "latex": "d=\\sqrt{\\left(x_{2}-x_{1}\\right)^{2}+\\left(y_{2}-y_{1}\\right)^{2}+\\left(z_{2}-z_{1}\\right)^{2}}",
    "expression": "sqrt((x2-x1)^2+(y2-y1)^2+(z2-z1)^2)",
@@ -1079,7 +1519,17 @@
       "bg": "x₁",
       "pl": "x₁",
       "cs": "x₁",
-      "sk": "x₁"
+      "sk": "x₁",
+      "hr": "x₁",
+      "sr": "x₁",
+      "ro": "x₁",
+      "hu": "x₁",
+      "fi": "x₁",
+      "el": "x₁",
+      "tr": "x₁",
+      "id": "x₁",
+      "hi": "x₁",
+      "th": "x₁"
      },
      "default": "1"
     },
@@ -1102,7 +1552,17 @@
       "bg": "y₁",
       "pl": "y₁",
       "cs": "y₁",
-      "sk": "y₁"
+      "sk": "y₁",
+      "hr": "y₁",
+      "sr": "y₁",
+      "ro": "y₁",
+      "hu": "y₁",
+      "fi": "y₁",
+      "el": "y₁",
+      "tr": "y₁",
+      "id": "y₁",
+      "hi": "y₁",
+      "th": "y₁"
      },
      "default": "2"
     },
@@ -1125,7 +1585,17 @@
       "bg": "z₁",
       "pl": "z₁",
       "cs": "z₁",
-      "sk": "z₁"
+      "sk": "z₁",
+      "hr": "z₁",
+      "sr": "z₁",
+      "ro": "z₁",
+      "hu": "z₁",
+      "fi": "z₁",
+      "el": "z₁",
+      "tr": "z₁",
+      "id": "z₁",
+      "hi": "z₁",
+      "th": "z₁"
      },
      "default": "0"
     },
@@ -1148,7 +1618,17 @@
       "bg": "x₂",
       "pl": "x₂",
       "cs": "x₂",
-      "sk": "x₂"
+      "sk": "x₂",
+      "hr": "x₂",
+      "sr": "x₂",
+      "ro": "x₂",
+      "hu": "x₂",
+      "fi": "x₂",
+      "el": "x₂",
+      "tr": "x₂",
+      "id": "x₂",
+      "hi": "x₂",
+      "th": "x₂"
      },
      "default": "4"
     },
@@ -1171,7 +1651,17 @@
       "bg": "y₂",
       "pl": "y₂",
       "cs": "y₂",
-      "sk": "y₂"
+      "sk": "y₂",
+      "hr": "y₂",
+      "sr": "y₂",
+      "ro": "y₂",
+      "hu": "y₂",
+      "fi": "y₂",
+      "el": "y₂",
+      "tr": "y₂",
+      "id": "y₂",
+      "hi": "y₂",
+      "th": "y₂"
      },
      "default": "6"
     },
@@ -1194,7 +1684,17 @@
       "bg": "z₂",
       "pl": "z₂",
       "cs": "z₂",
-      "sk": "z₂"
+      "sk": "z₂",
+      "hr": "z₂",
+      "sr": "z₂",
+      "ro": "z₂",
+      "hu": "z₂",
+      "fi": "z₂",
+      "el": "z₂",
+      "tr": "z₂",
+      "id": "z₂",
+      "hi": "z₂",
+      "th": "z₂"
      },
      "default": "12"
     }
@@ -1219,7 +1719,17 @@
     "bg": "Лице на триъгълник по върховете",
     "pl": "Pole trójkąta z wierzchołków",
     "cs": "Obsah trojúhelníku z vrcholů",
-    "sk": "Obsah trojuholníka z vrcholov"
+    "sk": "Obsah trojuholníka z vrcholov",
+    "hr": "Površina trokuta iz vrhova",
+    "sr": "Површина троугла из темена",
+    "ro": "Aria triunghiului din vârfuri",
+    "hu": "Háromszög területe a csúcsokból",
+    "fi": "Kolmion pinta-ala kärjistä",
+    "el": "Εμβαδόν τριγώνου από τις κορυφές",
+    "tr": "Köşelerinden üçgenin alanı",
+    "id": "Luas segitiga dari titik sudutnya",
+    "hi": "शीर्षों से त्रिभुज का क्षेत्रफल",
+    "th": "พื้นที่สามเหลี่ยมจากจุดยอด"
    },
    "latex": "A=\\frac{\\left|x_{1}\\left(y_{2}-y_{3}\\right)+x_{2}\\left(y_{3}-y_{1}\\right)+x_{3}\\left(y_{1}-y_{2}\\right)\\right|}{2}",
    "expression": "abs(x1*(y2-y3)+x2*(y3-y1)+x3*(y1-y2))/2",
@@ -1247,7 +1757,17 @@
       "bg": "x₁",
       "pl": "x₁",
       "cs": "x₁",
-      "sk": "x₁"
+      "sk": "x₁",
+      "hr": "x₁",
+      "sr": "x₁",
+      "ro": "x₁",
+      "hu": "x₁",
+      "fi": "x₁",
+      "el": "x₁",
+      "tr": "x₁",
+      "id": "x₁",
+      "hi": "x₁",
+      "th": "x₁"
      },
      "default": "1"
     },
@@ -1270,7 +1790,17 @@
       "bg": "y₁",
       "pl": "y₁",
       "cs": "y₁",
-      "sk": "y₁"
+      "sk": "y₁",
+      "hr": "y₁",
+      "sr": "y₁",
+      "ro": "y₁",
+      "hu": "y₁",
+      "fi": "y₁",
+      "el": "y₁",
+      "tr": "y₁",
+      "id": "y₁",
+      "hi": "y₁",
+      "th": "y₁"
      },
      "default": "2"
     },
@@ -1293,7 +1823,17 @@
       "bg": "x₂",
       "pl": "x₂",
       "cs": "x₂",
-      "sk": "x₂"
+      "sk": "x₂",
+      "hr": "x₂",
+      "sr": "x₂",
+      "ro": "x₂",
+      "hu": "x₂",
+      "fi": "x₂",
+      "el": "x₂",
+      "tr": "x₂",
+      "id": "x₂",
+      "hi": "x₂",
+      "th": "x₂"
      },
      "default": "4"
     },
@@ -1316,7 +1856,17 @@
       "bg": "y₂",
       "pl": "y₂",
       "cs": "y₂",
-      "sk": "y₂"
+      "sk": "y₂",
+      "hr": "y₂",
+      "sr": "y₂",
+      "ro": "y₂",
+      "hu": "y₂",
+      "fi": "y₂",
+      "el": "y₂",
+      "tr": "y₂",
+      "id": "y₂",
+      "hi": "y₂",
+      "th": "y₂"
      },
      "default": "6"
     },
@@ -1339,7 +1889,17 @@
       "bg": "x₃",
       "pl": "x₃",
       "cs": "x₃",
-      "sk": "x₃"
+      "sk": "x₃",
+      "hr": "x₃",
+      "sr": "x₃",
+      "ro": "x₃",
+      "hu": "x₃",
+      "fi": "x₃",
+      "el": "x₃",
+      "tr": "x₃",
+      "id": "x₃",
+      "hi": "x₃",
+      "th": "x₃"
      },
      "default": "5"
     },
@@ -1362,7 +1922,17 @@
       "bg": "y₃",
       "pl": "y₃",
       "cs": "y₃",
-      "sk": "y₃"
+      "sk": "y₃",
+      "hr": "y₃",
+      "sr": "y₃",
+      "ro": "y₃",
+      "hu": "y₃",
+      "fi": "y₃",
+      "el": "y₃",
+      "tr": "y₃",
+      "id": "y₃",
+      "hi": "y₃",
+      "th": "y₃"
      },
      "default": "1"
     }
@@ -1386,7 +1956,17 @@
     "bg": "Дължина на вектор 2D",
     "pl": "Długość wektora 2D",
     "cs": "Velikost vektoru 2D",
-    "sk": "Veľkosť vektora 2D"
+    "sk": "Veľkosť vektora 2D",
+    "hr": "Duljina vektora 2D",
+    "sr": "Дужина вектора 2D",
+    "ro": "Modulul unui vector 2D",
+    "hu": "2D vektor hossza",
+    "fi": "2D-vektorin pituus",
+    "el": "Μέτρο διανύσματος 2D",
+    "tr": "2D vektörün büyüklüğü",
+    "id": "Besar vektor 2D",
+    "hi": "2D सदिश का परिमाण",
+    "th": "ขนาดของเวกเตอร์ 2D"
    },
    "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}}",
    "expression": "sqrt(u1^2+u2^2)",
@@ -1414,7 +1994,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -1437,7 +2027,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     }
@@ -1462,7 +2062,17 @@
     "bg": "Дължина на вектор 3D",
     "pl": "Długość wektora 3D",
     "cs": "Velikost vektoru 3D",
-    "sk": "Veľkosť vektora 3D"
+    "sk": "Veľkosť vektora 3D",
+    "hr": "Duljina vektora 3D",
+    "sr": "Дужина вектора 3D",
+    "ro": "Modulul unui vector 3D",
+    "hu": "3D vektor hossza",
+    "fi": "3D-vektorin pituus",
+    "el": "Μέτρο διανύσματος 3D",
+    "tr": "3D vektörün büyüklüğü",
+    "id": "Besar vektor 3D",
+    "hi": "3D सदिश का परिमाण",
+    "th": "ขนาดของเวกเตอร์ 3D"
    },
    "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}}",
    "expression": "sqrt(u1^2+u2^2+u3^2)",
@@ -1490,7 +2100,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -1513,7 +2133,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -1536,7 +2166,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     }
@@ -1561,7 +2201,17 @@
     "bg": "Скаларно произведение 2D",
     "pl": "Iloczyn skalarny 2D",
     "cs": "Skalární součin 2D",
-    "sk": "Skalárny súčin 2D"
+    "sk": "Skalárny súčin 2D",
+    "hr": "Skalarni umnožak 2D",
+    "sr": "Скаларни производ 2D",
+    "ro": "Produs scalar 2D",
+    "hu": "2D skaláris szorzat",
+    "fi": "2D-pistetulo",
+    "el": "Εσωτερικό γινόμενο 2D",
+    "tr": "2D skaler çarpım",
+    "id": "Perkalian titik 2D",
+    "hi": "2D अदिश गुणनफल",
+    "th": "ผลคูณจุด 2D"
    },
    "latex": "p=u_{1}v_{1}+u_{2}v_{2}",
    "expression": "u1*v1+u2*v2",
@@ -1589,7 +2239,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -1612,7 +2272,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -1635,7 +2305,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -1658,7 +2338,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     }
@@ -1682,7 +2372,17 @@
     "bg": "Скаларно произведение 3D",
     "pl": "Iloczyn skalarny 3D",
     "cs": "Skalární součin 3D",
-    "sk": "Skalárny súčin 3D"
+    "sk": "Skalárny súčin 3D",
+    "hr": "Skalarni umnožak 3D",
+    "sr": "Скаларни производ 3D",
+    "ro": "Produs scalar 3D",
+    "hu": "3D skaláris szorzat",
+    "fi": "3D-pistetulo",
+    "el": "Εσωτερικό γινόμενο 3D",
+    "tr": "3D skaler çarpım",
+    "id": "Perkalian titik 3D",
+    "hi": "3D अदिश गुणनफल",
+    "th": "ผลคูณจุด 3D"
    },
    "latex": "p=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}",
    "expression": "u1*v1+u2*v2+u3*v3",
@@ -1710,7 +2410,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -1733,7 +2443,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -1756,7 +2476,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     },
@@ -1779,7 +2509,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -1802,7 +2542,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     },
@@ -1825,7 +2575,17 @@
       "bg": "v, компонента z",
       "pl": "v, składowa z",
       "cs": "v, složka z",
-      "sk": "v, zložka z"
+      "sk": "v, zložka z",
+      "hr": "v, komponenta z",
+      "sr": "v, компонента z",
+      "ro": "v, componenta z",
+      "hu": "v, z komponens",
+      "fi": "v, komponentti z",
+      "el": "v, συνιστώσα z",
+      "tr": "v, z bileşeni",
+      "id": "v, komponen z",
+      "hi": "v, घटक z",
+      "th": "v องค์ประกอบ z"
      },
      "default": "-1"
     }
@@ -1849,7 +2609,17 @@
     "bg": "Ъгъл между два вектора 2D",
     "pl": "Kąt między dwoma wektorami 2D",
     "cs": "Úhel dvou vektorů 2D",
-    "sk": "Uhol dvoch vektorov 2D"
+    "sk": "Uhol dvoch vektorov 2D",
+    "hr": "Kut između dvaju vektora 2D",
+    "sr": "Угао између два вектора 2D",
+    "ro": "Unghiul dintre doi vectori 2D",
+    "hu": "Két 2D vektor szöge",
+    "fi": "Kahden 2D-vektorin välinen kulma",
+    "el": "Γωνία δύο διανυσμάτων 2D",
+    "tr": "İki 2D vektör arasındaki açı",
+    "id": "Sudut antara dua vektor 2D",
+    "hi": "दो 2D सदिशों के बीच का कोण",
+    "th": "มุมระหว่างเวกเตอร์ 2D สองเวกเตอร์"
    },
    "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}\\right)}}\\right)",
    "expression": "(180/pi*(acos((u1*v1+u2*v2)/sqrt((u1^2+u2^2)*(v1^2+v2^2)))))",
@@ -1877,7 +2647,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -1900,7 +2680,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -1923,7 +2713,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -1946,7 +2746,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     }
@@ -1970,7 +2780,17 @@
     "bg": "Ъгъл между два вектора 3D",
     "pl": "Kąt między dwoma wektorami 3D",
     "cs": "Úhel dvou vektorů 3D",
-    "sk": "Uhol dvoch vektorov 3D"
+    "sk": "Uhol dvoch vektorov 3D",
+    "hr": "Kut između dvaju vektora 3D",
+    "sr": "Угао између два вектора 3D",
+    "ro": "Unghiul dintre doi vectori 3D",
+    "hu": "Két 3D vektor szöge",
+    "fi": "Kahden 3D-vektorin välinen kulma",
+    "el": "Γωνία δύο διανυσμάτων 3D",
+    "tr": "İki 3D vektör arasındaki açı",
+    "id": "Sudut antara dua vektor 3D",
+    "hi": "दो 3D सदिशों के बीच का कोण",
+    "th": "มุมระหว่างเวกเตอร์ 3D สองเวกเตอร์"
    },
    "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}+{v_{3}}^{2}\\right)}}\\right)",
    "expression": "(180/pi*(acos((u1*v1+u2*v2+u3*v3)/sqrt((u1^2+u2^2+u3^2)*(v1^2+v2^2+v3^2)))))",
@@ -1998,7 +2818,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -2021,7 +2851,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -2044,7 +2884,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     },
@@ -2067,7 +2917,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -2090,7 +2950,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     },
@@ -2113,7 +2983,17 @@
       "bg": "v, компонента z",
       "pl": "v, składowa z",
       "cs": "v, složka z",
-      "sk": "v, zložka z"
+      "sk": "v, zložka z",
+      "hr": "v, komponenta z",
+      "sr": "v, компонента z",
+      "ro": "v, componenta z",
+      "hu": "v, z komponens",
+      "fi": "v, komponentti z",
+      "el": "v, συνιστώσα z",
+      "tr": "v, z bileşeni",
+      "id": "v, komponen z",
+      "hi": "v, घटक z",
+      "th": "v องค์ประกอบ z"
      },
      "default": "-1"
     }
@@ -2137,7 +3017,17 @@
     "bg": "Векторно произведение (компонента x)",
     "pl": "Iloczyn wektorowy (składowa x)",
     "cs": "Vektorový součin (složka x)",
-    "sk": "Vektorový súčin (zložka x)"
+    "sk": "Vektorový súčin (zložka x)",
+    "hr": "Vektorski umnožak (komponenta x)",
+    "sr": "Векторски производ (компонента x)",
+    "ro": "Produs vectorial (componenta x)",
+    "hu": "Vektoriális szorzat (x komponens)",
+    "fi": "Ristitulo (x-komponentti)",
+    "el": "Εξωτερικό γινόμενο (συνιστώσα x)",
+    "tr": "Vektörel çarpım (x bileşeni)",
+    "id": "Perkalian silang (komponen x)",
+    "hi": "सदिश गुणनफल (x घटक)",
+    "th": "ผลคูณไขว้ (องค์ประกอบ x)"
    },
    "latex": "x=u_{2}v_{3}-u_{3}v_{2}",
    "expression": "u2*v3-u3*v2",
@@ -2165,7 +3055,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -2188,7 +3088,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     },
@@ -2211,7 +3121,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     },
@@ -2234,7 +3154,17 @@
       "bg": "v, компонента z",
       "pl": "v, składowa z",
       "cs": "v, složka z",
-      "sk": "v, zložka z"
+      "sk": "v, zložka z",
+      "hr": "v, komponenta z",
+      "sr": "v, компонента z",
+      "ro": "v, componenta z",
+      "hu": "v, z komponens",
+      "fi": "v, komponentti z",
+      "el": "v, συνιστώσα z",
+      "tr": "v, z bileşeni",
+      "id": "v, komponen z",
+      "hi": "v, घटक z",
+      "th": "v องค์ประกอบ z"
      },
      "default": "-1"
     }
@@ -2258,7 +3188,17 @@
     "bg": "Векторно произведение (компонента y)",
     "pl": "Iloczyn wektorowy (składowa y)",
     "cs": "Vektorový součin (složka y)",
-    "sk": "Vektorový súčin (zložka y)"
+    "sk": "Vektorový súčin (zložka y)",
+    "hr": "Vektorski umnožak (komponenta y)",
+    "sr": "Векторски производ (компонента y)",
+    "ro": "Produs vectorial (componenta y)",
+    "hu": "Vektoriális szorzat (y komponens)",
+    "fi": "Ristitulo (y-komponentti)",
+    "el": "Εξωτερικό γινόμενο (συνιστώσα y)",
+    "tr": "Vektörel çarpım (y bileşeni)",
+    "id": "Perkalian silang (komponen y)",
+    "hi": "सदिश गुणनफल (y घटक)",
+    "th": "ผลคูณไขว้ (องค์ประกอบ y)"
    },
    "latex": "y=u_{3}v_{1}-u_{1}v_{3}",
    "expression": "u3*v1-u1*v3",
@@ -2286,7 +3226,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -2309,7 +3259,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     },
@@ -2332,7 +3292,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -2355,7 +3325,17 @@
       "bg": "v, компонента z",
       "pl": "v, składowa z",
       "cs": "v, složka z",
-      "sk": "v, zložka z"
+      "sk": "v, zložka z",
+      "hr": "v, komponenta z",
+      "sr": "v, компонента z",
+      "ro": "v, componenta z",
+      "hu": "v, z komponens",
+      "fi": "v, komponentti z",
+      "el": "v, συνιστώσα z",
+      "tr": "v, z bileşeni",
+      "id": "v, komponen z",
+      "hi": "v, घटक z",
+      "th": "v องค์ประกอบ z"
      },
      "default": "-1"
     }
@@ -2379,7 +3359,17 @@
     "bg": "Векторно произведение (компонента z)",
     "pl": "Iloczyn wektorowy (składowa z)",
     "cs": "Vektorový součin (složka z)",
-    "sk": "Vektorový súčin (zložka z)"
+    "sk": "Vektorový súčin (zložka z)",
+    "hr": "Vektorski umnožak (komponenta z)",
+    "sr": "Векторски производ (компонента z)",
+    "ro": "Produs vectorial (componenta z)",
+    "hu": "Vektoriális szorzat (z komponens)",
+    "fi": "Ristitulo (z-komponentti)",
+    "el": "Εξωτερικό γινόμενο (συνιστώσα z)",
+    "tr": "Vektörel çarpım (z bileşeni)",
+    "id": "Perkalian silang (komponen z)",
+    "hi": "सदिश गुणनफल (z घटक)",
+    "th": "ผลคูณไขว้ (องค์ประกอบ z)"
    },
    "latex": "z=u_{1}v_{2}-u_{2}v_{1}",
    "expression": "u1*v2-u2*v1",
@@ -2407,7 +3397,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -2430,7 +3430,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -2453,7 +3463,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -2476,7 +3496,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     }
@@ -2500,7 +3530,17 @@
     "bg": "Смесено произведение",
     "pl": "Iloczyn mieszany",
     "cs": "Smíšený součin",
-    "sk": "Zmiešaný súčin"
+    "sk": "Zmiešaný súčin",
+    "hr": "Mješoviti umnožak",
+    "sr": "Мешовити производ",
+    "ro": "Produs mixt",
+    "hu": "Vegyes szorzat",
+    "fi": "Skalaarikolmitulo",
+    "el": "Μικτό γινόμενο",
+    "tr": "Karma çarpım",
+    "id": "Hasil kali tripel skalar",
+    "hi": "अदिश त्रिक गुणनफल",
+    "th": "ผลคูณเชิงสเกลาร์ของสามเวกเตอร์"
    },
    "latex": "p=u_{1}\\left(v_{2}w_{3}-v_{3}w_{2}\\right)-u_{2}\\left(v_{1}w_{3}-v_{3}w_{1}\\right)+u_{3}\\left(v_{1}w_{2}-v_{2}w_{1}\\right)",
    "expression": "u1*(v2*w3-v3*w2)-u2*(v1*w3-v3*w1)+u3*(v1*w2-v2*w1)",
@@ -2528,7 +3568,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -2551,7 +3601,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -2574,7 +3634,17 @@
       "bg": "u, компонента z",
       "pl": "u, składowa z",
       "cs": "u, složka z",
-      "sk": "u, zložka z"
+      "sk": "u, zložka z",
+      "hr": "u, komponenta z",
+      "sr": "u, компонента z",
+      "ro": "u, componenta z",
+      "hu": "u, z komponens",
+      "fi": "u, komponentti z",
+      "el": "u, συνιστώσα z",
+      "tr": "u, z bileşeni",
+      "id": "u, komponen z",
+      "hi": "u, घटक z",
+      "th": "u องค์ประกอบ z"
      },
      "default": "3"
     },
@@ -2597,7 +3667,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -2620,7 +3700,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     },
@@ -2643,7 +3733,17 @@
       "bg": "v, компонента z",
       "pl": "v, składowa z",
       "cs": "v, složka z",
-      "sk": "v, zložka z"
+      "sk": "v, zložka z",
+      "hr": "v, komponenta z",
+      "sr": "v, компонента z",
+      "ro": "v, componenta z",
+      "hu": "v, z komponens",
+      "fi": "v, komponentti z",
+      "el": "v, συνιστώσα z",
+      "tr": "v, z bileşeni",
+      "id": "v, komponen z",
+      "hi": "v, घटक z",
+      "th": "v องค์ประกอบ z"
      },
      "default": "-1"
     },
@@ -2666,7 +3766,17 @@
       "bg": "w, компонента x",
       "pl": "w, składowa x",
       "cs": "w, složka x",
-      "sk": "w, zložka x"
+      "sk": "w, zložka x",
+      "hr": "w, komponenta x",
+      "sr": "w, компонента x",
+      "ro": "w, componenta x",
+      "hu": "w, x komponens",
+      "fi": "w, komponentti x",
+      "el": "w, συνιστώσα x",
+      "tr": "w, x bileşeni",
+      "id": "w, komponen x",
+      "hi": "w, घटक x",
+      "th": "w องค์ประกอบ x"
      },
      "default": "2"
     },
@@ -2689,7 +3799,17 @@
       "bg": "w, компонента y",
       "pl": "w, składowa y",
       "cs": "w, složka y",
-      "sk": "w, zložka y"
+      "sk": "w, zložka y",
+      "hr": "w, komponenta y",
+      "sr": "w, компонента y",
+      "ro": "w, componenta y",
+      "hu": "w, y komponens",
+      "fi": "w, komponentti y",
+      "el": "w, συνιστώσα y",
+      "tr": "w, y bileşeni",
+      "id": "w, komponen y",
+      "hi": "w, घटक y",
+      "th": "w องค์ประกอบ y"
      },
      "default": "5"
     },
@@ -2712,7 +3832,17 @@
       "bg": "w, компонента z",
       "pl": "w, składowa z",
       "cs": "w, složka z",
-      "sk": "w, zložka z"
+      "sk": "w, zložka z",
+      "hr": "w, komponenta z",
+      "sr": "w, компонента z",
+      "ro": "w, componenta z",
+      "hu": "w, z komponens",
+      "fi": "w, komponentti z",
+      "el": "w, συνιστώσα z",
+      "tr": "w, z bileşeni",
+      "id": "w, komponen z",
+      "hi": "w, घटक z",
+      "th": "w องค์ประกอบ z"
      },
      "default": "1"
     }
@@ -2737,7 +3867,17 @@
     "bg": "Проекция на u върху v",
     "pl": "Rzut u na v",
     "cs": "Průmět u do v",
-    "sk": "Priemet u do v"
+    "sk": "Priemet u do v",
+    "hr": "Projekcija u na v",
+    "sr": "Пројекција u на v",
+    "ro": "Proiecția lui u pe v",
+    "hu": "u vetülete v-re",
+    "fi": "Vektorin u projektio vektorille v",
+    "el": "Προβολή του u στο v",
+    "tr": "u vektörünün v üzerine izdüşümü",
+    "id": "Proyeksi u pada v",
+    "hi": "u का v पर प्रक्षेप",
+    "th": "ภาพฉายของ u บน v"
    },
    "latex": "p=\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{{v_{1}}^{2}+{v_{2}}^{2}}}",
    "expression": "(u1*v1+u2*v2)/sqrt(v1^2+v2^2)",
@@ -2765,7 +3905,17 @@
       "bg": "u, компонента x",
       "pl": "u, składowa x",
       "cs": "u, složka x",
-      "sk": "u, zložka x"
+      "sk": "u, zložka x",
+      "hr": "u, komponenta x",
+      "sr": "u, компонента x",
+      "ro": "u, componenta x",
+      "hu": "u, x komponens",
+      "fi": "u, komponentti x",
+      "el": "u, συνιστώσα x",
+      "tr": "u, x bileşeni",
+      "id": "u, komponen x",
+      "hi": "u, घटक x",
+      "th": "u องค์ประกอบ x"
      },
      "default": "1"
     },
@@ -2788,7 +3938,17 @@
       "bg": "u, компонента y",
       "pl": "u, składowa y",
       "cs": "u, složka y",
-      "sk": "u, zložka y"
+      "sk": "u, zložka y",
+      "hr": "u, komponenta y",
+      "sr": "u, компонента y",
+      "ro": "u, componenta y",
+      "hu": "u, y komponens",
+      "fi": "u, komponentti y",
+      "el": "u, συνιστώσα y",
+      "tr": "u, y bileşeni",
+      "id": "u, komponen y",
+      "hi": "u, घटक y",
+      "th": "u องค์ประกอบ y"
      },
      "default": "2"
     },
@@ -2811,7 +3971,17 @@
       "bg": "v, компонента x",
       "pl": "v, składowa x",
       "cs": "v, složka x",
-      "sk": "v, zložka x"
+      "sk": "v, zložka x",
+      "hr": "v, komponenta x",
+      "sr": "v, компонента x",
+      "ro": "v, componenta x",
+      "hu": "v, x komponens",
+      "fi": "v, komponentti x",
+      "el": "v, συνιστώσα x",
+      "tr": "v, x bileşeni",
+      "id": "v, komponen x",
+      "hi": "v, घटक x",
+      "th": "v องค์ประกอบ x"
      },
      "default": "4"
     },
@@ -2834,7 +4004,17 @@
       "bg": "v, компонента y",
       "pl": "v, składowa y",
       "cs": "v, složka y",
-      "sk": "v, zložka y"
+      "sk": "v, zložka y",
+      "hr": "v, komponenta y",
+      "sr": "v, компонента y",
+      "ro": "v, componenta y",
+      "hu": "v, y komponens",
+      "fi": "v, komponentti y",
+      "el": "v, συνιστώσα y",
+      "tr": "v, y bileşeni",
+      "id": "v, komponen y",
+      "hi": "v, घटक y",
+      "th": "v องค์ประกอบ y"
      },
      "default": "0"
     }
@@ -2858,7 +4038,17 @@
     "bg": "Ексцентрицитет на елипса",
     "pl": "Mimośród elipsy",
     "cs": "Výstřednost elipsy",
-    "sk": "Výstrednosť elipsy"
+    "sk": "Výstrednosť elipsy",
+    "hr": "Ekscentricitet elipse",
+    "sr": "Ексцентрицитет елипсе",
+    "ro": "Excentricitatea unei elipse",
+    "hu": "Ellipszis excentricitása",
+    "fi": "Ellipsin eksentrisyys",
+    "el": "Εκκεντρότητα έλλειψης",
+    "tr": "Elipsin dış merkezliği",
+    "id": "Eksentrisitas elips",
+    "hi": "दीर्घवृत्त की उत्केंद्रता",
+    "th": "ความเยื้องศูนย์กลางของวงรี"
    },
    "latex": "\\varepsilon=\\sqrt{1-\\frac{{b}^{2}}{{a}^{2}}}",
    "expression": "sqrt(1-b^2/a^2)",
@@ -2886,7 +4076,17 @@
       "bg": "Голяма полуос",
       "pl": "Półoś wielka",
       "cs": "Hlavní poloosa",
-      "sk": "Hlavná polos"
+      "sk": "Hlavná polos",
+      "hr": "Velika poluos",
+      "sr": "Велика полуоса",
+      "ro": "Semiaxa mare",
+      "hu": "Fél nagytengely",
+      "fi": "Isoakselin puolikas",
+      "el": "Μεγάλος ημιάξονας",
+      "tr": "Yarı büyük eksen",
+      "id": "Setengah sumbu mayor",
+      "hi": "अर्ध-दीर्घ अक्ष",
+      "th": "ครึ่งแกนเอก"
      },
      "default": "5",
      "range": "(0,)"
@@ -2910,7 +4110,17 @@
       "bg": "Малка полуос",
       "pl": "Półoś mała",
       "cs": "Vedlejší poloosa",
-      "sk": "Vedľajšia polos"
+      "sk": "Vedľajšia polos",
+      "hr": "Mala poluos",
+      "sr": "Мала полуоса",
+      "ro": "Semiaxa mică",
+      "hu": "Fél kistengely",
+      "fi": "Pikkuakselin puolikas",
+      "el": "Μικρός ημιάξονας",
+      "tr": "Yarı küçük eksen",
+      "id": "Setengah sumbu minor",
+      "hi": "अर्ध-लघु अक्ष",
+      "th": "ครึ่งแกนโท"
      },
      "default": "3",
      "range": "[0,)"
@@ -2941,7 +4151,17 @@
     "bg": "Ексцентрицитет на хипербола",
     "pl": "Mimośród hiperboli",
     "cs": "Výstřednost hyperboly",
-    "sk": "Výstrednosť hyperboly"
+    "sk": "Výstrednosť hyperboly",
+    "hr": "Ekscentricitet hiperbole",
+    "sr": "Ексцентрицитет хиперболе",
+    "ro": "Excentricitatea unei hiperbole",
+    "hu": "Hiperbola excentricitása",
+    "fi": "Hyperbelin eksentrisyys",
+    "el": "Εκκεντρότητα υπερβολής",
+    "tr": "Hiperbolün dış merkezliği",
+    "id": "Eksentrisitas hiperbola",
+    "hi": "अतिपरवलय की उत्केंद्रता",
+    "th": "ความเยื้องศูนย์กลางของไฮเพอร์โบลา"
    },
    "latex": "\\varepsilon=\\sqrt{1+\\frac{{b}^{2}}{{a}^{2}}}",
    "expression": "sqrt(1+b^2/a^2)",
@@ -2969,7 +4189,17 @@
       "bg": "Голяма полуос",
       "pl": "Półoś wielka",
       "cs": "Hlavní poloosa",
-      "sk": "Hlavná polos"
+      "sk": "Hlavná polos",
+      "hr": "Velika poluos",
+      "sr": "Велика полуоса",
+      "ro": "Semiaxa mare",
+      "hu": "Fél nagytengely",
+      "fi": "Isoakselin puolikas",
+      "el": "Μεγάλος ημιάξονας",
+      "tr": "Yarı büyük eksen",
+      "id": "Setengah sumbu mayor",
+      "hi": "अर्ध-दीर्घ अक्ष",
+      "th": "ครึ่งแกนเอก"
      },
      "default": "5",
      "range": "(0,)"
@@ -2993,7 +4223,17 @@
       "bg": "Малка полуос",
       "pl": "Półoś mała",
       "cs": "Vedlejší poloosa",
-      "sk": "Vedľajšia polos"
+      "sk": "Vedľajšia polos",
+      "hr": "Mala poluos",
+      "sr": "Мала полуоса",
+      "ro": "Semiaxa mică",
+      "hu": "Fél kistengely",
+      "fi": "Pikkuakselin puolikas",
+      "el": "Μικρός ημιάξονας",
+      "tr": "Yarı küçük eksen",
+      "id": "Setengah sumbu minor",
+      "hi": "अर्ध-लघु अक्ष",
+      "th": "ครึ่งแกนโท"
      },
      "default": "3",
      "range": "[0,)"
@@ -3018,7 +4258,17 @@
     "bg": "Фокусно разстояние на парабола",
     "pl": "Ogniskowa paraboli",
     "cs": "Ohnisková vzdálenost paraboly",
-    "sk": "Ohnisková vzdialenosť paraboly"
+    "sk": "Ohnisková vzdialenosť paraboly",
+    "hr": "Žarišna daljina parabole",
+    "sr": "Жижна даљина параболе",
+    "ro": "Distanța focală a unei parabole",
+    "hu": "Parabola fókusztávolsága",
+    "fi": "Paraabelin polttoväli",
+    "el": "Εστιακή απόσταση παραβολής",
+    "tr": "Parabolün odak uzaklığı",
+    "id": "Jarak fokus parabola",
+    "hi": "परवलय की नाभीय दूरी",
+    "th": "ระยะโฟกัสของพาราโบลา"
    },
    "latex": "f=\\frac{1}{4a}",
    "expression": "1/(4*a)",
@@ -3046,7 +4296,17 @@
       "bg": "Коефициент пред x²",
       "pl": "Współczynnik przy x²",
       "cs": "Koeficient u x²",
-      "sk": "Koeficient pri x²"
+      "sk": "Koeficient pri x²",
+      "hr": "Koeficijent uz x²",
+      "sr": "Коефицијент уз x²",
+      "ro": "Coeficientul lui x²",
+      "hu": "x² együtthatója",
+      "fi": "Termin x² kerroin",
+      "el": "Συντελεστής του x²",
+      "tr": "x² katsayısı",
+      "id": "Koefisien x²",
+      "hi": "x² का गुणांक",
+      "th": "สัมประสิทธิ์ของ x²"
      },
      "default": "0.25"
     }
@@ -3071,7 +4331,17 @@
     "bg": "От полярни в декартови (x)",
     "pl": "Z biegunowych na kartezjańskie (x)",
     "cs": "Z polárních na kartézské (x)",
-    "sk": "Z polárnych na karteziánske (x)"
+    "sk": "Z polárnych na karteziánske (x)",
+    "hr": "Iz polarnih u kartezijeve (x)",
+    "sr": "Из поларних у Декартове (x)",
+    "ro": "Din polare în carteziene (x)",
+    "hu": "Polárból derékszögűbe (x)",
+    "fi": "Napakoordinaateista karteesisiin (x)",
+    "el": "Από πολικές σε καρτεσιανές (x)",
+    "tr": "Kutupsaldan kartezyene (x)",
+    "id": "Polar ke Kartesius (x)",
+    "hi": "ध्रुवीय से कार्तीय (x)",
+    "th": "เชิงขั้วเป็นคาร์ทีเซียน (x)"
    },
    "latex": "x=r\\,\\cos\\left(\\theta \\right)",
    "expression": "r*cos(t*pi/180)",
@@ -3099,7 +4369,17 @@
       "bg": "Радиус r",
       "pl": "Promień r",
       "cs": "Poloměr r",
-      "sk": "Polomer r"
+      "sk": "Polomer r",
+      "hr": "Polumjer r",
+      "sr": "Полупречник r",
+      "ro": "Raza r",
+      "hu": "Sugár r",
+      "fi": "Säde r",
+      "el": "Ακτίνα r",
+      "tr": "Yarıçap r",
+      "id": "Jari-jari r",
+      "hi": "त्रिज्या r",
+      "th": "รัศมี r"
      },
      "default": "2"
     },
@@ -3122,7 +4402,17 @@
       "bg": "Ъгъл",
       "pl": "Kąt",
       "cs": "Úhel",
-      "sk": "Uhol"
+      "sk": "Uhol",
+      "hr": "Kut",
+      "sr": "Угао",
+      "ro": "Unghiul",
+      "hu": "Szög",
+      "fi": "Kulma",
+      "el": "Γωνία",
+      "tr": "Açı",
+      "id": "Sudut",
+      "hi": "कोण",
+      "th": "มุม"
      },
      "unit": "°",
      "default": "30"
@@ -3147,7 +4437,17 @@
     "bg": "От полярни в декартови (y)",
     "pl": "Z biegunowych na kartezjańskie (y)",
     "cs": "Z polárních na kartézské (y)",
-    "sk": "Z polárnych na karteziánske (y)"
+    "sk": "Z polárnych na karteziánske (y)",
+    "hr": "Iz polarnih u kartezijeve (y)",
+    "sr": "Из поларних у Декартове (y)",
+    "ro": "Din polare în carteziene (y)",
+    "hu": "Polárból derékszögűbe (y)",
+    "fi": "Napakoordinaateista karteesisiin (y)",
+    "el": "Από πολικές σε καρτεσιανές (y)",
+    "tr": "Kutupsaldan kartezyene (y)",
+    "id": "Polar ke Kartesius (y)",
+    "hi": "ध्रुवीय से कार्तीय (y)",
+    "th": "เชิงขั้วเป็นคาร์ทีเซียน (y)"
    },
    "latex": "y=r\\,\\sin\\left(\\theta \\right)",
    "expression": "r*sin(t*pi/180)",
@@ -3175,7 +4475,17 @@
       "bg": "Радиус r",
       "pl": "Promień r",
       "cs": "Poloměr r",
-      "sk": "Polomer r"
+      "sk": "Polomer r",
+      "hr": "Polumjer r",
+      "sr": "Полупречник r",
+      "ro": "Raza r",
+      "hu": "Sugár r",
+      "fi": "Säde r",
+      "el": "Ακτίνα r",
+      "tr": "Yarıçap r",
+      "id": "Jari-jari r",
+      "hi": "त्रिज्या r",
+      "th": "รัศมี r"
      },
      "default": "2"
     },
@@ -3198,7 +4508,17 @@
       "bg": "Ъгъл",
       "pl": "Kąt",
       "cs": "Úhel",
-      "sk": "Uhol"
+      "sk": "Uhol",
+      "hr": "Kut",
+      "sr": "Угао",
+      "ro": "Unghiul",
+      "hu": "Szög",
+      "fi": "Kulma",
+      "el": "Γωνία",
+      "tr": "Açı",
+      "id": "Sudut",
+      "hi": "कोण",
+      "th": "มุม"
      },
      "unit": "°",
      "default": "30"
@@ -3223,7 +4543,17 @@
     "bg": "От декартови в полярни (радиус)",
     "pl": "Z kartezjańskich na biegunowe (promień)",
     "cs": "Z kartézských na polární (poloměr)",
-    "sk": "Z karteziánskych na polárne (polomer)"
+    "sk": "Z karteziánskych na polárne (polomer)",
+    "hr": "Iz kartezijevih u polarne (polumjer)",
+    "sr": "Из Декартових у поларне (полупречник)",
+    "ro": "Din carteziene în polare (raza)",
+    "hu": "Derékszögűből polárba (sugár)",
+    "fi": "Karteesisista napakoordinaatteihin (säde)",
+    "el": "Από καρτεσιανές σε πολικές (ακτίνα)",
+    "tr": "Kartezyenden kutupsala (yarıçap)",
+    "id": "Kartesius ke polar (jari-jari)",
+    "hi": "कार्तीय से ध्रुवीय (त्रिज्या)",
+    "th": "คาร์ทีเซียนเป็นเชิงขั้ว (รัศมี)"
    },
    "latex": "r=\\sqrt{{x}^{2}+{y}^{2}}",
    "expression": "sqrt(x^2+y^2)",
@@ -3251,7 +4581,17 @@
       "bg": "x",
       "pl": "x",
       "cs": "x",
-      "sk": "x"
+      "sk": "x",
+      "hr": "x",
+      "sr": "x",
+      "ro": "x",
+      "hu": "x",
+      "fi": "x",
+      "el": "x",
+      "tr": "x",
+      "id": "x",
+      "hi": "x",
+      "th": "x"
      },
      "default": "3"
     },
@@ -3274,7 +4614,17 @@
       "bg": "y",
       "pl": "y",
       "cs": "y",
-      "sk": "y"
+      "sk": "y",
+      "hr": "y",
+      "sr": "y",
+      "ro": "y",
+      "hu": "y",
+      "fi": "y",
+      "el": "y",
+      "tr": "y",
+      "id": "y",
+      "hi": "y",
+      "th": "y"
      },
      "default": "4"
     }
