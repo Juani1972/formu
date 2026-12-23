@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "2026.12.22.4",
+  "version": "2026.12.22.6",
   "minAppVersion": 1,
   "files": [
     {
       "path": "errors_en.json",
-      "sha256": "6bc970d52bc2767901e2386a4033358628dda354b891c1409d61fb4cf97ca040",
-      "bytes": 1771
+      "sha256": "fceb2f4e1b181a59b10105b087e2ae5956c5f54d3cbfbb278879a5bf0ae3c856",
+      "bytes": 1872
     },
     {
       "path": "errors_es.json",
-      "sha256": "be0fbfd04373922bfceff9f299b0c493c9ffc66c31886ae85f2e264bdd4e866b",
-      "bytes": 1888
+      "sha256": "181857f43ac4e2d6ee61415c467dd25c6018e1969852975b9639700e0d149efa",
+      "bytes": 1983
     },
     {
       "path": "formulas/algebra.json",
@@ -65,8 +65,8 @@
     },
     {
       "path": "formulas/physics.json",
-      "sha256": "b6503470f6858cdd2034bd019fccc78b06e7e4a3b60772a967db5ae3d0b51a3d",
-      "bytes": 50860
+      "sha256": "65dda9b6be0030378c05873ebbbfe2d1e5a4a67e7b8477ab42e1d6a8d2c80cf0",
+      "bytes": 50902
     },
     {
       "path": "formulas/statistics.json",

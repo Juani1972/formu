@@ -26,6 +26,7 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 - **Opcionales:** `symbol` en cada campo (la letra que sale en la fórmula, `λ`) y `keywords` en la fórmula (otras palabras para el buscador).
 - **`range`** (campo): valores posibles, como intervalo. `[0,1]` de 0 a 1; `(0,)` mayor que 0; `[0,)` 0 o más; `(0,180)` entre 0 y 180 sin llegar. Sin `range` vale cualquiera.
 - **`integer`: `true`** (campo): solo números enteros.
+- **`solve`: `false`** (campo): no se ofrece despejarlo (por ejemplo, el tiempo de una oscilación, que tiene infinitas soluciones).
 - **`conditions`** (fórmula): lo que tienen que cumplir varios datos a la vez. `{"text": "k ≤ n", "expression": "n-k"}` exige que `n-k` sea 0 o más; con `"strict": true`, mayor que 0.
 - **`special`** (fórmula): la que se usa cuando algo vale 0. `{"zero": "i", "latex": "M=\\frac{C}{12n}", "expression": "c/(12*n)"}` es la cuota de un préstamo al 0 %.
 - **`latex`:** en JSON la barra se escribe doble: `\\frac{a}{b}`.

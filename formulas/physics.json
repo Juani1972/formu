@@ -2327,7 +2327,8 @@
       "en": "Angular speed"
      },
      "unit": "rad/s",
-     "default": "6"
+     "default": "6",
+     "solve": false
     },
     {
      "id": "t",
@@ -2338,7 +2339,8 @@
      },
      "unit": "s",
      "default": "4",
-     "range": "[0,)"
+     "range": "[0,)",
+     "solve": false
     },
     {
      "id": "f",

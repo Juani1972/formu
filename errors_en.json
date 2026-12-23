@@ -22,6 +22,7 @@
     "VALOR_IMPOSIBLE": "That value isn’t possible here. It has to meet this:",
     "NO_ENTERO": "This has to be a whole number.",
     "DATOS_INCOMPATIBLES": "These values can’t all be true at once. They have to meet this:",
+    "CUALQUIER_VALOR": "With these values, any number works: this one doesn’t change the result.",
     "INTERNO": "Something went wrong. Try writing it another way."
   }
 }

@@ -22,6 +22,7 @@
     "VALOR_IMPOSIBLE": "Ese valor no es posible aquí. Tiene que cumplir esto:",
     "NO_ENTERO": "Aquí tiene que ir un número entero.",
     "DATOS_INCOMPATIBLES": "Estos datos no pueden darse a la vez. Tienen que cumplir esto:",
+    "CUALQUIER_VALOR": "Con estos datos vale cualquier número: este no cambia el resultado.",
     "INTERNO": "Algo ha fallado al calcular. Prueba a escribirlo de otra forma."
   }
 }
