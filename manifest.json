@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.22.6",
+  "version": "2026.12.23",
   "minAppVersion": 1,
   "files": [
     {
@@ -15,93 +15,93 @@
     },
     {
       "path": "formulas/algebra.json",
-      "sha256": "116b575060a8855b2a35dd2d89be222daff148e65d033f5b08d2744a06e01257",
-      "bytes": 24915
+      "sha256": "69927ef07c85e0e156b3b7ddec91a6b0f12566757aa181e4417f3d5ce237f174",
+      "bytes": 36707
     },
     {
       "path": "formulas/analytic_geometry.json",
-      "sha256": "774dc079c2bb9064bf62b177b427c82626f15f9f1880dda41d80713a5946ed86",
-      "bytes": 26082
+      "sha256": "89dbbf596e2069fd290460fbc0f2373ca721cf0d9152030d010219025946b6bd",
+      "bytes": 38814
     },
     {
       "path": "formulas/chemistry.json",
-      "sha256": "1e695e09cb59feb316cf5d95c99e52cc67e34eec176f6706a7a16ad1b3ce3a59",
-      "bytes": 30330
+      "sha256": "f8f6130ed592830f680f63fe096abc72d8f4a8406a171fb49034dc72d4b4db0d",
+      "bytes": 45319
     },
     {
       "path": "formulas/construction.json",
-      "sha256": "d22fb8291a7e0feb49a73ee69b4b6be89317bef8783a29f510cc5ac0e69ad005",
-      "bytes": 19417
+      "sha256": "64869495b2c2b55ab6996706adaf9581318dc4f1a72c636597cae616ef45b4b0",
+      "bytes": 28356
     },
     {
       "path": "formulas/electricity.json",
-      "sha256": "e748c3177ed5aebc6c92bc12be5e59ce1ce1fcd1be0439a151032105e69decce",
-      "bytes": 40820
+      "sha256": "1f241c80ac90c5e369186225f3eab9e6e944d798a4c1373a0cf4d8322ac80028",
+      "bytes": 59340
     },
     {
       "path": "formulas/everyday.json",
-      "sha256": "a77a12705f9215c5395e856ba623a488b2cf5cf19202466fab28cd475c9705d3",
-      "bytes": 16210
+      "sha256": "ccf4d609db4356962498f373321d9d900994d65499d887b19d9dd3ef402df6c6",
+      "bytes": 23437
     },
     {
       "path": "formulas/finance.json",
-      "sha256": "7323e3b449b73d74bca315bd84c93b85fc557247e7681d7462fd1bbf4cbb39ca",
-      "bytes": 41048
+      "sha256": "f882568776a2716a2ac52cb1071c90a1cf6445b09c5611b4dab73a8816acfac5",
+      "bytes": 58219
     },
     {
       "path": "formulas/fluids.json",
-      "sha256": "60f390c4718dd954084d987db125e1b06dffe4d2e0513f72fcc0cf08e3d5c130",
-      "bytes": 22864
+      "sha256": "5cbd1ff3f24cbd62cc74bf9ab28b7e513ccd3739b713449bbc820b9f9d81438c",
+      "bytes": 33021
     },
     {
       "path": "formulas/geometry.json",
-      "sha256": "002900c515f87e3fab31645276ba850bccf07f00f81a44664dc1a026867786c9",
-      "bytes": 36179
+      "sha256": "1b2008ac183d348873b7b401919f4a670c6054d360c26b1b5f782c8e22c7a591",
+      "bytes": 50896
     },
     {
       "path": "formulas/modern_astronomy.json",
-      "sha256": "df2225a6c63ebdf70267ee1a3fd6c7027d4449e75f791538610b3cae407e7281",
-      "bytes": 24816
+      "sha256": "6f04d4027d13ebd53d2ebebb8e2380a55770593aed3c271eabbe20b237efc767",
+      "bytes": 38424
     },
     {
       "path": "formulas/physics.json",
-      "sha256": "65dda9b6be0030378c05873ebbbfe2d1e5a4a67e7b8477ab42e1d6a8d2c80cf0",
-      "bytes": 50902
+      "sha256": "87f32109b7257d6b9d0189a13d9c45ca00d4085b35a375448186dafc9e057359",
+      "bytes": 72745
     },
     {
       "path": "formulas/statistics.json",
-      "sha256": "7065144ac9179cf7cc05a6a6d9cc70728ae90303401ab5ef3c54b63c8538ff73",
-      "bytes": 31483
+      "sha256": "32499059a93da4549cf42345d76345117c2c2373827e0288dccd24b725133620",
+      "bytes": 45437
     },
     {
       "path": "formulas/thermodynamics.json",
-      "sha256": "aee680aaaf0a3d32eab9fb34bb4ba727db797ea263fd2d10676f313308e467b5",
-      "bytes": 28473
+      "sha256": "dfe979631a2585965279bb468c325ba425c70443a26834c3cec7c05a362675b9",
+      "bytes": 41411
     },
     {
       "path": "formulas/trigonometry.json",
-      "sha256": "1a7e241d04fb659e278322c93fd399fc4008b5b24bb1910cc3875ec7e300b54a",
-      "bytes": 23715
+      "sha256": "ebeffbb0519d7abcc63e4ec36cc4b5037d44f0fe874991fbcd69151ecd1a7ea8",
+      "bytes": 33022
     },
     {
       "path": "formulas/waves.json",
-      "sha256": "c715c27424333dd52e34533e3a679b5ac09b606c40ec120ce2b3aa5434f33e0c",
-      "bytes": 25602
+      "sha256": "4470c946e053cdbe52acb43a25780f120833999b3bee02bb0c7e6d3e7edbe7c5",
+      "bytes": 37132
     },
     {
       "path": "guides/guides.json",
-      "sha256": "a573927e89ded9441f7ff7ae17353428fd1eebd0d980cde894ce6ee11315d8e9",
-      "bytes": 7738
+      "sha256": "fea082aa7d26a8aef24075b2a27255b7f322a68dbc77a19f1372163cb7c5acf7",
+      "bytes": 13454
     },
     {
       "path": "guides/symbols.json",
-      "sha256": "e5a7ec8674982cf3c96e8250e0b4e5391243e33d0539bf30f870f7d2f018df88",
-      "bytes": 2996
+      "sha256": "fc8889156cb1bee9cc040c7568319b0da9193361e3233d0b5b488fea14bf1217",
+      "bytes": 5401
     },
     {
       "path": "templates.json",
-      "sha256": "9347914dbb84682128c18717c4e7f249a64321f6df7b10fdd5ffe05e2fce32cb",
-      "bytes": 68952
+      "sha256": "5cf339d5df360d939c4a354c7f6a44093f77d74f4dbb20dfc0c4ce7c59b23e20",
+      "bytes": 116477
     }
   ]
 }

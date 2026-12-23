@@ -5,7 +5,10 @@
   "icon": "science",
   "title": {
    "es": "Química",
-   "en": "Chemistry"
+   "en": "Chemistry",
+   "pt": "Química",
+   "fr": "Chimie",
+   "de": "Chemie"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "moles",
    "title": {
     "es": "Cantidad de sustancia",
-    "en": "Amount of substance"
+    "en": "Amount of substance",
+    "pt": "Quantidade de substância",
+    "fr": "Quantité de matière",
+    "de": "Stoffmenge"
    },
    "latex": "n=\\frac{m}{M}",
    "expression": "m/a",
@@ -27,7 +33,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa",
-      "en": "Mass"
+      "en": "Mass",
+      "pt": "Massa",
+      "fr": "Masse",
+      "de": "Masse"
      },
      "unit": "g",
      "default": "36",
@@ -38,7 +47,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa molar",
-      "en": "Molar mass"
+      "en": "Molar mass",
+      "pt": "Massa molar",
+      "fr": "Masse molaire",
+      "de": "Molare Masse"
      },
      "unit": "g/mol",
      "default": "18.015",
@@ -51,7 +63,10 @@
    "id": "molarity",
    "title": {
     "es": "Molaridad",
-    "en": "Molarity"
+    "en": "Molarity",
+    "pt": "Molaridade",
+    "fr": "Concentration molaire",
+    "de": "Molarität"
    },
    "latex": "c=\\frac{n}{V}",
    "expression": "n/v",
@@ -65,7 +80,10 @@
      "symbol": "n",
      "label": {
       "es": "Moles",
-      "en": "Moles"
+      "en": "Moles",
+      "pt": "Moles",
+      "fr": "Moles",
+      "de": "Stoffmenge in Mol"
      },
      "unit": "mol",
      "default": "0.5",
@@ -76,7 +94,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen de disolución",
-      "en": "Solution volume"
+      "en": "Solution volume",
+      "pt": "Volume da solução",
+      "fr": "Volume de la solution",
+      "de": "Volumen der Lösung"
      },
      "unit": "L",
      "default": "2",
@@ -89,7 +110,10 @@
    "id": "ideal_gas",
    "title": {
     "es": "Gas ideal (presión)",
-    "en": "Ideal gas (pressure)"
+    "en": "Ideal gas (pressure)",
+    "pt": "Gás ideal (pressão)",
+    "fr": "Gaz parfait (pression)",
+    "de": "Ideales Gas (Druck)"
    },
    "latex": "P=\\frac{nRT}{V}",
    "expression": "n*8.314462618*t/v",
@@ -103,7 +127,10 @@
      "symbol": "n",
      "label": {
       "es": "Moles",
-      "en": "Moles"
+      "en": "Moles",
+      "pt": "Moles",
+      "fr": "Moles",
+      "de": "Stoffmenge in Mol"
      },
      "unit": "mol",
      "default": "1",
@@ -114,7 +141,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "273.15",
@@ -125,7 +155,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen",
-      "en": "Volume"
+      "en": "Volume",
+      "pt": "Volume",
+      "fr": "Volume",
+      "de": "Volumen"
      },
      "unit": "m³",
      "default": "0.0224",
@@ -134,7 +167,10 @@
    ],
    "note": {
     "es": "La temperatura, siempre en kelvin (°C + 273,15).",
-    "en": "Temperature must be in kelvin (°C + 273.15)."
+    "en": "Temperature must be in kelvin (°C + 273.15).",
+    "pt": "A temperatura tem de estar em kelvin (°C + 273,15).",
+    "fr": "La température doit être en kelvins (°C + 273,15).",
+    "de": "Die Temperatur muss in Kelvin angegeben werden (°C + 273,15)."
    },
    "keywords": "gases"
   },
@@ -142,7 +178,10 @@
    "id": "dilution",
    "title": {
     "es": "Dilución (volumen que hay que tomar)",
-    "en": "Dilution (volume to take)"
+    "en": "Dilution (volume to take)",
+    "pt": "Diluição (volume a retirar)",
+    "fr": "Dilution (volume à prélever)",
+    "de": "Verdünnung (zu entnehmendes Volumen)"
    },
    "latex": "V_1=\\frac{c_2V_2}{c_1}",
    "expression": "c2*v2/c1",
@@ -156,7 +195,10 @@
      "symbol": "c₁",
      "label": {
       "es": "Concentración inicial",
-      "en": "Initial concentration"
+      "en": "Initial concentration",
+      "pt": "Concentração inicial",
+      "fr": "Concentration initiale",
+      "de": "Anfangskonzentration"
      },
      "unit": "mol/L",
      "default": "2",
@@ -167,7 +209,10 @@
      "symbol": "c₂",
      "label": {
       "es": "Concentración final",
-      "en": "Final concentration"
+      "en": "Final concentration",
+      "pt": "Concentração final",
+      "fr": "Concentration finale",
+      "de": "Endkonzentration"
      },
      "unit": "mol/L",
      "default": "0.5",
@@ -178,7 +223,10 @@
      "symbol": "V₂",
      "label": {
       "es": "Volumen final",
-      "en": "Final volume"
+      "en": "Final volume",
+      "pt": "Volume final",
+      "fr": "Volume final",
+      "de": "Endvolumen"
      },
      "unit": "mL",
      "default": "100",
@@ -191,7 +239,10 @@
    "id": "ph",
    "title": {
     "es": "pH a partir de la concentración",
-    "en": "pH from concentration"
+    "en": "pH from concentration",
+    "pt": "pH a partir da concentração",
+    "fr": "pH à partir de la concentration",
+    "de": "pH-Wert aus der Konzentration"
    },
    "latex": "\\mathrm{pH}=-\\log_{10}[\\mathrm{H^{+}}]",
    "expression": "-log(c)",
@@ -205,7 +256,10 @@
      "symbol": "[H⁺]",
      "label": {
       "es": "Concentración de H⁺",
-      "en": "H⁺ concentration"
+      "en": "H⁺ concentration",
+      "pt": "Concentração de H⁺",
+      "fr": "Concentration en H⁺",
+      "de": "H⁺-Konzentration"
      },
      "unit": "mol/L",
      "default": "0.001",
@@ -218,7 +272,10 @@
    "id": "mass_from_moles",
    "title": {
     "es": "Masa a partir de los moles",
-    "en": "Mass from moles"
+    "en": "Mass from moles",
+    "pt": "Massa a partir dos moles",
+    "fr": "Masse à partir des moles",
+    "de": "Masse aus der Stoffmenge"
    },
    "latex": "m=nM",
    "expression": "n*M",
@@ -232,7 +289,10 @@
      "symbol": "n",
      "label": {
       "es": "Cantidad de sustancia",
-      "en": "Amount of substance"
+      "en": "Amount of substance",
+      "pt": "Quantidade de substância",
+      "fr": "Quantité de matière",
+      "de": "Stoffmenge"
      },
      "unit": "mol",
      "default": "2",
@@ -243,7 +303,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa molar",
-      "en": "Molar mass"
+      "en": "Molar mass",
+      "pt": "Massa molar",
+      "fr": "Masse molaire",
+      "de": "Molare Masse"
      },
      "unit": "g/mol",
      "default": "58.44",
@@ -255,7 +318,10 @@
    "id": "number_of_molecules",
    "title": {
     "es": "Número de moléculas",
-    "en": "Number of molecules"
+    "en": "Number of molecules",
+    "pt": "Número de moléculas",
+    "fr": "Nombre de molécules",
+    "de": "Anzahl der Moleküle"
    },
    "latex": "N=nN_A",
    "expression": "n*6.02214076E23",
@@ -269,7 +335,10 @@
      "symbol": "n",
      "label": {
       "es": "Cantidad de sustancia",
-      "en": "Amount of substance"
+      "en": "Amount of substance",
+      "pt": "Quantidade de substância",
+      "fr": "Quantité de matière",
+      "de": "Stoffmenge"
      },
      "unit": "mol",
      "default": "2",
@@ -279,14 +348,20 @@
    "keywords": "avogadro átomos",
    "note": {
     "es": "N_A: número de Avogadro, 6,022·10²³ mol⁻¹.",
-    "en": "N_A: Avogadro constant, 6.022·10²³ mol⁻¹."
+    "en": "N_A: Avogadro constant, 6.022·10²³ mol⁻¹.",
+    "pt": "N_A: constante de Avogadro, 6,022·10²³ mol⁻¹.",
+    "fr": "N_A : constante d’Avogadro, 6,022·10²³ mol⁻¹.",
+    "de": "N_A: Avogadro-Konstante, 6,022·10²³ mol⁻¹."
    }
   },
   {
    "id": "mass_percent",
    "title": {
     "es": "Porcentaje en masa",
-    "en": "Mass percent"
+    "en": "Mass percent",
+    "pt": "Percentagem em massa",
+    "fr": "Pourcentage massique",
+    "de": "Massenprozent"
    },
    "latex": "p=\\frac{100m}{M}",
    "expression": "100*m/M",
@@ -300,7 +375,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa de soluto",
-      "en": "Mass of solute"
+      "en": "Mass of solute",
+      "pt": "Massa de soluto",
+      "fr": "Masse de soluté",
+      "de": "Masse des gelösten Stoffs"
      },
      "unit": "g",
      "default": "10",
@@ -311,7 +389,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa de disolución",
-      "en": "Mass of solution"
+      "en": "Mass of solution",
+      "pt": "Massa de solução",
+      "fr": "Masse de solution",
+      "de": "Masse der Lösung"
      },
      "unit": "g",
      "default": "200",
@@ -329,7 +410,10 @@
    "id": "volume_percent",
    "title": {
     "es": "Porcentaje en volumen",
-    "en": "Volume percent"
+    "en": "Volume percent",
+    "pt": "Percentagem em volume",
+    "fr": "Pourcentage volumique",
+    "de": "Volumenprozent"
    },
    "latex": "p=\\frac{100v}{V}",
    "expression": "100*v/V",
@@ -343,7 +427,10 @@
      "symbol": "v",
      "label": {
       "es": "Volumen de soluto",
-      "en": "Volume of solute"
+      "en": "Volume of solute",
+      "pt": "Volume de soluto",
+      "fr": "Volume de soluté",
+      "de": "Volumen des gelösten Stoffs"
      },
      "unit": "mL",
      "default": "30",
@@ -354,7 +441,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen de disolución",
-      "en": "Volume of solution"
+      "en": "Volume of solution",
+      "pt": "Volume de solução",
+      "fr": "Volume de solution",
+      "de": "Volumen der Lösung"
      },
      "unit": "mL",
      "default": "250",
@@ -373,7 +463,10 @@
    "id": "concentration_in_g_l",
    "title": {
     "es": "Concentración en g/L",
-    "en": "Concentration in g/L"
+    "en": "Concentration in g/L",
+    "pt": "Concentração em g/L",
+    "fr": "Concentration en g/L",
+    "de": "Konzentration in g/L"
    },
    "latex": "c=\\frac{1000m}{V}",
    "expression": "1000*m/V",
@@ -387,7 +480,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa de soluto",
-      "en": "Mass of solute"
+      "en": "Mass of solute",
+      "pt": "Massa de soluto",
+      "fr": "Masse de soluté",
+      "de": "Masse des gelösten Stoffs"
      },
      "unit": "g",
      "default": "10",
@@ -398,7 +494,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen de disolución",
-      "en": "Volume of solution"
+      "en": "Volume of solution",
+      "pt": "Volume de solução",
+      "fr": "Volume de solution",
+      "de": "Volumen der Lösung"
      },
      "unit": "mL",
      "default": "250",
@@ -410,7 +509,10 @@
    "id": "molality",
    "title": {
     "es": "Molalidad",
-    "en": "Molality"
+    "en": "Molality",
+    "pt": "Molalidade",
+    "fr": "Molalité",
+    "de": "Molalität"
    },
    "latex": "b=\\frac{n}{k}",
    "expression": "n/k",
@@ -424,7 +526,10 @@
      "symbol": "n",
      "label": {
       "es": "Cantidad de sustancia",
-      "en": "Amount of substance"
+      "en": "Amount of substance",
+      "pt": "Quantidade de substância",
+      "fr": "Quantité de matière",
+      "de": "Stoffmenge"
      },
      "unit": "mol",
      "default": "2",
@@ -435,7 +540,10 @@
      "symbol": "k",
      "label": {
       "es": "Masa de disolvente",
-      "en": "Mass of solvent"
+      "en": "Mass of solvent",
+      "pt": "Massa de solvente",
+      "fr": "Masse de solvant",
+      "de": "Masse des Lösungsmittels"
      },
      "unit": "kg",
      "default": "0.5",
@@ -447,7 +555,10 @@
    "id": "mole_fraction",
    "title": {
     "es": "Fracción molar",
-    "en": "Mole fraction"
+    "en": "Mole fraction",
+    "pt": "Fração molar",
+    "fr": "Fraction molaire",
+    "de": "Stoffmengenanteil"
    },
    "latex": "x=\\frac{n_{1}}{n_{1}+n_{2}}",
    "expression": "n1/(n1+n2)",
@@ -461,7 +572,10 @@
      "symbol": "n₁",
      "label": {
       "es": "Moles del componente",
-      "en": "Moles of the component"
+      "en": "Moles of the component",
+      "pt": "Moles do componente",
+      "fr": "Moles du composant",
+      "de": "Stoffmenge der Komponente"
      },
      "unit": "mol",
      "default": "1",
@@ -472,7 +586,10 @@
      "symbol": "n₂",
      "label": {
       "es": "Moles del resto",
-      "en": "Moles of the rest"
+      "en": "Moles of the rest",
+      "pt": "Moles do resto",
+      "fr": "Moles du reste",
+      "de": "Stoffmenge des Rests"
      },
      "unit": "mol",
      "default": "4",
@@ -484,7 +601,10 @@
    "id": "parts_per_million",
    "title": {
     "es": "Partes por millón",
-    "en": "Parts per million"
+    "en": "Parts per million",
+    "pt": "Partes por milhão",
+    "fr": "Parties par million",
+    "de": "Teile pro Million (ppm)"
    },
    "latex": "c=\\frac{1000000m}{M}",
    "expression": "1000000*m/M",
@@ -498,7 +618,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa de soluto",
-      "en": "Mass of solute"
+      "en": "Mass of solute",
+      "pt": "Massa de soluto",
+      "fr": "Masse de soluté",
+      "de": "Masse des gelösten Stoffs"
      },
      "unit": "g",
      "default": "0.002",
@@ -509,7 +632,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa de disolución",
-      "en": "Mass of solution"
+      "en": "Mass of solution",
+      "pt": "Massa de solução",
+      "fr": "Masse de solution",
+      "de": "Masse der Lösung"
      },
      "unit": "g",
      "default": "200",
@@ -521,7 +647,10 @@
    "id": "molarity_from_purity_and_density",
    "title": {
     "es": "Molaridad a partir de la riqueza y la densidad",
-    "en": "Molarity from purity and density"
+    "en": "Molarity from purity and density",
+    "pt": "Molaridade a partir da pureza e da densidade",
+    "fr": "Concentration molaire à partir de la pureté et de la densité",
+    "de": "Molarität aus Reinheit und Dichte"
    },
    "latex": "c=\\frac{10p\\rho }{M}",
    "expression": "10*p*d/M",
@@ -535,7 +664,10 @@
      "symbol": "p",
      "label": {
       "es": "Riqueza en masa",
-      "en": "Mass percent"
+      "en": "Mass percent",
+      "pt": "Pureza em massa",
+      "fr": "Pureté massique",
+      "de": "Reinheit in Massenprozent"
      },
      "unit": "%",
      "default": "37",
@@ -546,7 +678,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad de la disolución",
-      "en": "Solution density"
+      "en": "Solution density",
+      "pt": "Densidade da solução",
+      "fr": "Masse volumique de la solution",
+      "de": "Dichte der Lösung"
      },
      "unit": "g/mL",
      "default": "1.18",
@@ -557,7 +692,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa molar",
-      "en": "Molar mass"
+      "en": "Molar mass",
+      "pt": "Massa molar",
+      "fr": "Masse molaire",
+      "de": "Molare Masse"
      },
      "unit": "g/mol",
      "default": "36.46",
@@ -570,7 +708,10 @@
    "id": "mass_to_prepare_a_solution",
    "title": {
     "es": "Masa para preparar una disolución",
-    "en": "Mass to prepare a solution"
+    "en": "Mass to prepare a solution",
+    "pt": "Massa para preparar uma solução",
+    "fr": "Masse pour préparer une solution",
+    "de": "Masse zum Ansetzen einer Lösung"
    },
    "latex": "m=cVM",
    "expression": "c*V*M",
@@ -584,7 +725,10 @@
      "symbol": "c",
      "label": {
       "es": "Concentración",
-      "en": "Concentration"
+      "en": "Concentration",
+      "pt": "Concentração",
+      "fr": "Concentration",
+      "de": "Konzentration"
      },
      "unit": "mol/L",
      "default": "0.5",
@@ -595,7 +739,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen",
-      "en": "Volume"
+      "en": "Volume",
+      "pt": "Volume",
+      "fr": "Volume",
+      "de": "Volumen"
      },
      "unit": "L",
      "default": "0.5",
@@ -606,7 +753,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa molar",
-      "en": "Molar mass"
+      "en": "Molar mass",
+      "pt": "Massa molar",
+      "fr": "Masse molaire",
+      "de": "Molare Masse"
      },
      "unit": "g/mol",
      "default": "58.44",
@@ -619,7 +769,10 @@
    "id": "h_concentration_from_ph",
    "title": {
     "es": "Concentración de H⁺ a partir del pH",
-    "en": "H⁺ concentration from pH"
+    "en": "H⁺ concentration from pH",
+    "pt": "Concentração de H⁺ a partir do pH",
+    "fr": "Concentration en H⁺ à partir du pH",
+    "de": "H⁺-Konzentration aus dem pH-Wert"
    },
    "latex": "c={10}^{-\\mathrm{pH}}",
    "expression": "10^(-h)",
@@ -633,7 +786,10 @@
      "symbol": "pH",
      "label": {
       "es": "pH",
-      "en": "pH"
+      "en": "pH",
+      "pt": "pH",
+      "fr": "pH",
+      "de": "pH"
      },
      "default": "3"
     }
@@ -644,7 +800,10 @@
    "id": "poh_from_ph",
    "title": {
     "es": "pOH a partir del pH",
-    "en": "pOH from pH"
+    "en": "pOH from pH",
+    "pt": "pOH a partir do pH",
+    "fr": "pOH à partir du pH",
+    "de": "pOH aus dem pH-Wert"
    },
    "latex": "\\mathrm{pOH}=14-\\mathrm{pH}",
    "expression": "14-h",
@@ -658,7 +817,10 @@
      "symbol": "pH",
      "label": {
       "es": "pH",
-      "en": "pH"
+      "en": "pH",
+      "pt": "pH",
+      "fr": "pH",
+      "de": "pH"
      },
      "default": "3"
     }
@@ -666,14 +828,20 @@
    "keywords": "base",
    "note": {
     "es": "A 25 °C.",
-    "en": "At 25 °C."
+    "en": "At 25 °C.",
+    "pt": "At 25 °C.",
+    "fr": "At 25 °C.",
+    "de": "At 25 °C."
    }
   },
   {
    "id": "ph_of_a_weak_acid",
    "title": {
     "es": "pH de un ácido débil",
-    "en": "pH of a weak acid"
+    "en": "pH of a weak acid",
+    "pt": "pH de um ácido fraco",
+    "fr": "pH d’un acide faible",
+    "de": "pH-Wert einer schwachen Säure"
    },
    "latex": "\\mathrm{pH}=-\\log_{10}\\left(\\sqrt{K_{a}c}\\right)",
    "expression": "-log(sqrt(K*c))",
@@ -687,7 +855,10 @@
      "symbol": "Kₐ",
      "label": {
       "es": "Constante de acidez",
-      "en": "Acid dissociation constant"
+      "en": "Acid dissociation constant",
+      "pt": "Constante de acidez",
+      "fr": "Constante d’acidité",
+      "de": "Säurekonstante"
      },
      "default": "0.000018",
      "range": "(0,)"
@@ -697,7 +868,10 @@
      "symbol": "c",
      "label": {
       "es": "Concentración",
-      "en": "Concentration"
+      "en": "Concentration",
+      "pt": "Concentração",
+      "fr": "Concentration",
+      "de": "Konzentration"
      },
      "unit": "mol/L",
      "default": "0.1",
@@ -707,14 +881,20 @@
    "keywords": "acético",
    "note": {
     "es": "Aproximación para ácidos poco disociados.",
-    "en": "Approximation for weakly dissociated acids."
+    "en": "Approximation for weakly dissociated acids.",
+    "pt": "Aproximação para ácidos pouco dissociados.",
+    "fr": "Approximation pour les acides peu dissociés.",
+    "de": "Näherung für schwach dissoziierte Säuren."
    }
   },
   {
    "id": "buffer_ph_henderson_hasselbalch",
    "title": {
     "es": "pH de una disolución reguladora (Henderson-Hasselbalch)",
-    "en": "Buffer pH (Henderson-Hasselbalch)"
+    "en": "Buffer pH (Henderson-Hasselbalch)",
+    "pt": "pH de uma solução-tampão (Henderson-Hasselbalch)",
+    "fr": "pH d’une solution tampon (Henderson-Hasselbalch)",
+    "de": "pH-Wert eines Puffers (Henderson-Hasselbalch)"
    },
    "latex": "\\mathrm{pH}=pK_{a}+\\log_{10}\\left(\\frac{[A⁻]}{\\mathrm{[HA]}}\\right)",
    "expression": "p1+log(b/a)",
@@ -728,7 +908,10 @@
      "symbol": "pKₐ",
      "label": {
       "es": "pKₐ",
-      "en": "pKₐ"
+      "en": "pKₐ",
+      "pt": "pKₐ",
+      "fr": "pKₐ",
+      "de": "pKₐ"
      },
      "default": "4.76"
     },
@@ -737,7 +920,10 @@
      "symbol": "[A⁻]",
      "label": {
       "es": "Concentración de la base",
-      "en": "Base concentration"
+      "en": "Base concentration",
+      "pt": "Concentração da base",
+      "fr": "Concentration de la base",
+      "de": "Konzentration der Base"
      },
      "unit": "mol/L",
      "default": "0.1",
@@ -748,7 +934,10 @@
      "symbol": "[HA]",
      "label": {
       "es": "Concentración del ácido",
-      "en": "Acid concentration"
+      "en": "Acid concentration",
+      "pt": "Concentração do ácido",
+      "fr": "Concentration de l’acide",
+      "de": "Konzentration der Säure"
      },
      "unit": "mol/L",
      "default": "0.05",
@@ -761,7 +950,10 @@
    "id": "neutralization_acid_concentration",
    "title": {
     "es": "Neutralización: concentración del ácido",
-    "en": "Neutralization: acid concentration"
+    "en": "Neutralization: acid concentration",
+    "pt": "Neutralização: concentração do ácido",
+    "fr": "Neutralisation : concentration de l’acide",
+    "de": "Neutralisation: Konzentration der Säure"
    },
    "latex": "c_{1}=\\frac{c_{2}v_{2}}{v_{1}}",
    "expression": "c2*v2/v1",
@@ -775,7 +967,10 @@
      "symbol": "c₂",
      "label": {
       "es": "Concentración de base",
-      "en": "Base concentration"
+      "en": "Base concentration",
+      "pt": "Concentração da base",
+      "fr": "Concentration de la base",
+      "de": "Konzentration der Base"
      },
      "unit": "mol/L",
      "default": "0.1",
@@ -786,7 +981,10 @@
      "symbol": "v₂",
      "label": {
       "es": "Volumen de base",
-      "en": "Base volume"
+      "en": "Base volume",
+      "pt": "Volume da base",
+      "fr": "Volume de base",
+      "de": "Volumen der Base"
      },
      "unit": "mL",
      "default": "20",
@@ -797,7 +995,10 @@
      "symbol": "v₁",
      "label": {
       "es": "Volumen de ácido",
-      "en": "Acid volume"
+      "en": "Acid volume",
+      "pt": "Volume do ácido",
+      "fr": "Volume d’acide",
+      "de": "Volumen der Säure"
      },
      "unit": "mL",
      "default": "25",
@@ -810,7 +1011,10 @@
    "id": "reaction_yield",
    "title": {
     "es": "Rendimiento de una reacción",
-    "en": "Reaction yield"
+    "en": "Reaction yield",
+    "pt": "Rendimento de uma reação",
+    "fr": "Rendement d’une réaction",
+    "de": "Ausbeute einer Reaktion"
    },
    "latex": "\\eta=\\frac{100m}{mₜ}",
    "expression": "100*r1/r2",
@@ -824,7 +1028,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa real obtenida",
-      "en": "Actual yield"
+      "en": "Actual yield",
+      "pt": "Rendimento real",
+      "fr": "Rendement réel",
+      "de": "Tatsächliche Ausbeute"
      },
      "unit": "g",
      "default": "8",
@@ -835,7 +1042,10 @@
      "symbol": "mₜ",
      "label": {
       "es": "Masa teórica",
-      "en": "Theoretical yield"
+      "en": "Theoretical yield",
+      "pt": "Rendimento teórico",
+      "fr": "Rendement théorique",
+      "de": "Theoretische Ausbeute"
      },
      "unit": "g",
      "default": "10",
@@ -847,7 +1057,10 @@
    "id": "nernst_equation",
    "title": {
     "es": "Ecuación de Nernst",
-    "en": "Nernst equation"
+    "en": "Nernst equation",
+    "pt": "Equação de Nernst",
+    "fr": "Équation de Nernst",
+    "de": "Nernst-Gleichung"
    },
    "latex": "E=E^{\\circ}-\\frac{RT\\,\\ln\\left(Q\\right)}{zF}",
    "expression": "E0-8.314462618*T*ln(Q)/(z*96485.33212)",
@@ -861,7 +1074,10 @@
      "symbol": "E°",
      "label": {
       "es": "Potencial estándar",
-      "en": "Standard potential"
+      "en": "Standard potential",
+      "pt": "Potencial padrão",
+      "fr": "Potentiel standard",
+      "de": "Standardpotential"
      },
      "unit": "V",
      "default": "1.1"
@@ -871,7 +1087,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -882,7 +1101,10 @@
      "symbol": "z",
      "label": {
       "es": "Electrones intercambiados",
-      "en": "Electrons transferred"
+      "en": "Electrons transferred",
+      "pt": "Eletrões transferidos",
+      "fr": "Électrons échangés",
+      "de": "Übertragene Elektronen"
      },
      "default": "2",
      "range": "[1,)",
@@ -893,7 +1115,10 @@
      "symbol": "Q",
      "label": {
       "es": "Cociente de reacción",
-      "en": "Reaction quotient"
+      "en": "Reaction quotient",
+      "pt": "Quociente da reação",
+      "fr": "Quotient de réaction",
+      "de": "Reaktionsquotient"
      },
      "default": "10",
      "range": "(0,)"
@@ -902,14 +1127,20 @@
    "keywords": "pila electroquímica",
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K). F: constante de Faraday, 96 485 C/mol.",
-    "en": "R: gas constant, 8.3145 J/(mol·K). F: Faraday constant, 96,485 C/mol."
+    "en": "R: gas constant, 8.3145 J/(mol·K). F: Faraday constant, 96,485 C/mol.",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K). F: constante de Faraday, 96 485 C/mol.",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K). F : constante de Faraday, 96 485 C/mol.",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K). F: Faraday-Konstante, 96 485 C/mol."
    }
   },
   {
    "id": "mass_deposited_in_electrolysis_faraday",
    "title": {
     "es": "Masa depositada en una electrólisis (Faraday)",
-    "en": "Mass deposited in electrolysis (Faraday)"
+    "en": "Mass deposited in electrolysis (Faraday)",
+    "pt": "Massa depositada numa eletrólise (Faraday)",
+    "fr": "Masse déposée par électrolyse (Faraday)",
+    "de": "Abgeschiedene Masse bei der Elektrolyse (Faraday)"
    },
    "latex": "m=\\frac{ItM}{zF}",
    "expression": "I*t*M/(z*96485.33212)",
@@ -923,7 +1154,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -933,7 +1167,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "3600",
@@ -944,7 +1181,10 @@
      "symbol": "M",
      "label": {
       "es": "Masa molar del metal",
-      "en": "Molar mass of the metal"
+      "en": "Molar mass of the metal",
+      "pt": "Massa molar do metal",
+      "fr": "Masse molaire du métal",
+      "de": "Molare Masse des Metalls"
      },
      "unit": "g/mol",
      "default": "63.55",
@@ -955,7 +1195,10 @@
      "symbol": "z",
      "label": {
       "es": "Electrones intercambiados",
-      "en": "Electrons transferred"
+      "en": "Electrons transferred",
+      "pt": "Eletrões transferidos",
+      "fr": "Électrons échangés",
+      "de": "Übertragene Elektronen"
      },
      "default": "2",
      "range": "[1,)",
@@ -964,14 +1207,20 @@
    ],
    "note": {
     "es": "F: constante de Faraday, 96 485 C/mol.",
-    "en": "F: Faraday constant, 96,485 C/mol."
+    "en": "F: Faraday constant, 96,485 C/mol.",
+    "pt": "F: constante de Faraday, 96 485 C/mol.",
+    "fr": "F : constante de Faraday, 96 485 C/mol.",
+    "de": "F: Faraday-Konstante, 96 485 C/mol."
    }
   },
   {
    "id": "gibbs_free_energy",
    "title": {
     "es": "Energía libre de Gibbs",
-    "en": "Gibbs free energy"
+    "en": "Gibbs free energy",
+    "pt": "Energia livre de Gibbs",
+    "fr": "Énergie libre de Gibbs",
+    "de": "Freie Enthalpie (Gibbs)"
    },
    "latex": "\\Delta  G=\\Delta  H-T\\Delta  S",
    "expression": "H-T*S",
@@ -985,7 +1234,10 @@
      "symbol": "ΔH",
      "label": {
       "es": "Variación de entalpía",
-      "en": "Enthalpy change"
+      "en": "Enthalpy change",
+      "pt": "Variação de entalpia",
+      "fr": "Variation d’enthalpie",
+      "de": "Enthalpieänderung"
      },
      "unit": "J/mol",
      "default": "-50000"
@@ -995,7 +1247,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -1006,7 +1261,10 @@
      "symbol": "ΔS",
      "label": {
       "es": "Variación de entropía",
-      "en": "Entropy change"
+      "en": "Entropy change",
+      "pt": "Variação de entropia",
+      "fr": "Variation d’entropie",
+      "de": "Entropieänderung"
      },
      "unit": "J/(mol·K)",
      "default": "-100"
@@ -1018,7 +1276,10 @@
    "id": "equilibrium_constant_from_g",
    "title": {
     "es": "Constante de equilibrio a partir de ΔG°",
-    "en": "Equilibrium constant from ΔG°"
+    "en": "Equilibrium constant from ΔG°",
+    "pt": "Constante de equilíbrio a partir de ΔG°",
+    "fr": "Constante d’équilibre à partir de ΔG°",
+    "de": "Gleichgewichtskonstante aus ΔG°"
    },
    "latex": "K={e}^{\\frac{-\\Delta  G^{\\circ}}{RT}}",
    "expression": "exp(-G/(8.314462618*T))",
@@ -1032,7 +1293,10 @@
      "symbol": "ΔG°",
      "label": {
       "es": "Energía de Gibbs estándar",
-      "en": "Standard Gibbs energy"
+      "en": "Standard Gibbs energy",
+      "pt": "Energia de Gibbs padrão",
+      "fr": "Énergie de Gibbs standard",
+      "de": "Freie Standardenthalpie"
      },
      "unit": "J/mol",
      "default": "-10000"
@@ -1042,7 +1306,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -1051,14 +1318,20 @@
    ],
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K).",
-    "en": "R: gas constant, 8.3145 J/(mol·K)."
+    "en": "R: gas constant, 8.3145 J/(mol·K).",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K).",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K).",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K)."
    }
   },
   {
    "id": "gibbs_energy_from_k",
    "title": {
     "es": "Energía de Gibbs a partir de K",
-    "en": "Gibbs energy from K"
+    "en": "Gibbs energy from K",
+    "pt": "Energia de Gibbs a partir de K",
+    "fr": "Énergie de Gibbs à partir de K",
+    "de": "Freie Enthalpie aus K"
    },
    "latex": "\\Delta  G^{\\circ}=-RT\\,\\ln\\left(K_{e}\\right)",
    "expression": "-8.314462618*T*ln(K)",
@@ -1072,7 +1345,10 @@
      "symbol": "Kₑ",
      "label": {
       "es": "Constante de equilibrio",
-      "en": "Equilibrium constant"
+      "en": "Equilibrium constant",
+      "pt": "Constante de equilíbrio",
+      "fr": "Constante d’équilibre",
+      "de": "Gleichgewichtskonstante"
      },
      "default": "100",
      "range": "(0,)"
@@ -1082,7 +1358,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -1091,14 +1370,20 @@
    ],
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K).",
-    "en": "R: gas constant, 8.3145 J/(mol·K)."
+    "en": "R: gas constant, 8.3145 J/(mol·K).",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K).",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K).",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K)."
    }
   },
   {
    "id": "arrhenius_equation",
    "title": {
     "es": "Ecuación de Arrhenius",
-    "en": "Arrhenius equation"
+    "en": "Arrhenius equation",
+    "pt": "Equação de Arrhenius",
+    "fr": "Équation d’Arrhenius",
+    "de": "Arrhenius-Gleichung"
    },
    "latex": "k=A{e}^{\\frac{-E_{a}}{RT}}",
    "expression": "A*exp(-E/(8.314462618*T))",
@@ -1112,7 +1397,10 @@
      "symbol": "A",
      "label": {
       "es": "Factor de frecuencia",
-      "en": "Frequency factor"
+      "en": "Frequency factor",
+      "pt": "Fator de frequência",
+      "fr": "Facteur de fréquence",
+      "de": "Frequenzfaktor"
      },
      "unit": "1/s",
      "default": "1E13",
@@ -1123,7 +1411,10 @@
      "symbol": "Eₐ",
      "label": {
       "es": "Energía de activación",
-      "en": "Activation energy"
+      "en": "Activation energy",
+      "pt": "Energia de ativação",
+      "fr": "Énergie d’activation",
+      "de": "Aktivierungsenergie"
      },
      "unit": "J/mol",
      "default": "80000",
@@ -1134,7 +1425,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -1144,14 +1438,20 @@
    "keywords": "velocidad cinética",
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K).",
-    "en": "R: gas constant, 8.3145 J/(mol·K)."
+    "en": "R: gas constant, 8.3145 J/(mol·K).",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K).",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K).",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K)."
    }
   },
   {
    "id": "first_order_reaction_concentration",
    "title": {
     "es": "Concentración en una reacción de primer orden",
-    "en": "First-order reaction concentration"
+    "en": "First-order reaction concentration",
+    "pt": "Concentração numa reação de primeira ordem",
+    "fr": "Concentration d’une réaction d’ordre un",
+    "de": "Konzentration bei einer Reaktion erster Ordnung"
    },
    "latex": "c=c_{0}{e}^{-kt}",
    "expression": "c*exp(-k*t)",
@@ -1165,7 +1465,10 @@
      "symbol": "c₀",
      "label": {
       "es": "Concentración inicial",
-      "en": "Initial concentration"
+      "en": "Initial concentration",
+      "pt": "Concentração inicial",
+      "fr": "Concentration initiale",
+      "de": "Anfangskonzentration"
      },
      "unit": "mol/L",
      "default": "1",
@@ -1176,7 +1479,10 @@
      "symbol": "k",
      "label": {
       "es": "Constante de velocidad",
-      "en": "Rate constant"
+      "en": "Rate constant",
+      "pt": "Constante de velocidade",
+      "fr": "Constante de vitesse",
+      "de": "Geschwindigkeitskonstante"
      },
      "unit": "1/s",
      "default": "0.001",
@@ -1187,7 +1493,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "600",
@@ -1200,7 +1509,10 @@
    "id": "half_life_of_a_first_order_reaction",
    "title": {
     "es": "Semivida de una reacción de primer orden",
-    "en": "Half-life of a first-order reaction"
+    "en": "Half-life of a first-order reaction",
+    "pt": "Meia-vida de uma reação de primeira ordem",
+    "fr": "Demi-vie d’une réaction d’ordre un",
+    "de": "Halbwertszeit einer Reaktion erster Ordnung"
    },
    "latex": "t=\\frac{\\ln\\left(2\\right)}{k}",
    "expression": "ln(2)/k",
@@ -1214,7 +1526,10 @@
      "symbol": "k",
      "label": {
       "es": "Constante de velocidad",
-      "en": "Rate constant"
+      "en": "Rate constant",
+      "pt": "Constante de velocidade",
+      "fr": "Constante de vitesse",
+      "de": "Geschwindigkeitskonstante"
      },
      "unit": "1/s",
      "default": "0.001",
@@ -1227,7 +1542,10 @@
    "id": "freezing_point_depression",
    "title": {
     "es": "Descenso crioscópico",
-    "en": "Freezing point depression"
+    "en": "Freezing point depression",
+    "pt": "Abaixamento do ponto de congelação",
+    "fr": "Abaissement du point de congélation",
+    "de": "Gefrierpunktserniedrigung"
    },
    "latex": "\\Delta  T=iK_fb",
    "expression": "i*k1*b",
@@ -1241,7 +1559,10 @@
      "symbol": "i",
      "label": {
       "es": "Factor de Van ’t Hoff",
-      "en": "Van ’t Hoff factor"
+      "en": "Van ’t Hoff factor",
+      "pt": "Fator de Van ’t Hoff",
+      "fr": "Facteur de Van ’t Hoff",
+      "de": "Van-’t-Hoff-Faktor"
      },
      "default": "2",
      "range": "[0,)"
@@ -1251,7 +1572,10 @@
      "symbol": "Kf",
      "label": {
       "es": "Constante crioscópica",
-      "en": "Cryoscopic constant"
+      "en": "Cryoscopic constant",
+      "pt": "Constante crioscópica",
+      "fr": "Constante cryoscopique",
+      "de": "Kryoskopische Konstante"
      },
      "unit": "K·kg/mol",
      "default": "1.86",
@@ -1262,7 +1586,10 @@
      "symbol": "b",
      "label": {
       "es": "Molalidad",
-      "en": "Molality"
+      "en": "Molality",
+      "pt": "Molalidade",
+      "fr": "Molalité",
+      "de": "Molalität"
      },
      "unit": "mol/kg",
      "default": "1",
@@ -1275,7 +1602,10 @@
    "id": "boiling_point_elevation",
    "title": {
     "es": "Ascenso ebulloscópico",
-    "en": "Boiling point elevation"
+    "en": "Boiling point elevation",
+    "pt": "Elevação do ponto de ebulição",
+    "fr": "Élévation du point d’ébullition",
+    "de": "Siedepunktserhöhung"
    },
    "latex": "\\Delta  T=iK_bb",
    "expression": "i*k2*b",
@@ -1289,7 +1619,10 @@
      "symbol": "i",
      "label": {
       "es": "Factor de Van ’t Hoff",
-      "en": "Van ’t Hoff factor"
+      "en": "Van ’t Hoff factor",
+      "pt": "Fator de Van ’t Hoff",
+      "fr": "Facteur de Van ’t Hoff",
+      "de": "Van-’t-Hoff-Faktor"
      },
      "default": "2",
      "range": "[0,)"
@@ -1299,7 +1632,10 @@
      "symbol": "Kb",
      "label": {
       "es": "Constante ebulloscópica",
-      "en": "Ebullioscopic constant"
+      "en": "Ebullioscopic constant",
+      "pt": "Constante ebulioscópica",
+      "fr": "Constante ébullioscopique",
+      "de": "Ebullioskopische Konstante"
      },
      "unit": "K·kg/mol",
      "default": "0.512",
@@ -1310,7 +1646,10 @@
      "symbol": "b",
      "label": {
       "es": "Molalidad",
-      "en": "Molality"
+      "en": "Molality",
+      "pt": "Molalidade",
+      "fr": "Molalité",
+      "de": "Molalität"
      },
      "unit": "mol/kg",
      "default": "1",
@@ -1322,7 +1661,10 @@
    "id": "osmotic_pressure",
    "title": {
     "es": "Presión osmótica",
-    "en": "Osmotic pressure"
+    "en": "Osmotic pressure",
+    "pt": "Pressão osmótica",
+    "fr": "Pression osmotique",
+    "de": "Osmotischer Druck"
    },
    "latex": "\\Pi=1000icRT",
    "expression": "1000*i*c*8.314462618*T",
@@ -1336,7 +1678,10 @@
      "symbol": "i",
      "label": {
       "es": "Factor de Van ’t Hoff",
-      "en": "Van ’t Hoff factor"
+      "en": "Van ’t Hoff factor",
+      "pt": "Fator de Van ’t Hoff",
+      "fr": "Facteur de Van ’t Hoff",
+      "de": "Van-’t-Hoff-Faktor"
      },
      "default": "2",
      "range": "[0,)"
@@ -1346,7 +1691,10 @@
      "symbol": "c",
      "label": {
       "es": "Concentración",
-      "en": "Concentration"
+      "en": "Concentration",
+      "pt": "Concentração",
+      "fr": "Concentration",
+      "de": "Konzentration"
      },
      "unit": "mol/L",
      "default": "0.01",
@@ -1357,7 +1705,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "298.15",
@@ -1367,14 +1718,20 @@
    "keywords": "ósmosis",
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K).",
-    "en": "R: gas constant, 8.3145 J/(mol·K)."
+    "en": "R: gas constant, 8.3145 J/(mol·K).",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K).",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K).",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K)."
    }
   },
   {
    "id": "raoults_law",
    "title": {
     "es": "Ley de Raoult",
-    "en": "Raoult’s law"
+    "en": "Raoult’s law",
+    "pt": "Lei de Raoult",
+    "fr": "Loi de Raoult",
+    "de": "Raoultsches Gesetz"
    },
    "latex": "P=xP^{\\circ}",
    "expression": "x*P",
@@ -1388,7 +1745,10 @@
      "symbol": "x",
      "label": {
       "es": "Fracción molar del disolvente",
-      "en": "Mole fraction of solvent"
+      "en": "Mole fraction of solvent",
+      "pt": "Fração molar do solvente",
+      "fr": "Fraction molaire du solvant",
+      "de": "Stoffmengenanteil des Lösungsmittels"
      },
      "default": "0.95",
      "range": "[0,1]"
@@ -1398,7 +1758,10 @@
      "symbol": "P°",
      "label": {
       "es": "Presión de vapor del disolvente puro",
-      "en": "Vapor pressure of pure solvent"
+      "en": "Vapor pressure of pure solvent",
+      "pt": "Pressão de vapor do solvente puro",
+      "fr": "Pression de vapeur du solvant pur",
+      "de": "Dampfdruck des reinen Lösungsmittels"
      },
      "unit": "Pa",
      "default": "3169",
@@ -1411,7 +1774,10 @@
    "id": "partial_pressure_of_a_gas_dalton",
    "title": {
     "es": "Presión parcial de un gas (Dalton)",
-    "en": "Partial pressure of a gas (Dalton)"
+    "en": "Partial pressure of a gas (Dalton)",
+    "pt": "Pressão parcial de um gás (Dalton)",
+    "fr": "Pression partielle d’un gaz (Dalton)",
+    "de": "Partialdruck eines Gases (Dalton)"
    },
    "latex": "p=xP",
    "expression": "x*P",
@@ -1425,7 +1791,10 @@
      "symbol": "x",
      "label": {
       "es": "Fracción molar del gas",
-      "en": "Mole fraction of the gas"
+      "en": "Mole fraction of the gas",
+      "pt": "Fração molar do gás",
+      "fr": "Fraction molaire du gaz",
+      "de": "Stoffmengenanteil des Gases"
      },
      "default": "0.21",
      "range": "[0,1]"
@@ -1435,7 +1804,10 @@
      "symbol": "P",
      "label": {
       "es": "Presión total",
-      "en": "Total pressure"
+      "en": "Total pressure",
+      "pt": "Pressão total",
+      "fr": "Pression totale",
+      "de": "Gesamtdruck"
      },
      "unit": "Pa",
      "default": "101325",
@@ -1447,7 +1819,10 @@
    "id": "grahams_law_diffusion",
    "title": {
     "es": "Ley de Graham (difusión)",
-    "en": "Graham’s law (diffusion)"
+    "en": "Graham’s law (diffusion)",
+    "pt": "Lei de Graham (difusão)",
+    "fr": "Loi de Graham (diffusion)",
+    "de": "Grahamsches Gesetz (Diffusion)"
    },
    "latex": "v_{1}/v_{2}=\\sqrt{\\frac{M_{2}}{M_{1}}}",
    "expression": "sqrt(M2/M1)",
@@ -1461,7 +1836,10 @@
      "symbol": "M₁",
      "label": {
       "es": "Masa molar 1",
-      "en": "Molar mass 1"
+      "en": "Molar mass 1",
+      "pt": "Massa molar 1",
+      "fr": "Masse molaire 1",
+      "de": "Molare Masse 1"
      },
      "unit": "g/mol",
      "default": "2",
@@ -1472,7 +1850,10 @@
      "symbol": "M₂",
      "label": {
       "es": "Masa molar 2",
-      "en": "Molar mass 2"
+      "en": "Molar mass 2",
+      "pt": "Massa molar 2",
+      "fr": "Masse molaire 2",
+      "de": "Molare Masse 2"
      },
      "unit": "g/mol",
      "default": "32",
@@ -1485,7 +1866,10 @@
    "id": "beer_lambert_law",
    "title": {
     "es": "Ley de Beer-Lambert",
-    "en": "Beer-Lambert law"
+    "en": "Beer-Lambert law",
+    "pt": "Lei de Beer-Lambert",
+    "fr": "Loi de Beer-Lambert",
+    "de": "Lambert-Beersches Gesetz"
    },
    "latex": "c=\\frac{A}{\\varepsilon l}",
    "expression": "A/(y*l)",
@@ -1499,7 +1883,10 @@
      "symbol": "A",
      "label": {
       "es": "Absorbancia",
-      "en": "Absorbance"
+      "en": "Absorbance",
+      "pt": "Absorvância",
+      "fr": "Absorbance",
+      "de": "Extinktion"
      },
      "default": "0.5",
      "range": "[0,)"
@@ -1509,7 +1896,10 @@
      "symbol": "ε",
      "label": {
       "es": "Absortividad molar",
-      "en": "Molar absorptivity"
+      "en": "Molar absorptivity",
+      "pt": "Absortividade molar",
+      "fr": "Coefficient d’absorption molaire",
+      "de": "Molarer Extinktionskoeffizient"
      },
      "unit": "L/(mol·cm)",
      "default": "1000",
@@ -1520,7 +1910,10 @@
      "symbol": "l",
      "label": {
       "es": "Camino óptico",
-      "en": "Path length"
+      "en": "Path length",
+      "pt": "Percurso ótico",
+      "fr": "Trajet optique",
+      "de": "Schichtdicke"
      },
      "unit": "cm",
      "default": "1",
@@ -1533,7 +1926,10 @@
    "id": "degree_of_unsaturation",
    "title": {
     "es": "Grado de insaturación",
-    "en": "Degree of unsaturation"
+    "en": "Degree of unsaturation",
+    "pt": "Grau de insaturação",
+    "fr": "Degré d’insaturation",
+    "de": "Grad der Ungesättigtheit"
    },
    "latex": "I=\\frac{2C+2+N-H-X}{2}",
    "expression": "(2*C+2+N-H-X)/2",
@@ -1547,7 +1943,10 @@
      "symbol": "C",
      "label": {
       "es": "Átomos de carbono",
-      "en": "Carbon atoms"
+      "en": "Carbon atoms",
+      "pt": "Átomos de carbono",
+      "fr": "Atomes de carbone",
+      "de": "Kohlenstoffatome"
      },
      "default": "6",
      "range": "[0,)",
@@ -1558,7 +1957,10 @@
      "symbol": "H",
      "label": {
       "es": "Átomos de hidrógeno",
-      "en": "Hydrogen atoms"
+      "en": "Hydrogen atoms",
+      "pt": "Átomos de hidrogénio",
+      "fr": "Atomes d’hydrogène",
+      "de": "Wasserstoffatome"
      },
      "default": "6",
      "range": "[0,)",
@@ -1569,7 +1971,10 @@
      "symbol": "N",
      "label": {
       "es": "Átomos de nitrógeno",
-      "en": "Nitrogen atoms"
+      "en": "Nitrogen atoms",
+      "pt": "Átomos de azoto",
+      "fr": "Atomes d’azote",
+      "de": "Stickstoffatome"
      },
      "default": "0",
      "range": "[0,)",
@@ -1580,7 +1985,10 @@
      "symbol": "X",
      "label": {
       "es": "Átomos de halógeno",
-      "en": "Halogen atoms"
+      "en": "Halogen atoms",
+      "pt": "Átomos de halogéneo",
+      "fr": "Atomes d’halogène",
+      "de": "Halogenatome"
      },
      "default": "0",
      "range": "[0,)",

@@ -5,7 +5,10 @@
   "icon": "shapes",
   "title": {
    "es": "Geometría",
-   "en": "Geometry"
+   "en": "Geometry",
+   "pt": "Geometria",
+   "fr": "Géométrie",
+   "de": "Geometrie"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "circle_area",
    "title": {
     "es": "Área del círculo",
-    "en": "Area of a circle"
+    "en": "Area of a circle",
+    "pt": "Área do círculo",
+    "fr": "Aire d’un disque",
+    "de": "Kreisfläche"
    },
    "latex": "A=\\pi r^{2}",
    "expression": "pi*r^2",
@@ -27,7 +33,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -39,7 +48,10 @@
    "id": "pythagoras",
    "title": {
     "es": "Teorema de Pitágoras",
-    "en": "Pythagorean theorem"
+    "en": "Pythagorean theorem",
+    "pt": "Teorema de Pitágoras",
+    "fr": "Théorème de Pythagore",
+    "de": "Satz des Pythagoras"
    },
    "latex": "c=\\sqrt{a^{2}+b^{2}}",
    "expression": "sqrt(a^2+b^2)",
@@ -53,7 +65,10 @@
      "symbol": "a",
      "label": {
       "es": "Cateto",
-      "en": "Leg"
+      "en": "Leg",
+      "pt": "Cateto",
+      "fr": "Côté de l’angle droit",
+      "de": "Kathete"
      },
      "default": "3",
      "range": "[0,)"
@@ -63,7 +78,10 @@
      "symbol": "b",
      "label": {
       "es": "Cateto",
-      "en": "Leg"
+      "en": "Leg",
+      "pt": "Cateto",
+      "fr": "Côté de l’angle droit",
+      "de": "Kathete"
      },
      "default": "4",
      "range": "[0,)"
@@ -75,7 +93,10 @@
    "id": "triangle_heron",
    "title": {
     "es": "Área de un triángulo (Herón)",
-    "en": "Triangle area (Heron)"
+    "en": "Triangle area (Heron)",
+    "pt": "Área do triângulo (Heron)",
+    "fr": "Aire du triangle (Héron)",
+    "de": "Dreiecksfläche (Heron)"
    },
    "latex": "A=\\sqrt{s(s-a)(s-b)(s-c)},\\; s=\\tfrac{a+b+c}{2}",
    "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/4",
@@ -89,7 +110,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "(0,)"
@@ -99,7 +123,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "(0,)"
@@ -109,7 +136,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "(0,)"
@@ -117,7 +147,10 @@
    ],
    "note": {
     "es": "Los tres lados tienen que poder formar un triángulo.",
-    "en": "The three sides must be able to form a triangle."
+    "en": "The three sides must be able to form a triangle.",
+    "pt": "Os três lados têm de poder formar um triângulo.",
+    "fr": "Les trois côtés doivent pouvoir former un triangle.",
+    "de": "Die drei Seiten müssen ein Dreieck bilden können."
    },
    "keywords": "triángulo lados",
    "conditions": [
@@ -142,7 +175,10 @@
    "id": "sphere_volume",
    "title": {
     "es": "Volumen de la esfera",
-    "en": "Volume of a sphere"
+    "en": "Volume of a sphere",
+    "pt": "Volume da esfera",
+    "fr": "Volume d’une sphère",
+    "de": "Volumen einer Kugel"
    },
    "latex": "V=\\frac{4}{3}\\pi r^{3}",
    "expression": "4/3*pi*r^3",
@@ -156,7 +192,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "2",
      "range": "[0,)"
@@ -168,7 +207,10 @@
    "id": "cone_volume",
    "title": {
     "es": "Volumen del cono",
-    "en": "Volume of a cone"
+    "en": "Volume of a cone",
+    "pt": "Volume do cone",
+    "fr": "Volume d’un cône",
+    "de": "Volumen eines Kegels"
    },
    "latex": "V=\\frac{\\pi r^{2}h}{3}",
    "expression": "pi*r^2*h/3",
@@ -182,7 +224,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -192,7 +237,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "5",
      "range": "[0,)"
@@ -204,7 +252,10 @@
    "id": "law_cosines",
    "title": {
     "es": "Teorema del coseno",
-    "en": "Law of cosines"
+    "en": "Law of cosines",
+    "pt": "Lei dos cossenos",
+    "fr": "Loi des cosinus",
+    "de": "Kosinussatz"
    },
    "latex": "c=\\sqrt{a^{2}+b^{2}-2ab\\cos\\gamma}",
    "expression": "sqrt(a^2+b^2-2*a*b*cos(g*pi/180))",
@@ -218,7 +269,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "5",
      "range": "[0,)"
@@ -228,7 +282,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "7",
      "range": "[0,)"
@@ -238,7 +295,10 @@
      "symbol": "γ",
      "label": {
       "es": "Ángulo γ",
-      "en": "Angle γ"
+      "en": "Angle γ",
+      "pt": "Ângulo γ",
+      "fr": "Angle γ",
+      "de": "Winkel γ"
      },
      "unit": "°",
      "default": "60",
@@ -250,7 +310,10 @@
    "id": "distance",
    "title": {
     "es": "Distancia entre dos puntos",
-    "en": "Distance between two points"
+    "en": "Distance between two points",
+    "pt": "Distância entre dois pontos",
+    "fr": "Distance entre deux points",
+    "de": "Abstand zweier Punkte"
    },
    "latex": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}",
    "expression": "sqrt((x2-x1)^2+(y2-y1)^2)",
@@ -264,7 +327,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -273,7 +339,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -282,7 +351,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     },
@@ -291,7 +363,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     }
@@ -301,7 +376,10 @@
    "id": "area_of_a_rectangle",
    "title": {
     "es": "Área del rectángulo",
-    "en": "Area of a rectangle"
+    "en": "Area of a rectangle",
+    "pt": "Área do retângulo",
+    "fr": "Aire d’un rectangle",
+    "de": "Fläche eines Rechtecks"
    },
    "latex": "A=bh",
    "expression": "b*h",
@@ -315,7 +393,10 @@
      "symbol": "b",
      "label": {
       "es": "Base",
-      "en": "Base"
+      "en": "Base",
+      "pt": "Base",
+      "fr": "Base",
+      "de": "Basis"
      },
      "default": "6",
      "range": "[0,)"
@@ -325,7 +406,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -336,7 +420,10 @@
    "id": "perimeter_of_a_rectangle",
    "title": {
     "es": "Perímetro del rectángulo",
-    "en": "Perimeter of a rectangle"
+    "en": "Perimeter of a rectangle",
+    "pt": "Perímetro do retângulo",
+    "fr": "Périmètre d’un rectangle",
+    "de": "Umfang eines Rechtecks"
    },
    "latex": "P=2\\left(b+h\\right)",
    "expression": "2*(b+h)",
@@ -350,7 +437,10 @@
      "symbol": "b",
      "label": {
       "es": "Base",
-      "en": "Base"
+      "en": "Base",
+      "pt": "Base",
+      "fr": "Base",
+      "de": "Basis"
      },
      "default": "6",
      "range": "[0,)"
@@ -360,7 +450,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -371,7 +464,10 @@
    "id": "diagonal_of_a_rectangle",
    "title": {
     "es": "Diagonal del rectángulo",
-    "en": "Diagonal of a rectangle"
+    "en": "Diagonal of a rectangle",
+    "pt": "Diagonal do retângulo",
+    "fr": "Diagonale d’un rectangle",
+    "de": "Diagonale eines Rechtecks"
    },
    "latex": "d=\\sqrt{{b}^{2}+{h}^{2}}",
    "expression": "sqrt(b^2+h^2)",
@@ -385,7 +481,10 @@
      "symbol": "b",
      "label": {
       "es": "Base",
-      "en": "Base"
+      "en": "Base",
+      "pt": "Base",
+      "fr": "Base",
+      "de": "Basis"
      },
      "default": "6",
      "range": "[0,)"
@@ -395,7 +494,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -406,7 +508,10 @@
    "id": "area_of_a_square",
    "title": {
     "es": "Área del cuadrado",
-    "en": "Area of a square"
+    "en": "Area of a square",
+    "pt": "Área do quadrado",
+    "fr": "Aire d’un carré",
+    "de": "Fläche eines Quadrats"
    },
    "latex": "A={a}^{2}",
    "expression": "a^2",
@@ -420,7 +525,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -431,7 +539,10 @@
    "id": "diagonal_of_a_square",
    "title": {
     "es": "Diagonal del cuadrado",
-    "en": "Diagonal of a square"
+    "en": "Diagonal of a square",
+    "pt": "Diagonal do quadrado",
+    "fr": "Diagonale d’un carré",
+    "de": "Diagonale eines Quadrats"
    },
    "latex": "d=a\\,\\sqrt{2}",
    "expression": "a*sqrt(2)",
@@ -445,7 +556,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -456,7 +570,10 @@
    "id": "area_of_a_triangle",
    "title": {
     "es": "Área del triángulo",
-    "en": "Area of a triangle"
+    "en": "Area of a triangle",
+    "pt": "Área do triângulo",
+    "fr": "Aire d’un triangle",
+    "de": "Fläche eines Dreiecks"
    },
    "latex": "A=\\frac{bh}{2}",
    "expression": "b*h/2",
@@ -470,7 +587,10 @@
      "symbol": "b",
      "label": {
       "es": "Base",
-      "en": "Base"
+      "en": "Base",
+      "pt": "Base",
+      "fr": "Base",
+      "de": "Basis"
      },
      "default": "6",
      "range": "[0,)"
@@ -480,7 +600,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -491,7 +614,10 @@
    "id": "triangle_area_from_two_sides_and_the_angle",
    "title": {
     "es": "Área del triángulo con dos lados y su ángulo",
-    "en": "Triangle area from two sides and the angle"
+    "en": "Triangle area from two sides and the angle",
+    "pt": "Área do triângulo a partir de dois lados e do ângulo",
+    "fr": "Aire du triangle à partir de deux côtés et de l’angle",
+    "de": "Dreiecksfläche aus zwei Seiten und dem Winkel"
    },
    "latex": "A=\\frac{ab\\,\\sin\\left(\\alpha \\right)}{2}",
    "expression": "a*b*sin(g*pi/180)/2",
@@ -505,7 +631,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -515,7 +644,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "[0,)"
@@ -525,7 +657,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "60",
@@ -537,7 +672,10 @@
    "id": "area_of_an_equilateral_triangle",
    "title": {
     "es": "Área del triángulo equilátero",
-    "en": "Area of an equilateral triangle"
+    "en": "Area of an equilateral triangle",
+    "pt": "Área do triângulo equilátero",
+    "fr": "Aire d’un triangle équilatéral",
+    "de": "Fläche eines gleichseitigen Dreiecks"
    },
    "latex": "A=\\frac{\\sqrt{3}{a}^{2}}{4}",
    "expression": "sqrt(3)*a^2/4",
@@ -551,7 +689,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -562,7 +703,10 @@
    "id": "height_of_an_equilateral_triangle",
    "title": {
     "es": "Altura del triángulo equilátero",
-    "en": "Height of an equilateral triangle"
+    "en": "Height of an equilateral triangle",
+    "pt": "Altura do triângulo equilátero",
+    "fr": "Hauteur d’un triangle équilatéral",
+    "de": "Höhe eines gleichseitigen Dreiecks"
    },
    "latex": "h=\\frac{\\sqrt{3}a}{2}",
    "expression": "sqrt(3)*a/2",
@@ -576,7 +720,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -587,7 +734,10 @@
    "id": "inradius_of_a_triangle",
    "title": {
     "es": "Radio de la circunferencia inscrita en un triángulo",
-    "en": "Inradius of a triangle"
+    "en": "Inradius of a triangle",
+    "pt": "Raio da circunferência inscrita num triângulo",
+    "fr": "Rayon du cercle inscrit d’un triangle",
+    "de": "Inkreisradius eines Dreiecks"
    },
    "latex": "r=\\frac{\\sqrt{\\left(a+b+c\\right)\\left(-a+b+c\\right)\\left(a-b+c\\right)\\left(a+b-c\\right)}}{2\\left(a+b+c\\right)}",
    "expression": "sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))/(2*(a+b+c))",
@@ -601,7 +751,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "(0,)"
@@ -611,7 +764,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "(0,)"
@@ -621,7 +777,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "(0,)"
@@ -650,7 +809,10 @@
    "id": "circumradius_of_a_triangle",
    "title": {
     "es": "Radio de la circunferencia circunscrita a un triángulo",
-    "en": "Circumradius of a triangle"
+    "en": "Circumradius of a triangle",
+    "pt": "Raio da circunferência circunscrita a um triângulo",
+    "fr": "Rayon du cercle circonscrit d’un triangle",
+    "de": "Umkreisradius eines Dreiecks"
    },
    "latex": "R=\\frac{abc}{\\sqrt{\\left(a+b+c\\right)\\left(-a+b+c\\right)\\left(a-b+c\\right)\\left(a+b-c\\right)}}",
    "expression": "a*b*c/sqrt((a+b+c)*(-a+b+c)*(a-b+c)*(a+b-c))",
@@ -664,7 +826,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "(0,)"
@@ -674,7 +839,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "(0,)"
@@ -684,7 +852,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "(0,)"
@@ -713,7 +884,10 @@
    "id": "area_of_a_parallelogram",
    "title": {
     "es": "Área del paralelogramo",
-    "en": "Area of a parallelogram"
+    "en": "Area of a parallelogram",
+    "pt": "Área do paralelogramo",
+    "fr": "Aire d’un parallélogramme",
+    "de": "Fläche eines Parallelogramms"
    },
    "latex": "A=bh",
    "expression": "b*h",
@@ -727,7 +901,10 @@
      "symbol": "b",
      "label": {
       "es": "Base",
-      "en": "Base"
+      "en": "Base",
+      "pt": "Base",
+      "fr": "Base",
+      "de": "Basis"
      },
      "default": "6",
      "range": "[0,)"
@@ -737,7 +914,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -749,7 +929,10 @@
    "id": "area_of_a_rhombus",
    "title": {
     "es": "Área del rombo",
-    "en": "Area of a rhombus"
+    "en": "Area of a rhombus",
+    "pt": "Área do losango",
+    "fr": "Aire d’un losange",
+    "de": "Fläche einer Raute"
    },
    "latex": "A=\\frac{Dd}{2}",
    "expression": "D*d/2",
@@ -763,7 +946,10 @@
      "symbol": "D",
      "label": {
       "es": "Diagonal mayor",
-      "en": "Longer diagonal"
+      "en": "Longer diagonal",
+      "pt": "Diagonal maior",
+      "fr": "Grande diagonale",
+      "de": "Lange Diagonale"
      },
      "default": "8",
      "range": "[0,)"
@@ -773,7 +959,10 @@
      "symbol": "d",
      "label": {
       "es": "Diagonal menor",
-      "en": "Shorter diagonal"
+      "en": "Shorter diagonal",
+      "pt": "Diagonal menor",
+      "fr": "Petite diagonale",
+      "de": "Kurze Diagonale"
      },
      "default": "6",
      "range": "[0,)"
@@ -784,7 +973,10 @@
    "id": "area_of_a_trapezoid",
    "title": {
     "es": "Área del trapecio",
-    "en": "Area of a trapezoid"
+    "en": "Area of a trapezoid",
+    "pt": "Área do trapézio",
+    "fr": "Aire d’un trapèze",
+    "de": "Fläche eines Trapezes"
    },
    "latex": "A=\\frac{\\left(B+b\\right)h}{2}",
    "expression": "(B+b)*h/2",
@@ -798,7 +990,10 @@
      "symbol": "B",
      "label": {
       "es": "Base mayor",
-      "en": "Longer base"
+      "en": "Longer base",
+      "pt": "Base maior",
+      "fr": "Grande base",
+      "de": "Lange Grundseite"
      },
      "default": "8",
      "range": "[0,)"
@@ -808,7 +1003,10 @@
      "symbol": "b",
      "label": {
       "es": "Base menor",
-      "en": "Shorter base"
+      "en": "Shorter base",
+      "pt": "Base menor",
+      "fr": "Petite base",
+      "de": "Kurze Grundseite"
      },
      "default": "5",
      "range": "[0,)"
@@ -818,7 +1016,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -830,7 +1031,10 @@
    "id": "area_of_a_regular_polygon",
    "title": {
     "es": "Área de un polígono regular",
-    "en": "Area of a regular polygon"
+    "en": "Area of a regular polygon",
+    "pt": "Área de um polígono regular",
+    "fr": "Aire d’un polygone régulier",
+    "de": "Fläche eines regelmäßigen Vielecks"
    },
    "latex": "A=\\frac{n{a}^{2}}{4\\,\\tan\\left(\\frac{\\pi }{n}\\right)}",
    "expression": "n*a^2/(4*tan(pi/n))",
@@ -844,7 +1048,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de lados",
-      "en": "Number of sides"
+      "en": "Number of sides",
+      "pt": "Número de lados",
+      "fr": "Nombre de côtés",
+      "de": "Anzahl der Seiten"
      },
      "default": "6",
      "range": "[3,)",
@@ -855,7 +1062,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -867,7 +1077,10 @@
    "id": "apothem_of_a_regular_polygon",
    "title": {
     "es": "Apotema de un polígono regular",
-    "en": "Apothem of a regular polygon"
+    "en": "Apothem of a regular polygon",
+    "pt": "Apótema de um polígono regular",
+    "fr": "Apothème d’un polygone régulier",
+    "de": "Apothem eines regelmäßigen Vielecks"
    },
    "latex": "p=\\frac{a}{2\\,\\tan\\left(\\frac{\\pi }{n}\\right)}",
    "expression": "a/(2*tan(pi/n))",
@@ -881,7 +1094,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de lados",
-      "en": "Number of sides"
+      "en": "Number of sides",
+      "pt": "Número de lados",
+      "fr": "Nombre de côtés",
+      "de": "Anzahl der Seiten"
      },
      "default": "6",
      "range": "[3,)",
@@ -892,7 +1108,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -903,7 +1122,10 @@
    "id": "interior_angle_of_a_regular_polygon",
    "title": {
     "es": "Ángulo interior de un polígono regular",
-    "en": "Interior angle of a regular polygon"
+    "en": "Interior angle of a regular polygon",
+    "pt": "Ângulo interno de um polígono regular",
+    "fr": "Angle intérieur d’un polygone régulier",
+    "de": "Innenwinkel eines regelmäßigen Vielecks"
    },
    "latex": "\\alpha=\\frac{180\\left(n-2\\right)}{n}",
    "expression": "180*(n-2)/n",
@@ -917,7 +1139,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de lados",
-      "en": "Number of sides"
+      "en": "Number of sides",
+      "pt": "Número de lados",
+      "fr": "Nombre de côtés",
+      "de": "Anzahl der Seiten"
      },
      "default": "6",
      "range": "[3,)",
@@ -929,7 +1154,10 @@
    "id": "sum_of_interior_angles",
    "title": {
     "es": "Suma de los ángulos interiores",
-    "en": "Sum of interior angles"
+    "en": "Sum of interior angles",
+    "pt": "Soma dos ângulos internos",
+    "fr": "Somme des angles intérieurs",
+    "de": "Innenwinkelsumme"
    },
    "latex": "S=180\\left(n-2\\right)",
    "expression": "180*(n-2)",
@@ -943,7 +1171,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de lados",
-      "en": "Number of sides"
+      "en": "Number of sides",
+      "pt": "Número de lados",
+      "fr": "Nombre de côtés",
+      "de": "Anzahl der Seiten"
      },
      "default": "6",
      "range": "[3,)",
@@ -955,7 +1186,10 @@
    "id": "number_of_diagonals_of_a_polygon",
    "title": {
     "es": "Número de diagonales de un polígono",
-    "en": "Number of diagonals of a polygon"
+    "en": "Number of diagonals of a polygon",
+    "pt": "Número de diagonais de um polígono",
+    "fr": "Nombre de diagonales d’un polygone",
+    "de": "Anzahl der Diagonalen eines Vielecks"
    },
    "latex": "N=\\frac{n\\left(n-3\\right)}{2}",
    "expression": "n*(n-3)/2",
@@ -969,7 +1203,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de lados",
-      "en": "Number of sides"
+      "en": "Number of sides",
+      "pt": "Número de lados",
+      "fr": "Nombre de côtés",
+      "de": "Anzahl der Seiten"
      },
      "default": "6",
      "range": "[3,)",
@@ -981,7 +1218,10 @@
    "id": "circumference_of_a_circle",
    "title": {
     "es": "Longitud de la circunferencia",
-    "en": "Circumference of a circle"
+    "en": "Circumference of a circle",
+    "pt": "Perímetro da circunferência",
+    "fr": "Périmètre d’un cercle",
+    "de": "Kreisumfang"
    },
    "latex": "L=2\\pi r",
    "expression": "2*pi*r",
@@ -995,7 +1235,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1007,7 +1250,10 @@
    "id": "area_of_an_annulus",
    "title": {
     "es": "Área de la corona circular",
-    "en": "Area of an annulus"
+    "en": "Area of an annulus",
+    "pt": "Área da coroa circular",
+    "fr": "Aire d’une couronne",
+    "de": "Fläche eines Kreisrings"
    },
    "latex": "A=\\pi \\left({R}^{2}-{r}^{2}\\right)",
    "expression": "pi*(R^2-r^2)",
@@ -1021,7 +1267,10 @@
      "symbol": "R",
      "label": {
       "es": "Radio mayor",
-      "en": "Outer radius"
+      "en": "Outer radius",
+      "pt": "Raio exterior",
+      "fr": "Rayon extérieur",
+      "de": "Außenradius"
      },
      "default": "5",
      "range": "[0,)"
@@ -1031,7 +1280,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio menor",
-      "en": "Inner radius"
+      "en": "Inner radius",
+      "pt": "Raio interior",
+      "fr": "Rayon intérieur",
+      "de": "Innenradius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1049,7 +1301,10 @@
    "id": "arc_length",
    "title": {
     "es": "Longitud de un arco",
-    "en": "Arc length"
+    "en": "Arc length",
+    "pt": "Comprimento de um arco",
+    "fr": "Longueur d’un arc",
+    "de": "Bogenlänge"
    },
    "latex": "L=r\\alpha ",
    "expression": "r*(g*pi/180)",
@@ -1063,7 +1318,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1073,7 +1331,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "60",
@@ -1085,7 +1346,10 @@
    "id": "area_of_a_circular_sector",
    "title": {
     "es": "Área del sector circular",
-    "en": "Area of a circular sector"
+    "en": "Area of a circular sector",
+    "pt": "Área do setor circular",
+    "fr": "Aire d’un secteur circulaire",
+    "de": "Fläche eines Kreissektors"
    },
    "latex": "A=\\frac{{r}^{2}\\alpha }{2}",
    "expression": "r^2*(g*pi/180)/2",
@@ -1099,7 +1363,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1109,7 +1376,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "60",
@@ -1121,7 +1391,10 @@
    "id": "area_of_a_circular_segment",
    "title": {
     "es": "Área del segmento circular",
-    "en": "Area of a circular segment"
+    "en": "Area of a circular segment",
+    "pt": "Área do segmento circular",
+    "fr": "Aire d’un segment circulaire",
+    "de": "Fläche eines Kreissegments"
    },
    "latex": "A=\\frac{{r}^{2}\\left(\\alpha -\\sin\\left(\\alpha \\right)\\right)}{2}",
    "expression": "r^2*((g*pi/180)-sin(g*pi/180))/2",
@@ -1135,7 +1408,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1145,7 +1421,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "60",
@@ -1157,7 +1436,10 @@
    "id": "chord_length",
    "title": {
     "es": "Longitud de una cuerda",
-    "en": "Chord length"
+    "en": "Chord length",
+    "pt": "Comprimento de uma corda",
+    "fr": "Longueur d’une corde",
+    "de": "Sehnenlänge"
    },
    "latex": "c=2r\\,\\sin\\left(\\frac{\\alpha }{2}\\right)",
    "expression": "2*r*sin((g*pi/180)/2)",
@@ -1171,7 +1453,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1181,7 +1466,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "60",
@@ -1193,7 +1481,10 @@
    "id": "area_of_an_ellipse",
    "title": {
     "es": "Área de la elipse",
-    "en": "Area of an ellipse"
+    "en": "Area of an ellipse",
+    "pt": "Área da elipse",
+    "fr": "Aire d’une ellipse",
+    "de": "Fläche einer Ellipse"
    },
    "latex": "A=\\pi ab",
    "expression": "pi*a*b",
@@ -1207,7 +1498,10 @@
      "symbol": "a",
      "label": {
       "es": "Semieje a",
-      "en": "Semi-axis a"
+      "en": "Semi-axis a",
+      "pt": "Semieixo a",
+      "fr": "Demi-axe a",
+      "de": "Halbachse a"
      },
      "default": "5",
      "range": "[0,)"
@@ -1217,7 +1511,10 @@
      "symbol": "b",
      "label": {
       "es": "Semieje b",
-      "en": "Semi-axis b"
+      "en": "Semi-axis b",
+      "pt": "Semieixo b",
+      "fr": "Demi-axe b",
+      "de": "Halbachse b"
      },
      "default": "3",
      "range": "[0,)"
@@ -1228,7 +1525,10 @@
    "id": "perimeter_of_an_ellipse_ramanujan",
    "title": {
     "es": "Perímetro de la elipse (Ramanujan)",
-    "en": "Perimeter of an ellipse (Ramanujan)"
+    "en": "Perimeter of an ellipse (Ramanujan)",
+    "pt": "Perímetro da elipse (Ramanujan)",
+    "fr": "Périmètre d’une ellipse (Ramanujan)",
+    "de": "Umfang einer Ellipse (Ramanujan)"
    },
    "latex": "P=\\pi \\left(3\\left(a+b\\right)-\\sqrt{\\left(3a+b\\right)\\left(a+3b\\right)}\\right)",
    "expression": "pi*(3*(a+b)-sqrt((3*a+b)*(a+3*b)))",
@@ -1242,7 +1542,10 @@
      "symbol": "a",
      "label": {
       "es": "Semieje a",
-      "en": "Semi-axis a"
+      "en": "Semi-axis a",
+      "pt": "Semieixo a",
+      "fr": "Demi-axe a",
+      "de": "Halbachse a"
      },
      "default": "5",
      "range": "[0,)"
@@ -1252,7 +1555,10 @@
      "symbol": "b",
      "label": {
       "es": "Semieje b",
-      "en": "Semi-axis b"
+      "en": "Semi-axis b",
+      "pt": "Semieixo b",
+      "fr": "Demi-axe b",
+      "de": "Halbachse b"
      },
      "default": "3",
      "range": "[0,)"
@@ -1263,7 +1569,10 @@
    "id": "volume_of_a_cube",
    "title": {
     "es": "Volumen del cubo",
-    "en": "Volume of a cube"
+    "en": "Volume of a cube",
+    "pt": "Volume do cubo",
+    "fr": "Volume d’un cube",
+    "de": "Volumen eines Würfels"
    },
    "latex": "V={a}^{3}",
    "expression": "a^3",
@@ -1277,7 +1586,10 @@
      "symbol": "a",
      "label": {
       "es": "Arista",
-      "en": "Edge"
+      "en": "Edge",
+      "pt": "Aresta",
+      "fr": "Arête",
+      "de": "Kante"
      },
      "default": "3",
      "range": "[0,)"
@@ -1288,7 +1600,10 @@
    "id": "surface_area_of_a_cube",
    "title": {
     "es": "Superficie del cubo",
-    "en": "Surface area of a cube"
+    "en": "Surface area of a cube",
+    "pt": "Área da superfície do cubo",
+    "fr": "Surface d’un cube",
+    "de": "Oberfläche eines Würfels"
    },
    "latex": "A=6{a}^{2}",
    "expression": "6*a^2",
@@ -1302,7 +1617,10 @@
      "symbol": "a",
      "label": {
       "es": "Arista",
-      "en": "Edge"
+      "en": "Edge",
+      "pt": "Aresta",
+      "fr": "Arête",
+      "de": "Kante"
      },
      "default": "3",
      "range": "[0,)"
@@ -1313,7 +1631,10 @@
    "id": "diagonal_of_a_cube",
    "title": {
     "es": "Diagonal del cubo",
-    "en": "Diagonal of a cube"
+    "en": "Diagonal of a cube",
+    "pt": "Diagonal do cubo",
+    "fr": "Diagonale d’un cube",
+    "de": "Raumdiagonale eines Würfels"
    },
    "latex": "d=a\\,\\sqrt{3}",
    "expression": "a*sqrt(3)",
@@ -1327,7 +1648,10 @@
      "symbol": "a",
      "label": {
       "es": "Arista",
-      "en": "Edge"
+      "en": "Edge",
+      "pt": "Aresta",
+      "fr": "Arête",
+      "de": "Kante"
      },
      "default": "3",
      "range": "[0,)"
@@ -1338,7 +1662,10 @@
    "id": "volume_of_a_box_cuboid",
    "title": {
     "es": "Volumen de una caja (ortoedro)",
-    "en": "Volume of a box (cuboid)"
+    "en": "Volume of a box (cuboid)",
+    "pt": "Volume do paralelepípedo",
+    "fr": "Volume d’un pavé droit",
+    "de": "Volumen eines Quaders"
    },
    "latex": "V=abc",
    "expression": "a*b*c",
@@ -1352,7 +1679,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -1362,7 +1692,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "[0,)"
@@ -1372,7 +1705,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "[0,)"
@@ -1384,7 +1720,10 @@
    "id": "surface_area_of_a_box_cuboid",
    "title": {
     "es": "Superficie de una caja (ortoedro)",
-    "en": "Surface area of a box (cuboid)"
+    "en": "Surface area of a box (cuboid)",
+    "pt": "Área da superfície do paralelepípedo",
+    "fr": "Surface d’un pavé droit",
+    "de": "Oberfläche eines Quaders"
    },
    "latex": "A=2\\left(ab+ac+bc\\right)",
    "expression": "2*(a*b+a*c+b*c)",
@@ -1398,7 +1737,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -1408,7 +1750,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "[0,)"
@@ -1418,7 +1763,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "[0,)"
@@ -1429,7 +1777,10 @@
    "id": "diagonal_of_a_box_cuboid",
    "title": {
     "es": "Diagonal de una caja (ortoedro)",
-    "en": "Diagonal of a box (cuboid)"
+    "en": "Diagonal of a box (cuboid)",
+    "pt": "Diagonal do paralelepípedo",
+    "fr": "Diagonale d’un pavé droit",
+    "de": "Raumdiagonale eines Quaders"
    },
    "latex": "d=\\sqrt{{a}^{2}+{b}^{2}+{c}^{2}}",
    "expression": "sqrt(a^2+b^2+c^2)",
@@ -1443,7 +1794,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "3",
      "range": "[0,)"
@@ -1453,7 +1807,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "4",
      "range": "[0,)"
@@ -1463,7 +1820,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "5",
      "range": "[0,)"
@@ -1474,7 +1834,10 @@
    "id": "volume_of_a_cylinder",
    "title": {
     "es": "Volumen del cilindro",
-    "en": "Volume of a cylinder"
+    "en": "Volume of a cylinder",
+    "pt": "Volume do cilindro",
+    "fr": "Volume d’un cylindre",
+    "de": "Volumen eines Zylinders"
    },
    "latex": "V=\\pi {r}^{2}h",
    "expression": "pi*r^2*h",
@@ -1488,7 +1851,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1498,7 +1864,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1510,7 +1879,10 @@
    "id": "total_surface_area_of_a_cylinder",
    "title": {
     "es": "Superficie total del cilindro",
-    "en": "Total surface area of a cylinder"
+    "en": "Total surface area of a cylinder",
+    "pt": "Área total do cilindro",
+    "fr": "Surface totale d’un cylindre",
+    "de": "Oberfläche eines Zylinders"
    },
    "latex": "A=2\\pi r\\left(r+h\\right)",
    "expression": "2*pi*r*(r+h)",
@@ -1524,7 +1896,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1534,7 +1909,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1545,7 +1923,10 @@
    "id": "lateral_surface_area_of_a_cylinder",
    "title": {
     "es": "Superficie lateral del cilindro",
-    "en": "Lateral surface area of a cylinder"
+    "en": "Lateral surface area of a cylinder",
+    "pt": "Área lateral do cilindro",
+    "fr": "Surface latérale d’un cylindre",
+    "de": "Mantelfläche eines Zylinders"
    },
    "latex": "A=2\\pi rh",
    "expression": "2*pi*r*h",
@@ -1559,7 +1940,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1569,7 +1953,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1580,7 +1967,10 @@
    "id": "surface_area_of_a_sphere",
    "title": {
     "es": "Superficie de la esfera",
-    "en": "Surface area of a sphere"
+    "en": "Surface area of a sphere",
+    "pt": "Área da superfície da esfera",
+    "fr": "Surface d’une sphère",
+    "de": "Oberfläche einer Kugel"
    },
    "latex": "A=4\\pi {r}^{2}",
    "expression": "4*pi*r^2",
@@ -1594,7 +1984,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1605,7 +1998,10 @@
    "id": "total_surface_area_of_a_cone",
    "title": {
     "es": "Superficie total del cono",
-    "en": "Total surface area of a cone"
+    "en": "Total surface area of a cone",
+    "pt": "Área total do cone",
+    "fr": "Surface totale d’un cône",
+    "de": "Oberfläche eines Kegels"
    },
    "latex": "A=\\pi r\\left(r+\\sqrt{{r}^{2}+{h}^{2}}\\right)",
    "expression": "pi*r*(r+sqrt(r^2+h^2))",
@@ -1619,7 +2015,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1629,7 +2028,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1640,7 +2042,10 @@
    "id": "slant_height_of_a_cone",
    "title": {
     "es": "Generatriz del cono",
-    "en": "Slant height of a cone"
+    "en": "Slant height of a cone",
+    "pt": "Geratriz do cone",
+    "fr": "Génératrice d’un cône",
+    "de": "Mantellinie eines Kegels"
    },
    "latex": "g=\\sqrt{{r}^{2}+{h}^{2}}",
    "expression": "sqrt(r^2+h^2)",
@@ -1654,7 +2059,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1664,7 +2072,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1675,7 +2086,10 @@
    "id": "volume_of_a_pyramid",
    "title": {
     "es": "Volumen de la pirámide",
-    "en": "Volume of a pyramid"
+    "en": "Volume of a pyramid",
+    "pt": "Volume da pirâmide",
+    "fr": "Volume d’une pyramide",
+    "de": "Volumen einer Pyramide"
    },
    "latex": "V=\\frac{Ah}{3}",
    "expression": "A*h/3",
@@ -1689,7 +2103,10 @@
      "symbol": "A",
      "label": {
       "es": "Área de la base",
-      "en": "Base area"
+      "en": "Base area",
+      "pt": "Área da base",
+      "fr": "Aire de la base",
+      "de": "Grundfläche"
      },
      "default": "12",
      "range": "[0,)"
@@ -1699,7 +2116,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1710,7 +2130,10 @@
    "id": "volume_of_a_prism",
    "title": {
     "es": "Volumen del prisma",
-    "en": "Volume of a prism"
+    "en": "Volume of a prism",
+    "pt": "Volume do prisma",
+    "fr": "Volume d’un prisme",
+    "de": "Volumen eines Prismas"
    },
    "latex": "V=Ah",
    "expression": "A*h",
@@ -1724,7 +2147,10 @@
      "symbol": "A",
      "label": {
       "es": "Área de la base",
-      "en": "Base area"
+      "en": "Base area",
+      "pt": "Área da base",
+      "fr": "Aire de la base",
+      "de": "Grundfläche"
      },
      "default": "12",
      "range": "[0,)"
@@ -1734,7 +2160,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1745,7 +2174,10 @@
    "id": "volume_of_a_truncated_cone",
    "title": {
     "es": "Volumen del tronco de cono",
-    "en": "Volume of a truncated cone"
+    "en": "Volume of a truncated cone",
+    "pt": "Volume do tronco de cone",
+    "fr": "Volume d’un tronc de cône",
+    "de": "Volumen eines Kegelstumpfs"
    },
    "latex": "V=\\frac{\\pi h\\left({R}^{2}+Rr+{r}^{2}\\right)}{3}",
    "expression": "pi*h*(R^2+R*r+r^2)/3",
@@ -1759,7 +2191,10 @@
      "symbol": "R",
      "label": {
       "es": "Radio mayor",
-      "en": "Outer radius"
+      "en": "Outer radius",
+      "pt": "Raio exterior",
+      "fr": "Rayon extérieur",
+      "de": "Außenradius"
      },
      "default": "5",
      "range": "[0,)"
@@ -1769,7 +2204,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio menor",
-      "en": "Inner radius"
+      "en": "Inner radius",
+      "pt": "Raio interior",
+      "fr": "Rayon intérieur",
+      "de": "Innenradius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1779,7 +2217,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4",
      "range": "[0,)"
@@ -1791,7 +2232,10 @@
    "id": "volume_of_a_spherical_cap",
    "title": {
     "es": "Volumen del casquete esférico",
-    "en": "Volume of a spherical cap"
+    "en": "Volume of a spherical cap",
+    "pt": "Volume da calote esférica",
+    "fr": "Volume d’une calotte sphérique",
+    "de": "Volumen einer Kugelkappe"
    },
    "latex": "V=\\frac{\\pi {h}^{2}\\left(3r-h\\right)}{3}",
    "expression": "pi*h^2*(3*r-h)/3",
@@ -1805,7 +2249,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1815,7 +2262,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "2",
      "range": "[0,)"
@@ -1832,7 +2282,10 @@
    "id": "area_of_a_spherical_cap",
    "title": {
     "es": "Área del casquete esférico",
-    "en": "Area of a spherical cap"
+    "en": "Area of a spherical cap",
+    "pt": "Área da calote esférica",
+    "fr": "Aire d’une calotte sphérique",
+    "de": "Fläche einer Kugelkappe"
    },
    "latex": "A=2\\pi rh",
    "expression": "2*pi*r*h",
@@ -1846,7 +2299,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "3",
      "range": "[0,)"
@@ -1856,7 +2312,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "2",
      "range": "[0,)"
@@ -1873,7 +2332,10 @@
    "id": "volume_of_a_torus",
    "title": {
     "es": "Volumen del toro",
-    "en": "Volume of a torus"
+    "en": "Volume of a torus",
+    "pt": "Volume do toro",
+    "fr": "Volume d’un tore",
+    "de": "Volumen eines Torus"
    },
    "latex": "V=2{\\pi }^{2}R{r}^{2}",
    "expression": "2*pi^2*R*r^2",
@@ -1887,7 +2349,10 @@
      "symbol": "R",
      "label": {
       "es": "Radio mayor",
-      "en": "Outer radius"
+      "en": "Outer radius",
+      "pt": "Raio exterior",
+      "fr": "Rayon extérieur",
+      "de": "Außenradius"
      },
      "default": "5",
      "range": "[0,)"
@@ -1897,7 +2362,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio menor",
-      "en": "Inner radius"
+      "en": "Inner radius",
+      "pt": "Raio interior",
+      "fr": "Rayon intérieur",
+      "de": "Innenradius"
      },
      "default": "1",
      "range": "[0,)"
@@ -1909,7 +2377,10 @@
    "id": "surface_area_of_a_torus",
    "title": {
     "es": "Superficie del toro",
-    "en": "Surface area of a torus"
+    "en": "Surface area of a torus",
+    "pt": "Área da superfície do toro",
+    "fr": "Surface d’un tore",
+    "de": "Oberfläche eines Torus"
    },
    "latex": "A=4{\\pi }^{2}Rr",
    "expression": "4*pi^2*R*r",
@@ -1923,7 +2394,10 @@
      "symbol": "R",
      "label": {
       "es": "Radio mayor",
-      "en": "Outer radius"
+      "en": "Outer radius",
+      "pt": "Raio exterior",
+      "fr": "Rayon extérieur",
+      "de": "Außenradius"
      },
      "default": "5",
      "range": "[0,)"
@@ -1933,7 +2407,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio menor",
-      "en": "Inner radius"
+      "en": "Inner radius",
+      "pt": "Raio interior",
+      "fr": "Rayon intérieur",
+      "de": "Innenradius"
      },
      "default": "1",
      "range": "[0,)"
@@ -1944,7 +2421,10 @@
    "id": "volume_of_an_ellipsoid",
    "title": {
     "es": "Volumen del elipsoide",
-    "en": "Volume of an ellipsoid"
+    "en": "Volume of an ellipsoid",
+    "pt": "Volume do elipsoide",
+    "fr": "Volume d’un ellipsoïde",
+    "de": "Volumen eines Ellipsoids"
    },
    "latex": "V=\\frac{4\\pi abc}{3}",
    "expression": "4*pi*a*b*c/3",
@@ -1958,7 +2438,10 @@
      "symbol": "a",
      "label": {
       "es": "Semieje a",
-      "en": "Semi-axis a"
+      "en": "Semi-axis a",
+      "pt": "Semieixo a",
+      "fr": "Demi-axe a",
+      "de": "Halbachse a"
      },
      "default": "5",
      "range": "[0,)"
@@ -1968,7 +2451,10 @@
      "symbol": "b",
      "label": {
       "es": "Semieje b",
-      "en": "Semi-axis b"
+      "en": "Semi-axis b",
+      "pt": "Semieixo b",
+      "fr": "Demi-axe b",
+      "de": "Halbachse b"
      },
      "default": "3",
      "range": "[0,)"
@@ -1978,7 +2464,10 @@
      "symbol": "c",
      "label": {
       "es": "Semieje c",
-      "en": "Semi-axis c"
+      "en": "Semi-axis c",
+      "pt": "Semieixo c",
+      "fr": "Demi-axe c",
+      "de": "Halbachse c"
      },
      "default": "2",
      "range": "[0,)"
@@ -1989,7 +2478,10 @@
    "id": "volume_of_a_regular_tetrahedron",
    "title": {
     "es": "Volumen del tetraedro regular",
-    "en": "Volume of a regular tetrahedron"
+    "en": "Volume of a regular tetrahedron",
+    "pt": "Volume do tetraedro regular",
+    "fr": "Volume d’un tétraèdre régulier",
+    "de": "Volumen eines regelmäßigen Tetraeders"
    },
    "latex": "V=\\frac{{a}^{3}}{6\\,\\sqrt{2}}",
    "expression": "a^3/(6*sqrt(2))",
@@ -2003,7 +2495,10 @@
      "symbol": "a",
      "label": {
       "es": "Arista",
-      "en": "Edge"
+      "en": "Edge",
+      "pt": "Aresta",
+      "fr": "Arête",
+      "de": "Kante"
      },
      "default": "3",
      "range": "[0,)"
@@ -2014,7 +2509,10 @@
    "id": "volume_of_a_regular_octahedron",
    "title": {
     "es": "Volumen del octaedro regular",
-    "en": "Volume of a regular octahedron"
+    "en": "Volume of a regular octahedron",
+    "pt": "Volume do octaedro regular",
+    "fr": "Volume d’un octaèdre régulier",
+    "de": "Volumen eines regelmäßigen Oktaeders"
    },
    "latex": "V=\\frac{\\sqrt{2}{a}^{3}}{3}",
    "expression": "sqrt(2)*a^3/3",
@@ -2028,7 +2526,10 @@
      "symbol": "a",
      "label": {
       "es": "Arista",
-      "en": "Edge"
+      "en": "Edge",
+      "pt": "Aresta",
+      "fr": "Arête",
+      "de": "Kante"
      },
      "default": "3",
      "range": "[0,)"

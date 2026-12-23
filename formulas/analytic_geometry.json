@@ -5,7 +5,10 @@
   "icon": "shapes",
   "title": {
    "es": "Geometría analítica y vectores",
-   "en": "Analytic geometry and vectors"
+   "en": "Analytic geometry and vectors",
+   "pt": "Geometria analítica e vetores",
+   "fr": "Géométrie analytique et vecteurs",
+   "de": "Analytische Geometrie und Vektoren"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "midpoint_x",
    "title": {
     "es": "Punto medio (x)",
-    "en": "Midpoint (x)"
+    "en": "Midpoint (x)",
+    "pt": "Ponto médio (x)",
+    "fr": "Milieu (x)",
+    "de": "Mittelpunkt (x)"
    },
    "latex": "x=\\frac{x_{1}+x_{2}}{2}",
    "expression": "(x1+x2)/2",
@@ -27,7 +33,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -36,7 +45,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     }
@@ -46,7 +58,10 @@
    "id": "midpoint_y",
    "title": {
     "es": "Punto medio (y)",
-    "en": "Midpoint (y)"
+    "en": "Midpoint (y)",
+    "pt": "Ponto médio (y)",
+    "fr": "Milieu (y)",
+    "de": "Mittelpunkt (y)"
    },
    "latex": "y=\\frac{y_{1}+y_{2}}{2}",
    "expression": "(y1+y2)/2",
@@ -60,7 +75,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -69,7 +87,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     }
@@ -79,7 +100,10 @@
    "id": "slope_of_the_line_through_two_points",
    "title": {
     "es": "Pendiente de la recta por dos puntos",
-    "en": "Slope of the line through two points"
+    "en": "Slope of the line through two points",
+    "pt": "Declive da reta que passa por dois pontos",
+    "fr": "Pente de la droite passant par deux points",
+    "de": "Steigung der Geraden durch zwei Punkte"
    },
    "latex": "m=\\frac{y_{2}-y_{1}}{x_{2}-x_{1}}",
    "expression": "(y2-y1)/(x2-x1)",
@@ -93,7 +117,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -102,7 +129,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -111,7 +141,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     },
@@ -120,7 +153,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     }
@@ -130,7 +166,10 @@
    "id": "intercept_of_the_line_through_two_points",
    "title": {
     "es": "Ordenada en el origen de la recta por dos puntos",
-    "en": "Intercept of the line through two points"
+    "en": "Intercept of the line through two points",
+    "pt": "Ordenada na origem da reta por dois pontos",
+    "fr": "Ordonnée à l’origine de la droite par deux points",
+    "de": "Achsenabschnitt der Geraden durch zwei Punkte"
    },
    "latex": "n=y_{1}-\\frac{x_{1}\\left(y_{2}-y_{1}\\right)}{x_{2}-x_{1}}",
    "expression": "y1-x1*(y2-y1)/(x2-x1)",
@@ -144,7 +183,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -153,7 +195,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -162,7 +207,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     },
@@ -171,7 +219,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     }
@@ -181,7 +232,10 @@
    "id": "slope_of_the_perpendicular_line",
    "title": {
     "es": "Pendiente de la recta perpendicular",
-    "en": "Slope of the perpendicular line"
+    "en": "Slope of the perpendicular line",
+    "pt": "Declive da reta perpendicular",
+    "fr": "Pente de la droite perpendiculaire",
+    "de": "Steigung der senkrechten Geraden"
    },
    "latex": "m_{2}=-\\frac{1}{m_{1}}",
    "expression": "-1/m",
@@ -195,7 +249,10 @@
      "symbol": "m₁",
      "label": {
       "es": "Pendiente de la primera recta",
-      "en": "Slope of the first line"
+      "en": "Slope of the first line",
+      "pt": "Declive da primeira reta",
+      "fr": "Pente de la première droite",
+      "de": "Steigung der ersten Geraden"
      },
      "default": "2"
     }
@@ -205,7 +262,10 @@
    "id": "angle_between_two_lines",
    "title": {
     "es": "Ángulo entre dos rectas",
-    "en": "Angle between two lines"
+    "en": "Angle between two lines",
+    "pt": "Ângulo entre duas retas",
+    "fr": "Angle entre deux droites",
+    "de": "Winkel zwischen zwei Geraden"
    },
    "latex": "\\theta=\\arctan\\left(\\left|\\frac{m_{1}-m_{2}}{1+m_{1}m_{2}}\\right|\\right)",
    "expression": "(180/pi*(atan(abs((m-n)/(1+m*n)))))",
@@ -219,7 +279,10 @@
      "symbol": "m₁",
      "label": {
       "es": "Pendiente de la primera recta",
-      "en": "Slope of the first line"
+      "en": "Slope of the first line",
+      "pt": "Declive da primeira reta",
+      "fr": "Pente de la première droite",
+      "de": "Steigung der ersten Geraden"
      },
      "default": "2"
     },
@@ -228,7 +291,10 @@
      "symbol": "m₂",
      "label": {
       "es": "Pendiente de la segunda recta",
-      "en": "Slope of the second line"
+      "en": "Slope of the second line",
+      "pt": "Declive da segunda reta",
+      "fr": "Pente de la deuxième droite",
+      "de": "Steigung der zweiten Geraden"
      },
      "default": "0.5"
     }
@@ -238,7 +304,10 @@
    "id": "distance_from_a_point_to_a_line",
    "title": {
     "es": "Distancia de un punto a una recta",
-    "en": "Distance from a point to a line"
+    "en": "Distance from a point to a line",
+    "pt": "Distância de um ponto a uma reta",
+    "fr": "Distance d’un point à une droite",
+    "de": "Abstand eines Punktes von einer Geraden"
    },
    "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+C\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
    "expression": "abs(a*x0+b*y0+c)/sqrt(a^2+b^2)",
@@ -252,7 +321,10 @@
      "symbol": "A",
      "label": {
       "es": "Coeficiente A",
-      "en": "Coefficient A"
+      "en": "Coefficient A",
+      "pt": "Coeficiente A",
+      "fr": "Coefficient A",
+      "de": "Koeffizient A"
      },
      "default": "3"
     },
@@ -261,7 +333,10 @@
      "symbol": "B",
      "label": {
       "es": "Coeficiente B",
-      "en": "Coefficient B"
+      "en": "Coefficient B",
+      "pt": "Coeficiente B",
+      "fr": "Coefficient B",
+      "de": "Koeffizient B"
      },
      "default": "4"
     },
@@ -270,7 +345,10 @@
      "symbol": "C",
      "label": {
       "es": "Coeficiente C",
-      "en": "Coefficient C"
+      "en": "Coefficient C",
+      "pt": "Coeficiente C",
+      "fr": "Coefficient C",
+      "de": "Koeffizient C"
      },
      "default": "-10"
     },
@@ -279,7 +357,10 @@
      "symbol": "x₀",
      "label": {
       "es": "x del punto",
-      "en": "x of the point"
+      "en": "x of the point",
+      "pt": "x do ponto",
+      "fr": "x du point",
+      "de": "x des Punktes"
      },
      "default": "5"
     },
@@ -288,21 +369,30 @@
      "symbol": "y₀",
      "label": {
       "es": "y del punto",
-      "en": "y of the point"
+      "en": "y of the point",
+      "pt": "y do ponto",
+      "fr": "y du point",
+      "de": "y des Punktes"
      },
      "default": "6"
     }
    ],
    "note": {
     "es": "Recta escrita como Ax + By + C = 0.",
-    "en": "Line written as Ax + By + C = 0."
+    "en": "Line written as Ax + By + C = 0.",
+    "pt": "Reta escrita como Ax + By + C = 0.",
+    "fr": "Droite écrite sous la forme Ax + By + C = 0.",
+    "de": "Gerade in der Form Ax + By + C = 0."
    }
   },
   {
    "id": "distance_between_parallel_lines",
    "title": {
     "es": "Distancia entre rectas paralelas",
-    "en": "Distance between parallel lines"
+    "en": "Distance between parallel lines",
+    "pt": "Distância entre retas paralelas",
+    "fr": "Distance entre droites parallèles",
+    "de": "Abstand paralleler Geraden"
    },
    "latex": "d=\\frac{\\left|C-C'\\right|}{\\sqrt{{A}^{2}+{B}^{2}}}",
    "expression": "abs(c-d)/sqrt(a^2+b^2)",
@@ -316,7 +406,10 @@
      "symbol": "A",
      "label": {
       "es": "Coeficiente A",
-      "en": "Coefficient A"
+      "en": "Coefficient A",
+      "pt": "Coeficiente A",
+      "fr": "Coefficient A",
+      "de": "Koeffizient A"
      },
      "default": "3"
     },
@@ -325,7 +418,10 @@
      "symbol": "B",
      "label": {
       "es": "Coeficiente B",
-      "en": "Coefficient B"
+      "en": "Coefficient B",
+      "pt": "Coeficiente B",
+      "fr": "Coefficient B",
+      "de": "Koeffizient B"
      },
      "default": "4"
     },
@@ -334,7 +430,10 @@
      "symbol": "C",
      "label": {
       "es": "Coeficiente C",
-      "en": "Coefficient C"
+      "en": "Coefficient C",
+      "pt": "Coeficiente C",
+      "fr": "Coefficient C",
+      "de": "Koeffizient C"
      },
      "default": "-10"
     },
@@ -343,7 +442,10 @@
      "symbol": "C′",
      "label": {
       "es": "Coeficiente C de la segunda recta",
-      "en": "Coefficient C of the second line"
+      "en": "Coefficient C of the second line",
+      "pt": "Coeficiente C da segunda reta",
+      "fr": "Coefficient C de la deuxième droite",
+      "de": "Koeffizient C der zweiten Geraden"
      },
      "default": "5"
     }
@@ -353,7 +455,10 @@
    "id": "distance_from_a_point_to_a_plane",
    "title": {
     "es": "Distancia de un punto a un plano",
-    "en": "Distance from a point to a plane"
+    "en": "Distance from a point to a plane",
+    "pt": "Distância de um ponto a um plano",
+    "fr": "Distance d’un point à un plan",
+    "de": "Abstand eines Punktes von einer Ebene"
    },
    "latex": "d=\\frac{\\left|Ax_{0}+By_{0}+Cz_{0}+D\\right|}{\\sqrt{{A}^{2}+{B}^{2}+{C}^{2}}}",
    "expression": "abs(a*x0+b*y0+c*z0+d)/sqrt(a^2+b^2+c^2)",
@@ -367,7 +472,10 @@
      "symbol": "A",
      "label": {
       "es": "Coeficiente A",
-      "en": "Coefficient A"
+      "en": "Coefficient A",
+      "pt": "Coeficiente A",
+      "fr": "Coefficient A",
+      "de": "Koeffizient A"
      },
      "default": "3"
     },
@@ -376,7 +484,10 @@
      "symbol": "B",
      "label": {
       "es": "Coeficiente B",
-      "en": "Coefficient B"
+      "en": "Coefficient B",
+      "pt": "Coeficiente B",
+      "fr": "Coefficient B",
+      "de": "Koeffizient B"
      },
      "default": "4"
     },
@@ -385,7 +496,10 @@
      "symbol": "C",
      "label": {
       "es": "Coeficiente C",
-      "en": "Coefficient C"
+      "en": "Coefficient C",
+      "pt": "Coeficiente C",
+      "fr": "Coefficient C",
+      "de": "Koeffizient C"
      },
      "default": "-10"
     },
@@ -394,7 +508,10 @@
      "symbol": "D",
      "label": {
       "es": "Coeficiente D",
-      "en": "Coefficient D"
+      "en": "Coefficient D",
+      "pt": "Coeficiente D",
+      "fr": "Coefficient D",
+      "de": "Koeffizient D"
      },
      "default": "5"
     },
@@ -403,7 +520,10 @@
      "symbol": "x₀",
      "label": {
       "es": "x del punto",
-      "en": "x of the point"
+      "en": "x of the point",
+      "pt": "x do ponto",
+      "fr": "x du point",
+      "de": "x des Punktes"
      },
      "default": "5"
     },
@@ -412,7 +532,10 @@
      "symbol": "y₀",
      "label": {
       "es": "y del punto",
-      "en": "y of the point"
+      "en": "y of the point",
+      "pt": "y do ponto",
+      "fr": "y du point",
+      "de": "y des Punktes"
      },
      "default": "6"
     },
@@ -421,21 +544,30 @@
      "symbol": "z₀",
      "label": {
       "es": "z del punto",
-      "en": "z of the point"
+      "en": "z of the point",
+      "pt": "z do ponto",
+      "fr": "z du point",
+      "de": "z des Punktes"
      },
      "default": "2"
     }
    ],
    "note": {
     "es": "Plano escrito como Ax + By + Cz + D = 0.",
-    "en": "Plane written as Ax + By + Cz + D = 0."
+    "en": "Plane written as Ax + By + Cz + D = 0.",
+    "pt": "Plano escrito como Ax + By + Cz + D = 0.",
+    "fr": "Plan écrit sous la forme Ax + By + Cz + D = 0.",
+    "de": "Ebene in der Form Ax + By + Cz + D = 0."
    }
   },
   {
    "id": "distance_between_two_points_in_space",
    "title": {
     "es": "Distancia entre dos puntos en el espacio",
-    "en": "Distance between two points in space"
+    "en": "Distance between two points in space",
+    "pt": "Distância entre dois pontos no espaço",
+    "fr": "Distance entre deux points de l’espace",
+    "de": "Abstand zweier Punkte im Raum"
    },
    "latex": "d=\\sqrt{\\left(x_{2}-x_{1}\\right)^{2}+\\left(y_{2}-y_{1}\\right)^{2}+\\left(z_{2}-z_{1}\\right)^{2}}",
    "expression": "sqrt((x2-x1)^2+(y2-y1)^2+(z2-z1)^2)",
@@ -449,7 +581,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -458,7 +593,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -467,7 +605,10 @@
      "symbol": "z₁",
      "label": {
       "es": "z₁",
-      "en": "z₁"
+      "en": "z₁",
+      "pt": "z₁",
+      "fr": "z₁",
+      "de": "z₁"
      },
      "default": "0"
     },
@@ -476,7 +617,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     },
@@ -485,7 +629,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     },
@@ -494,7 +641,10 @@
      "symbol": "z₂",
      "label": {
       "es": "z₂",
-      "en": "z₂"
+      "en": "z₂",
+      "pt": "z₂",
+      "fr": "z₂",
+      "de": "z₂"
      },
      "default": "12"
     }
@@ -505,7 +655,10 @@
    "id": "triangle_area_from_its_vertices",
    "title": {
     "es": "Área del triángulo por sus vértices",
-    "en": "Triangle area from its vertices"
+    "en": "Triangle area from its vertices",
+    "pt": "Área do triângulo a partir dos vértices",
+    "fr": "Aire du triangle à partir de ses sommets",
+    "de": "Dreiecksfläche aus den Eckpunkten"
    },
    "latex": "A=\\frac{\\left|x_{1}\\left(y_{2}-y_{3}\\right)+x_{2}\\left(y_{3}-y_{1}\\right)+x_{3}\\left(y_{1}-y_{2}\\right)\\right|}{2}",
    "expression": "abs(x1*(y2-y3)+x2*(y3-y1)+x3*(y1-y2))/2",
@@ -519,7 +672,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "1"
     },
@@ -528,7 +684,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "2"
     },
@@ -537,7 +696,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "4"
     },
@@ -546,7 +708,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "6"
     },
@@ -555,7 +720,10 @@
      "symbol": "x₃",
      "label": {
       "es": "x₃",
-      "en": "x₃"
+      "en": "x₃",
+      "pt": "x₃",
+      "fr": "x₃",
+      "de": "x₃"
      },
      "default": "5"
     },
@@ -564,7 +732,10 @@
      "symbol": "y₃",
      "label": {
       "es": "y₃",
-      "en": "y₃"
+      "en": "y₃",
+      "pt": "y₃",
+      "fr": "y₃",
+      "de": "y₃"
      },
      "default": "1"
     }
@@ -574,7 +745,10 @@
    "id": "magnitude_of_a_2d_vector",
    "title": {
     "es": "Módulo de un vector en el plano",
-    "en": "Magnitude of a 2D vector"
+    "en": "Magnitude of a 2D vector",
+    "pt": "Módulo de um vetor 2D",
+    "fr": "Norme d’un vecteur 2D",
+    "de": "Betrag eines 2D-Vektors"
    },
    "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}}",
    "expression": "sqrt(u1^2+u2^2)",
@@ -588,7 +762,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -597,7 +774,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     }
@@ -608,7 +788,10 @@
    "id": "magnitude_of_a_3d_vector",
    "title": {
     "es": "Módulo de un vector en el espacio",
-    "en": "Magnitude of a 3D vector"
+    "en": "Magnitude of a 3D vector",
+    "pt": "Módulo de um vetor 3D",
+    "fr": "Norme d’un vecteur 3D",
+    "de": "Betrag eines 3D-Vektors"
    },
    "latex": "u=\\sqrt{{u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}}",
    "expression": "sqrt(u1^2+u2^2+u3^2)",
@@ -622,7 +805,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -631,7 +817,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -640,7 +829,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     }
@@ -651,7 +843,10 @@
    "id": "2d_dot_product",
    "title": {
     "es": "Producto escalar en el plano",
-    "en": "2D dot product"
+    "en": "2D dot product",
+    "pt": "Produto escalar 2D",
+    "fr": "Produit scalaire 2D",
+    "de": "Skalarprodukt 2D"
    },
    "latex": "p=u_{1}v_{1}+u_{2}v_{2}",
    "expression": "u1*v1+u2*v2",
@@ -665,7 +860,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -674,7 +872,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -683,7 +884,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -692,7 +896,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     }
@@ -702,7 +909,10 @@
    "id": "3d_dot_product",
    "title": {
     "es": "Producto escalar en el espacio",
-    "en": "3D dot product"
+    "en": "3D dot product",
+    "pt": "Produto escalar 3D",
+    "fr": "Produit scalaire 3D",
+    "de": "Skalarprodukt 3D"
    },
    "latex": "p=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}",
    "expression": "u1*v1+u2*v2+u3*v3",
@@ -716,7 +926,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -725,7 +938,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -734,7 +950,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     },
@@ -743,7 +962,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -752,7 +974,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     },
@@ -761,7 +986,10 @@
      "symbol": "v₃",
      "label": {
       "es": "v, componente z",
-      "en": "v, z component"
+      "en": "v, z component",
+      "pt": "v, componente z",
+      "fr": "v, composante z",
+      "de": "v, z-Komponente"
      },
      "default": "-1"
     }
@@ -771,7 +999,10 @@
    "id": "angle_between_two_2d_vectors",
    "title": {
     "es": "Ángulo entre dos vectores (plano)",
-    "en": "Angle between two 2D vectors"
+    "en": "Angle between two 2D vectors",
+    "pt": "Ângulo entre dois vetores 2D",
+    "fr": "Angle entre deux vecteurs 2D",
+    "de": "Winkel zwischen zwei 2D-Vektoren"
    },
    "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}\\right)}}\\right)",
    "expression": "(180/pi*(acos((u1*v1+u2*v2)/sqrt((u1^2+u2^2)*(v1^2+v2^2)))))",
@@ -785,7 +1016,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -794,7 +1028,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -803,7 +1040,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -812,7 +1052,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     }
@@ -822,7 +1065,10 @@
    "id": "angle_between_two_3d_vectors",
    "title": {
     "es": "Ángulo entre dos vectores (espacio)",
-    "en": "Angle between two 3D vectors"
+    "en": "Angle between two 3D vectors",
+    "pt": "Ângulo entre dois vetores 3D",
+    "fr": "Angle entre deux vecteurs 3D",
+    "de": "Winkel zwischen zwei 3D-Vektoren"
    },
    "latex": "\\theta=\\arccos\\left(\\frac{u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}}{\\sqrt{\\left({u_{1}}^{2}+{u_{2}}^{2}+{u_{3}}^{2}\\right)\\left({v_{1}}^{2}+{v_{2}}^{2}+{v_{3}}^{2}\\right)}}\\right)",
    "expression": "(180/pi*(acos((u1*v1+u2*v2+u3*v3)/sqrt((u1^2+u2^2+u3^2)*(v1^2+v2^2+v3^2)))))",
@@ -836,7 +1082,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -845,7 +1094,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -854,7 +1106,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     },
@@ -863,7 +1118,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -872,7 +1130,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     },
@@ -881,7 +1142,10 @@
      "symbol": "v₃",
      "label": {
       "es": "v, componente z",
-      "en": "v, z component"
+      "en": "v, z component",
+      "pt": "v, componente z",
+      "fr": "v, composante z",
+      "de": "v, z-Komponente"
      },
      "default": "-1"
     }
@@ -891,7 +1155,10 @@
    "id": "cross_product_x_component",
    "title": {
     "es": "Producto vectorial (componente x)",
-    "en": "Cross product (x component)"
+    "en": "Cross product (x component)",
+    "pt": "Produto vetorial (componente x)",
+    "fr": "Produit vectoriel (composante x)",
+    "de": "Kreuzprodukt (x-Komponente)"
    },
    "latex": "x=u_{2}v_{3}-u_{3}v_{2}",
    "expression": "u2*v3-u3*v2",
@@ -905,7 +1172,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -914,7 +1184,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     },
@@ -923,7 +1196,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     },
@@ -932,7 +1208,10 @@
      "symbol": "v₃",
      "label": {
       "es": "v, componente z",
-      "en": "v, z component"
+      "en": "v, z component",
+      "pt": "v, componente z",
+      "fr": "v, composante z",
+      "de": "v, z-Komponente"
      },
      "default": "-1"
     }
@@ -942,7 +1221,10 @@
    "id": "cross_product_y_component",
    "title": {
     "es": "Producto vectorial (componente y)",
-    "en": "Cross product (y component)"
+    "en": "Cross product (y component)",
+    "pt": "Produto vetorial (componente y)",
+    "fr": "Produit vectoriel (composante y)",
+    "de": "Kreuzprodukt (y-Komponente)"
    },
    "latex": "y=u_{3}v_{1}-u_{1}v_{3}",
    "expression": "u3*v1-u1*v3",
@@ -956,7 +1238,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -965,7 +1250,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     },
@@ -974,7 +1262,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -983,7 +1274,10 @@
      "symbol": "v₃",
      "label": {
       "es": "v, componente z",
-      "en": "v, z component"
+      "en": "v, z component",
+      "pt": "v, componente z",
+      "fr": "v, composante z",
+      "de": "v, z-Komponente"
      },
      "default": "-1"
     }
@@ -993,7 +1287,10 @@
    "id": "cross_product_z_component",
    "title": {
     "es": "Producto vectorial (componente z)",
-    "en": "Cross product (z component)"
+    "en": "Cross product (z component)",
+    "pt": "Produto vetorial (componente z)",
+    "fr": "Produit vectoriel (composante z)",
+    "de": "Kreuzprodukt (z-Komponente)"
    },
    "latex": "z=u_{1}v_{2}-u_{2}v_{1}",
    "expression": "u1*v2-u2*v1",
@@ -1007,7 +1304,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -1016,7 +1316,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -1025,7 +1328,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -1034,7 +1340,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     }
@@ -1044,7 +1353,10 @@
    "id": "scalar_triple_product",
    "title": {
     "es": "Producto mixto de tres vectores",
-    "en": "Scalar triple product"
+    "en": "Scalar triple product",
+    "pt": "Produto misto",
+    "fr": "Produit mixte",
+    "de": "Spatprodukt"
    },
    "latex": "p=u_{1}\\left(v_{2}w_{3}-v_{3}w_{2}\\right)-u_{2}\\left(v_{1}w_{3}-v_{3}w_{1}\\right)+u_{3}\\left(v_{1}w_{2}-v_{2}w_{1}\\right)",
    "expression": "u1*(v2*w3-v3*w2)-u2*(v1*w3-v3*w1)+u3*(v1*w2-v2*w1)",
@@ -1058,7 +1370,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -1067,7 +1382,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -1076,7 +1394,10 @@
      "symbol": "u₃",
      "label": {
       "es": "u, componente z",
-      "en": "u, z component"
+      "en": "u, z component",
+      "pt": "u, componente z",
+      "fr": "u, composante z",
+      "de": "u, z-Komponente"
      },
      "default": "3"
     },
@@ -1085,7 +1406,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -1094,7 +1418,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     },
@@ -1103,7 +1430,10 @@
      "symbol": "v₃",
      "label": {
       "es": "v, componente z",
-      "en": "v, z component"
+      "en": "v, z component",
+      "pt": "v, componente z",
+      "fr": "v, composante z",
+      "de": "v, z-Komponente"
      },
      "default": "-1"
     },
@@ -1112,7 +1442,10 @@
      "symbol": "w₁",
      "label": {
       "es": "w, componente x",
-      "en": "w, x component"
+      "en": "w, x component",
+      "pt": "w, componente x",
+      "fr": "w, composante x",
+      "de": "w, x-Komponente"
      },
      "default": "2"
     },
@@ -1121,7 +1454,10 @@
      "symbol": "w₂",
      "label": {
       "es": "w, componente y",
-      "en": "w, y component"
+      "en": "w, y component",
+      "pt": "w, componente y",
+      "fr": "w, composante y",
+      "de": "w, y-Komponente"
      },
      "default": "5"
     },
@@ -1130,7 +1466,10 @@
      "symbol": "w₃",
      "label": {
       "es": "w, componente z",
-      "en": "w, z component"
+      "en": "w, z component",
+      "pt": "w, componente z",
+      "fr": "w, composante z",
+      "de": "w, z-Komponente"
      },
      "default": "1"
     }
@@ -1141,7 +1480,10 @@
    "id": "projection_of_u_onto_v",
    "title": {
     "es": "Proyección de u sobre v",
-    "en": "Projection of u onto v"
+    "en": "Projection of u onto v",
+    "pt": "Projeção de u sobre v",
+    "fr": "Projection de u sur v",
+    "de": "Projektion von u auf v"
    },
    "latex": "p=\\frac{u_{1}v_{1}+u_{2}v_{2}}{\\sqrt{{v_{1}}^{2}+{v_{2}}^{2}}}",
    "expression": "(u1*v1+u2*v2)/sqrt(v1^2+v2^2)",
@@ -1155,7 +1497,10 @@
      "symbol": "u₁",
      "label": {
       "es": "u, componente x",
-      "en": "u, x component"
+      "en": "u, x component",
+      "pt": "u, componente x",
+      "fr": "u, composante x",
+      "de": "u, x-Komponente"
      },
      "default": "1"
     },
@@ -1164,7 +1509,10 @@
      "symbol": "u₂",
      "label": {
       "es": "u, componente y",
-      "en": "u, y component"
+      "en": "u, y component",
+      "pt": "u, componente y",
+      "fr": "u, composante y",
+      "de": "u, y-Komponente"
      },
      "default": "2"
     },
@@ -1173,7 +1521,10 @@
      "symbol": "v₁",
      "label": {
       "es": "v, componente x",
-      "en": "v, x component"
+      "en": "v, x component",
+      "pt": "v, componente x",
+      "fr": "v, composante x",
+      "de": "v, x-Komponente"
      },
      "default": "4"
     },
@@ -1182,7 +1533,10 @@
      "symbol": "v₂",
      "label": {
       "es": "v, componente y",
-      "en": "v, y component"
+      "en": "v, y component",
+      "pt": "v, componente y",
+      "fr": "v, composante y",
+      "de": "v, y-Komponente"
      },
      "default": "0"
     }
@@ -1192,7 +1546,10 @@
    "id": "eccentricity_of_an_ellipse",
    "title": {
     "es": "Excentricidad de la elipse",
-    "en": "Eccentricity of an ellipse"
+    "en": "Eccentricity of an ellipse",
+    "pt": "Excentricidade de uma elipse",
+    "fr": "Excentricité d’une ellipse",
+    "de": "Exzentrizität einer Ellipse"
    },
    "latex": "\\varepsilon=\\sqrt{1-\\frac{{b}^{2}}{{a}^{2}}}",
    "expression": "sqrt(1-b^2/a^2)",
@@ -1206,7 +1563,10 @@
      "symbol": "a",
      "label": {
       "es": "Semieje mayor",
-      "en": "Semi-major axis"
+      "en": "Semi-major axis",
+      "pt": "Semieixo maior",
+      "fr": "Demi-grand axe",
+      "de": "Große Halbachse"
      },
      "default": "5",
      "range": "(0,)"
@@ -1216,7 +1576,10 @@
      "symbol": "b",
      "label": {
       "es": "Semieje menor",
-      "en": "Semi-minor axis"
+      "en": "Semi-minor axis",
+      "pt": "Semieixo menor",
+      "fr": "Demi-petit axe",
+      "de": "Kleine Halbachse"
      },
      "default": "3",
      "range": "[0,)"
@@ -1233,7 +1596,10 @@
    "id": "eccentricity_of_a_hyperbola",
    "title": {
     "es": "Excentricidad de la hipérbola",
-    "en": "Eccentricity of a hyperbola"
+    "en": "Eccentricity of a hyperbola",
+    "pt": "Excentricidade de uma hipérbole",
+    "fr": "Excentricité d’une hyperbole",
+    "de": "Exzentrizität einer Hyperbel"
    },
    "latex": "\\varepsilon=\\sqrt{1+\\frac{{b}^{2}}{{a}^{2}}}",
    "expression": "sqrt(1+b^2/a^2)",
@@ -1247,7 +1613,10 @@
      "symbol": "a",
      "label": {
       "es": "Semieje mayor",
-      "en": "Semi-major axis"
+      "en": "Semi-major axis",
+      "pt": "Semieixo maior",
+      "fr": "Demi-grand axe",
+      "de": "Große Halbachse"
      },
      "default": "5",
      "range": "(0,)"
@@ -1257,7 +1626,10 @@
      "symbol": "b",
      "label": {
       "es": "Semieje menor",
-      "en": "Semi-minor axis"
+      "en": "Semi-minor axis",
+      "pt": "Semieixo menor",
+      "fr": "Demi-petit axe",
+      "de": "Kleine Halbachse"
      },
      "default": "3",
      "range": "[0,)"
@@ -1268,7 +1640,10 @@
    "id": "focal_length_of_a_parabola",
    "title": {
     "es": "Distancia focal de una parábola",
-    "en": "Focal length of a parabola"
+    "en": "Focal length of a parabola",
+    "pt": "Distância focal de uma parábola",
+    "fr": "Distance focale d’une parabole",
+    "de": "Brennweite einer Parabel"
    },
    "latex": "f=\\frac{1}{4a}",
    "expression": "1/(4*a)",
@@ -1282,7 +1657,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente de x²",
-      "en": "Coefficient of x²"
+      "en": "Coefficient of x²",
+      "pt": "Coeficiente de x²",
+      "fr": "Coefficient de x²",
+      "de": "Koeffizient von x²"
      },
      "default": "0.25"
     }
@@ -1293,7 +1671,10 @@
    "id": "polar_to_cartesian_x",
    "title": {
     "es": "Polares a cartesianas (x)",
-    "en": "Polar to Cartesian (x)"
+    "en": "Polar to Cartesian (x)",
+    "pt": "De polares a cartesianas (x)",
+    "fr": "De polaires à cartésiennes (x)",
+    "de": "Polar in kartesisch (x)"
    },
    "latex": "x=r\\,\\cos\\left(\\theta \\right)",
    "expression": "r*cos(t*pi/180)",
@@ -1307,7 +1688,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio r",
-      "en": "Radius r"
+      "en": "Radius r",
+      "pt": "Raio r",
+      "fr": "Rayon r",
+      "de": "Radius r"
      },
      "default": "2"
     },
@@ -1316,7 +1700,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "30"
@@ -1327,7 +1714,10 @@
    "id": "polar_to_cartesian_y",
    "title": {
     "es": "Polares a cartesianas (y)",
-    "en": "Polar to Cartesian (y)"
+    "en": "Polar to Cartesian (y)",
+    "pt": "De polares a cartesianas (y)",
+    "fr": "De polaires à cartésiennes (y)",
+    "de": "Polar in kartesisch (y)"
    },
    "latex": "y=r\\,\\sin\\left(\\theta \\right)",
    "expression": "r*sin(t*pi/180)",
@@ -1341,7 +1731,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio r",
-      "en": "Radius r"
+      "en": "Radius r",
+      "pt": "Raio r",
+      "fr": "Rayon r",
+      "de": "Radius r"
      },
      "default": "2"
     },
@@ -1350,7 +1743,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "30"
@@ -1361,7 +1757,10 @@
    "id": "cartesian_to_polar_radius",
    "title": {
     "es": "Cartesianas a polares (radio)",
-    "en": "Cartesian to polar (radius)"
+    "en": "Cartesian to polar (radius)",
+    "pt": "De cartesianas a polares (raio)",
+    "fr": "De cartésiennes à polaires (rayon)",
+    "de": "Kartesisch in polar (Radius)"
    },
    "latex": "r=\\sqrt{{x}^{2}+{y}^{2}}",
    "expression": "sqrt(x^2+y^2)",
@@ -1375,7 +1774,10 @@
      "symbol": "x",
      "label": {
       "es": "x",
-      "en": "x"
+      "en": "x",
+      "pt": "x",
+      "fr": "x",
+      "de": "x"
      },
      "default": "3"
     },
@@ -1384,7 +1786,10 @@
      "symbol": "y",
      "label": {
       "es": "y",
-      "en": "y"
+      "en": "y",
+      "pt": "y",
+      "fr": "y",
+      "de": "y"
      },
      "default": "4"
     }

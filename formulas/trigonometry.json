@@ -5,7 +5,10 @@
   "icon": "change_history",
   "title": {
    "es": "Trigonometría",
-   "en": "Trigonometry"
+   "en": "Trigonometry",
+   "pt": "Trigonometria",
+   "fr": "Trigonométrie",
+   "de": "Trigonometrie"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "angle_from_the_sine",
    "title": {
     "es": "Ángulo por el seno",
-    "en": "Angle from the sine"
+    "en": "Angle from the sine",
+    "pt": "Ângulo a partir do seno",
+    "fr": "Angle à partir du sinus",
+    "de": "Winkel aus dem Sinus"
    },
    "latex": "\\alpha=\\arcsin\\left(\\frac{a}{c}\\right)",
    "expression": "(180/pi*(asin(a/c)))",
@@ -27,7 +33,10 @@
      "symbol": "a",
      "label": {
       "es": "Cateto opuesto",
-      "en": "Opposite leg"
+      "en": "Opposite leg",
+      "pt": "Cateto oposto",
+      "fr": "Côté opposé",
+      "de": "Gegenkathete"
      },
      "default": "3",
      "range": "[0,)"
@@ -37,7 +46,10 @@
      "symbol": "c",
      "label": {
       "es": "Hipotenusa",
-      "en": "Hypotenuse"
+      "en": "Hypotenuse",
+      "pt": "Hipotenusa",
+      "fr": "Hypoténuse",
+      "de": "Hypotenuse"
      },
      "default": "5",
      "range": "(0,)"
@@ -55,7 +67,10 @@
    "id": "angle_from_the_cosine",
    "title": {
     "es": "Ángulo por el coseno",
-    "en": "Angle from the cosine"
+    "en": "Angle from the cosine",
+    "pt": "Ângulo a partir do cosseno",
+    "fr": "Angle à partir du cosinus",
+    "de": "Winkel aus dem Kosinus"
    },
    "latex": "\\alpha=\\arccos\\left(\\frac{b}{c}\\right)",
    "expression": "(180/pi*(acos(b/c)))",
@@ -69,7 +84,10 @@
      "symbol": "b",
      "label": {
       "es": "Cateto contiguo",
-      "en": "Adjacent leg"
+      "en": "Adjacent leg",
+      "pt": "Cateto adjacente",
+      "fr": "Côté adjacent",
+      "de": "Ankathete"
      },
      "default": "4",
      "range": "[0,)"
@@ -79,7 +97,10 @@
      "symbol": "c",
      "label": {
       "es": "Hipotenusa",
-      "en": "Hypotenuse"
+      "en": "Hypotenuse",
+      "pt": "Hipotenusa",
+      "fr": "Hypoténuse",
+      "de": "Hypotenuse"
      },
      "default": "5",
      "range": "(0,)"
@@ -97,7 +118,10 @@
    "id": "angle_from_the_tangent",
    "title": {
     "es": "Ángulo por la tangente",
-    "en": "Angle from the tangent"
+    "en": "Angle from the tangent",
+    "pt": "Ângulo a partir da tangente",
+    "fr": "Angle à partir de la tangente",
+    "de": "Winkel aus dem Tangens"
    },
    "latex": "\\alpha=\\arctan\\left(\\frac{a}{b}\\right)",
    "expression": "(180/pi*(atan(a/b)))",
@@ -111,7 +135,10 @@
      "symbol": "a",
      "label": {
       "es": "Cateto opuesto",
-      "en": "Opposite leg"
+      "en": "Opposite leg",
+      "pt": "Cateto oposto",
+      "fr": "Côté opposé",
+      "de": "Gegenkathete"
      },
      "default": "3",
      "range": "[0,)"
@@ -121,7 +148,10 @@
      "symbol": "b",
      "label": {
       "es": "Cateto contiguo",
-      "en": "Adjacent leg"
+      "en": "Adjacent leg",
+      "pt": "Cateto adjacente",
+      "fr": "Côté adjacent",
+      "de": "Ankathete"
      },
      "default": "4",
      "range": "(0,)"
@@ -133,7 +163,10 @@
    "id": "opposite_leg_from_the_hypotenuse",
    "title": {
     "es": "Cateto opuesto con la hipotenusa",
-    "en": "Opposite leg from the hypotenuse"
+    "en": "Opposite leg from the hypotenuse",
+    "pt": "Cateto oposto a partir da hipotenusa",
+    "fr": "Côté opposé à partir de l’hypoténuse",
+    "de": "Gegenkathete aus der Hypotenuse"
    },
    "latex": "a=c\\,\\sin\\left(\\alpha \\right)",
    "expression": "c*sin(A*pi/180)",
@@ -147,7 +180,10 @@
      "symbol": "c",
      "label": {
       "es": "Hipotenusa",
-      "en": "Hypotenuse"
+      "en": "Hypotenuse",
+      "pt": "Hipotenusa",
+      "fr": "Hypoténuse",
+      "de": "Hypotenuse"
      },
      "default": "5",
      "range": "[0,)"
@@ -157,7 +193,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -169,7 +208,10 @@
    "id": "adjacent_leg_from_the_hypotenuse",
    "title": {
     "es": "Cateto contiguo con la hipotenusa",
-    "en": "Adjacent leg from the hypotenuse"
+    "en": "Adjacent leg from the hypotenuse",
+    "pt": "Cateto adjacente a partir da hipotenusa",
+    "fr": "Côté adjacent à partir de l’hypoténuse",
+    "de": "Ankathete aus der Hypotenuse"
    },
    "latex": "b=c\\,\\cos\\left(\\alpha \\right)",
    "expression": "c*cos(A*pi/180)",
@@ -183,7 +225,10 @@
      "symbol": "c",
      "label": {
       "es": "Hipotenusa",
-      "en": "Hypotenuse"
+      "en": "Hypotenuse",
+      "pt": "Hipotenusa",
+      "fr": "Hypoténuse",
+      "de": "Hypotenuse"
      },
      "default": "5",
      "range": "[0,)"
@@ -193,7 +238,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -205,7 +253,10 @@
    "id": "hypotenuse_from_a_leg_and_an_angle",
    "title": {
     "es": "Hipotenusa con un cateto y un ángulo",
-    "en": "Hypotenuse from a leg and an angle"
+    "en": "Hypotenuse from a leg and an angle",
+    "pt": "Hipotenusa a partir de um cateto e um ângulo",
+    "fr": "Hypoténuse à partir d’un côté et d’un angle",
+    "de": "Hypotenuse aus einer Kathete und einem Winkel"
    },
    "latex": "c=\\frac{a}{\\sin\\left(\\alpha \\right)}",
    "expression": "a/sin(A*pi/180)",
@@ -219,7 +270,10 @@
      "symbol": "a",
      "label": {
       "es": "Cateto opuesto",
-      "en": "Opposite leg"
+      "en": "Opposite leg",
+      "pt": "Cateto oposto",
+      "fr": "Côté opposé",
+      "de": "Gegenkathete"
      },
      "default": "3",
      "range": "[0,)"
@@ -229,7 +283,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -241,7 +298,10 @@
    "id": "leg_from_the_pythagorean_theorem",
    "title": {
     "es": "Cateto con el teorema de Pitágoras",
-    "en": "Leg from the Pythagorean theorem"
+    "en": "Leg from the Pythagorean theorem",
+    "pt": "Cateto pelo teorema de Pitágoras",
+    "fr": "Côté par le théorème de Pythagore",
+    "de": "Kathete nach dem Satz des Pythagoras"
    },
    "latex": "b=\\sqrt{{c}^{2}-{a}^{2}}",
    "expression": "sqrt(c^2-a^2)",
@@ -255,7 +315,10 @@
      "symbol": "c",
      "label": {
       "es": "Hipotenusa",
-      "en": "Hypotenuse"
+      "en": "Hypotenuse",
+      "pt": "Hipotenusa",
+      "fr": "Hypoténuse",
+      "de": "Hypotenuse"
      },
      "default": "5",
      "range": "(0,)"
@@ -265,7 +328,10 @@
      "symbol": "a",
      "label": {
       "es": "Cateto opuesto",
-      "en": "Opposite leg"
+      "en": "Opposite leg",
+      "pt": "Cateto oposto",
+      "fr": "Côté opposé",
+      "de": "Gegenkathete"
      },
      "default": "3",
      "range": "[0,)"
@@ -282,7 +348,10 @@
    "id": "law_of_sines_side",
    "title": {
     "es": "Teorema del seno (lado)",
-    "en": "Law of sines (side)"
+    "en": "Law of sines (side)",
+    "pt": "Lei dos senos (lado)",
+    "fr": "Loi des sinus (côté)",
+    "de": "Sinussatz (Seite)"
    },
    "latex": "b=\\frac{a\\,\\sin\\left(\\beta \\right)}{\\sin\\left(\\alpha \\right)}",
    "expression": "a*sin(B*pi/180)/sin(A*pi/180)",
@@ -296,7 +365,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "7",
      "range": "[0,)"
@@ -306,7 +378,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -317,7 +392,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "45",
@@ -336,7 +414,10 @@
    "id": "law_of_sines_angle",
    "title": {
     "es": "Teorema del seno (ángulo)",
-    "en": "Law of sines (angle)"
+    "en": "Law of sines (angle)",
+    "pt": "Lei dos senos (ângulo)",
+    "fr": "Loi des sinus (angle)",
+    "de": "Sinussatz (Winkel)"
    },
    "latex": "\\beta=\\arcsin\\left(\\frac{b\\,\\sin\\left(\\alpha \\right)}{a}\\right)",
    "expression": "(180/pi*(asin(b*sin(A*pi/180)/a)))",
@@ -350,7 +431,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "7",
      "range": "(0,)"
@@ -360,7 +444,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "8",
      "range": "[0,)"
@@ -370,7 +457,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -379,7 +469,10 @@
    ],
    "note": {
     "es": "Puede haber una segunda solución: 180° − β.",
-    "en": "There may be a second solution: 180° − β."
+    "en": "There may be a second solution: 180° − β.",
+    "pt": "Pode haver uma segunda solução: 180° − β.",
+    "fr": "Il peut y avoir une deuxième solution : 180° − β.",
+    "de": "Es kann eine zweite Lösung geben: 180° − β."
    },
    "conditions": [
     {
@@ -392,7 +485,10 @@
    "id": "law_of_cosines_angle",
    "title": {
     "es": "Teorema del coseno (ángulo)",
-    "en": "Law of cosines (angle)"
+    "en": "Law of cosines (angle)",
+    "pt": "Lei dos cossenos (ângulo)",
+    "fr": "Loi des cosinus (angle)",
+    "de": "Kosinussatz (Winkel)"
    },
    "latex": "\\gamma=\\arccos\\left(\\frac{{a}^{2}+{b}^{2}-{c}^{2}}{2ab}\\right)",
    "expression": "(180/pi*(acos((a^2+b^2-c^2)/(2*a*b))))",
@@ -406,7 +502,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "7",
      "range": "(0,)"
@@ -416,7 +515,10 @@
      "symbol": "b",
      "label": {
       "es": "Lado b",
-      "en": "Side b"
+      "en": "Side b",
+      "pt": "Lado b",
+      "fr": "Côté b",
+      "de": "Seite b"
      },
      "default": "8",
      "range": "(0,)"
@@ -426,7 +528,10 @@
      "symbol": "c",
      "label": {
       "es": "Lado c",
-      "en": "Side c"
+      "en": "Side c",
+      "pt": "Lado c",
+      "fr": "Côté c",
+      "de": "Seite c"
      },
      "default": "9",
      "range": "(0,)"
@@ -454,7 +559,10 @@
    "id": "third_angle_of_a_triangle",
    "title": {
     "es": "Tercer ángulo de un triángulo",
-    "en": "Third angle of a triangle"
+    "en": "Third angle of a triangle",
+    "pt": "Terceiro ângulo de um triângulo",
+    "fr": "Troisième angle d’un triangle",
+    "de": "Dritter Winkel eines Dreiecks"
    },
    "latex": "\\gamma=180-\\alpha -\\beta ",
    "expression": "180-A-B",
@@ -468,7 +576,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -479,7 +590,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "45",
@@ -498,7 +612,10 @@
    "id": "triangle_area_from_a_side_and_two_angles",
    "title": {
     "es": "Área del triángulo con un lado y dos ángulos",
-    "en": "Triangle area from a side and two angles"
+    "en": "Triangle area from a side and two angles",
+    "pt": "Área do triângulo a partir de um lado e dois ângulos",
+    "fr": "Aire du triangle à partir d’un côté et de deux angles",
+    "de": "Dreiecksfläche aus einer Seite und zwei Winkeln"
    },
    "latex": "S=\\frac{{a}^{2}\\,\\sin\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)}{2\\,\\sin\\left(\\alpha +\\beta \\right)}",
    "expression": "a^2*sin(A*pi/180)*sin(B*pi/180)/(2*sin(((A+B)*pi/180)))",
@@ -512,7 +629,10 @@
      "symbol": "a",
      "label": {
       "es": "Lado a",
-      "en": "Side a"
+      "en": "Side a",
+      "pt": "Lado a",
+      "fr": "Côté a",
+      "de": "Seite a"
      },
      "default": "7",
      "range": "[0,)"
@@ -522,7 +642,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -533,7 +656,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "45",
@@ -542,7 +668,10 @@
    ],
    "note": {
     "es": "Los ángulos son los contiguos al lado.",
-    "en": "The angles are the ones next to the side."
+    "en": "The angles are the ones next to the side.",
+    "pt": "Os ângulos são os que estão junto ao lado.",
+    "fr": "Les angles sont ceux qui touchent le côté.",
+    "de": "Es sind die beiden Winkel, die an der Seite anliegen."
    },
    "conditions": [
     {
@@ -556,7 +685,10 @@
    "id": "building_height_from_an_angle",
    "title": {
     "es": "Altura de un edificio por su ángulo",
-    "en": "Building height from an angle"
+    "en": "Building height from an angle",
+    "pt": "Altura de um edifício a partir de um ângulo",
+    "fr": "Hauteur d’un bâtiment à partir d’un angle",
+    "de": "Höhe eines Gebäudes aus einem Winkel"
    },
    "latex": "H=h+d\\,\\tan\\left(\\alpha \\right)",
    "expression": "h+d*tan(A*pi/180)",
@@ -570,7 +702,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura de los ojos",
-      "en": "Eye height"
+      "en": "Eye height",
+      "pt": "Altura dos olhos",
+      "fr": "Hauteur des yeux",
+      "de": "Augenhöhe"
      },
      "default": "1.6",
      "range": "[0,)"
@@ -580,7 +715,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "default": "20",
      "range": "[0,)"
@@ -590,7 +728,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30",
@@ -603,7 +744,10 @@
    "id": "height_from_two_angles_unreachable_base",
    "title": {
     "es": "Altura con dos ángulos (pie inaccesible)",
-    "en": "Height from two angles (unreachable base)"
+    "en": "Height from two angles (unreachable base)",
+    "pt": "Altura a partir de dois ângulos (base inacessível)",
+    "fr": "Hauteur à partir de deux angles (base inaccessible)",
+    "de": "Höhe aus zwei Winkeln (unzugänglicher Fußpunkt)"
    },
    "latex": "H=\\frac{d}{\\frac{1}{\\tan\\left(\\alpha \\right)}-\\frac{1}{\\tan\\left(\\beta \\right)}}",
    "expression": "d/(cos(A*pi/180)/sin(A*pi/180)-cos(B*pi/180)/sin(B*pi/180))",
@@ -617,7 +761,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "default": "20",
      "range": "[0,)"
@@ -627,7 +774,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo desde el punto lejano",
-      "en": "Angle from the farther point"
+      "en": "Angle from the farther point",
+      "pt": "Ângulo a partir do ponto mais afastado",
+      "fr": "Angle depuis le point le plus éloigné",
+      "de": "Winkel vom entfernteren Punkt"
      },
      "unit": "°",
      "default": "30",
@@ -638,7 +788,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo desde el punto cercano",
-      "en": "Angle from the nearer point"
+      "en": "Angle from the nearer point",
+      "pt": "Ângulo a partir do ponto mais próximo",
+      "fr": "Angle depuis le point le plus proche",
+      "de": "Winkel vom näheren Punkt"
      },
      "unit": "°",
      "default": "45",
@@ -658,7 +811,10 @@
    "id": "sun_elevation_from_a_shadow",
    "title": {
     "es": "Altura del sol por la sombra",
-    "en": "Sun elevation from a shadow"
+    "en": "Sun elevation from a shadow",
+    "pt": "Altura do Sol a partir de uma sombra",
+    "fr": "Hauteur du Soleil à partir d’une ombre",
+    "de": "Sonnenhöhe aus einem Schatten"
    },
    "latex": "\\alpha=\\arctan\\left(\\frac{h}{s}\\right)",
    "expression": "(180/pi*(atan(h/s)))",
@@ -672,7 +828,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura del objeto",
-      "en": "Object height"
+      "en": "Object height",
+      "pt": "Altura do objeto",
+      "fr": "Hauteur de l’objet",
+      "de": "Höhe des Objekts"
      },
      "default": "2",
      "range": "[0,)"
@@ -682,7 +841,10 @@
      "symbol": "s",
      "label": {
       "es": "Longitud de la sombra",
-      "en": "Shadow length"
+      "en": "Shadow length",
+      "pt": "Comprimento da sombra",
+      "fr": "Longueur de l’ombre",
+      "de": "Schattenlänge"
      },
      "default": "3",
      "range": "(0,)"
@@ -693,7 +855,10 @@
    "id": "sine_of_a_sum",
    "title": {
     "es": "Seno de la suma",
-    "en": "Sine of a sum"
+    "en": "Sine of a sum",
+    "pt": "Seno de uma soma",
+    "fr": "Sinus d’une somme",
+    "de": "Sinus einer Summe"
    },
    "latex": "y=\\sin\\left(\\alpha \\right)\\,\\cos\\left(\\beta \\right)+\\cos\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)",
    "expression": "sin(A*pi/180)*cos(B*pi/180)+cos(A*pi/180)*sin(B*pi/180)",
@@ -707,7 +872,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -717,7 +885,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "45"
@@ -729,7 +900,10 @@
    "id": "cosine_of_a_sum",
    "title": {
     "es": "Coseno de la suma",
-    "en": "Cosine of a sum"
+    "en": "Cosine of a sum",
+    "pt": "Cosseno de uma soma",
+    "fr": "Cosinus d’une somme",
+    "de": "Kosinus einer Summe"
    },
    "latex": "y=\\cos\\left(\\alpha \\right)\\,\\cos\\left(\\beta \\right)-\\sin\\left(\\alpha \\right)\\,\\sin\\left(\\beta \\right)",
    "expression": "cos(A*pi/180)*cos(B*pi/180)-sin(A*pi/180)*sin(B*pi/180)",
@@ -743,7 +917,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -753,7 +930,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "45"
@@ -765,7 +945,10 @@
    "id": "tangent_of_a_sum",
    "title": {
     "es": "Tangente de la suma",
-    "en": "Tangent of a sum"
+    "en": "Tangent of a sum",
+    "pt": "Tangente de uma soma",
+    "fr": "Tangente d’une somme",
+    "de": "Tangens einer Summe"
    },
    "latex": "y=\\frac{\\tan\\left(\\alpha \\right)+\\tan\\left(\\beta \\right)}{1-\\tan\\left(\\alpha \\right)\\,\\tan\\left(\\beta \\right)}",
    "expression": "sin((A+B)*pi/180)/cos((A+B)*pi/180)",
@@ -779,7 +962,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -789,7 +975,10 @@
      "symbol": "β",
      "label": {
       "es": "Ángulo β",
-      "en": "Angle β"
+      "en": "Angle β",
+      "pt": "Ângulo β",
+      "fr": "Angle β",
+      "de": "Winkel β"
      },
      "unit": "°",
      "default": "20"
@@ -801,7 +990,10 @@
    "id": "sine_of_a_double_angle",
    "title": {
     "es": "Seno del ángulo doble",
-    "en": "Sine of a double angle"
+    "en": "Sine of a double angle",
+    "pt": "Seno do ângulo duplo",
+    "fr": "Sinus de l’angle double",
+    "de": "Sinus des doppelten Winkels"
    },
    "latex": "y=2\\,\\sin\\left(\\alpha \\right)\\,\\cos\\left(\\alpha \\right)",
    "expression": "2*sin(A*pi/180)*cos(A*pi/180)",
@@ -815,7 +1007,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -827,7 +1022,10 @@
    "id": "cosine_of_a_double_angle",
    "title": {
     "es": "Coseno del ángulo doble",
-    "en": "Cosine of a double angle"
+    "en": "Cosine of a double angle",
+    "pt": "Cosseno do ângulo duplo",
+    "fr": "Cosinus de l’angle double",
+    "de": "Kosinus des doppelten Winkels"
    },
    "latex": "y=\\cos^{2}\\left(\\alpha \\right)-\\sin^{2}\\left(\\alpha \\right)",
    "expression": "cos(A*pi/180)^2-sin(A*pi/180)^2",
@@ -841,7 +1039,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -853,7 +1054,10 @@
    "id": "tangent_of_a_double_angle",
    "title": {
     "es": "Tangente del ángulo doble",
-    "en": "Tangent of a double angle"
+    "en": "Tangent of a double angle",
+    "pt": "Tangente do ângulo duplo",
+    "fr": "Tangente de l’angle double",
+    "de": "Tangens des doppelten Winkels"
    },
    "latex": "y=\\frac{2\\,\\tan\\left(\\alpha \\right)}{1-\\tan^{2}\\left(\\alpha \\right)}",
    "expression": "sin(2*A*pi/180)/cos(2*A*pi/180)",
@@ -867,7 +1071,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -879,7 +1086,10 @@
    "id": "sine_of_a_half_angle",
    "title": {
     "es": "Seno del ángulo mitad",
-    "en": "Sine of a half angle"
+    "en": "Sine of a half angle",
+    "pt": "Seno do ângulo metade",
+    "fr": "Sinus de l’angle moitié",
+    "de": "Sinus des halben Winkels"
    },
    "latex": "y=\\sqrt{\\frac{1-\\cos\\left(\\alpha \\right)}{2}}",
    "expression": "sqrt((1-cos(A*pi/180))/2)",
@@ -893,7 +1103,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -905,7 +1118,10 @@
    "id": "cosine_of_a_half_angle",
    "title": {
     "es": "Coseno del ángulo mitad",
-    "en": "Cosine of a half angle"
+    "en": "Cosine of a half angle",
+    "pt": "Cosseno do ângulo metade",
+    "fr": "Cosinus de l’angle moitié",
+    "de": "Kosinus des halben Winkels"
    },
    "latex": "y=\\sqrt{\\frac{1+\\cos\\left(\\alpha \\right)}{2}}",
    "expression": "sqrt((1+cos(A*pi/180))/2)",
@@ -919,7 +1135,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -931,7 +1150,10 @@
    "id": "secant",
    "title": {
     "es": "Secante",
-    "en": "Secant"
+    "en": "Secant",
+    "pt": "Secante",
+    "fr": "Sécante",
+    "de": "Sekans"
    },
    "latex": "y=\\frac{1}{\\cos\\left(\\alpha \\right)}",
    "expression": "1/cos(A*pi/180)",
@@ -945,7 +1167,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -956,7 +1181,10 @@
    "id": "cosecant",
    "title": {
     "es": "Cosecante",
-    "en": "Cosecant"
+    "en": "Cosecant",
+    "pt": "Cossecante",
+    "fr": "Cosécante",
+    "de": "Kosekans"
    },
    "latex": "y=\\frac{1}{\\sin\\left(\\alpha \\right)}",
    "expression": "1/sin(A*pi/180)",
@@ -970,7 +1198,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -981,7 +1212,10 @@
    "id": "cotangent",
    "title": {
     "es": "Cotangente",
-    "en": "Cotangent"
+    "en": "Cotangent",
+    "pt": "Cotangente",
+    "fr": "Cotangente",
+    "de": "Kotangens"
    },
    "latex": "y=\\frac{1}{\\tan\\left(\\alpha \\right)}",
    "expression": "cos(A*pi/180)/sin(A*pi/180)",
@@ -995,7 +1229,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -1006,7 +1243,10 @@
    "id": "degrees_to_radians",
    "title": {
     "es": "Grados a radianes",
-    "en": "Degrees to radians"
+    "en": "Degrees to radians",
+    "pt": "Graus para radianos",
+    "fr": "Degrés en radians",
+    "de": "Grad in Radiant"
    },
    "latex": "x=\\frac{g\\pi }{180}",
    "expression": "g*pi/180",
@@ -1020,7 +1260,10 @@
      "symbol": "g",
      "label": {
       "es": "Grados",
-      "en": "Degrees"
+      "en": "Degrees",
+      "pt": "Graus",
+      "fr": "Degrés",
+      "de": "Grad"
      },
      "unit": "°",
      "default": "40"
@@ -1032,7 +1275,10 @@
    "id": "radians_to_degrees",
    "title": {
     "es": "Radianes a grados",
-    "en": "Radians to degrees"
+    "en": "Radians to degrees",
+    "pt": "Radianos para graus",
+    "fr": "Radians en degrés",
+    "de": "Radiant in Grad"
    },
    "latex": "\\alpha=\\frac{x \\cdot 180}{\\pi }",
    "expression": "x*180/pi",
@@ -1046,7 +1292,10 @@
      "symbol": "x",
      "label": {
       "es": "Ángulo en radianes",
-      "en": "Angle in radians"
+      "en": "Angle in radians",
+      "pt": "Ângulo em radianos",
+      "fr": "Angle en radians",
+      "de": "Winkel im Bogenmaß"
      },
      "default": "1"
     }
@@ -1057,7 +1306,10 @@
    "id": "degrees_minutes_seconds_to_decimal",
    "title": {
     "es": "Grados, minutos y segundos a decimal",
-    "en": "Degrees, minutes, seconds to decimal"
+    "en": "Degrees, minutes, seconds to decimal",
+    "pt": "Graus, minutos e segundos para decimal",
+    "fr": "Degrés, minutes, secondes en décimal",
+    "de": "Grad, Minuten, Sekunden in Dezimalgrad"
    },
    "latex": "\\alpha=g+\\frac{m}{60}+\\frac{s}{3600}",
    "expression": "g+m/60+s/3600",
@@ -1071,7 +1323,10 @@
      "symbol": "g",
      "label": {
       "es": "Grados",
-      "en": "Degrees"
+      "en": "Degrees",
+      "pt": "Graus",
+      "fr": "Degrés",
+      "de": "Grad"
      },
      "unit": "°",
      "default": "40"
@@ -1081,7 +1336,10 @@
      "symbol": "m",
      "label": {
       "es": "Minutos",
-      "en": "Minutes"
+      "en": "Minutes",
+      "pt": "Minutos",
+      "fr": "Minutes",
+      "de": "Minuten"
      },
      "unit": "′",
      "default": "25",
@@ -1092,7 +1350,10 @@
      "symbol": "s",
      "label": {
       "es": "Segundos",
-      "en": "Seconds"
+      "en": "Seconds",
+      "pt": "Segundos",
+      "fr": "Secondes",
+      "de": "Sekunden"
      },
      "unit": "″",
      "default": "30",
@@ -1105,7 +1366,10 @@
    "id": "slope_to_angle",
    "title": {
     "es": "Pendiente en % a ángulo",
-    "en": "Slope % to angle"
+    "en": "Slope % to angle",
+    "pt": "Inclinação em % para ângulo",
+    "fr": "Pente en % vers angle",
+    "de": "Steigung in % in Winkel"
    },
    "latex": "\\alpha=\\arctan\\left(\\frac{p}{100}\\right)",
    "expression": "(180/pi*(atan(p/100)))",
@@ -1119,7 +1383,10 @@
      "symbol": "p",
      "label": {
       "es": "Pendiente",
-      "en": "Slope"
+      "en": "Slope",
+      "pt": "Inclinação",
+      "fr": "Pente",
+      "de": "Steigung"
      },
      "unit": "%",
      "default": "12"
@@ -1131,7 +1398,10 @@
    "id": "angle_to_slope",
    "title": {
     "es": "Ángulo a pendiente en %",
-    "en": "Angle to slope %"
+    "en": "Angle to slope %",
+    "pt": "Ângulo para inclinação em %",
+    "fr": "Angle vers pente en %",
+    "de": "Winkel in Steigung in %"
    },
    "latex": "p=100\\,\\tan\\left(\\alpha \\right)",
    "expression": "100*tan(A*pi/180)",
@@ -1145,7 +1415,10 @@
      "symbol": "α",
      "label": {
       "es": "Ángulo α",
-      "en": "Angle α"
+      "en": "Angle α",
+      "pt": "Ângulo α",
+      "fr": "Angle α",
+      "de": "Winkel α"
      },
      "unit": "°",
      "default": "30"
@@ -1157,7 +1430,10 @@
    "id": "distance_between_two_points_on_earth",
    "title": {
     "es": "Distancia entre dos puntos de la Tierra",
-    "en": "Distance between two points on Earth"
+    "en": "Distance between two points on Earth",
+    "pt": "Distância entre dois pontos da Terra",
+    "fr": "Distance entre deux points de la Terre",
+    "de": "Entfernung zweier Punkte auf der Erde"
    },
    "latex": "d=12742\\,\\arcsin\\left(\\sqrt{\\sin^{2}\\left(\\frac{\\varphi _{2}-\\varphi _{1}}{2}\\right)+\\cos\\left(\\varphi _{1}\\right)\\,\\cos\\left(\\varphi _{2}\\right)\\,\\sin^{2}\\left(\\frac{\\lambda _{2}-\\lambda _{1}}{2}\\right)}\\right)",
    "expression": "12742*asin(sqrt(sin(((l2-l1)*pi/180)/2)^2+cos(l1*pi/180)*cos(l2*pi/180)*sin(((o2-o1)*pi/180)/2)^2))",
@@ -1171,7 +1447,10 @@
      "symbol": "φ₁",
      "label": {
       "es": "Latitud 1",
-      "en": "Latitude 1"
+      "en": "Latitude 1",
+      "pt": "Latitude 1",
+      "fr": "Latitude 1",
+      "de": "Breitengrad 1"
      },
      "unit": "°",
      "default": "40.4168",
@@ -1182,7 +1461,10 @@
      "symbol": "λ₁",
      "label": {
       "es": "Longitud 1",
-      "en": "Longitude 1"
+      "en": "Longitude 1",
+      "pt": "Longitude 1",
+      "fr": "Longitude 1",
+      "de": "Längengrad 1"
      },
      "unit": "°",
      "default": "-3.7038",
@@ -1193,7 +1475,10 @@
      "symbol": "φ₂",
      "label": {
       "es": "Latitud 2",
-      "en": "Latitude 2"
+      "en": "Latitude 2",
+      "pt": "Latitude 2",
+      "fr": "Latitude 2",
+      "de": "Breitengrad 2"
      },
      "unit": "°",
      "default": "41.3874",
@@ -1204,7 +1489,10 @@
      "symbol": "λ₂",
      "label": {
       "es": "Longitud 2",
-      "en": "Longitude 2"
+      "en": "Longitude 2",
+      "pt": "Longitude 2",
+      "fr": "Longitude 2",
+      "de": "Längengrad 2"
      },
      "unit": "°",
      "default": "2.1686",

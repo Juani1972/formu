@@ -5,7 +5,10 @@
   "icon": "water_drop",
   "title": {
    "es": "Fluidos",
-   "en": "Fluids"
+   "en": "Fluids",
+   "pt": "Fluidos",
+   "fr": "Fluides",
+   "de": "Strömungslehre"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "pressure",
    "title": {
     "es": "Presión",
-    "en": "Pressure"
+    "en": "Pressure",
+    "pt": "Pressão",
+    "fr": "Pression",
+    "de": "Druck"
    },
    "latex": "p=\\frac{F}{S}",
    "expression": "F/S",
@@ -27,7 +33,10 @@
      "symbol": "F",
      "label": {
       "es": "Fuerza",
-      "en": "Force"
+      "en": "Force",
+      "pt": "Força",
+      "fr": "Force",
+      "de": "Kraft"
      },
      "unit": "N",
      "default": "500"
@@ -37,7 +46,10 @@
      "symbol": "S",
      "label": {
       "es": "Superficie",
-      "en": "Area"
+      "en": "Area",
+      "pt": "Superfície",
+      "fr": "Surface",
+      "de": "Fläche"
      },
      "unit": "m²",
      "default": "0.25",
@@ -49,7 +61,10 @@
    "id": "hydrostatic_pressure",
    "title": {
     "es": "Presión hidrostática",
-    "en": "Hydrostatic pressure"
+    "en": "Hydrostatic pressure",
+    "pt": "Pressão hidrostática",
+    "fr": "Pression hydrostatique",
+    "de": "Hydrostatischer Druck"
    },
    "latex": "p=\\rho gh",
    "expression": "p*g*h",
@@ -63,7 +78,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -74,7 +92,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -85,7 +106,10 @@
      "symbol": "h",
      "label": {
       "es": "Profundidad",
-      "en": "Depth"
+      "en": "Depth",
+      "pt": "Profundidade",
+      "fr": "Profondeur",
+      "de": "Tiefe"
      },
      "unit": "m",
      "default": "10",
@@ -98,7 +122,10 @@
    "id": "total_pressure_at_a_depth",
    "title": {
     "es": "Presión total a una profundidad",
-    "en": "Total pressure at a depth"
+    "en": "Total pressure at a depth",
+    "pt": "Pressão total a uma profundidade",
+    "fr": "Pression totale à une profondeur",
+    "de": "Gesamtdruck in einer Tiefe"
    },
    "latex": "p=p_{0}+\\rho gh",
    "expression": "p0+p*g*h",
@@ -112,7 +139,10 @@
      "symbol": "p₀",
      "label": {
       "es": "Presión en la superficie",
-      "en": "Surface pressure"
+      "en": "Surface pressure",
+      "pt": "Pressão à superfície",
+      "fr": "Pression en surface",
+      "de": "Druck an der Oberfläche"
      },
      "unit": "Pa",
      "default": "101325",
@@ -123,7 +153,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -134,7 +167,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -145,7 +181,10 @@
      "symbol": "h",
      "label": {
       "es": "Profundidad",
-      "en": "Depth"
+      "en": "Depth",
+      "pt": "Profundidade",
+      "fr": "Profondeur",
+      "de": "Tiefe"
      },
      "unit": "m",
      "default": "10",
@@ -158,7 +197,10 @@
    "id": "buoyant_force_archimedes",
    "title": {
     "es": "Empuje de Arquímedes",
-    "en": "Buoyant force (Archimedes)"
+    "en": "Buoyant force (Archimedes)",
+    "pt": "Impulsão (Arquimedes)",
+    "fr": "Poussée d’Archimède",
+    "de": "Auftriebskraft (Archimedes)"
    },
    "latex": "E=\\rho gV",
    "expression": "p*g*V",
@@ -172,7 +214,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -183,7 +228,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -194,7 +242,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen",
-      "en": "Volume"
+      "en": "Volume",
+      "pt": "Volume",
+      "fr": "Volume",
+      "de": "Volumen"
      },
      "unit": "m³",
      "default": "0.02",
@@ -207,7 +258,10 @@
    "id": "submerged_part_of_a_floating_body",
    "title": {
     "es": "Parte sumergida de un cuerpo que flota",
-    "en": "Submerged part of a floating body"
+    "en": "Submerged part of a floating body",
+    "pt": "Parte submersa de um corpo flutuante",
+    "fr": "Partie immergée d’un corps flottant",
+    "de": "Eingetauchter Teil eines schwimmenden Körpers"
    },
    "latex": "x=\\frac{100\\rho _{s}}{\\rho }",
    "expression": "100*s/p",
@@ -221,7 +275,10 @@
      "symbol": "ρₛ",
      "label": {
       "es": "Densidad del cuerpo",
-      "en": "Body density"
+      "en": "Body density",
+      "pt": "Densidade do corpo",
+      "fr": "Masse volumique du corps",
+      "de": "Dichte des Körpers"
      },
      "unit": "kg/m³",
      "default": "917",
@@ -232,7 +289,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1025",
@@ -251,7 +311,10 @@
    "id": "flow_rate",
    "title": {
     "es": "Caudal",
-    "en": "Flow rate"
+    "en": "Flow rate",
+    "pt": "Caudal",
+    "fr": "Débit",
+    "de": "Volumenstrom"
    },
    "latex": "Q=Sv",
    "expression": "S*v",
@@ -265,7 +328,10 @@
      "symbol": "S",
      "label": {
       "es": "Sección",
-      "en": "Cross-section"
+      "en": "Cross-section",
+      "pt": "Secção",
+      "fr": "Section",
+      "de": "Querschnitt"
      },
      "unit": "m²",
      "default": "0.03",
@@ -276,7 +342,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "2"
@@ -287,7 +356,10 @@
    "id": "continuity_equation",
    "title": {
     "es": "Ecuación de continuidad",
-    "en": "Continuity equation"
+    "en": "Continuity equation",
+    "pt": "Equação da continuidade",
+    "fr": "Équation de continuité",
+    "de": "Kontinuitätsgleichung"
    },
    "latex": "v_{2}=\\frac{S_{1}v_{1}}{S_{2}}",
    "expression": "S1*v1/S2",
@@ -301,7 +373,10 @@
      "symbol": "S₁",
      "label": {
       "es": "Sección 1",
-      "en": "Section 1"
+      "en": "Section 1",
+      "pt": "Secção 1",
+      "fr": "Section 1",
+      "de": "Querschnitt 1"
      },
      "unit": "m²",
      "default": "0.03",
@@ -312,7 +387,10 @@
      "symbol": "v₁",
      "label": {
       "es": "Velocidad 1",
-      "en": "Speed 1"
+      "en": "Speed 1",
+      "pt": "Velocidade 1",
+      "fr": "Vitesse 1",
+      "de": "Geschwindigkeit 1"
      },
      "unit": "m/s",
      "default": "2"
@@ -322,7 +400,10 @@
      "symbol": "S₂",
      "label": {
       "es": "Sección 2",
-      "en": "Section 2"
+      "en": "Section 2",
+      "pt": "Secção 2",
+      "fr": "Section 2",
+      "de": "Querschnitt 2"
      },
      "unit": "m²",
      "default": "0.01",
@@ -334,7 +415,10 @@
    "id": "bernoullis_equation",
    "title": {
     "es": "Ecuación de Bernoulli",
-    "en": "Bernoulli’s equation"
+    "en": "Bernoulli’s equation",
+    "pt": "Equação de Bernoulli",
+    "fr": "Équation de Bernoulli",
+    "de": "Bernoulli-Gleichung"
    },
    "latex": "p_{2}=p_{1}+\\frac{\\rho \\left({v_{1}}^{2}-{v_{2}}^{2}\\right)}{2}+\\rho g\\left(h_{1}-h_{2}\\right)",
    "expression": "p1+p*(v1^2-v2^2)/2+p*g*(h1-h2)",
@@ -348,7 +432,10 @@
      "symbol": "p₁",
      "label": {
       "es": "Presión 1",
-      "en": "Pressure 1"
+      "en": "Pressure 1",
+      "pt": "Pressão 1",
+      "fr": "Pression 1",
+      "de": "Druck 1"
      },
      "unit": "Pa",
      "default": "200000",
@@ -359,7 +446,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -370,7 +460,10 @@
      "symbol": "v₁",
      "label": {
       "es": "Velocidad 1",
-      "en": "Speed 1"
+      "en": "Speed 1",
+      "pt": "Velocidade 1",
+      "fr": "Vitesse 1",
+      "de": "Geschwindigkeit 1"
      },
      "unit": "m/s",
      "default": "2"
@@ -380,7 +473,10 @@
      "symbol": "v₂",
      "label": {
       "es": "Velocidad 2",
-      "en": "Speed 2"
+      "en": "Speed 2",
+      "pt": "Velocidade 2",
+      "fr": "Vitesse 2",
+      "de": "Geschwindigkeit 2"
      },
      "unit": "m/s",
      "default": "6"
@@ -390,7 +486,10 @@
      "symbol": "h₁",
      "label": {
       "es": "Altura 1",
-      "en": "Height 1"
+      "en": "Height 1",
+      "pt": "Altura 1",
+      "fr": "Taille 1",
+      "de": "Größe 1"
      },
      "unit": "m",
      "default": "0"
@@ -400,7 +499,10 @@
      "symbol": "h₂",
      "label": {
       "es": "Altura 2",
-      "en": "Height 2"
+      "en": "Height 2",
+      "pt": "Altura 2",
+      "fr": "Taille 2",
+      "de": "Größe 2"
      },
      "unit": "m",
      "default": "2"
@@ -410,7 +512,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -422,7 +527,10 @@
    "id": "outflow_speed_torricelli",
    "title": {
     "es": "Velocidad de salida por un orificio (Torricelli)",
-    "en": "Outflow speed (Torricelli)"
+    "en": "Outflow speed (Torricelli)",
+    "pt": "Velocidade de saída (Torricelli)",
+    "fr": "Vitesse d’écoulement (Torricelli)",
+    "de": "Ausflussgeschwindigkeit (Torricelli)"
    },
    "latex": "v=\\sqrt{2gh}",
    "expression": "sqrt(2*g*h)",
@@ -436,7 +544,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -447,7 +558,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "unit": "m",
      "default": "5",
@@ -460,7 +574,10 @@
    "id": "tank_filling_time",
    "title": {
     "es": "Tiempo de llenado de un depósito",
-    "en": "Tank filling time"
+    "en": "Tank filling time",
+    "pt": "Tempo de enchimento de um depósito",
+    "fr": "Temps de remplissage d’un réservoir",
+    "de": "Füllzeit eines Behälters"
    },
    "latex": "t=\\frac{V}{Q}",
    "expression": "V/Q",
@@ -474,7 +591,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen",
-      "en": "Volume"
+      "en": "Volume",
+      "pt": "Volume",
+      "fr": "Volume",
+      "de": "Volumen"
      },
      "unit": "m³",
      "default": "1",
@@ -485,7 +605,10 @@
      "symbol": "Q",
      "label": {
       "es": "Caudal",
-      "en": "Flow rate"
+      "en": "Flow rate",
+      "pt": "Caudal",
+      "fr": "Débit",
+      "de": "Volumenstrom"
      },
      "unit": "m³/s",
      "default": "0.005",
@@ -498,7 +621,10 @@
    "id": "hydraulic_press",
    "title": {
     "es": "Prensa hidráulica",
-    "en": "Hydraulic press"
+    "en": "Hydraulic press",
+    "pt": "Prensa hidráulica",
+    "fr": "Presse hydraulique",
+    "de": "Hydraulische Presse"
    },
    "latex": "F_{2}=\\frac{FS_{2}}{S_{1}}",
    "expression": "F*S2/S1",
@@ -512,7 +638,10 @@
      "symbol": "F",
      "label": {
       "es": "Fuerza",
-      "en": "Force"
+      "en": "Force",
+      "pt": "Força",
+      "fr": "Force",
+      "de": "Kraft"
      },
      "unit": "N",
      "default": "500"
@@ -522,7 +651,10 @@
      "symbol": "S₁",
      "label": {
       "es": "Sección 1",
-      "en": "Section 1"
+      "en": "Section 1",
+      "pt": "Secção 1",
+      "fr": "Section 1",
+      "de": "Querschnitt 1"
      },
      "unit": "m²",
      "default": "0.01",
@@ -533,7 +665,10 @@
      "symbol": "S₂",
      "label": {
       "es": "Sección 2",
-      "en": "Section 2"
+      "en": "Section 2",
+      "pt": "Secção 2",
+      "fr": "Section 2",
+      "de": "Querschnitt 2"
      },
      "unit": "m²",
      "default": "0.5",
@@ -546,7 +681,10 @@
    "id": "reynolds_number",
    "title": {
     "es": "Número de Reynolds",
-    "en": "Reynolds number"
+    "en": "Reynolds number",
+    "pt": "Número de Reynolds",
+    "fr": "Nombre de Reynolds",
+    "de": "Reynolds-Zahl"
    },
    "latex": "\\mathrm{Re}=\\frac{\\rho vD}{\\mu }",
    "expression": "p*v*D/u",
@@ -560,7 +698,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -571,7 +712,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "2"
@@ -581,7 +725,10 @@
      "symbol": "D",
      "label": {
       "es": "Diámetro",
-      "en": "Diameter"
+      "en": "Diameter",
+      "pt": "Diâmetro",
+      "fr": "Diamètre",
+      "de": "Durchmesser"
      },
      "unit": "m",
      "default": "0.05",
@@ -592,7 +739,10 @@
      "symbol": "μ",
      "label": {
       "es": "Viscosidad",
-      "en": "Viscosity"
+      "en": "Viscosity",
+      "pt": "Viscosidade",
+      "fr": "Viscosité",
+      "de": "Viskosität"
      },
      "unit": "Pa·s",
      "default": "0.001",
@@ -605,7 +755,10 @@
    "id": "pipe_flow_poiseuille",
    "title": {
     "es": "Caudal en un tubo (Poiseuille)",
-    "en": "Pipe flow (Poiseuille)"
+    "en": "Pipe flow (Poiseuille)",
+    "pt": "Caudal num tubo (Poiseuille)",
+    "fr": "Débit dans un tuyau (Poiseuille)",
+    "de": "Rohrströmung (Poiseuille)"
    },
    "latex": "Q=\\frac{\\pi \\Delta  p{r}^{4}}{8\\mu L}",
    "expression": "pi*P*r^4/(8*u*L)",
@@ -619,7 +772,10 @@
      "symbol": "Δp",
      "label": {
       "es": "Diferencia de presión",
-      "en": "Pressure difference"
+      "en": "Pressure difference",
+      "pt": "Diferença de pressão",
+      "fr": "Différence de pression",
+      "de": "Druckdifferenz"
      },
      "unit": "Pa",
      "default": "1000"
@@ -629,7 +785,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "unit": "m",
      "default": "0.001",
@@ -640,7 +799,10 @@
      "symbol": "μ",
      "label": {
       "es": "Viscosidad",
-      "en": "Viscosity"
+      "en": "Viscosity",
+      "pt": "Viscosidade",
+      "fr": "Viscosité",
+      "de": "Viskosität"
      },
      "unit": "Pa·s",
      "default": "0.001",
@@ -651,7 +813,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del tubo",
-      "en": "Pipe length"
+      "en": "Pipe length",
+      "pt": "Comprimento do tubo",
+      "fr": "Longueur du tuyau",
+      "de": "Rohrlänge"
      },
      "unit": "m",
      "default": "1",
@@ -663,7 +828,10 @@
    "id": "head_loss_darcy_weisbach",
    "title": {
     "es": "Pérdida de carga (Darcy-Weisbach)",
-    "en": "Head loss (Darcy-Weisbach)"
+    "en": "Head loss (Darcy-Weisbach)",
+    "pt": "Perda de carga (Darcy-Weisbach)",
+    "fr": "Perte de charge (Darcy-Weisbach)",
+    "de": "Druckhöhenverlust (Darcy-Weisbach)"
    },
    "latex": "h=\\frac{fL{v}^{2}}{D \\cdot 2g}",
    "expression": "f*L*v^2/(D*2*g)",
@@ -677,7 +845,10 @@
      "symbol": "f",
      "label": {
       "es": "Factor de fricción",
-      "en": "Friction factor"
+      "en": "Friction factor",
+      "pt": "Fator de atrito",
+      "fr": "Coefficient de perte de charge",
+      "de": "Rohrreibungszahl"
      },
      "default": "0.02",
      "range": "[0,)"
@@ -687,7 +858,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del tubo",
-      "en": "Pipe length"
+      "en": "Pipe length",
+      "pt": "Comprimento do tubo",
+      "fr": "Longueur du tuyau",
+      "de": "Rohrlänge"
      },
      "unit": "m",
      "default": "20",
@@ -698,7 +872,10 @@
      "symbol": "D",
      "label": {
       "es": "Diámetro",
-      "en": "Diameter"
+      "en": "Diameter",
+      "pt": "Diâmetro",
+      "fr": "Diamètre",
+      "de": "Durchmesser"
      },
      "unit": "m",
      "default": "0.05",
@@ -709,7 +886,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "2"
@@ -719,7 +899,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -732,7 +915,10 @@
    "id": "settling_velocity_stokes",
    "title": {
     "es": "Velocidad de sedimentación (Stokes)",
-    "en": "Settling velocity (Stokes)"
+    "en": "Settling velocity (Stokes)",
+    "pt": "Velocidade de sedimentação (Stokes)",
+    "fr": "Vitesse de sédimentation (Stokes)",
+    "de": "Sinkgeschwindigkeit (Stokes)"
    },
    "latex": "v=\\frac{2{r}^{2}\\left(\\rho _{s}-\\rho \\right)g}{9\\mu }",
    "expression": "2*r^2*(s-p)*g/(9*u)",
@@ -746,7 +932,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "unit": "m",
      "default": "0.00005",
@@ -757,7 +946,10 @@
      "symbol": "ρₛ",
      "label": {
       "es": "Densidad del cuerpo",
-      "en": "Body density"
+      "en": "Body density",
+      "pt": "Densidade do corpo",
+      "fr": "Masse volumique du corps",
+      "de": "Dichte des Körpers"
      },
      "unit": "kg/m³",
      "default": "2650",
@@ -768,7 +960,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -779,7 +974,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -790,7 +988,10 @@
      "symbol": "μ",
      "label": {
       "es": "Viscosidad",
-      "en": "Viscosity"
+      "en": "Viscosity",
+      "pt": "Viscosidade",
+      "fr": "Viscosité",
+      "de": "Viskosität"
      },
      "unit": "Pa·s",
      "default": "0.001",
@@ -803,7 +1004,10 @@
    "id": "drag_force",
    "title": {
     "es": "Resistencia aerodinámica",
-    "en": "Drag force"
+    "en": "Drag force",
+    "pt": "Força de arrasto",
+    "fr": "Force de traînée",
+    "de": "Strömungswiderstand"
    },
    "latex": "F=\\frac{\\rho {v}^{2}cA}{2}",
    "expression": "p*v^2*c*A/2",
@@ -817,7 +1021,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del aire",
-      "en": "Air density"
+      "en": "Air density",
+      "pt": "Densidade do ar",
+      "fr": "Masse volumique de l’air",
+      "de": "Luftdichte"
      },
      "unit": "kg/m³",
      "default": "1.225",
@@ -828,7 +1035,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "30"
@@ -838,7 +1048,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente aerodinámico",
-      "en": "Drag coefficient"
+      "en": "Drag coefficient",
+      "pt": "Coeficiente de arrasto",
+      "fr": "Coefficient de traînée",
+      "de": "Widerstandsbeiwert"
      },
      "default": "0.3",
      "range": "[0,)"
@@ -848,7 +1061,10 @@
      "symbol": "A",
      "label": {
       "es": "Área frontal",
-      "en": "Frontal area"
+      "en": "Frontal area",
+      "pt": "Área frontal",
+      "fr": "Surface frontale",
+      "de": "Stirnfläche"
      },
      "unit": "m²",
      "default": "2.2",
@@ -861,7 +1077,10 @@
    "id": "terminal_velocity",
    "title": {
     "es": "Velocidad límite de caída",
-    "en": "Terminal velocity"
+    "en": "Terminal velocity",
+    "pt": "Velocidade terminal",
+    "fr": "Vitesse limite de chute",
+    "de": "Endgeschwindigkeit im Fall"
    },
    "latex": "v=\\sqrt{\\frac{2mg}{\\rho cA}}",
    "expression": "sqrt(2*m*g/(p*c*A))",
@@ -875,7 +1094,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa",
-      "en": "Mass"
+      "en": "Mass",
+      "pt": "Massa",
+      "fr": "Masse",
+      "de": "Masse"
      },
      "unit": "kg",
      "default": "80",
@@ -886,7 +1108,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -897,7 +1122,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del aire",
-      "en": "Air density"
+      "en": "Air density",
+      "pt": "Densidade do ar",
+      "fr": "Masse volumique de l’air",
+      "de": "Luftdichte"
      },
      "unit": "kg/m³",
      "default": "1.225",
@@ -908,7 +1136,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente aerodinámico",
-      "en": "Drag coefficient"
+      "en": "Drag coefficient",
+      "pt": "Coeficiente de arrasto",
+      "fr": "Coefficient de traînée",
+      "de": "Widerstandsbeiwert"
      },
      "default": "1",
      "range": "(0,)"
@@ -918,7 +1149,10 @@
      "symbol": "A",
      "label": {
       "es": "Área frontal",
-      "en": "Frontal area"
+      "en": "Frontal area",
+      "pt": "Área frontal",
+      "fr": "Surface frontale",
+      "de": "Stirnfläche"
      },
      "unit": "m²",
      "default": "0.7",
@@ -931,7 +1165,10 @@
    "id": "lift_force",
    "title": {
     "es": "Fuerza de sustentación",
-    "en": "Lift force"
+    "en": "Lift force",
+    "pt": "Força de sustentação",
+    "fr": "Force de portance",
+    "de": "Auftriebskraft am Flügel"
    },
    "latex": "L=\\frac{\\rho {v}^{2}cA}{2}",
    "expression": "p*v^2*c*A/2",
@@ -945,7 +1182,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del aire",
-      "en": "Air density"
+      "en": "Air density",
+      "pt": "Densidade do ar",
+      "fr": "Masse volumique de l’air",
+      "de": "Luftdichte"
      },
      "unit": "kg/m³",
      "default": "1.225",
@@ -956,7 +1196,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "60"
@@ -966,7 +1209,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente de sustentación",
-      "en": "Lift coefficient"
+      "en": "Lift coefficient",
+      "pt": "Coeficiente de sustentação",
+      "fr": "Coefficient de portance",
+      "de": "Auftriebsbeiwert"
      },
      "default": "0.5"
     },
@@ -975,7 +1221,10 @@
      "symbol": "A",
      "label": {
       "es": "Superficie del ala",
-      "en": "Wing area"
+      "en": "Wing area",
+      "pt": "Área da asa",
+      "fr": "Surface de l’aile",
+      "de": "Flügelfläche"
      },
      "unit": "m²",
      "default": "16",
@@ -988,7 +1237,10 @@
    "id": "capillary_rise_jurin",
    "title": {
     "es": "Ascenso capilar (Jurin)",
-    "en": "Capillary rise (Jurin)"
+    "en": "Capillary rise (Jurin)",
+    "pt": "Ascensão capilar (Jurin)",
+    "fr": "Ascension capillaire (Jurin)",
+    "de": "Kapillaranstieg (Jurin)"
    },
    "latex": "h=\\frac{2\\gamma \\,\\cos\\left(\\theta \\right)}{\\rho gr}",
    "expression": "2*y*cos(t*pi/180)/(p*g*r)",
@@ -1002,7 +1254,10 @@
      "symbol": "γ",
      "label": {
       "es": "Tensión superficial",
-      "en": "Surface tension"
+      "en": "Surface tension",
+      "pt": "Tensão superficial",
+      "fr": "Tension superficielle",
+      "de": "Oberflächenspannung"
      },
      "unit": "N/m",
      "default": "0.0728",
@@ -1013,7 +1268,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo de contacto",
-      "en": "Contact angle"
+      "en": "Contact angle",
+      "pt": "Ângulo de contacto",
+      "fr": "Angle de contact",
+      "de": "Kontaktwinkel"
      },
      "unit": "°",
      "default": "0",
@@ -1024,7 +1282,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -1035,7 +1296,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -1046,7 +1310,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "unit": "m",
      "default": "0.001",
@@ -1058,7 +1325,10 @@
    "id": "pressure_inside_a_drop_laplace",
    "title": {
     "es": "Presión dentro de una gota (Laplace)",
-    "en": "Pressure inside a drop (Laplace)"
+    "en": "Pressure inside a drop (Laplace)",
+    "pt": "Pressão dentro de uma gota (Laplace)",
+    "fr": "Pression dans une goutte (Laplace)",
+    "de": "Druck in einem Tropfen (Laplace)"
    },
    "latex": "\\Delta  p=\\frac{2\\gamma }{r}",
    "expression": "2*y/r",
@@ -1072,7 +1342,10 @@
      "symbol": "γ",
      "label": {
       "es": "Tensión superficial",
-      "en": "Surface tension"
+      "en": "Surface tension",
+      "pt": "Tensão superficial",
+      "fr": "Tension superficielle",
+      "de": "Oberflächenspannung"
      },
      "unit": "N/m",
      "default": "0.0728",
@@ -1083,7 +1356,10 @@
      "symbol": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "unit": "m",
      "default": "0.001",
@@ -1095,7 +1371,10 @@
    "id": "pump_power",
    "title": {
     "es": "Potencia de una bomba",
-    "en": "Pump power"
+    "en": "Pump power",
+    "pt": "Potência de uma bomba",
+    "fr": "Puissance d’une pompe",
+    "de": "Leistung einer Pumpe"
    },
    "latex": "P=\\frac{100\\rho gQh}{\\eta }",
    "expression": "100*p*g*Q*h/n",
@@ -1109,7 +1388,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del fluido",
-      "en": "Fluid density"
+      "en": "Fluid density",
+      "pt": "Densidade do fluido",
+      "fr": "Masse volumique du fluide",
+      "de": "Dichte der Flüssigkeit"
      },
      "unit": "kg/m³",
      "default": "1000",
@@ -1120,7 +1402,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -1131,7 +1416,10 @@
      "symbol": "Q",
      "label": {
       "es": "Caudal",
-      "en": "Flow rate"
+      "en": "Flow rate",
+      "pt": "Caudal",
+      "fr": "Débit",
+      "de": "Volumenstrom"
      },
      "unit": "m³/s",
      "default": "0.005",
@@ -1142,7 +1430,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura de elevación",
-      "en": "Pumping head"
+      "en": "Pumping head",
+      "pt": "Altura de elevação",
+      "fr": "Hauteur de refoulement",
+      "de": "Förderhöhe"
      },
      "unit": "m",
      "default": "10",
@@ -1153,7 +1444,10 @@
      "symbol": "η",
      "label": {
       "es": "Rendimiento",
-      "en": "Efficiency"
+      "en": "Efficiency",
+      "pt": "Rendimento",
+      "fr": "Rendement",
+      "de": "Wirkungsgrad"
      },
      "unit": "%",
      "default": "70",
@@ -1166,7 +1460,10 @@
    "id": "mach_number",
    "title": {
     "es": "Número de Mach",
-    "en": "Mach number"
+    "en": "Mach number",
+    "pt": "Número de Mach",
+    "fr": "Nombre de Mach",
+    "de": "Mach-Zahl"
    },
    "latex": "M=\\frac{v}{a}",
    "expression": "v/a",
@@ -1180,7 +1477,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "680"
@@ -1190,7 +1490,10 @@
      "symbol": "a",
      "label": {
       "es": "Velocidad del sonido",
-      "en": "Speed of sound"
+      "en": "Speed of sound",
+      "pt": "Velocidade do som",
+      "fr": "Vitesse du son",
+      "de": "Schallgeschwindigkeit"
      },
      "unit": "m/s",
      "default": "340",
@@ -1203,7 +1506,10 @@
    "id": "atmospheric_pressure_at_altitude",
    "title": {
     "es": "Presión atmosférica según la altitud",
-    "en": "Atmospheric pressure at altitude"
+    "en": "Atmospheric pressure at altitude",
+    "pt": "Pressão atmosférica em altitude",
+    "fr": "Pression atmosphérique en altitude",
+    "de": "Luftdruck in der Höhe"
    },
    "latex": "p=p_{0}{e}^{\\frac{-0.0289644gh}{RT}}",
    "expression": "p0*exp(-0.0289644*g*h/(8.314462618*T))",
@@ -1217,7 +1523,10 @@
      "symbol": "p₀",
      "label": {
       "es": "Presión a nivel del mar",
-      "en": "Sea-level pressure"
+      "en": "Sea-level pressure",
+      "pt": "Pressão ao nível do mar",
+      "fr": "Pression au niveau de la mer",
+      "de": "Druck auf Meereshöhe"
      },
      "unit": "Pa",
      "default": "101325",
@@ -1228,7 +1537,10 @@
      "symbol": "g",
      "label": {
       "es": "Gravedad",
-      "en": "Gravity"
+      "en": "Gravity",
+      "pt": "Gravidade",
+      "fr": "Pesanteur",
+      "de": "Schwerebeschleunigung"
      },
      "unit": "m/s²",
      "default": "9.81",
@@ -1239,7 +1551,10 @@
      "symbol": "h",
      "label": {
       "es": "Altitud",
-      "en": "Altitude"
+      "en": "Altitude",
+      "pt": "Altitude",
+      "fr": "Altitude",
+      "de": "Höhe über dem Meer"
      },
      "unit": "m",
      "default": "2000"
@@ -1249,7 +1564,10 @@
      "symbol": "T",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "unit": "K",
      "default": "288",
@@ -1259,7 +1577,10 @@
    "keywords": "barométrica montaña",
    "note": {
     "es": "R: constante de los gases, 8,3145 J/(mol·K).",
-    "en": "R: gas constant, 8.3145 J/(mol·K)."
+    "en": "R: gas constant, 8.3145 J/(mol·K).",
+    "pt": "R: constante dos gases, 8,3145 J/(mol·K).",
+    "fr": "R : constante des gaz parfaits, 8,3145 J/(mol·K).",
+    "de": "R: Gaskonstante, 8,3145 J/(mol·K)."
    }
   }
  ]

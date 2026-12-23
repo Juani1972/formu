@@ -5,7 +5,10 @@
   "icon": "bar_chart",
   "title": {
    "es": "Estadística",
-   "en": "Statistics"
+   "en": "Statistics",
+   "pt": "Estatística",
+   "fr": "Statistiques",
+   "de": "Statistik"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "z_score",
    "title": {
     "es": "Puntuación típica",
-    "en": "Standard score"
+    "en": "Standard score",
+    "pt": "Pontuação padronizada",
+    "fr": "Cote z (centrée réduite)",
+    "de": "Standardisierter Wert (z)"
    },
    "latex": "z=\\frac{x-\\mu}{\\sigma}",
    "expression": "(x-m)/s",
@@ -27,7 +33,10 @@
      "symbol": "x",
      "label": {
       "es": "Valor",
-      "en": "Value"
+      "en": "Value",
+      "pt": "Valor",
+      "fr": "Valeur",
+      "de": "Wert"
      },
      "default": "130"
     },
@@ -36,7 +45,10 @@
      "symbol": "μ",
      "label": {
       "es": "Media μ",
-      "en": "Mean μ"
+      "en": "Mean μ",
+      "pt": "Média μ",
+      "fr": "Moyenne μ",
+      "de": "Mittelwert μ"
      },
      "default": "100"
     },
@@ -45,7 +57,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica σ",
-      "en": "Standard deviation σ"
+      "en": "Standard deviation σ",
+      "pt": "Desvio padrão σ",
+      "fr": "Écart type σ",
+      "de": "Standardabweichung σ"
      },
      "default": "15",
      "range": "(0,)"
@@ -57,7 +72,10 @@
    "id": "normal_density",
    "title": {
     "es": "Densidad de la normal",
-    "en": "Normal density"
+    "en": "Normal density",
+    "pt": "Densidade normal",
+    "fr": "Densité normale",
+    "de": "Normalverteilungsdichte"
    },
    "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}}",
    "expression": "e^(-(x-m)^2/(2*s^2))/(s*sqrt(2*pi))",
@@ -71,7 +89,10 @@
      "symbol": "x",
      "label": {
       "es": "Valor",
-      "en": "Value"
+      "en": "Value",
+      "pt": "Valor",
+      "fr": "Valeur",
+      "de": "Wert"
      },
      "default": "0"
     },
@@ -80,7 +101,10 @@
      "symbol": "μ",
      "label": {
       "es": "Media μ",
-      "en": "Mean μ"
+      "en": "Mean μ",
+      "pt": "Média μ",
+      "fr": "Moyenne μ",
+      "de": "Mittelwert μ"
      },
      "default": "0"
     },
@@ -89,7 +113,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica σ",
-      "en": "Standard deviation σ"
+      "en": "Standard deviation σ",
+      "pt": "Desvio padrão σ",
+      "fr": "Écart type σ",
+      "de": "Standardabweichung σ"
      },
      "default": "1",
      "range": "(0,)"
@@ -101,7 +128,10 @@
    "id": "binomial",
    "title": {
     "es": "Probabilidad binomial",
-    "en": "Binomial probability"
+    "en": "Binomial probability",
+    "pt": "Probabilidade binomial",
+    "fr": "Probabilité binomiale",
+    "de": "Binomialwahrscheinlichkeit"
    },
    "latex": "P=\\binom{n}{k}p^{k}(1-p)^{n-k}",
    "expression": "n!/(k!*(n-k)!)*p^k*(1-p)^(n-k)",
@@ -115,7 +145,10 @@
      "symbol": "n",
      "label": {
       "es": "Intentos n",
-      "en": "Trials n"
+      "en": "Trials n",
+      "pt": "Tentativas n",
+      "fr": "Essais n",
+      "de": "Versuche n"
      },
      "default": "10",
      "range": "[0,)",
@@ -126,7 +159,10 @@
      "symbol": "k",
      "label": {
       "es": "Aciertos k",
-      "en": "Successes k"
+      "en": "Successes k",
+      "pt": "Sucessos k",
+      "fr": "Succès k",
+      "de": "Erfolge k"
      },
      "default": "3",
      "range": "[0,)",
@@ -137,7 +173,10 @@
      "symbol": "p",
      "label": {
       "es": "Probabilidad p",
-      "en": "Probability p"
+      "en": "Probability p",
+      "pt": "Probabilidade p",
+      "fr": "Probabilité p",
+      "de": "Wahrscheinlichkeit p"
      },
      "default": "0.5",
      "range": "[0,1]"
@@ -155,7 +194,10 @@
    "id": "margin_error",
    "title": {
     "es": "Margen de error de una encuesta (95 %)",
-    "en": "Survey margin of error (95%)"
+    "en": "Survey margin of error (95%)",
+    "pt": "Margem de erro de uma sondagem (95%)",
+    "fr": "Marge d’erreur d’un sondage (95%)",
+    "de": "Fehlerspanne einer Umfrage (95%)"
    },
    "latex": "E=1{,}96\\sqrt{\\frac{p(1-p)}{n}}\\cdot 100",
    "expression": "1.96*sqrt(p*(1-p)/n)*100",
@@ -169,7 +211,10 @@
      "symbol": "p",
      "label": {
       "es": "Proporción p",
-      "en": "Proportion p"
+      "en": "Proportion p",
+      "pt": "Proporção p",
+      "fr": "Proportion p",
+      "de": "Anteil p"
      },
      "default": "0.5",
      "range": "[0,1]"
@@ -179,7 +224,10 @@
      "symbol": "n",
      "label": {
       "es": "Tamaño de la muestra",
-      "en": "Sample size"
+      "en": "Sample size",
+      "pt": "Tamanho da amostra",
+      "fr": "Taille de l’échantillon",
+      "de": "Stichprobengröße"
      },
      "default": "1000",
      "range": "[1,)",
@@ -192,7 +240,10 @@
    "id": "mean_of_five_values",
    "title": {
     "es": "Media de cinco valores",
-    "en": "Mean of five values"
+    "en": "Mean of five values",
+    "pt": "Média de cinco valores",
+    "fr": "Moyenne de cinq valeurs",
+    "de": "Mittelwert von fünf Werten"
    },
    "latex": "\\bar{x}=\\frac{x_{1}+x_{2}+x_{3}+x_{4}+x_{5}}{5}",
    "expression": "(a+b+c+d+f)/5",
@@ -206,7 +257,10 @@
      "symbol": "x₁",
      "label": {
       "es": "Valor 1",
-      "en": "Value 1"
+      "en": "Value 1",
+      "pt": "Valor 1",
+      "fr": "Valeur 1",
+      "de": "Wert 1"
      },
      "default": "4"
     },
@@ -215,7 +269,10 @@
      "symbol": "x₂",
      "label": {
       "es": "Valor 2",
-      "en": "Value 2"
+      "en": "Value 2",
+      "pt": "Valor 2",
+      "fr": "Valeur 2",
+      "de": "Wert 2"
      },
      "default": "7"
     },
@@ -224,7 +281,10 @@
      "symbol": "x₃",
      "label": {
       "es": "Valor 3",
-      "en": "Value 3"
+      "en": "Value 3",
+      "pt": "Valor 3",
+      "fr": "Valeur 3",
+      "de": "Wert 3"
      },
      "default": "9"
     },
@@ -233,7 +293,10 @@
      "symbol": "x₄",
      "label": {
       "es": "Valor 4",
-      "en": "Value 4"
+      "en": "Value 4",
+      "pt": "Valor 4",
+      "fr": "Valeur 4",
+      "de": "Wert 4"
      },
      "default": "5"
     },
@@ -242,7 +305,10 @@
      "symbol": "x₅",
      "label": {
       "es": "Valor 5",
-      "en": "Value 5"
+      "en": "Value 5",
+      "pt": "Valor 5",
+      "fr": "Valeur 5",
+      "de": "Wert 5"
      },
      "default": "10"
     }
@@ -253,7 +319,10 @@
    "id": "weighted_mean",
    "title": {
     "es": "Media ponderada",
-    "en": "Weighted mean"
+    "en": "Weighted mean",
+    "pt": "Média ponderada",
+    "fr": "Moyenne pondérée",
+    "de": "Gewichteter Mittelwert"
    },
    "latex": "\\bar{x}=\\frac{x_{1}w_{1}+x_{2}w_{2}+x_{3}w_{3}}{w_{1}+w_{2}+w_{3}}",
    "expression": "(a*p1+b*p2+c*p3)/(p1+p2+p3)",
@@ -267,7 +336,10 @@
      "symbol": "x₁",
      "label": {
       "es": "Valor 1",
-      "en": "Value 1"
+      "en": "Value 1",
+      "pt": "Valor 1",
+      "fr": "Valeur 1",
+      "de": "Wert 1"
      },
      "default": "4"
     },
@@ -276,7 +348,10 @@
      "symbol": "w₁",
      "label": {
       "es": "Peso 1",
-      "en": "Weight 1"
+      "en": "Weight 1",
+      "pt": "Peso 1",
+      "fr": "Poids 1",
+      "de": "Gewicht 1"
      },
      "default": "30",
      "range": "[0,)"
@@ -286,7 +361,10 @@
      "symbol": "x₂",
      "label": {
       "es": "Valor 2",
-      "en": "Value 2"
+      "en": "Value 2",
+      "pt": "Valor 2",
+      "fr": "Valeur 2",
+      "de": "Wert 2"
      },
      "default": "7"
     },
@@ -295,7 +373,10 @@
      "symbol": "w₂",
      "label": {
       "es": "Peso 2",
-      "en": "Weight 2"
+      "en": "Weight 2",
+      "pt": "Peso 2",
+      "fr": "Poids 2",
+      "de": "Gewicht 2"
      },
      "default": "30",
      "range": "[0,)"
@@ -305,7 +386,10 @@
      "symbol": "x₃",
      "label": {
       "es": "Valor 3",
-      "en": "Value 3"
+      "en": "Value 3",
+      "pt": "Valor 3",
+      "fr": "Valeur 3",
+      "de": "Wert 3"
      },
      "default": "9"
     },
@@ -314,7 +398,10 @@
      "symbol": "w₃",
      "label": {
       "es": "Peso 3",
-      "en": "Weight 3"
+      "en": "Weight 3",
+      "pt": "Peso 3",
+      "fr": "Poids 3",
+      "de": "Gewicht 3"
      },
      "default": "40",
      "range": "[0,)"
@@ -326,7 +413,10 @@
    "id": "standard_deviation_of_five_values",
    "title": {
     "es": "Desviación típica de cinco valores",
-    "en": "Standard deviation of five values"
+    "en": "Standard deviation of five values",
+    "pt": "Desvio padrão de cinco valores",
+    "fr": "Écart type de cinq valeurs",
+    "de": "Standardabweichung von fünf Werten"
    },
    "latex": "\\sigma=\\sqrt{\\frac{{x_{1}}^{2}+{x_{2}}^{2}+{x_{3}}^{2}+{x_{4}}^{2}+{x_{5}}^{2}}{5}-\\left(\\frac{x_{1}+x_{2}+x_{3}+x_{4}+x_{5}}{5}\\right)^{2}}",
    "expression": "sqrt((a^2+b^2+c^2+d^2+f^2)/5-((a+b+c+d+f)/5)^2)",
@@ -340,7 +430,10 @@
      "symbol": "x₁",
      "label": {
       "es": "Valor 1",
-      "en": "Value 1"
+      "en": "Value 1",
+      "pt": "Valor 1",
+      "fr": "Valeur 1",
+      "de": "Wert 1"
      },
      "default": "4"
     },
@@ -349,7 +442,10 @@
      "symbol": "x₂",
      "label": {
       "es": "Valor 2",
-      "en": "Value 2"
+      "en": "Value 2",
+      "pt": "Valor 2",
+      "fr": "Valeur 2",
+      "de": "Wert 2"
      },
      "default": "7"
     },
@@ -358,7 +454,10 @@
      "symbol": "x₃",
      "label": {
       "es": "Valor 3",
-      "en": "Value 3"
+      "en": "Value 3",
+      "pt": "Valor 3",
+      "fr": "Valeur 3",
+      "de": "Wert 3"
      },
      "default": "9"
     },
@@ -367,7 +466,10 @@
      "symbol": "x₄",
      "label": {
       "es": "Valor 4",
-      "en": "Value 4"
+      "en": "Value 4",
+      "pt": "Valor 4",
+      "fr": "Valeur 4",
+      "de": "Wert 4"
      },
      "default": "5"
     },
@@ -376,7 +478,10 @@
      "symbol": "x₅",
      "label": {
       "es": "Valor 5",
-      "en": "Value 5"
+      "en": "Value 5",
+      "pt": "Valor 5",
+      "fr": "Valeur 5",
+      "de": "Wert 5"
      },
      "default": "10"
     }
@@ -387,7 +492,10 @@
    "id": "coefficient_of_variation",
    "title": {
     "es": "Coeficiente de variación",
-    "en": "Coefficient of variation"
+    "en": "Coefficient of variation",
+    "pt": "Coeficiente de variação",
+    "fr": "Coefficient de variation",
+    "de": "Variationskoeffizient"
    },
    "latex": "\\mathrm{CV}=\\frac{100\\sigma }{\\bar{x}}",
    "expression": "100*s/m",
@@ -401,7 +509,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica",
-      "en": "Standard deviation"
+      "en": "Standard deviation",
+      "pt": "Desvio padrão",
+      "fr": "Écart type",
+      "de": "Standardabweichung"
      },
      "default": "15",
      "range": "[0,)"
@@ -411,7 +522,10 @@
      "symbol": "x̄",
      "label": {
       "es": "Media",
-      "en": "Mean"
+      "en": "Mean",
+      "pt": "Média",
+      "fr": "Moyenne",
+      "de": "Mittelwert"
      },
      "default": "100"
     }
@@ -421,7 +535,10 @@
    "id": "range",
    "title": {
     "es": "Rango de los datos",
-    "en": "Range"
+    "en": "Range",
+    "pt": "Amplitude",
+    "fr": "Étendue",
+    "de": "Spannweite"
    },
    "latex": "R=M-L",
    "expression": "M-L",
@@ -435,7 +552,10 @@
      "symbol": "M",
      "label": {
       "es": "Máximo",
-      "en": "Maximum"
+      "en": "Maximum",
+      "pt": "Máximo",
+      "fr": "Maximum",
+      "de": "Maximum"
      },
      "default": "60"
     },
@@ -444,7 +564,10 @@
      "symbol": "L",
      "label": {
       "es": "Mínimo",
-      "en": "Minimum"
+      "en": "Minimum",
+      "pt": "Mínimo",
+      "fr": "Minimum",
+      "de": "Minimum"
      },
      "default": "12"
     }
@@ -461,7 +584,10 @@
    "id": "interquartile_range",
    "title": {
     "es": "Rango intercuartílico",
-    "en": "Interquartile range"
+    "en": "Interquartile range",
+    "pt": "Amplitude interquartil",
+    "fr": "Écart interquartile",
+    "de": "Interquartilsabstand"
    },
    "latex": "\\mathrm{IQR}=Q_{3}-Q_{1}",
    "expression": "q3-q1",
@@ -475,7 +601,10 @@
      "symbol": "Q₁",
      "label": {
       "es": "Primer cuartil",
-      "en": "First quartile"
+      "en": "First quartile",
+      "pt": "Primeiro quartil",
+      "fr": "Premier quartile",
+      "de": "Erstes Quartil"
      },
      "default": "20"
     },
@@ -484,7 +613,10 @@
      "symbol": "Q₃",
      "label": {
       "es": "Tercer cuartil",
-      "en": "Third quartile"
+      "en": "Third quartile",
+      "pt": "Terceiro quartil",
+      "fr": "Troisième quartile",
+      "de": "Drittes Quartil"
      },
      "default": "35"
     }
@@ -500,7 +632,10 @@
    "id": "upper_outlier_limit",
    "title": {
     "es": "Límite superior de valores atípicos",
-    "en": "Upper outlier limit"
+    "en": "Upper outlier limit",
+    "pt": "Limite superior de valores atípicos",
+    "fr": "Limite supérieure des valeurs aberrantes",
+    "de": "Obere Ausreißergrenze"
    },
    "latex": "L=Q_{3}+1.5\\left(Q_{3}-Q_{1}\\right)",
    "expression": "q3+1.5*(q3-q1)",
@@ -514,7 +649,10 @@
      "symbol": "Q₁",
      "label": {
       "es": "Primer cuartil",
-      "en": "First quartile"
+      "en": "First quartile",
+      "pt": "Primeiro quartil",
+      "fr": "Premier quartile",
+      "de": "Erstes Quartil"
      },
      "default": "20"
     },
@@ -523,7 +661,10 @@
      "symbol": "Q₃",
      "label": {
       "es": "Tercer cuartil",
-      "en": "Third quartile"
+      "en": "Third quartile",
+      "pt": "Terceiro quartil",
+      "fr": "Troisième quartile",
+      "de": "Drittes Quartil"
      },
      "default": "35"
     }
@@ -540,7 +681,10 @@
    "id": "lower_outlier_limit",
    "title": {
     "es": "Límite inferior de valores atípicos",
-    "en": "Lower outlier limit"
+    "en": "Lower outlier limit",
+    "pt": "Limite inferior de valores atípicos",
+    "fr": "Limite inférieure des valeurs aberrantes",
+    "de": "Untere Ausreißergrenze"
    },
    "latex": "L=Q_{1}-1.5\\left(Q_{3}-Q_{1}\\right)",
    "expression": "q1-1.5*(q3-q1)",
@@ -554,7 +698,10 @@
      "symbol": "Q₁",
      "label": {
       "es": "Primer cuartil",
-      "en": "First quartile"
+      "en": "First quartile",
+      "pt": "Primeiro quartil",
+      "fr": "Premier quartile",
+      "de": "Erstes Quartil"
      },
      "default": "20"
     },
@@ -563,7 +710,10 @@
      "symbol": "Q₃",
      "label": {
       "es": "Tercer cuartil",
-      "en": "Third quartile"
+      "en": "Third quartile",
+      "pt": "Terceiro quartil",
+      "fr": "Troisième quartile",
+      "de": "Drittes Quartil"
      },
      "default": "35"
     }
@@ -580,7 +730,10 @@
    "id": "standard_error_of_the_mean",
    "title": {
     "es": "Error estándar de la media",
-    "en": "Standard error of the mean"
+    "en": "Standard error of the mean",
+    "pt": "Erro padrão da média",
+    "fr": "Erreur type de la moyenne",
+    "de": "Standardfehler des Mittelwerts"
    },
    "latex": "\\mathrm{SE}=\\frac{\\sigma }{\\sqrt{n}}",
    "expression": "s/sqrt(n)",
@@ -594,7 +747,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica",
-      "en": "Standard deviation"
+      "en": "Standard deviation",
+      "pt": "Desvio padrão",
+      "fr": "Écart type",
+      "de": "Standardabweichung"
      },
      "default": "15",
      "range": "[0,)"
@@ -604,7 +760,10 @@
      "symbol": "n",
      "label": {
       "es": "Tamaño de la muestra",
-      "en": "Sample size"
+      "en": "Sample size",
+      "pt": "Tamanho da amostra",
+      "fr": "Taille de l’échantillon",
+      "de": "Stichprobengröße"
      },
      "default": "100",
      "range": "[1,)",
@@ -616,7 +775,10 @@
    "id": "confidence_interval_upper_limit",
    "title": {
     "es": "Intervalo de confianza (límite superior)",
-    "en": "Confidence interval (upper limit)"
+    "en": "Confidence interval (upper limit)",
+    "pt": "Intervalo de confiança (limite superior)",
+    "fr": "Intervalle de confiance (borne supérieure)",
+    "de": "Konfidenzintervall (obere Grenze)"
    },
    "latex": "L=\\bar{x}+\\frac{z\\sigma }{\\sqrt{n}}",
    "expression": "m+z*s/sqrt(n)",
@@ -630,7 +792,10 @@
      "symbol": "x̄",
      "label": {
       "es": "Media",
-      "en": "Mean"
+      "en": "Mean",
+      "pt": "Média",
+      "fr": "Moyenne",
+      "de": "Mittelwert"
      },
      "default": "100"
     },
@@ -639,7 +804,10 @@
      "symbol": "z",
      "label": {
       "es": "Valor z",
-      "en": "z value"
+      "en": "z value",
+      "pt": "Valor z",
+      "fr": "Valeur z",
+      "de": "z-Wert"
      },
      "default": "1.96"
     },
@@ -648,7 +816,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica",
-      "en": "Standard deviation"
+      "en": "Standard deviation",
+      "pt": "Desvio padrão",
+      "fr": "Écart type",
+      "de": "Standardabweichung"
      },
      "default": "15",
      "range": "[0,)"
@@ -658,7 +829,10 @@
      "symbol": "n",
      "label": {
       "es": "Tamaño de la muestra",
-      "en": "Sample size"
+      "en": "Sample size",
+      "pt": "Tamanho da amostra",
+      "fr": "Taille de l’échantillon",
+      "de": "Stichprobengröße"
      },
      "default": "100",
      "range": "[1,)",
@@ -670,7 +844,10 @@
    "id": "confidence_interval_lower_limit",
    "title": {
     "es": "Intervalo de confianza (límite inferior)",
-    "en": "Confidence interval (lower limit)"
+    "en": "Confidence interval (lower limit)",
+    "pt": "Intervalo de confiança (limite inferior)",
+    "fr": "Intervalle de confiance (borne inférieure)",
+    "de": "Konfidenzintervall (untere Grenze)"
    },
    "latex": "L=\\bar{x}-\\frac{z\\sigma }{\\sqrt{n}}",
    "expression": "m-z*s/sqrt(n)",
@@ -684,7 +861,10 @@
      "symbol": "x̄",
      "label": {
       "es": "Media",
-      "en": "Mean"
+      "en": "Mean",
+      "pt": "Média",
+      "fr": "Moyenne",
+      "de": "Mittelwert"
      },
      "default": "100"
     },
@@ -693,7 +873,10 @@
      "symbol": "z",
      "label": {
       "es": "Valor z",
-      "en": "z value"
+      "en": "z value",
+      "pt": "Valor z",
+      "fr": "Valeur z",
+      "de": "z-Wert"
      },
      "default": "1.96"
     },
@@ -702,7 +885,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica",
-      "en": "Standard deviation"
+      "en": "Standard deviation",
+      "pt": "Desvio padrão",
+      "fr": "Écart type",
+      "de": "Standardabweichung"
      },
      "default": "15",
      "range": "[0,)"
@@ -712,7 +898,10 @@
      "symbol": "n",
      "label": {
       "es": "Tamaño de la muestra",
-      "en": "Sample size"
+      "en": "Sample size",
+      "pt": "Tamanho da amostra",
+      "fr": "Taille de l’échantillon",
+      "de": "Stichprobengröße"
      },
      "default": "100",
      "range": "[1,)",
@@ -724,7 +913,10 @@
    "id": "sample_size_for_a_survey",
    "title": {
     "es": "Tamaño de muestra para una encuesta",
-    "en": "Sample size for a survey"
+    "en": "Sample size for a survey",
+    "pt": "Tamanho da amostra para uma sondagem",
+    "fr": "Taille d’échantillon pour un sondage",
+    "de": "Stichprobengröße für eine Umfrage"
    },
    "latex": "n=\\frac{{z}^{2}p\\left(1-p\\right)}{\\left(\\frac{E}{100}\\right)^{2}}",
    "expression": "z^2*p*(1-p)/(j1/100)^2",
@@ -738,7 +930,10 @@
      "symbol": "z",
      "label": {
       "es": "Valor z",
-      "en": "z value"
+      "en": "z value",
+      "pt": "Valor z",
+      "fr": "Valeur z",
+      "de": "z-Wert"
      },
      "default": "1.96"
     },
@@ -747,7 +942,10 @@
      "symbol": "p",
      "label": {
       "es": "Proporción p",
-      "en": "Proportion p"
+      "en": "Proportion p",
+      "pt": "Proporção p",
+      "fr": "Proportion p",
+      "de": "Anteil p"
      },
      "default": "0.5",
      "range": "[0,1]"
@@ -757,7 +955,10 @@
      "symbol": "E",
      "label": {
       "es": "Margen de error",
-      "en": "Margin of error"
+      "en": "Margin of error",
+      "pt": "Margem de erro",
+      "fr": "Marge d’erreur",
+      "de": "Fehlerspanne"
      },
      "unit": "%",
      "default": "3",
@@ -770,7 +971,10 @@
    "id": "one_sample_t_statistic",
    "title": {
     "es": "Estadístico t de una muestra",
-    "en": "One-sample t statistic"
+    "en": "One-sample t statistic",
+    "pt": "Estatística t de uma amostra",
+    "fr": "Statistique t d’un échantillon",
+    "de": "t-Statistik für eine Stichprobe"
    },
    "latex": "t=\\frac{\\bar{x}-\\mu _{0}}{\\frac{\\sigma }{\\sqrt{n}}}",
    "expression": "(m-m0)/(s/sqrt(n))",
@@ -784,7 +988,10 @@
      "symbol": "x̄",
      "label": {
       "es": "Media",
-      "en": "Mean"
+      "en": "Mean",
+      "pt": "Média",
+      "fr": "Moyenne",
+      "de": "Mittelwert"
      },
      "default": "100"
     },
@@ -793,7 +1000,10 @@
      "symbol": "μ₀",
      "label": {
       "es": "Media supuesta",
-      "en": "Hypothesized mean"
+      "en": "Hypothesized mean",
+      "pt": "Média da hipótese",
+      "fr": "Moyenne de l’hypothèse",
+      "de": "Angenommener Mittelwert"
      },
      "default": "97"
     },
@@ -802,7 +1012,10 @@
      "symbol": "σ",
      "label": {
       "es": "Desviación típica",
-      "en": "Standard deviation"
+      "en": "Standard deviation",
+      "pt": "Desvio padrão",
+      "fr": "Écart type",
+      "de": "Standardabweichung"
      },
      "default": "15",
      "range": "(0,)"
@@ -812,7 +1025,10 @@
      "symbol": "n",
      "label": {
       "es": "Tamaño de la muestra",
-      "en": "Sample size"
+      "en": "Sample size",
+      "pt": "Tamanho da amostra",
+      "fr": "Taille de l’échantillon",
+      "de": "Stichprobengröße"
      },
      "default": "100",
      "range": "[1,)",
@@ -825,7 +1041,10 @@
    "id": "correlation_from_covariance_pearson",
    "title": {
     "es": "Covarianza a correlación (Pearson)",
-    "en": "Correlation from covariance (Pearson)"
+    "en": "Correlation from covariance (Pearson)",
+    "pt": "Correlação a partir da covariância (Pearson)",
+    "fr": "Corrélation à partir de la covariance (Pearson)",
+    "de": "Korrelation aus der Kovarianz (Pearson)"
    },
    "latex": "r=\\frac{v}{\\sigma _{x}\\sigma _{y}}",
    "expression": "v/(s1*s2)",
@@ -839,7 +1058,10 @@
      "symbol": "v",
      "label": {
       "es": "Covarianza",
-      "en": "Covariance"
+      "en": "Covariance",
+      "pt": "Covariância",
+      "fr": "Covariance",
+      "de": "Kovarianz"
      },
      "default": "12"
     },
@@ -848,7 +1070,10 @@
      "symbol": "σₓ",
      "label": {
       "es": "Desviación típica de x",
-      "en": "Standard deviation of x"
+      "en": "Standard deviation of x",
+      "pt": "Desvio padrão de x",
+      "fr": "Écart type de x",
+      "de": "Standardabweichung von x"
      },
      "default": "4",
      "range": "(0,)"
@@ -858,7 +1083,10 @@
      "symbol": "σᵧ",
      "label": {
       "es": "Desviación típica de y",
-      "en": "Standard deviation of y"
+      "en": "Standard deviation of y",
+      "pt": "Desvio padrão de y",
+      "fr": "Écart type de y",
+      "de": "Standardabweichung von y"
      },
      "default": "5",
      "range": "(0,)"
@@ -869,7 +1097,10 @@
    "id": "slope_of_the_regression_line",
    "title": {
     "es": "Pendiente de la recta de regresión",
-    "en": "Slope of the regression line"
+    "en": "Slope of the regression line",
+    "pt": "Declive da reta de regressão",
+    "fr": "Pente de la droite de régression",
+    "de": "Steigung der Regressionsgeraden"
    },
    "latex": "b=\\frac{r\\sigma _{y}}{\\sigma _{x}}",
    "expression": "r*s2/s1",
@@ -883,7 +1114,10 @@
      "symbol": "r",
      "label": {
       "es": "Correlación",
-      "en": "Correlation"
+      "en": "Correlation",
+      "pt": "Correlação",
+      "fr": "Corrélation",
+      "de": "Korrelation"
      },
      "default": "0.6",
      "range": "[-1,1]"
@@ -893,7 +1127,10 @@
      "symbol": "σₓ",
      "label": {
       "es": "Desviación típica de x",
-      "en": "Standard deviation of x"
+      "en": "Standard deviation of x",
+      "pt": "Desvio padrão de x",
+      "fr": "Écart type de x",
+      "de": "Standardabweichung von x"
      },
      "default": "4",
      "range": "(0,)"
@@ -903,7 +1140,10 @@
      "symbol": "σᵧ",
      "label": {
       "es": "Desviación típica de y",
-      "en": "Standard deviation of y"
+      "en": "Standard deviation of y",
+      "pt": "Desvio padrão de y",
+      "fr": "Écart type de y",
+      "de": "Standardabweichung von y"
      },
      "default": "5",
      "range": "[0,)"
@@ -915,7 +1155,10 @@
    "id": "intercept_of_the_regression_line",
    "title": {
     "es": "Ordenada de la recta de regresión",
-    "en": "Intercept of the regression line"
+    "en": "Intercept of the regression line",
+    "pt": "Ordenada na origem da reta de regressão",
+    "fr": "Ordonnée à l’origine de la droite de régression",
+    "de": "Achsenabschnitt der Regressionsgeraden"
    },
    "latex": "a=\\bar{y}-\\frac{r\\sigma _{y}\\bar{x}}{\\sigma _{x}}",
    "expression": "m2-r*s2*m1/s1",
@@ -929,7 +1172,10 @@
      "symbol": "ȳ",
      "label": {
       "es": "Media de y",
-      "en": "Mean of y"
+      "en": "Mean of y",
+      "pt": "Média de y",
+      "fr": "Moyenne de y",
+      "de": "Mittelwert von y"
      },
      "default": "20"
     },
@@ -938,7 +1184,10 @@
      "symbol": "r",
      "label": {
       "es": "Correlación",
-      "en": "Correlation"
+      "en": "Correlation",
+      "pt": "Correlação",
+      "fr": "Corrélation",
+      "de": "Korrelation"
      },
      "default": "0.6",
      "range": "[-1,1]"
@@ -948,7 +1197,10 @@
      "symbol": "σᵧ",
      "label": {
       "es": "Desviación típica de y",
-      "en": "Standard deviation of y"
+      "en": "Standard deviation of y",
+      "pt": "Desvio padrão de y",
+      "fr": "Écart type de y",
+      "de": "Standardabweichung von y"
      },
      "default": "5",
      "range": "[0,)"
@@ -958,7 +1210,10 @@
      "symbol": "σₓ",
      "label": {
       "es": "Desviación típica de x",
-      "en": "Standard deviation of x"
+      "en": "Standard deviation of x",
+      "pt": "Desvio padrão de x",
+      "fr": "Écart type de x",
+      "de": "Standardabweichung von x"
      },
      "default": "4",
      "range": "(0,)"
@@ -968,7 +1223,10 @@
      "symbol": "x̄",
      "label": {
       "es": "Media de x",
-      "en": "Mean of x"
+      "en": "Mean of x",
+      "pt": "Média de x",
+      "fr": "Moyenne de x",
+      "de": "Mittelwert von x"
      },
      "default": "10"
     }
@@ -979,7 +1237,10 @@
    "id": "probability_of_a_or_b",
    "title": {
     "es": "Probabilidad de A o B",
-    "en": "Probability of A or B"
+    "en": "Probability of A or B",
+    "pt": "Probabilidade de A ou B",
+    "fr": "Probabilité de A ou B",
+    "de": "Wahrscheinlichkeit von A oder B"
    },
    "latex": "P=P(A)+P(B)-P(A∩B)",
    "expression": "A+B-C",
@@ -993,7 +1254,10 @@
      "symbol": "P(A)",
      "label": {
       "es": "Probabilidad de A",
-      "en": "Probability of A"
+      "en": "Probability of A",
+      "pt": "Probabilidade de A",
+      "fr": "Probabilité de A",
+      "de": "Wahrscheinlichkeit von A"
      },
      "default": "0.3",
      "range": "[0,1]"
@@ -1003,7 +1267,10 @@
      "symbol": "P(B)",
      "label": {
       "es": "Probabilidad de B",
-      "en": "Probability of B"
+      "en": "Probability of B",
+      "pt": "Probabilidade de B",
+      "fr": "Probabilité de B",
+      "de": "Wahrscheinlichkeit von B"
      },
      "default": "0.4",
      "range": "[0,1]"
@@ -1013,7 +1280,10 @@
      "symbol": "P(A∩B)",
      "label": {
       "es": "Probabilidad de A y B",
-      "en": "Probability of A and B"
+      "en": "Probability of A and B",
+      "pt": "Probabilidade de A e B",
+      "fr": "Probabilité de A et B",
+      "de": "Wahrscheinlichkeit von A und B"
      },
      "default": "0.1",
      "range": "[0,1]"
@@ -1039,7 +1309,10 @@
    "id": "conditional_probability",
    "title": {
     "es": "Probabilidad condicionada",
-    "en": "Conditional probability"
+    "en": "Conditional probability",
+    "pt": "Probabilidade condicionada",
+    "fr": "Probabilité conditionnelle",
+    "de": "Bedingte Wahrscheinlichkeit"
    },
    "latex": "P=\\frac{P(A∩B)}{P(B)}",
    "expression": "C/B",
@@ -1053,7 +1326,10 @@
      "symbol": "P(A∩B)",
      "label": {
       "es": "Probabilidad de A y B",
-      "en": "Probability of A and B"
+      "en": "Probability of A and B",
+      "pt": "Probabilidade de A e B",
+      "fr": "Probabilité de A et B",
+      "de": "Wahrscheinlichkeit von A und B"
      },
      "default": "0.1",
      "range": "[0,1]"
@@ -1063,7 +1339,10 @@
      "symbol": "P(B)",
      "label": {
       "es": "Probabilidad de B",
-      "en": "Probability of B"
+      "en": "Probability of B",
+      "pt": "Probabilidade de B",
+      "fr": "Probabilité de B",
+      "de": "Wahrscheinlichkeit von B"
      },
      "default": "0.4",
      "range": "(0,1]"
@@ -1080,7 +1359,10 @@
    "id": "bayes_theorem",
    "title": {
     "es": "Teorema de Bayes",
-    "en": "Bayes’ theorem"
+    "en": "Bayes’ theorem",
+    "pt": "Teorema de Bayes",
+    "fr": "Théorème de Bayes",
+    "de": "Satz von Bayes"
    },
    "latex": "P=\\frac{P(B|A)P(A)}{P(B)}",
    "expression": "D*A/B",
@@ -1094,7 +1376,10 @@
      "symbol": "P(B|A)",
      "label": {
       "es": "Probabilidad de B si ocurre A",
-      "en": "Probability of B given A"
+      "en": "Probability of B given A",
+      "pt": "Probabilidade de B dado A",
+      "fr": "Probabilité de B sachant A",
+      "de": "Wahrscheinlichkeit von B unter A"
      },
      "default": "0.8",
      "range": "[0,1]"
@@ -1104,7 +1389,10 @@
      "symbol": "P(A)",
      "label": {
       "es": "Probabilidad de A",
-      "en": "Probability of A"
+      "en": "Probability of A",
+      "pt": "Probabilidade de A",
+      "fr": "Probabilité de A",
+      "de": "Wahrscheinlichkeit von A"
      },
      "default": "0.3",
      "range": "[0,1]"
@@ -1114,7 +1402,10 @@
      "symbol": "P(B)",
      "label": {
       "es": "Probabilidad de B",
-      "en": "Probability of B"
+      "en": "Probability of B",
+      "pt": "Probabilidade de B",
+      "fr": "Probabilité de B",
+      "de": "Wahrscheinlichkeit von B"
      },
      "default": "0.4",
      "range": "(0,1]"
@@ -1135,7 +1426,10 @@
    "id": "probability_of_at_least_one_success",
    "title": {
     "es": "Probabilidad de al menos un acierto",
-    "en": "Probability of at least one success"
+    "en": "Probability of at least one success",
+    "pt": "Probabilidade de pelo menos um sucesso",
+    "fr": "Probabilité d’au moins un succès",
+    "de": "Wahrscheinlichkeit für mindestens einen Erfolg"
    },
    "latex": "P=1-\\left(1-p\\right)^{n}",
    "expression": "1-(1-p)^n",
@@ -1149,7 +1443,10 @@
      "symbol": "p",
      "label": {
       "es": "Probabilidad de acierto",
-      "en": "Probability of success"
+      "en": "Probability of success",
+      "pt": "Probabilidade de sucesso",
+      "fr": "Probabilité de succès",
+      "de": "Erfolgswahrscheinlichkeit"
      },
      "default": "0.1",
      "range": "[0,1]"
@@ -1159,7 +1456,10 @@
      "symbol": "n",
      "label": {
       "es": "Intentos",
-      "en": "Trials"
+      "en": "Trials",
+      "pt": "Tentativas",
+      "fr": "Essais",
+      "de": "Versuche"
      },
      "default": "10",
      "range": "[0,)",
@@ -1171,7 +1471,10 @@
    "id": "poisson_probability",
    "title": {
     "es": "Probabilidad de Poisson",
-    "en": "Poisson probability"
+    "en": "Poisson probability",
+    "pt": "Probabilidade de Poisson",
+    "fr": "Probabilité de Poisson",
+    "de": "Poisson-Wahrscheinlichkeit"
    },
    "latex": "P=\\frac{{\\lambda }^{k}{e}^{-\\lambda }}{k!}",
    "expression": "l^k*e^(-l)/k!",
@@ -1185,7 +1488,10 @@
      "symbol": "λ",
      "label": {
       "es": "Media de sucesos",
-      "en": "Mean number of events"
+      "en": "Mean number of events",
+      "pt": "Número médio de eventos",
+      "fr": "Nombre moyen d’événements",
+      "de": "Mittlere Anzahl der Ereignisse"
      },
      "default": "3",
      "range": "[0,)"
@@ -1195,7 +1501,10 @@
      "symbol": "k",
      "label": {
       "es": "Número de sucesos",
-      "en": "Number of events"
+      "en": "Number of events",
+      "pt": "Número de eventos",
+      "fr": "Nombre d’événements",
+      "de": "Anzahl der Ereignisse"
      },
      "default": "2",
      "range": "[0,)",
@@ -1207,7 +1516,10 @@
    "id": "geometric_probability",
    "title": {
     "es": "Probabilidad geométrica",
-    "en": "Geometric probability"
+    "en": "Geometric probability",
+    "pt": "Probabilidade geométrica",
+    "fr": "Probabilité géométrique",
+    "de": "Geometrische Wahrscheinlichkeit"
    },
    "latex": "P=p\\left(1-p\\right)^{k-1}",
    "expression": "p*(1-p)^(k-1)",
@@ -1221,7 +1533,10 @@
      "symbol": "p",
      "label": {
       "es": "Probabilidad de acierto",
-      "en": "Probability of success"
+      "en": "Probability of success",
+      "pt": "Probabilidade de sucesso",
+      "fr": "Probabilité de succès",
+      "de": "Erfolgswahrscheinlichkeit"
      },
      "default": "0.2",
      "range": "[0,1]"
@@ -1231,7 +1546,10 @@
      "symbol": "k",
      "label": {
       "es": "Intento del primer acierto",
-      "en": "Trial of the first success"
+      "en": "Trial of the first success",
+      "pt": "Tentativa do primeiro sucesso",
+      "fr": "Essai du premier succès",
+      "de": "Versuch des ersten Erfolgs"
      },
      "default": "3",
      "range": "[1,)",
@@ -1243,7 +1561,10 @@
    "id": "exponential_distribution_cumulative",
    "title": {
     "es": "Distribución exponencial (acumulada)",
-    "en": "Exponential distribution (cumulative)"
+    "en": "Exponential distribution (cumulative)",
+    "pt": "Distribuição exponencial (acumulada)",
+    "fr": "Loi exponentielle (cumulée)",
+    "de": "Exponentialverteilung (kumuliert)"
    },
    "latex": "P=1-{e}^{-\\lambda t}",
    "expression": "1-e^(-l*t)",
@@ -1257,7 +1578,10 @@
      "symbol": "λ",
      "label": {
       "es": "Sucesos por unidad de tiempo",
-      "en": "Events per unit of time"
+      "en": "Events per unit of time",
+      "pt": "Eventos por unidade de tempo",
+      "fr": "Événements par unité de temps",
+      "de": "Ereignisse pro Zeiteinheit"
      },
      "default": "3",
      "range": "[0,)"
@@ -1267,7 +1591,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "default": "0.5",
      "range": "[0,)"
@@ -1279,7 +1606,10 @@
    "id": "hypergeometric_probability",
    "title": {
     "es": "Probabilidad hipergeométrica",
-    "en": "Hypergeometric probability"
+    "en": "Hypergeometric probability",
+    "pt": "Probabilidade hipergeométrica",
+    "fr": "Probabilité hypergéométrique",
+    "de": "Hypergeometrische Wahrscheinlichkeit"
    },
    "latex": "P=\\frac{\\frac{K!}{k!\\,\\left(K-k\\right)!}\\left(\\frac{\\left(N-K\\right)!}{\\left(n-k\\right)!\\,\\left(N-K-n+k\\right)!}\\right)}{\\frac{N!}{n!\\,\\left(N-n\\right)!}}",
    "expression": "(K!/(k!*(K-k)!))*((N-K)!/((n-k)!*(N-K-n+k)!))/(N!/(n!*(N-n)!))",
@@ -1293,7 +1623,10 @@
      "symbol": "N",
      "label": {
       "es": "Tamaño de la población",
-      "en": "Population size"
+      "en": "Population size",
+      "pt": "Tamanho da população",
+      "fr": "Taille de la population",
+      "de": "Größe der Grundgesamtheit"
      },
      "default": "50",
      "range": "[0,)",
@@ -1304,7 +1637,10 @@
      "symbol": "K",
      "label": {
       "es": "Aciertos en la población",
-      "en": "Successes in the population"
+      "en": "Successes in the population",
+      "pt": "Sucessos na população",
+      "fr": "Succès dans la population",
+      "de": "Erfolge in der Grundgesamtheit"
      },
      "default": "5",
      "range": "[0,)",
@@ -1315,7 +1651,10 @@
      "symbol": "n",
      "label": {
       "es": "Extracciones",
-      "en": "Draws"
+      "en": "Draws",
+      "pt": "Extrações",
+      "fr": "Tirages",
+      "de": "Ziehungen"
      },
      "default": "10",
      "range": "[0,)",
@@ -1326,7 +1665,10 @@
      "symbol": "k",
      "label": {
       "es": "Aciertos buscados",
-      "en": "Successes wanted"
+      "en": "Successes wanted",
+      "pt": "Sucessos desejados",
+      "fr": "Succès voulus",
+      "de": "Gewünschte Erfolge"
      },
      "default": "1",
      "range": "[0,)",
@@ -1361,7 +1703,10 @@
    "id": "mean_of_a_binomial",
    "title": {
     "es": "Media de una binomial",
-    "en": "Mean of a binomial"
+    "en": "Mean of a binomial",
+    "pt": "Média de uma binomial",
+    "fr": "Moyenne d’une loi binomiale",
+    "de": "Mittelwert einer Binomialverteilung"
    },
    "latex": "\\mu=np",
    "expression": "n*p",
@@ -1375,7 +1720,10 @@
      "symbol": "n",
      "label": {
       "es": "Intentos",
-      "en": "Trials"
+      "en": "Trials",
+      "pt": "Tentativas",
+      "fr": "Essais",
+      "de": "Versuche"
      },
      "default": "10",
      "range": "[0,)",
@@ -1386,7 +1734,10 @@
      "symbol": "p",
      "label": {
       "es": "Probabilidad de acierto",
-      "en": "Probability of success"
+      "en": "Probability of success",
+      "pt": "Probabilidade de sucesso",
+      "fr": "Probabilité de succès",
+      "de": "Erfolgswahrscheinlichkeit"
      },
      "default": "0.5",
      "range": "[0,1]"
@@ -1397,7 +1748,10 @@
    "id": "standard_deviation_of_a_binomial",
    "title": {
     "es": "Desviación típica de una binomial",
-    "en": "Standard deviation of a binomial"
+    "en": "Standard deviation of a binomial",
+    "pt": "Desvio padrão de uma binomial",
+    "fr": "Écart type d’une loi binomiale",
+    "de": "Standardabweichung einer Binomialverteilung"
    },
    "latex": "\\sigma=\\sqrt{np\\left(1-p\\right)}",
    "expression": "sqrt(n*p*(1-p))",
@@ -1411,7 +1765,10 @@
      "symbol": "n",
      "label": {
       "es": "Intentos",
-      "en": "Trials"
+      "en": "Trials",
+      "pt": "Tentativas",
+      "fr": "Essais",
+      "de": "Versuche"
      },
      "default": "10",
      "range": "[0,)",
@@ -1422,7 +1779,10 @@
      "symbol": "p",
      "label": {
       "es": "Probabilidad de acierto",
-      "en": "Probability of success"
+      "en": "Probability of success",
+      "pt": "Probabilidade de sucesso",
+      "fr": "Probabilité de succès",
+      "de": "Erfolgswahrscheinlichkeit"
      },
      "default": "0.5",
      "range": "[0,1]"
@@ -1433,7 +1793,10 @@
    "id": "classifier_precision",
    "title": {
     "es": "Precisión de un clasificador",
-    "en": "Classifier precision"
+    "en": "Classifier precision",
+    "pt": "Precisão de um classificador",
+    "fr": "Précision d’un classifieur",
+    "de": "Präzision eines Klassifikators"
    },
    "latex": "P=\\frac{100\\mathrm{VP}}{\\mathrm{VP}+\\mathrm{FP}}",
    "expression": "100*V/(V+W)",
@@ -1447,7 +1810,10 @@
      "symbol": "VP",
      "label": {
       "es": "Verdaderos positivos",
-      "en": "True positives"
+      "en": "True positives",
+      "pt": "Verdadeiros positivos",
+      "fr": "Vrais positifs",
+      "de": "Richtig positive"
      },
      "default": "90",
      "range": "[0,)",
@@ -1458,7 +1824,10 @@
      "symbol": "FP",
      "label": {
       "es": "Falsos positivos",
-      "en": "False positives"
+      "en": "False positives",
+      "pt": "Falsos positivos",
+      "fr": "Faux positifs",
+      "de": "Falsch positive"
      },
      "default": "10",
      "range": "[0,)",
@@ -1471,7 +1840,10 @@
    "id": "classifier_recall",
    "title": {
     "es": "Exhaustividad de un clasificador",
-    "en": "Classifier recall"
+    "en": "Classifier recall",
+    "pt": "Sensibilidade de um classificador",
+    "fr": "Rappel d’un classifieur",
+    "de": "Trefferquote eines Klassifikators"
    },
    "latex": "R=\\frac{100\\mathrm{VP}}{\\mathrm{VP}+\\mathrm{FN}}",
    "expression": "100*V/(V+X)",
@@ -1485,7 +1857,10 @@
      "symbol": "VP",
      "label": {
       "es": "Verdaderos positivos",
-      "en": "True positives"
+      "en": "True positives",
+      "pt": "Verdadeiros positivos",
+      "fr": "Vrais positifs",
+      "de": "Richtig positive"
      },
      "default": "90",
      "range": "[0,)",
@@ -1496,7 +1871,10 @@
      "symbol": "FN",
      "label": {
       "es": "Falsos negativos",
-      "en": "False negatives"
+      "en": "False negatives",
+      "pt": "Falsos negativos",
+      "fr": "Faux négatifs",
+      "de": "Falsch negative"
      },
      "default": "5",
      "range": "[0,)",
@@ -1509,7 +1887,10 @@
    "id": "classifier_accuracy",
    "title": {
     "es": "Exactitud de un clasificador",
-    "en": "Classifier accuracy"
+    "en": "Classifier accuracy",
+    "pt": "Exatidão de um classificador",
+    "fr": "Exactitude d’un classifieur",
+    "de": "Genauigkeit eines Klassifikators"
    },
    "latex": "A=\\frac{100\\left(\\mathrm{VP}+\\mathrm{VN}\\right)}{\\mathrm{VP}+\\mathrm{FP}+\\mathrm{FN}+\\mathrm{VN}}",
    "expression": "100*(V+Y)/(V+W+X+Y)",
@@ -1523,7 +1904,10 @@
      "symbol": "VP",
      "label": {
       "es": "Verdaderos positivos",
-      "en": "True positives"
+      "en": "True positives",
+      "pt": "Verdadeiros positivos",
+      "fr": "Vrais positifs",
+      "de": "Richtig positive"
      },
      "default": "90",
      "range": "[0,)",
@@ -1534,7 +1918,10 @@
      "symbol": "FP",
      "label": {
       "es": "Falsos positivos",
-      "en": "False positives"
+      "en": "False positives",
+      "pt": "Falsos positivos",
+      "fr": "Faux positifs",
+      "de": "Falsch positive"
      },
      "default": "10",
      "range": "[0,)",
@@ -1545,7 +1932,10 @@
      "symbol": "FN",
      "label": {
       "es": "Falsos negativos",
-      "en": "False negatives"
+      "en": "False negatives",
+      "pt": "Falsos negativos",
+      "fr": "Faux négatifs",
+      "de": "Falsch negative"
      },
      "default": "5",
      "range": "[0,)",
@@ -1556,7 +1946,10 @@
      "symbol": "VN",
      "label": {
       "es": "Verdaderos negativos",
-      "en": "True negatives"
+      "en": "True negatives",
+      "pt": "Verdadeiros negativos",
+      "fr": "Vrais négatifs",
+      "de": "Richtig negative"
      },
      "default": "95",
      "range": "[0,)",
@@ -1569,7 +1962,10 @@
    "id": "f1_score",
    "title": {
     "es": "Valor F1",
-    "en": "F1 score"
+    "en": "F1 score",
+    "pt": "Medida F1",
+    "fr": "Score F1",
+    "de": "F1-Maß"
    },
    "latex": "F=\\frac{2\\mathrm{VP}}{2\\mathrm{VP}+\\mathrm{FP}+\\mathrm{FN}}",
    "expression": "2*V/(2*V+W+X)",
@@ -1583,7 +1979,10 @@
      "symbol": "VP",
      "label": {
       "es": "Verdaderos positivos",
-      "en": "True positives"
+      "en": "True positives",
+      "pt": "Verdadeiros positivos",
+      "fr": "Vrais positifs",
+      "de": "Richtig positive"
      },
      "default": "90",
      "range": "[0,)",
@@ -1594,7 +1993,10 @@
      "symbol": "FP",
      "label": {
       "es": "Falsos positivos",
-      "en": "False positives"
+      "en": "False positives",
+      "pt": "Falsos positivos",
+      "fr": "Faux positifs",
+      "de": "Falsch positive"
      },
      "default": "10",
      "range": "[0,)",
@@ -1605,7 +2007,10 @@
      "symbol": "FN",
      "label": {
       "es": "Falsos negativos",
-      "en": "False negatives"
+      "en": "False negatives",
+      "pt": "Falsos negativos",
+      "fr": "Faux négatifs",
+      "de": "Falsch negative"
      },
      "default": "5",
      "range": "[0,)",
@@ -1618,7 +2023,10 @@
    "id": "positive_predictive_value_of_a_test",
    "title": {
     "es": "Valor predictivo positivo de una prueba",
-    "en": "Positive predictive value of a test"
+    "en": "Positive predictive value of a test",
+    "pt": "Valor preditivo positivo de um teste",
+    "fr": "Valeur prédictive positive d’un test",
+    "de": "Positiver Vorhersagewert eines Tests"
    },
    "latex": "\\mathrm{VPP}=\\frac{100SP}{SP+\\left(100-E\\right)\\left(100-P\\right)}",
    "expression": "100*S*P/(S*P+(100-E)*(100-P))",
@@ -1632,7 +2040,10 @@
      "symbol": "S",
      "label": {
       "es": "Sensibilidad",
-      "en": "Sensitivity"
+      "en": "Sensitivity",
+      "pt": "Sensibilidade",
+      "fr": "Sensibilité",
+      "de": "Sensitivität"
      },
      "unit": "%",
      "default": "95",
@@ -1643,7 +2054,10 @@
      "symbol": "E",
      "label": {
       "es": "Especificidad",
-      "en": "Specificity"
+      "en": "Specificity",
+      "pt": "Especificidade",
+      "fr": "Spécificité",
+      "de": "Spezifität"
      },
      "unit": "%",
      "default": "90",
@@ -1654,7 +2068,10 @@
      "symbol": "P",
      "label": {
       "es": "Prevalencia",
-      "en": "Prevalence"
+      "en": "Prevalence",
+      "pt": "Prevalência",
+      "fr": "Prévalence",
+      "de": "Prävalenz"
      },
      "unit": "%",
      "default": "2",

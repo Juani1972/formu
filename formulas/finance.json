@@ -5,7 +5,10 @@
   "icon": "savings",
   "title": {
    "es": "Finanzas",
-   "en": "Finance"
+   "en": "Finance",
+   "pt": "Finanças",
+   "fr": "Finances",
+   "de": "Finanzen"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "compound_interest",
    "title": {
     "es": "Interés compuesto",
-    "en": "Compound interest"
+    "en": "Compound interest",
+    "pt": "Juros compostos",
+    "fr": "Intérêts composés",
+    "de": "Zinseszins"
    },
    "latex": "C_f=C\\left(1+\\frac{i}{100}\\right)^{n}",
    "expression": "c*(1+i/100)^n",
@@ -27,7 +33,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital inicial",
-      "en": "Initial capital"
+      "en": "Initial capital",
+      "pt": "Capital inicial",
+      "fr": "Capital initial",
+      "de": "Anfangskapital"
      },
      "default": "1000",
      "range": "[0,)"
@@ -37,7 +46,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "3",
@@ -48,7 +60,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "10",
      "range": "[0,)"
@@ -60,7 +75,10 @@
    "id": "loan_payment",
    "title": {
     "es": "Cuota mensual de un préstamo",
-    "en": "Monthly loan payment"
+    "en": "Monthly loan payment",
+    "pt": "Prestação mensal de um empréstimo",
+    "fr": "Mensualité d’un prêt",
+    "de": "Monatsrate eines Kredits"
    },
    "latex": "M=\\frac{C\\,r}{1-(1+r)^{-12n}},\\; r=\\tfrac{i}{1200}",
    "expression": "c*(i/1200)/(1-(1+i/1200)^(-12*n))",
@@ -74,7 +92,10 @@
      "symbol": "C",
      "label": {
       "es": "Importe",
-      "en": "Amount"
+      "en": "Amount",
+      "pt": "Montante",
+      "fr": "Montant",
+      "de": "Betrag"
      },
      "default": "150000",
      "range": "[0,)"
@@ -84,7 +105,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual (TIN)",
-      "en": "Annual nominal rate"
+      "en": "Annual nominal rate",
+      "pt": "Taxa anual nominal",
+      "fr": "Taux nominal annuel",
+      "de": "Nominaler Jahreszins"
      },
      "unit": "%",
      "default": "3",
@@ -95,7 +119,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "25",
      "range": "(0,)"
@@ -103,7 +130,10 @@
    ],
    "note": {
     "es": "Cuota constante (sistema francés), sin comisiones ni seguros.",
-    "en": "Constant payment, without fees or insurance."
+    "en": "Constant payment, without fees or insurance.",
+    "pt": "Prestação constante, sem comissões nem seguros.",
+    "fr": "Mensualité constante, sans frais ni assurance.",
+    "de": "Gleichbleibende Rate, ohne Gebühren und Versicherung."
    },
    "keywords": "hipoteca mortgage cuota",
    "special": [
@@ -118,7 +148,10 @@
    "id": "percent_change",
    "title": {
     "es": "Variación porcentual",
-    "en": "Percentage change"
+    "en": "Percentage change",
+    "pt": "Variação percentual",
+    "fr": "Variation en pourcentage",
+    "de": "Prozentuale Änderung"
    },
    "latex": "\\Delta=\\frac{b-a}{a}\\cdot 100",
    "expression": "(b-a)/a*100",
@@ -132,7 +165,10 @@
      "symbol": "a",
      "label": {
       "es": "Valor inicial",
-      "en": "Initial value"
+      "en": "Initial value",
+      "pt": "Valor inicial",
+      "fr": "Valeur initiale",
+      "de": "Anfangswert"
      },
      "default": "80"
     },
@@ -141,7 +177,10 @@
      "symbol": "b",
      "label": {
       "es": "Valor final",
-      "en": "Final value"
+      "en": "Final value",
+      "pt": "Valor final",
+      "fr": "Valeur finale",
+      "de": "Endwert"
      },
      "default": "100"
     }
@@ -152,7 +191,10 @@
    "id": "discount",
    "title": {
     "es": "Precio con descuento",
-    "en": "Discounted price"
+    "en": "Discounted price",
+    "pt": "Preço com desconto",
+    "fr": "Prix remisé",
+    "de": "Preis mit Rabatt"
    },
    "latex": "P_f=P\\left(1-\\frac{d}{100}\\right)",
    "expression": "p*(1-d/100)",
@@ -166,7 +208,10 @@
      "symbol": "P",
      "label": {
       "es": "Precio",
-      "en": "Price"
+      "en": "Price",
+      "pt": "Preço",
+      "fr": "Prix",
+      "de": "Preis"
      },
      "default": "60",
      "range": "[0,)"
@@ -176,7 +221,10 @@
      "symbol": "d",
      "label": {
       "es": "Descuento",
-      "en": "Discount"
+      "en": "Discount",
+      "pt": "Desconto",
+      "fr": "Remise",
+      "de": "Rabatt"
      },
      "unit": "%",
      "default": "20",
@@ -189,7 +237,10 @@
    "id": "simple_interest",
    "title": {
     "es": "Interés simple",
-    "en": "Simple interest"
+    "en": "Simple interest",
+    "pt": "Juros simples",
+    "fr": "Intérêts simples",
+    "de": "Einfache Zinsen"
    },
    "latex": "I=\\frac{Cin}{100}",
    "expression": "c*i*n/100",
@@ -203,7 +254,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -213,7 +267,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -224,7 +281,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -235,7 +295,10 @@
    "id": "final_capital_with_simple_interest",
    "title": {
     "es": "Capital final con interés simple",
-    "en": "Final capital with simple interest"
+    "en": "Final capital with simple interest",
+    "pt": "Capital final com juros simples",
+    "fr": "Capital final à intérêts simples",
+    "de": "Endkapital bei einfachen Zinsen"
    },
    "latex": "M=C\\left(1+\\frac{in}{100}\\right)",
    "expression": "c*(1+i*n/100)",
@@ -249,7 +312,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -259,7 +325,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -270,7 +339,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -281,7 +353,10 @@
    "id": "compound_interest_with_several_periods",
    "title": {
     "es": "Interés compuesto con varias capitalizaciones",
-    "en": "Compound interest with several periods"
+    "en": "Compound interest with several periods",
+    "pt": "Juros compostos com vários períodos",
+    "fr": "Intérêts composés sur plusieurs périodes",
+    "de": "Zinseszins mit mehreren Perioden"
    },
    "latex": "M=C\\left(1+\\frac{i}{100m}\\right)^{mn}",
    "expression": "c*(1+i/(100*m))^(m*n)",
@@ -295,7 +370,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -305,7 +383,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -316,7 +397,10 @@
      "symbol": "m",
      "label": {
       "es": "Capitalizaciones al año",
-      "en": "Compounding periods per year"
+      "en": "Compounding periods per year",
+      "pt": "Capitalizações por ano",
+      "fr": "Capitalisations par an",
+      "de": "Zinsperioden pro Jahr"
      },
      "default": "12",
      "range": "[1,)",
@@ -327,7 +411,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -339,7 +426,10 @@
    "id": "continuous_compounding",
    "title": {
     "es": "Interés continuo",
-    "en": "Continuous compounding"
+    "en": "Continuous compounding",
+    "pt": "Juros compostos contínuos",
+    "fr": "Intérêts composés en continu",
+    "de": "Stetige Verzinsung"
    },
    "latex": "M=C{e}^{\\frac{in}{100}}",
    "expression": "c*e^(i*n/100)",
@@ -353,7 +443,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -363,7 +456,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -374,7 +470,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -385,7 +484,10 @@
    "id": "interest_earned_with_compounding",
    "title": {
     "es": "Intereses ganados con interés compuesto",
-    "en": "Interest earned with compounding"
+    "en": "Interest earned with compounding",
+    "pt": "Juros ganhos com capitalização composta",
+    "fr": "Intérêts gagnés par capitalisation",
+    "de": "Zinsertrag mit Zinseszins"
    },
    "latex": "I=C\\left(\\left(1+\\frac{i}{100}\\right)^{n}-1\\right)",
    "expression": "c*((1+i/100)^n-1)",
@@ -399,7 +501,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -409,7 +514,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -420,7 +528,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -432,7 +543,10 @@
    "id": "effective_annual_rate_from_nominal",
    "title": {
     "es": "TAE a partir del TIN",
-    "en": "Effective annual rate from nominal"
+    "en": "Effective annual rate from nominal",
+    "pt": "Taxa anual efetiva a partir da nominal",
+    "fr": "Taux annuel effectif à partir du nominal",
+    "de": "Effektiver Jahreszins aus dem Nominalzins"
    },
    "latex": "\\mathrm{TAE}=100\\left(\\left(1+\\frac{i}{100m}\\right)^{m}-1\\right)",
    "expression": "100*((1+i/(100*m))^m-1)",
@@ -446,7 +560,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -457,7 +574,10 @@
      "symbol": "m",
      "label": {
       "es": "Capitalizaciones al año",
-      "en": "Compounding periods per year"
+      "en": "Compounding periods per year",
+      "pt": "Capitalizações por ano",
+      "fr": "Capitalisations par an",
+      "de": "Zinsperioden pro Jahr"
      },
      "default": "12",
      "range": "[1,)",
@@ -470,7 +590,10 @@
    "id": "present_value_of_a_future_amount",
    "title": {
     "es": "Valor actual de un capital futuro",
-    "en": "Present value of a future amount"
+    "en": "Present value of a future amount",
+    "pt": "Valor atual de um montante futuro",
+    "fr": "Valeur actuelle d’un montant futur",
+    "de": "Barwert eines künftigen Betrags"
    },
    "latex": "M=\\frac{C_f}{\\left(1+\\frac{i}{100}\\right)^{n}}",
    "expression": "f/(1+i/100)^n",
@@ -484,7 +607,10 @@
      "symbol": "Cf",
      "label": {
       "es": "Capital final",
-      "en": "Final capital"
+      "en": "Final capital",
+      "pt": "Capital final",
+      "fr": "Capital final",
+      "de": "Endkapital"
      },
      "default": "15000",
      "range": "[0,)"
@@ -494,7 +620,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -505,7 +634,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "[0,)"
@@ -517,7 +649,10 @@
    "id": "time_to_reach_a_target",
    "title": {
     "es": "Tiempo para alcanzar un capital",
-    "en": "Time to reach a target"
+    "en": "Time to reach a target",
+    "pt": "Tempo para atingir um objetivo",
+    "fr": "Temps pour atteindre un objectif",
+    "de": "Zeit bis zu einem Sparziel"
    },
    "latex": "n=\\frac{\\ln\\left(\\frac{C_f}{C}\\right)}{\\ln\\left(1+\\frac{i}{100}\\right)}",
    "expression": "ln(f/c)/ln(1+i/100)",
@@ -531,7 +666,10 @@
      "symbol": "Cf",
      "label": {
       "es": "Capital final",
-      "en": "Final capital"
+      "en": "Final capital",
+      "pt": "Capital final",
+      "fr": "Capital final",
+      "de": "Endkapital"
      },
      "default": "15000",
      "range": "(0,)"
@@ -541,7 +679,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "(0,)"
@@ -551,7 +692,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -570,7 +714,10 @@
    "id": "rate_needed_to_reach_a_target",
    "title": {
     "es": "Interés necesario para alcanzar un capital",
-    "en": "Rate needed to reach a target"
+    "en": "Rate needed to reach a target",
+    "pt": "Taxa necessária para atingir um objetivo",
+    "fr": "Taux nécessaire pour atteindre un objectif",
+    "de": "Nötiger Zinssatz für ein Sparziel"
    },
    "latex": "i=100\\left(\\left(\\frac{C_f}{C}\\right)^{\\frac{1}{n}}-1\\right)",
    "expression": "100*((f/c)^(1/n)-1)",
@@ -584,7 +731,10 @@
      "symbol": "Cf",
      "label": {
       "es": "Capital final",
-      "en": "Final capital"
+      "en": "Final capital",
+      "pt": "Capital final",
+      "fr": "Capital final",
+      "de": "Endkapital"
      },
      "default": "15000",
      "range": "[0,)"
@@ -594,7 +744,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "(0,)"
@@ -604,7 +757,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "(0,)"
@@ -615,7 +771,10 @@
    "id": "rule_of_72",
    "title": {
     "es": "Regla del 72",
-    "en": "Rule of 72"
+    "en": "Rule of 72",
+    "pt": "Regra dos 72",
+    "fr": "Règle des 72",
+    "de": "72er-Regel"
    },
    "latex": "n=\\frac{72}{i}",
    "expression": "72/i",
@@ -629,7 +788,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "4",
@@ -642,7 +804,10 @@
    "id": "savings_with_monthly_contributions",
    "title": {
     "es": "Ahorro con aportaciones mensuales",
-    "en": "Savings with monthly contributions"
+    "en": "Savings with monthly contributions",
+    "pt": "Poupança com entregas mensais",
+    "fr": "Épargne avec versements mensuels",
+    "de": "Sparen mit monatlichen Raten"
    },
    "latex": "M=\\frac{a\\left(\\left(1+\\frac{r}{1200}\\right)^{12n}-1\\right)}{\\frac{r}{1200}}",
    "expression": "a*((1+r/1200)^(12*n)-1)/(r/1200)",
@@ -656,7 +821,10 @@
      "symbol": "a",
      "label": {
       "es": "Aportación mensual",
-      "en": "Monthly contribution"
+      "en": "Monthly contribution",
+      "pt": "Entrega mensal",
+      "fr": "Versement mensuel",
+      "de": "Monatliche Einzahlung"
      },
      "default": "200"
     },
@@ -665,7 +833,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -676,7 +847,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "20",
      "range": "[0,)"
@@ -695,7 +869,10 @@
    "id": "initial_amount_plus_monthly_savings",
    "title": {
     "es": "Ahorro inicial más aportaciones mensuales",
-    "en": "Initial amount plus monthly savings"
+    "en": "Initial amount plus monthly savings",
+    "pt": "Montante inicial mais poupança mensal",
+    "fr": "Montant initial plus épargne mensuelle",
+    "de": "Anfangsbetrag plus monatliches Sparen"
    },
    "latex": "M=C\\left(1+\\frac{r}{1200}\\right)^{12n}+\\frac{a\\left(\\left(1+\\frac{r}{1200}\\right)^{12n}-1\\right)}{\\frac{r}{1200}}",
    "expression": "c*(1+r/1200)^(12*n)+a*((1+r/1200)^(12*n)-1)/(r/1200)",
@@ -709,7 +886,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -719,7 +899,10 @@
      "symbol": "a",
      "label": {
       "es": "Aportación mensual",
-      "en": "Monthly contribution"
+      "en": "Monthly contribution",
+      "pt": "Entrega mensal",
+      "fr": "Versement mensuel",
+      "de": "Monatliche Einzahlung"
      },
      "default": "200"
     },
@@ -728,7 +911,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -739,7 +925,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "20",
      "range": "[0,)"
@@ -758,7 +947,10 @@
    "id": "monthly_saving_for_a_goal",
    "title": {
     "es": "Aportación mensual para un objetivo",
-    "en": "Monthly saving for a goal"
+    "en": "Monthly saving for a goal",
+    "pt": "Poupança mensal para um objetivo",
+    "fr": "Épargne mensuelle pour un objectif",
+    "de": "Monatliche Sparrate für ein Ziel"
    },
    "latex": "a=\\frac{C_f\\left(\\frac{r}{1200}\\right)}{\\left(1+\\frac{r}{1200}\\right)^{12n}-1}",
    "expression": "f*(r/1200)/((1+r/1200)^(12*n)-1)",
@@ -772,7 +964,10 @@
      "symbol": "Cf",
      "label": {
       "es": "Capital final",
-      "en": "Final capital"
+      "en": "Final capital",
+      "pt": "Capital final",
+      "fr": "Capital final",
+      "de": "Endkapital"
      },
      "default": "15000",
      "range": "[0,)"
@@ -782,7 +977,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -793,7 +991,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "(0,)"
@@ -812,7 +1013,10 @@
    "id": "present_value_of_an_annuity",
    "title": {
     "es": "Valor actual de una renta anual",
-    "en": "Present value of an annuity"
+    "en": "Present value of an annuity",
+    "pt": "Valor atual de uma renda",
+    "fr": "Valeur actuelle d’une rente",
+    "de": "Barwert einer Rente"
    },
    "latex": "M=\\frac{a\\left(1-\\left(1+\\frac{r}{100}\\right)^{-n}\\right)}{\\frac{r}{100}}",
    "expression": "a*(1-(1+r/100)^(-n))/(r/100)",
@@ -826,7 +1030,10 @@
      "symbol": "a",
      "label": {
       "es": "Aportación anual",
-      "en": "Annual contribution"
+      "en": "Annual contribution",
+      "pt": "Entrega anual",
+      "fr": "Versement annuel",
+      "de": "Jährliche Zahlung"
      },
      "default": "2000"
     },
@@ -835,7 +1042,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -846,7 +1056,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "10",
      "range": "[0,)"
@@ -865,7 +1078,10 @@
    "id": "value_of_a_perpetuity",
    "title": {
     "es": "Valor de una renta perpetua",
-    "en": "Value of a perpetuity"
+    "en": "Value of a perpetuity",
+    "pt": "Valor de uma renda perpétua",
+    "fr": "Valeur d’une rente perpétuelle",
+    "de": "Wert einer ewigen Rente"
    },
    "latex": "M=\\frac{100a}{r}",
    "expression": "100*a/r",
@@ -879,7 +1095,10 @@
      "symbol": "a",
      "label": {
       "es": "Aportación anual",
-      "en": "Annual contribution"
+      "en": "Annual contribution",
+      "pt": "Entrega anual",
+      "fr": "Versement annuel",
+      "de": "Jährliche Zahlung"
      },
      "default": "2000"
     },
@@ -888,7 +1107,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -900,7 +1122,10 @@
    "id": "total_interest_on_a_loan",
    "title": {
     "es": "Total de intereses de un préstamo",
-    "en": "Total interest on a loan"
+    "en": "Total interest on a loan",
+    "pt": "Juros totais de um empréstimo",
+    "fr": "Intérêts totaux d’un prêt",
+    "de": "Gesamtzinsen eines Kredits"
    },
    "latex": "I=\\frac{12nC\\left(\\frac{i}{1200}\\right)}{1-\\left(1+\\frac{i}{1200}\\right)^{-12n}}-C",
    "expression": "12*n*c*(i/1200)/(1-(1+i/1200)^(-12*n))-c",
@@ -914,7 +1139,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "150000",
      "range": "[0,)"
@@ -924,7 +1152,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "3",
@@ -935,7 +1166,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "25",
      "range": "(0,)"
@@ -954,7 +1188,10 @@
    "id": "outstanding_loan_balance",
    "title": {
     "es": "Capital pendiente de un préstamo",
-    "en": "Outstanding loan balance"
+    "en": "Outstanding loan balance",
+    "pt": "Capital em dívida",
+    "fr": "Capital restant dû",
+    "de": "Restschuld eines Kredits"
    },
    "latex": "M=\\frac{C\\left(\\left(1+\\frac{i}{1200}\\right)^{12n}-\\left(1+\\frac{i}{1200}\\right)^{k}\\right)}{\\left(1+\\frac{i}{1200}\\right)^{12n}-1}",
    "expression": "c*((1+i/1200)^(12*n)-(1+i/1200)^k)/((1+i/1200)^(12*n)-1)",
@@ -968,7 +1205,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "150000",
      "range": "[0,)"
@@ -978,7 +1218,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "3",
@@ -989,7 +1232,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "25",
      "range": "(0,)"
@@ -999,7 +1245,10 @@
      "symbol": "k",
      "label": {
       "es": "Cuotas pagadas",
-      "en": "Payments made"
+      "en": "Payments made",
+      "pt": "Prestações pagas",
+      "fr": "Mensualités payées",
+      "de": "Gezahlte Raten"
      },
      "default": "60",
      "range": "[0,)",
@@ -1025,7 +1274,10 @@
    "id": "loan_amount_from_the_payment",
    "title": {
     "es": "Importe de préstamo según la cuota",
-    "en": "Loan amount from the payment"
+    "en": "Loan amount from the payment",
+    "pt": "Montante do empréstimo a partir da prestação",
+    "fr": "Montant du prêt à partir de la mensualité",
+    "de": "Kreditbetrag aus der Rate"
    },
    "latex": "M=\\frac{a\\left(1-\\left(1+\\frac{i}{1200}\\right)^{-12n}\\right)}{\\frac{i}{1200}}",
    "expression": "a*(1-(1+i/1200)^(-12*n))/(i/1200)",
@@ -1039,7 +1291,10 @@
      "symbol": "a",
      "label": {
       "es": "Cuota mensual",
-      "en": "Monthly payment"
+      "en": "Monthly payment",
+      "pt": "Prestação mensal",
+      "fr": "Mensualité",
+      "de": "Monatsrate"
      },
      "default": "700",
      "range": "[0,)"
@@ -1049,7 +1304,10 @@
      "symbol": "i",
      "label": {
       "es": "Interés anual",
-      "en": "Annual rate"
+      "en": "Annual rate",
+      "pt": "Taxa anual",
+      "fr": "Taux annuel",
+      "de": "Jahreszins"
      },
      "unit": "%",
      "default": "3",
@@ -1060,7 +1318,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "25",
      "range": "[0,)"
@@ -1079,7 +1340,10 @@
    "id": "debt_to_income_ratio",
    "title": {
     "es": "Porcentaje de endeudamiento",
-    "en": "Debt-to-income ratio"
+    "en": "Debt-to-income ratio",
+    "pt": "Taxa de esforço",
+    "fr": "Taux d’endettement",
+    "de": "Schuldenquote"
    },
    "latex": "x=\\frac{100r_{2}}{r_{1}}",
    "expression": "100*r2/r1",
@@ -1093,7 +1357,10 @@
      "symbol": "r₂",
      "label": {
       "es": "Cuotas mensuales de deudas",
-      "en": "Monthly debt payments"
+      "en": "Monthly debt payments",
+      "pt": "Dívidas mensais",
+      "fr": "Mensualités de dettes",
+      "de": "Monatliche Schuldraten"
      },
      "default": "700",
      "range": "[0,)"
@@ -1103,7 +1370,10 @@
      "symbol": "r₁",
      "label": {
       "es": "Ingresos mensuales",
-      "en": "Monthly income"
+      "en": "Monthly income",
+      "pt": "Rendimento mensal",
+      "fr": "Revenus mensuels",
+      "de": "Monatseinkommen"
      },
      "default": "2500",
      "range": "(0,)"
@@ -1115,7 +1385,10 @@
    "id": "return_on_investment_roi",
    "title": {
     "es": "Rentabilidad de una inversión (ROI)",
-    "en": "Return on investment (ROI)"
+    "en": "Return on investment (ROI)",
+    "pt": "Retorno do investimento (ROI)",
+    "fr": "Retour sur investissement (ROI)",
+    "de": "Kapitalrendite (ROI)"
    },
    "latex": "\\mathrm{ROI}=\\frac{100\\left(g-C\\right)}{C}",
    "expression": "100*(g-c)/c",
@@ -1129,7 +1402,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "(0,)"
@@ -1139,7 +1415,10 @@
      "symbol": "g",
      "label": {
       "es": "Valor final (con lo invertido)",
-      "en": "Final value (including the investment)"
+      "en": "Final value (including the investment)",
+      "pt": "Valor final (incluindo o investimento)",
+      "fr": "Valeur finale (investissement compris)",
+      "de": "Endwert (einschließlich der Investition)"
      },
      "default": "13000",
      "range": "[0,)"
@@ -1151,7 +1430,10 @@
    "id": "annualized_return",
    "title": {
     "es": "Rentabilidad anualizada",
-    "en": "Annualized return"
+    "en": "Annualized return",
+    "pt": "Rentabilidade anualizada",
+    "fr": "Rendement annualisé",
+    "de": "Annualisierte Rendite"
    },
    "latex": "r=100\\left(\\left(\\frac{g}{C}\\right)^{\\frac{1}{n}}-1\\right)",
    "expression": "100*((g/c)^(1/n)-1)",
@@ -1165,7 +1447,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "(0,)"
@@ -1175,7 +1460,10 @@
      "symbol": "g",
      "label": {
       "es": "Valor final (con lo invertido)",
-      "en": "Final value (including the investment)"
+      "en": "Final value (including the investment)",
+      "pt": "Valor final (incluindo o investimento)",
+      "fr": "Valeur finale (investissement compris)",
+      "de": "Endwert (einschließlich der Investition)"
      },
      "default": "13000",
      "range": "[0,)"
@@ -1185,7 +1473,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "5",
      "range": "(0,)"
@@ -1197,7 +1488,10 @@
    "id": "real_return_after_inflation",
    "title": {
     "es": "Rentabilidad real descontando la inflación",
-    "en": "Real return after inflation"
+    "en": "Real return after inflation",
+    "pt": "Rentabilidade real após a inflação",
+    "fr": "Rendement réel après inflation",
+    "de": "Realrendite nach Inflation"
    },
    "latex": "r_{r}=100\\left(\\frac{1+\\frac{r}{100}}{1+\\frac{f}{100}}-1\\right)",
    "expression": "100*((1+r/100)/(1+p/100)-1)",
@@ -1211,7 +1505,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "5",
@@ -1222,7 +1519,10 @@
      "symbol": "f",
      "label": {
       "es": "Inflación anual",
-      "en": "Annual inflation"
+      "en": "Annual inflation",
+      "pt": "Inflação anual",
+      "fr": "Inflation annuelle",
+      "de": "Jährliche Inflation"
      },
      "unit": "%",
      "default": "3",
@@ -1235,7 +1535,10 @@
    "id": "purchasing_power_after_inflation",
    "title": {
     "es": "Poder adquisitivo tras la inflación",
-    "en": "Purchasing power after inflation"
+    "en": "Purchasing power after inflation",
+    "pt": "Poder de compra após a inflação",
+    "fr": "Pouvoir d’achat après inflation",
+    "de": "Kaufkraft nach Inflation"
    },
    "latex": "M=\\frac{C}{\\left(1+\\frac{f}{100}\\right)^{n}}",
    "expression": "c/(1+p/100)^n",
@@ -1249,7 +1552,10 @@
      "symbol": "C",
      "label": {
       "es": "Capital",
-      "en": "Capital"
+      "en": "Capital",
+      "pt": "Capital",
+      "fr": "Capital",
+      "de": "Kapital"
      },
      "default": "10000",
      "range": "[0,)"
@@ -1259,7 +1565,10 @@
      "symbol": "f",
      "label": {
       "es": "Inflación anual",
-      "en": "Annual inflation"
+      "en": "Annual inflation",
+      "pt": "Inflação anual",
+      "fr": "Inflation annuelle",
+      "de": "Jährliche Inflation"
      },
      "unit": "%",
      "default": "3",
@@ -1270,7 +1579,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "10",
      "range": "[0,)"
@@ -1282,7 +1594,10 @@
    "id": "future_price_with_inflation",
    "title": {
     "es": "Precio futuro con inflación",
-    "en": "Future price with inflation"
+    "en": "Future price with inflation",
+    "pt": "Preço futuro com inflação",
+    "fr": "Prix futur avec inflation",
+    "de": "Künftiger Preis mit Inflation"
    },
    "latex": "M=q\\left(1+\\frac{f}{100}\\right)^{n}",
    "expression": "q*(1+p/100)^n",
@@ -1296,7 +1611,10 @@
      "symbol": "q",
      "label": {
       "es": "Precio actual",
-      "en": "Current price"
+      "en": "Current price",
+      "pt": "Preço atual",
+      "fr": "Prix actuel",
+      "de": "Aktueller Preis"
      },
      "default": "100",
      "range": "[0,)"
@@ -1306,7 +1624,10 @@
      "symbol": "f",
      "label": {
       "es": "Inflación anual",
-      "en": "Annual inflation"
+      "en": "Annual inflation",
+      "pt": "Inflação anual",
+      "fr": "Inflation annuelle",
+      "de": "Jährliche Inflation"
      },
      "unit": "%",
      "default": "3",
@@ -1317,7 +1638,10 @@
      "symbol": "n",
      "label": {
       "es": "Años",
-      "en": "Years"
+      "en": "Years",
+      "pt": "Anos",
+      "fr": "Années",
+      "de": "Jahre"
      },
      "default": "10",
      "range": "[0,)"
@@ -1329,7 +1653,10 @@
    "id": "price_with_vat",
    "title": {
     "es": "Precio con IVA",
-    "en": "Price with VAT"
+    "en": "Price with VAT",
+    "pt": "Preço com IVA",
+    "fr": "Prix TTC",
+    "de": "Preis mit Mehrwertsteuer"
    },
    "latex": "M=q\\left(1+\\frac{t}{100}\\right)",
    "expression": "q*(1+t/100)",
@@ -1343,7 +1670,10 @@
      "symbol": "q",
      "label": {
       "es": "Precio sin IVA",
-      "en": "Price before VAT"
+      "en": "Price before VAT",
+      "pt": "Preço sem IVA",
+      "fr": "Prix hors taxe",
+      "de": "Preis ohne Mehrwertsteuer"
      },
      "default": "100",
      "range": "[0,)"
@@ -1353,7 +1683,10 @@
      "symbol": "t",
      "label": {
       "es": "Tipo de IVA",
-      "en": "VAT rate"
+      "en": "VAT rate",
+      "pt": "Taxa de IVA",
+      "fr": "Taux de TVA",
+      "de": "Mehrwertsteuersatz"
      },
      "unit": "%",
      "default": "21",
@@ -1366,7 +1699,10 @@
    "id": "price_before_vat",
    "title": {
     "es": "Precio sin IVA",
-    "en": "Price before VAT"
+    "en": "Price before VAT",
+    "pt": "Preço sem IVA",
+    "fr": "Prix hors taxe",
+    "de": "Preis ohne Mehrwertsteuer"
    },
    "latex": "M=\\frac{q}{1+\\frac{t}{100}}",
    "expression": "q/(1+t/100)",
@@ -1380,7 +1716,10 @@
      "symbol": "q",
      "label": {
       "es": "Precio con IVA",
-      "en": "Price with VAT"
+      "en": "Price with VAT",
+      "pt": "Preço com IVA",
+      "fr": "Prix TTC",
+      "de": "Preis mit Mehrwertsteuer"
      },
      "default": "121",
      "range": "[0,)"
@@ -1390,7 +1729,10 @@
      "symbol": "t",
      "label": {
       "es": "Tipo de IVA",
-      "en": "VAT rate"
+      "en": "VAT rate",
+      "pt": "Taxa de IVA",
+      "fr": "Taux de TVA",
+      "de": "Mehrwertsteuersatz"
      },
      "unit": "%",
      "default": "21",
@@ -1403,7 +1745,10 @@
    "id": "two_successive_discounts",
    "title": {
     "es": "Dos descuentos seguidos",
-    "en": "Two successive discounts"
+    "en": "Two successive discounts",
+    "pt": "Dois descontos seguidos",
+    "fr": "Deux remises successives",
+    "de": "Zwei aufeinanderfolgende Rabatte"
    },
    "latex": "d=100\\left(1-\\left(1-\\frac{d_{1}}{100}\\right)\\left(1-\\frac{d_{2}}{100}\\right)\\right)",
    "expression": "100*(1-(1-d1/100)*(1-d2/100))",
@@ -1417,7 +1762,10 @@
      "symbol": "d₁",
      "label": {
       "es": "Descuento 1",
-      "en": "Discount 1"
+      "en": "Discount 1",
+      "pt": "Desconto 1",
+      "fr": "Remise 1",
+      "de": "Rabatt 1"
      },
      "unit": "%",
      "default": "20",
@@ -1428,7 +1776,10 @@
      "symbol": "d₂",
      "label": {
       "es": "Descuento 2",
-      "en": "Discount 2"
+      "en": "Discount 2",
+      "pt": "Desconto 2",
+      "fr": "Remise 2",
+      "de": "Rabatt 2"
      },
      "unit": "%",
      "default": "10",
@@ -1441,7 +1792,10 @@
    "id": "original_price_before_the_discount",
    "title": {
     "es": "Precio original antes del descuento",
-    "en": "Original price before the discount"
+    "en": "Original price before the discount",
+    "pt": "Preço original antes do desconto",
+    "fr": "Prix d’origine avant la remise",
+    "de": "Ursprünglicher Preis vor dem Rabatt"
    },
    "latex": "M=\\frac{v}{1-\\frac{d}{100}}",
    "expression": "v/(1-d/100)",
@@ -1455,7 +1809,10 @@
      "symbol": "v",
      "label": {
       "es": "Precio de venta",
-      "en": "Selling price"
+      "en": "Selling price",
+      "pt": "Preço de venda",
+      "fr": "Prix de vente",
+      "de": "Verkaufspreis"
      },
      "default": "25",
      "range": "[0,)"
@@ -1465,7 +1822,10 @@
      "symbol": "d",
      "label": {
       "es": "Descuento",
-      "en": "Discount"
+      "en": "Discount",
+      "pt": "Desconto",
+      "fr": "Remise",
+      "de": "Rabatt"
      },
      "unit": "%",
      "default": "20",
@@ -1478,7 +1838,10 @@
    "id": "profit_margin",
    "title": {
     "es": "Margen sobre el precio de venta",
-    "en": "Profit margin"
+    "en": "Profit margin",
+    "pt": "Margem de lucro",
+    "fr": "Marge bénéficiaire",
+    "de": "Gewinnspanne"
    },
    "latex": "m=\\frac{100\\left(v-k\\right)}{v}",
    "expression": "100*(v-k)/v",
@@ -1492,7 +1855,10 @@
      "symbol": "v",
      "label": {
       "es": "Precio de venta",
-      "en": "Selling price"
+      "en": "Selling price",
+      "pt": "Preço de venda",
+      "fr": "Prix de vente",
+      "de": "Verkaufspreis"
      },
      "default": "25",
      "range": "(0,)"
@@ -1502,7 +1868,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste",
-      "en": "Cost"
+      "en": "Cost",
+      "pt": "Custo",
+      "fr": "Coût",
+      "de": "Kosten"
      },
      "default": "10",
      "range": "[0,)"
@@ -1514,7 +1883,10 @@
    "id": "markup",
    "title": {
     "es": "Margen sobre el coste",
-    "en": "Markup"
+    "en": "Markup",
+    "pt": "Margem sobre o custo",
+    "fr": "Taux de marge sur coût",
+    "de": "Handelsaufschlag"
    },
    "latex": "m=\\frac{100\\left(v-k\\right)}{k}",
    "expression": "100*(v-k)/k",
@@ -1528,7 +1900,10 @@
      "symbol": "v",
      "label": {
       "es": "Precio de venta",
-      "en": "Selling price"
+      "en": "Selling price",
+      "pt": "Preço de venda",
+      "fr": "Prix de vente",
+      "de": "Verkaufspreis"
      },
      "default": "25",
      "range": "[0,)"
@@ -1538,7 +1913,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste",
-      "en": "Cost"
+      "en": "Cost",
+      "pt": "Custo",
+      "fr": "Coût",
+      "de": "Kosten"
      },
      "default": "10",
      "range": "(0,)"
@@ -1550,7 +1928,10 @@
    "id": "selling_price_for_a_margin",
    "title": {
     "es": "Precio de venta con un margen",
-    "en": "Selling price for a margin"
+    "en": "Selling price for a margin",
+    "pt": "Preço de venda para uma margem",
+    "fr": "Prix de vente pour une marge",
+    "de": "Verkaufspreis für eine Marge"
    },
    "latex": "M=\\frac{k}{1-\\frac{r}{100}}",
    "expression": "k/(1-r/100)",
@@ -1564,7 +1945,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste",
-      "en": "Cost"
+      "en": "Cost",
+      "pt": "Custo",
+      "fr": "Coût",
+      "de": "Kosten"
      },
      "default": "10",
      "range": "[0,)"
@@ -1574,7 +1958,10 @@
      "symbol": "r",
      "label": {
       "es": "Margen deseado",
-      "en": "Desired margin"
+      "en": "Desired margin",
+      "pt": "Margem desejada",
+      "fr": "Marge souhaitée",
+      "de": "Gewünschte Marge"
      },
      "unit": "%",
      "default": "60",
@@ -1587,7 +1974,10 @@
    "id": "break_even_point_in_units",
    "title": {
     "es": "Punto de equilibrio en unidades",
-    "en": "Break-even point in units"
+    "en": "Break-even point in units",
+    "pt": "Ponto de equilíbrio em unidades",
+    "fr": "Seuil de rentabilité en unités",
+    "de": "Gewinnschwelle in Stück"
    },
    "latex": "u=\\frac{x}{v-k}",
    "expression": "x/(v-k)",
@@ -1601,7 +1991,10 @@
      "symbol": "x",
      "label": {
       "es": "Costes fijos",
-      "en": "Fixed costs"
+      "en": "Fixed costs",
+      "pt": "Custos fixos",
+      "fr": "Coûts fixes",
+      "de": "Fixkosten"
      },
      "default": "6000",
      "range": "[0,)"
@@ -1611,7 +2004,10 @@
      "symbol": "v",
      "label": {
       "es": "Precio de venta",
-      "en": "Selling price"
+      "en": "Selling price",
+      "pt": "Preço de venda",
+      "fr": "Prix de vente",
+      "de": "Verkaufspreis"
      },
      "default": "25",
      "range": "[0,)"
@@ -1621,7 +2017,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste variable por unidad",
-      "en": "Variable cost per unit"
+      "en": "Variable cost per unit",
+      "pt": "Custo variável por unidade",
+      "fr": "Coût variable par unité",
+      "de": "Variable Kosten pro Stück"
      },
      "default": "10",
      "range": "[0,)"
@@ -1640,7 +2039,10 @@
    "id": "profit_from_units_sold",
    "title": {
     "es": "Beneficio según las unidades vendidas",
-    "en": "Profit from units sold"
+    "en": "Profit from units sold",
+    "pt": "Lucro pelas unidades vendidas",
+    "fr": "Bénéfice selon les unités vendues",
+    "de": "Gewinn aus verkauften Einheiten"
    },
    "latex": "B=u\\left(v-k\\right)-x",
    "expression": "u*(v-k)-x",
@@ -1654,7 +2056,10 @@
      "symbol": "u",
      "label": {
       "es": "Unidades vendidas",
-      "en": "Units sold"
+      "en": "Units sold",
+      "pt": "Unidades vendidas",
+      "fr": "Unités vendues",
+      "de": "Verkaufte Einheiten"
      },
      "default": "500",
      "range": "[0,)"
@@ -1664,7 +2069,10 @@
      "symbol": "v",
      "label": {
       "es": "Precio de venta",
-      "en": "Selling price"
+      "en": "Selling price",
+      "pt": "Preço de venda",
+      "fr": "Prix de vente",
+      "de": "Verkaufspreis"
      },
      "default": "25",
      "range": "[0,)"
@@ -1674,7 +2082,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste variable por unidad",
-      "en": "Variable cost per unit"
+      "en": "Variable cost per unit",
+      "pt": "Custo variável por unidade",
+      "fr": "Coût variable par unité",
+      "de": "Variable Kosten pro Stück"
      },
      "default": "10",
      "range": "[0,)"
@@ -1684,7 +2095,10 @@
      "symbol": "x",
      "label": {
       "es": "Costes fijos",
-      "en": "Fixed costs"
+      "en": "Fixed costs",
+      "pt": "Custos fixos",
+      "fr": "Coûts fixes",
+      "de": "Fixkosten"
      },
      "default": "6000",
      "range": "[0,)"
@@ -1695,7 +2109,10 @@
    "id": "hourly_wage",
    "title": {
     "es": "Precio por hora de trabajo",
-    "en": "Hourly wage"
+    "en": "Hourly wage",
+    "pt": "Salário por hora",
+    "fr": "Salaire horaire",
+    "de": "Stundenlohn"
    },
    "latex": "w=\\frac{s}{h}",
    "expression": "s/h",
@@ -1709,7 +2126,10 @@
      "symbol": "s",
      "label": {
       "es": "Salario bruto anual",
-      "en": "Gross annual salary"
+      "en": "Gross annual salary",
+      "pt": "Salário bruto anual",
+      "fr": "Salaire brut annuel",
+      "de": "Bruttojahresgehalt"
      },
      "default": "24000",
      "range": "[0,)"
@@ -1719,7 +2139,10 @@
      "symbol": "h",
      "label": {
       "es": "Horas al año",
-      "en": "Hours per year"
+      "en": "Hours per year",
+      "pt": "Horas por ano",
+      "fr": "Heures par an",
+      "de": "Stunden pro Jahr"
      },
      "default": "1780",
      "range": "[0,8784]"
@@ -1731,7 +2154,10 @@
    "id": "dividend_yield",
    "title": {
     "es": "Rentabilidad por dividendo",
-    "en": "Dividend yield"
+    "en": "Dividend yield",
+    "pt": "Rendimento do dividendo",
+    "fr": "Rendement du dividende",
+    "de": "Dividendenrendite"
    },
    "latex": "r=\\frac{100y}{w}",
    "expression": "100*y/w",
@@ -1745,7 +2171,10 @@
      "symbol": "y",
      "label": {
       "es": "Dividendo anual por acción",
-      "en": "Annual dividend per share"
+      "en": "Annual dividend per share",
+      "pt": "Dividendo anual por ação",
+      "fr": "Dividende annuel par action",
+      "de": "Jährliche Dividende pro Aktie"
      },
      "default": "2",
      "range": "[0,)"
@@ -1755,7 +2184,10 @@
      "symbol": "w",
      "label": {
       "es": "Precio de la acción",
-      "en": "Share price"
+      "en": "Share price",
+      "pt": "Preço da ação",
+      "fr": "Cours de l’action",
+      "de": "Aktienkurs"
      },
      "default": "50",
      "range": "(0,)"
@@ -1767,7 +2199,10 @@
    "id": "price_to_earnings_ratio",
    "title": {
     "es": "PER de una acción",
-    "en": "Price-to-earnings ratio"
+    "en": "Price-to-earnings ratio",
+    "pt": "Rácio preço-lucro (PER)",
+    "fr": "Ratio cours/bénéfice (PER)",
+    "de": "Kurs-Gewinn-Verhältnis"
    },
    "latex": "\\mathrm{PER}=\\frac{w}{z}",
    "expression": "w/z",
@@ -1781,7 +2216,10 @@
      "symbol": "w",
      "label": {
       "es": "Precio de la acción",
-      "en": "Share price"
+      "en": "Share price",
+      "pt": "Preço da ação",
+      "fr": "Cours de l’action",
+      "de": "Aktienkurs"
      },
      "default": "50",
      "range": "[0,)"
@@ -1791,7 +2229,10 @@
      "symbol": "z",
      "label": {
       "es": "Beneficio por acción",
-      "en": "Earnings per share"
+      "en": "Earnings per share",
+      "pt": "Lucro por ação",
+      "fr": "Bénéfice par action",
+      "de": "Gewinn pro Aktie"
      },
      "default": "4"
     }
@@ -1802,7 +2243,10 @@
    "id": "capm_expected_return",
    "title": {
     "es": "CAPM: rentabilidad esperada",
-    "en": "CAPM: expected return"
+    "en": "CAPM: expected return",
+    "pt": "CAPM: rentabilidade esperada",
+    "fr": "MEDAF (CAPM) : rendement attendu",
+    "de": "CAPM: erwartete Rendite"
    },
    "latex": "r=r_f+\\beta \\left(r_m-r_f\\right)",
    "expression": "f1+b1*(f2-f1)",
@@ -1816,7 +2260,10 @@
      "symbol": "rf",
      "label": {
       "es": "Tipo sin riesgo",
-      "en": "Risk-free rate"
+      "en": "Risk-free rate",
+      "pt": "Taxa sem risco",
+      "fr": "Taux sans risque",
+      "de": "Risikofreier Zins"
      },
      "unit": "%",
      "default": "2.5",
@@ -1827,7 +2274,10 @@
      "symbol": "β",
      "label": {
       "es": "Beta",
-      "en": "Beta"
+      "en": "Beta",
+      "pt": "Beta",
+      "fr": "Bêta",
+      "de": "Beta"
      },
      "default": "1.2"
     },
@@ -1836,7 +2286,10 @@
      "symbol": "rm",
      "label": {
       "es": "Rentabilidad del mercado",
-      "en": "Market return"
+      "en": "Market return",
+      "pt": "Rentabilidade do mercado",
+      "fr": "Rendement du marché",
+      "de": "Marktrendite"
      },
      "unit": "%",
      "default": "8",
@@ -1849,7 +2302,10 @@
    "id": "sharpe_ratio",
    "title": {
     "es": "Ratio de Sharpe",
-    "en": "Sharpe ratio"
+    "en": "Sharpe ratio",
+    "pt": "Rácio de Sharpe",
+    "fr": "Ratio de Sharpe",
+    "de": "Sharpe-Quotient"
    },
    "latex": "S=\\frac{r-r_f}{\\sigma }",
    "expression": "(r-f1)/s1",
@@ -1863,7 +2319,10 @@
      "symbol": "r",
      "label": {
       "es": "Rentabilidad anual",
-      "en": "Annual return"
+      "en": "Annual return",
+      "pt": "Rentabilidade anual",
+      "fr": "Rendement annuel",
+      "de": "Jahresrendite"
      },
      "unit": "%",
      "default": "9",
@@ -1874,7 +2333,10 @@
      "symbol": "rf",
      "label": {
       "es": "Tipo sin riesgo",
-      "en": "Risk-free rate"
+      "en": "Risk-free rate",
+      "pt": "Taxa sem risco",
+      "fr": "Taux sans risque",
+      "de": "Risikofreier Zins"
      },
      "unit": "%",
      "default": "2.5",
@@ -1885,7 +2347,10 @@
      "symbol": "σ",
      "label": {
       "es": "Volatilidad",
-      "en": "Volatility"
+      "en": "Volatility",
+      "pt": "Volatilidade",
+      "fr": "Volatilité",
+      "de": "Volatilität"
      },
      "unit": "%",
      "default": "15",
@@ -1898,7 +2363,10 @@
    "id": "straight_line_depreciation",
    "title": {
     "es": "Amortización lineal",
-    "en": "Straight-line depreciation"
+    "en": "Straight-line depreciation",
+    "pt": "Amortização linear",
+    "fr": "Amortissement linéaire",
+    "de": "Lineare Abschreibung"
    },
    "latex": "A=\\frac{o-l}{j}",
    "expression": "(o-l)/j",
@@ -1912,7 +2380,10 @@
      "symbol": "o",
      "label": {
       "es": "Valor de compra",
-      "en": "Purchase value"
+      "en": "Purchase value",
+      "pt": "Valor de compra",
+      "fr": "Valeur d’achat",
+      "de": "Kaufwert"
      },
      "default": "20000",
      "range": "[0,)"
@@ -1922,7 +2393,10 @@
      "symbol": "l",
      "label": {
       "es": "Valor residual",
-      "en": "Residual value"
+      "en": "Residual value",
+      "pt": "Valor residual",
+      "fr": "Valeur résiduelle",
+      "de": "Restwert"
      },
      "default": "2000",
      "range": "[0,)"
@@ -1932,7 +2406,10 @@
      "symbol": "j",
      "label": {
       "es": "Vida útil en años",
-      "en": "Useful life in years"
+      "en": "Useful life in years",
+      "pt": "Vida útil em anos",
+      "fr": "Durée de vie en années",
+      "de": "Nutzungsdauer in Jahren"
      },
      "default": "8",
      "range": "(0,)"
@@ -1950,7 +2427,10 @@
    "id": "current_ratio",
    "title": {
     "es": "Ratio de liquidez",
-    "en": "Current ratio"
+    "en": "Current ratio",
+    "pt": "Rácio de liquidez",
+    "fr": "Ratio de liquidité générale",
+    "de": "Liquidität 3. Grades"
    },
    "latex": "L=\\frac{A}{P}",
    "expression": "j1/j2",
@@ -1964,7 +2444,10 @@
      "symbol": "A",
      "label": {
       "es": "Activo corriente",
-      "en": "Current assets"
+      "en": "Current assets",
+      "pt": "Ativo corrente",
+      "fr": "Actif circulant",
+      "de": "Umlaufvermögen"
      },
      "default": "50000",
      "range": "[0,)"
@@ -1974,7 +2457,10 @@
      "symbol": "P",
      "label": {
       "es": "Pasivo corriente",
-      "en": "Current liabilities"
+      "en": "Current liabilities",
+      "pt": "Passivo corrente",
+      "fr": "Passif à court terme",
+      "de": "Kurzfristige Verbindlichkeiten"
      },
      "default": "30000",
      "range": "(0,)"
@@ -1986,7 +2472,10 @@
    "id": "debt_to_equity_ratio",
    "title": {
     "es": "Ratio de endeudamiento",
-    "en": "Debt-to-equity ratio"
+    "en": "Debt-to-equity ratio",
+    "pt": "Rácio dívida/capital próprio",
+    "fr": "Ratio dettes/capitaux propres",
+    "de": "Verschuldungsgrad"
    },
    "latex": "x=\\frac{D}{\\mathrm{PN}}",
    "expression": "j3/j4",
@@ -2000,7 +2489,10 @@
      "symbol": "D",
      "label": {
       "es": "Deuda total",
-      "en": "Total debt"
+      "en": "Total debt",
+      "pt": "Dívida total",
+      "fr": "Dette totale",
+      "de": "Gesamtschulden"
      },
      "default": "80000",
      "range": "[0,)"
@@ -2010,7 +2502,10 @@
      "symbol": "PN",
      "label": {
       "es": "Patrimonio neto",
-      "en": "Equity"
+      "en": "Equity",
+      "pt": "Capital próprio",
+      "fr": "Capitaux propres",
+      "de": "Eigenkapital"
      },
      "default": "120000"
     }
@@ -2021,7 +2516,10 @@
    "id": "gross_rental_yield",
    "title": {
     "es": "Rentabilidad bruta de un alquiler",
-    "en": "Gross rental yield"
+    "en": "Gross rental yield",
+    "pt": "Rentabilidade bruta do arrendamento",
+    "fr": "Rendement locatif brut",
+    "de": "Bruttomietrendite"
    },
    "latex": "r=\\frac{1200a}{c}",
    "expression": "1200*a/c",
@@ -2035,7 +2533,10 @@
      "symbol": "a",
      "label": {
       "es": "Alquiler mensual",
-      "en": "Monthly rent"
+      "en": "Monthly rent",
+      "pt": "Renda mensal",
+      "fr": "Loyer mensuel",
+      "de": "Monatsmiete"
      },
      "default": "700",
      "range": "[0,)"
@@ -2045,7 +2546,10 @@
      "symbol": "c",
      "label": {
       "es": "Valor de la vivienda",
-      "en": "Property value"
+      "en": "Property value",
+      "pt": "Valor do imóvel",
+      "fr": "Valeur du bien",
+      "de": "Wert der Immobilie"
      },
      "default": "150000",
      "range": "(0,)"
@@ -2057,7 +2561,10 @@
    "id": "net_rental_yield",
    "title": {
     "es": "Rentabilidad neta de un alquiler",
-    "en": "Net rental yield"
+    "en": "Net rental yield",
+    "pt": "Rentabilidade líquida do arrendamento",
+    "fr": "Rendement locatif net",
+    "de": "Nettomietrendite"
    },
    "latex": "r=\\frac{100\\left(12a-g\\right)}{c}",
    "expression": "100*(12*a-g)/c",
@@ -2071,7 +2578,10 @@
      "symbol": "a",
      "label": {
       "es": "Alquiler mensual",
-      "en": "Monthly rent"
+      "en": "Monthly rent",
+      "pt": "Renda mensal",
+      "fr": "Loyer mensuel",
+      "de": "Monatsmiete"
      },
      "default": "700",
      "range": "[0,)"
@@ -2081,7 +2591,10 @@
      "symbol": "g",
      "label": {
       "es": "Gastos anuales",
-      "en": "Annual expenses"
+      "en": "Annual expenses",
+      "pt": "Despesas anuais",
+      "fr": "Charges annuelles",
+      "de": "Jährliche Ausgaben"
      },
      "default": "1500",
      "range": "[0,)"
@@ -2091,7 +2604,10 @@
      "symbol": "c",
      "label": {
       "es": "Valor de la vivienda",
-      "en": "Property value"
+      "en": "Property value",
+      "pt": "Valor do imóvel",
+      "fr": "Valeur du bien",
+      "de": "Wert der Immobilie"
      },
      "default": "150000",
      "range": "(0,)"
@@ -2103,7 +2619,10 @@
    "id": "currency_conversion",
    "title": {
     "es": "Cambio de moneda",
-    "en": "Currency conversion"
+    "en": "Currency conversion",
+    "pt": "Conversão de moeda",
+    "fr": "Conversion de devises",
+    "de": "Währungsumrechnung"
    },
    "latex": "M=ck",
    "expression": "c*k",
@@ -2117,7 +2636,10 @@
      "symbol": "c",
      "label": {
       "es": "Importe en la moneda de origen",
-      "en": "Amount in original currency"
+      "en": "Amount in original currency",
+      "pt": "Montante na moeda de origem",
+      "fr": "Montant dans la devise d’origine",
+      "de": "Betrag in der Ausgangswährung"
      },
      "default": "100",
      "range": "[0,)"
@@ -2127,7 +2649,10 @@
      "symbol": "k",
      "label": {
       "es": "Tipo de cambio",
-      "en": "Exchange rate"
+      "en": "Exchange rate",
+      "pt": "Taxa de câmbio",
+      "fr": "Taux de change",
+      "de": "Wechselkurs"
      },
      "default": "1.08",
      "range": "[0,)"
@@ -2139,7 +2664,10 @@
    "id": "economic_order_quantity_eoq",
    "title": {
     "es": "Pedido óptimo (Wilson)",
-    "en": "Economic order quantity (EOQ)"
+    "en": "Economic order quantity (EOQ)",
+    "pt": "Quantidade económica de encomenda (EOQ)",
+    "fr": "Quantité économique de commande (EOQ)",
+    "de": "Optimale Bestellmenge (EOQ)"
    },
    "latex": "Q=\\sqrt{\\frac{2qk}{h}}",
    "expression": "sqrt(2*q*k/h)",
@@ -2153,7 +2681,10 @@
      "symbol": "q",
      "label": {
       "es": "Demanda anual",
-      "en": "Annual demand"
+      "en": "Annual demand",
+      "pt": "Procura anual",
+      "fr": "Demande annuelle",
+      "de": "Jahresbedarf"
      },
      "default": "5000",
      "range": "[0,)"
@@ -2163,7 +2694,10 @@
      "symbol": "k",
      "label": {
       "es": "Coste por pedido",
-      "en": "Cost per order"
+      "en": "Cost per order",
+      "pt": "Custo por encomenda",
+      "fr": "Coût par commande",
+      "de": "Kosten pro Bestellung"
      },
      "default": "40",
      "range": "[0,)"
@@ -2173,7 +2707,10 @@
      "symbol": "h",
      "label": {
       "es": "Coste de almacén por unidad y año",
-      "en": "Holding cost per unit per year"
+      "en": "Holding cost per unit per year",
+      "pt": "Custo de armazenar uma unidade por ano",
+      "fr": "Coût de stockage par unité et par an",
+      "de": "Lagerkosten pro Stück und Jahr"
      },
      "default": "2",
      "range": "(0,)"

@@ -1,6 +1,6 @@
 # formu
 
-Catálogo público de **FormulaLab**: fórmulas, plantillas, guías y mensajes de error. La app lo descarga
+Catálogo público de **Eulero** (antes FormulaLab): fórmulas, plantillas, guías y mensajes de error. La app lo descarga
 de la rama `main`, así que un cambio aquí llega a los usuarios sin recompilar.
 
 ## Cambiar algo

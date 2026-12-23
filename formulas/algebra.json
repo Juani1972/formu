@@ -5,7 +5,10 @@
   "icon": "functions",
   "title": {
    "es": "Álgebra",
-   "en": "Algebra"
+   "en": "Algebra",
+   "pt": "Álgebra",
+   "fr": "Algèbre",
+   "de": "Algebra"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "quadratic_plus",
    "title": {
     "es": "Ecuación de segundo grado (raíz +)",
-    "en": "Quadratic formula (+ root)"
+    "en": "Quadratic formula (+ root)",
+    "pt": "Equação do segundo grau (raiz +)",
+    "fr": "Équation du second degré (racine +)",
+    "de": "Quadratische Gleichung (Lösung +)"
    },
    "latex": "x=\\frac{-b+\\sqrt{b^{2}-4ac}}{2a}",
    "expression": "(-b+sqrt(b^2-4*a*c))/(2*a)",
@@ -27,7 +33,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -36,7 +45,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-5"
     },
@@ -45,14 +57,20 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "6"
     }
    ],
    "note": {
     "es": "Si b² − 4ac es negativo no hay soluciones reales.",
-    "en": "If b² − 4ac is negative there are no real solutions."
+    "en": "If b² − 4ac is negative there are no real solutions.",
+    "pt": "Se b² − 4ac for negativo, não há soluções reais.",
+    "fr": "Si b² − 4ac est négatif, il n’y a pas de solution réelle.",
+    "de": "Ist b² − 4ac negativ, gibt es keine reellen Lösungen."
    },
    "keywords": "cuadrática raíces"
   },
@@ -60,7 +78,10 @@
    "id": "quadratic_minus",
    "title": {
     "es": "Ecuación de segundo grado (raíz −)",
-    "en": "Quadratic formula (− root)"
+    "en": "Quadratic formula (− root)",
+    "pt": "Equação do segundo grau (raiz −)",
+    "fr": "Équation du second degré (racine −)",
+    "de": "Quadratische Gleichung (Lösung −)"
    },
    "latex": "x=\\frac{-b-\\sqrt{b^{2}-4ac}}{2a}",
    "expression": "(-b-sqrt(b^2-4*a*c))/(2*a)",
@@ -74,7 +95,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -83,7 +107,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-5"
     },
@@ -92,7 +119,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "6"
     }
@@ -103,7 +133,10 @@
    "id": "arithmetic_sum",
    "title": {
     "es": "Suma de una progresión aritmética",
-    "en": "Sum of an arithmetic sequence"
+    "en": "Sum of an arithmetic sequence",
+    "pt": "Soma de uma progressão aritmética",
+    "fr": "Somme d’une suite arithmétique",
+    "de": "Summe einer arithmetischen Folge"
    },
    "latex": "S_n=\\frac{n(a_1+a_n)}{2}",
    "expression": "n*(a1+a2)/2",
@@ -117,7 +150,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "100",
      "range": "[1,)",
@@ -128,7 +164,10 @@
      "symbol": "a₁",
      "label": {
       "es": "Primer término",
-      "en": "First term"
+      "en": "First term",
+      "pt": "Primeiro termo",
+      "fr": "Premier terme",
+      "de": "Erstes Glied"
      },
      "default": "1"
     },
@@ -137,7 +176,10 @@
      "symbol": "aₙ",
      "label": {
       "es": "Último término",
-      "en": "Last term"
+      "en": "Last term",
+      "pt": "Último termo",
+      "fr": "Dernier terme",
+      "de": "Letztes Glied"
      },
      "default": "100"
     }
@@ -147,7 +189,10 @@
    "id": "geometric_sum",
    "title": {
     "es": "Suma de una progresión geométrica",
-    "en": "Sum of a geometric sequence"
+    "en": "Sum of a geometric sequence",
+    "pt": "Soma de uma progressão geométrica",
+    "fr": "Somme d’une suite géométrique",
+    "de": "Summe einer geometrischen Folge"
    },
    "latex": "S_n=a_1\\frac{r^{n}-1}{r-1}",
    "expression": "a1*(r^n-1)/(r-1)",
@@ -161,7 +206,10 @@
      "symbol": "a₁",
      "label": {
       "es": "Primer término",
-      "en": "First term"
+      "en": "First term",
+      "pt": "Primeiro termo",
+      "fr": "Premier terme",
+      "de": "Erstes Glied"
      },
      "default": "1"
     },
@@ -170,7 +218,10 @@
      "symbol": "r",
      "label": {
       "es": "Razón (≠ 1)",
-      "en": "Ratio (≠ 1)"
+      "en": "Ratio (≠ 1)",
+      "pt": "Razão (≠ 1)",
+      "fr": "Raison (≠ 1)",
+      "de": "Quotient (≠ 1)"
      },
      "default": "2"
     },
@@ -179,7 +230,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -198,7 +252,10 @@
    "id": "log_base",
    "title": {
     "es": "Cambio de base de un logaritmo",
-    "en": "Logarithm change of base"
+    "en": "Logarithm change of base",
+    "pt": "Mudança de base de logaritmos",
+    "fr": "Changement de base d’un logarithme",
+    "de": "Basiswechsel beim Logarithmus"
    },
    "latex": "\\log_b x=\\frac{\\ln x}{\\ln b}",
    "expression": "ln(x)/ln(b)",
@@ -212,7 +269,10 @@
      "symbol": "x",
      "label": {
       "es": "Número x",
-      "en": "Number x"
+      "en": "Number x",
+      "pt": "Número x",
+      "fr": "Nombre x",
+      "de": "Zahl x"
      },
      "default": "8",
      "range": "(0,)"
@@ -222,7 +282,10 @@
      "symbol": "b",
      "label": {
       "es": "Base b",
-      "en": "Base b"
+      "en": "Base b",
+      "pt": "Base b",
+      "fr": "Base b",
+      "de": "Basis b"
      },
      "default": "2",
      "range": "(0,)"
@@ -233,7 +296,10 @@
    "id": "combinations",
    "title": {
     "es": "Combinaciones",
-    "en": "Combinations"
+    "en": "Combinations",
+    "pt": "Combinações",
+    "fr": "Combinaisons",
+    "de": "Kombinationen"
    },
    "latex": "\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}",
    "expression": "n!/(k!*(n-k)!)",
@@ -247,7 +313,10 @@
      "symbol": "n",
      "label": {
       "es": "Elementos n",
-      "en": "Items n"
+      "en": "Items n",
+      "pt": "Elementos n",
+      "fr": "Éléments n",
+      "de": "Elemente n"
      },
      "default": "10",
      "range": "[0,)",
@@ -258,7 +327,10 @@
      "symbol": "k",
      "label": {
       "es": "Elegidos k",
-      "en": "Chosen k"
+      "en": "Chosen k",
+      "pt": "Escolhidos k",
+      "fr": "Choisis k",
+      "de": "Ausgewählt k"
      },
      "default": "3",
      "range": "[0,)",
@@ -277,7 +349,10 @@
    "id": "discriminant_of_a_quadratic",
    "title": {
     "es": "Discriminante de una ecuación de segundo grado",
-    "en": "Discriminant of a quadratic"
+    "en": "Discriminant of a quadratic",
+    "pt": "Discriminante de uma equação do segundo grau",
+    "fr": "Discriminant d’un trinôme",
+    "de": "Diskriminante einer quadratischen Gleichung"
    },
    "latex": "\\Delta={b}^{2}-4ac",
    "expression": "b^2-4*a*c",
@@ -291,7 +366,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -300,7 +378,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-6"
     },
@@ -309,7 +390,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "5"
     }
@@ -319,7 +403,10 @@
    "id": "vertex_of_a_parabola_x",
    "title": {
     "es": "Vértice de la parábola (x)",
-    "en": "Vertex of a parabola (x)"
+    "en": "Vertex of a parabola (x)",
+    "pt": "Vértice de uma parábola (x)",
+    "fr": "Sommet d’une parabole (x)",
+    "de": "Scheitelpunkt einer Parabel (x)"
    },
    "latex": "x=\\frac{-b}{2a}",
    "expression": "-b/(2*a)",
@@ -333,7 +420,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -342,7 +432,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-6"
     }
@@ -352,7 +445,10 @@
    "id": "vertex_of_a_parabola_y",
    "title": {
     "es": "Vértice de la parábola (y)",
-    "en": "Vertex of a parabola (y)"
+    "en": "Vertex of a parabola (y)",
+    "pt": "Vértice de uma parábola (y)",
+    "fr": "Sommet d’une parabole (y)",
+    "de": "Scheitelpunkt einer Parabel (y)"
    },
    "latex": "y=c-\\frac{{b}^{2}}{4a}",
    "expression": "c-b^2/(4*a)",
@@ -366,7 +462,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -375,7 +474,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-6"
     },
@@ -384,7 +486,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "5"
     }
@@ -394,7 +499,10 @@
    "id": "sum_of_the_roots_vieta",
    "title": {
     "es": "Suma de las raíces (Vieta)",
-    "en": "Sum of the roots (Vieta)"
+    "en": "Sum of the roots (Vieta)",
+    "pt": "Soma das raízes (Vieta)",
+    "fr": "Somme des racines (Viète)",
+    "de": "Summe der Nullstellen (Vieta)"
    },
    "latex": "S=\\frac{-b}{a}",
    "expression": "-b/a",
@@ -408,7 +516,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -417,7 +528,10 @@
      "symbol": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-6"
     }
@@ -427,7 +541,10 @@
    "id": "product_of_the_roots_vieta",
    "title": {
     "es": "Producto de las raíces (Vieta)",
-    "en": "Product of the roots (Vieta)"
+    "en": "Product of the roots (Vieta)",
+    "pt": "Produto das raízes (Vieta)",
+    "fr": "Produit des racines (Viète)",
+    "de": "Produkt der Nullstellen (Vieta)"
    },
    "latex": "P=\\frac{c}{a}",
    "expression": "c/a",
@@ -441,7 +558,10 @@
      "symbol": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -450,7 +570,10 @@
      "symbol": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "5"
     }
@@ -460,7 +583,10 @@
    "id": "general_term_of_an_arithmetic_sequence",
    "title": {
     "es": "Término general de una progresión aritmética",
-    "en": "General term of an arithmetic sequence"
+    "en": "General term of an arithmetic sequence",
+    "pt": "Termo geral de uma progressão aritmética",
+    "fr": "Terme général d’une suite arithmétique",
+    "de": "Allgemeines Glied einer arithmetischen Folge"
    },
    "latex": "a_{n}=a_{1}+\\left(n-1\\right)d",
    "expression": "a1+(n-1)*d",
@@ -474,7 +600,10 @@
      "symbol": "a₁",
      "label": {
       "es": "Primer término",
-      "en": "First term"
+      "en": "First term",
+      "pt": "Primeiro termo",
+      "fr": "Premier terme",
+      "de": "Erstes Glied"
      },
      "default": "2"
     },
@@ -483,7 +612,10 @@
      "symbol": "d",
      "label": {
       "es": "Diferencia",
-      "en": "Common difference"
+      "en": "Common difference",
+      "pt": "Razão (diferença comum)",
+      "fr": "Raison (différence)",
+      "de": "Differenz der Folge"
      },
      "default": "3"
     },
@@ -492,7 +624,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -504,7 +639,10 @@
    "id": "general_term_of_a_geometric_sequence",
    "title": {
     "es": "Término general de una progresión geométrica",
-    "en": "General term of a geometric sequence"
+    "en": "General term of a geometric sequence",
+    "pt": "Termo geral de uma progressão geométrica",
+    "fr": "Terme général d’une suite géométrique",
+    "de": "Allgemeines Glied einer geometrischen Folge"
    },
    "latex": "a_{n}=a_{1}{r}^{n-1}",
    "expression": "a1*r^(n-1)",
@@ -518,7 +656,10 @@
      "symbol": "a₁",
      "label": {
       "es": "Primer término",
-      "en": "First term"
+      "en": "First term",
+      "pt": "Primeiro termo",
+      "fr": "Premier terme",
+      "de": "Erstes Glied"
      },
      "default": "2"
     },
@@ -527,7 +668,10 @@
      "symbol": "r",
      "label": {
       "es": "Razón",
-      "en": "Common ratio"
+      "en": "Common ratio",
+      "pt": "Razão",
+      "fr": "Raison",
+      "de": "Quotient"
      },
      "default": "0.5"
     },
@@ -536,7 +680,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -548,7 +695,10 @@
    "id": "sum_of_an_infinite_geometric_series",
    "title": {
     "es": "Suma de infinitos términos geométricos",
-    "en": "Sum of an infinite geometric series"
+    "en": "Sum of an infinite geometric series",
+    "pt": "Soma de uma série geométrica infinita",
+    "fr": "Somme d’une série géométrique infinie",
+    "de": "Summe einer unendlichen geometrischen Reihe"
    },
    "latex": "S=\\frac{a_{1}}{1-r}",
    "expression": "a1/(1-r)",
@@ -562,7 +712,10 @@
      "symbol": "a₁",
      "label": {
       "es": "Primer término",
-      "en": "First term"
+      "en": "First term",
+      "pt": "Primeiro termo",
+      "fr": "Premier terme",
+      "de": "Erstes Glied"
      },
      "default": "2"
     },
@@ -571,7 +724,10 @@
      "symbol": "r",
      "label": {
       "es": "Razón",
-      "en": "Common ratio"
+      "en": "Common ratio",
+      "pt": "Razão",
+      "fr": "Raison",
+      "de": "Quotient"
      },
      "default": "0.5",
      "range": "(-1,1)"
@@ -580,14 +736,20 @@
    "keywords": "serie",
    "note": {
     "es": "La razón tiene que estar entre −1 y 1.",
-    "en": "The ratio must be between −1 and 1."
+    "en": "The ratio must be between −1 and 1.",
+    "pt": "A razão tem de estar entre −1 e 1.",
+    "fr": "La raison doit être comprise entre −1 et 1.",
+    "de": "Der Quotient muss zwischen −1 und 1 liegen."
    }
   },
   {
    "id": "sum_of_the_first_n_numbers",
    "title": {
     "es": "Suma de los primeros n números",
-    "en": "Sum of the first n numbers"
+    "en": "Sum of the first n numbers",
+    "pt": "Soma dos primeiros n números",
+    "fr": "Somme des n premiers nombres",
+    "de": "Summe der ersten n Zahlen"
    },
    "latex": "S=\\frac{n\\left(n+1\\right)}{2}",
    "expression": "n*(n+1)/2",
@@ -601,7 +763,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -614,7 +779,10 @@
    "id": "sum_of_the_first_n_odd_numbers",
    "title": {
     "es": "Suma de los primeros n impares",
-    "en": "Sum of the first n odd numbers"
+    "en": "Sum of the first n odd numbers",
+    "pt": "Soma dos primeiros n números ímpares",
+    "fr": "Somme des n premiers nombres impairs",
+    "de": "Summe der ersten n ungeraden Zahlen"
    },
    "latex": "S={n}^{2}",
    "expression": "n^2",
@@ -628,7 +796,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -640,7 +811,10 @@
    "id": "sum_of_the_first_n_squares",
    "title": {
     "es": "Suma de los primeros n cuadrados",
-    "en": "Sum of the first n squares"
+    "en": "Sum of the first n squares",
+    "pt": "Soma dos primeiros n quadrados",
+    "fr": "Somme des n premiers carrés",
+    "de": "Summe der ersten n Quadratzahlen"
    },
    "latex": "S=\\frac{n\\left(n+1\\right)\\left(2n+1\\right)}{6}",
    "expression": "n*(n+1)*(2*n+1)/6",
@@ -654,7 +828,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -666,7 +843,10 @@
    "id": "sum_of_the_first_n_cubes",
    "title": {
     "es": "Suma de los primeros n cubos",
-    "en": "Sum of the first n cubes"
+    "en": "Sum of the first n cubes",
+    "pt": "Soma dos primeiros n cubos",
+    "fr": "Somme des n premiers cubes",
+    "de": "Summe der ersten n Kubikzahlen"
    },
    "latex": "S=\\left(\\frac{n\\left(n+1\\right)}{2}\\right)^{2}",
    "expression": "(n*(n+1)/2)^2",
@@ -680,7 +860,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",
@@ -692,7 +875,10 @@
    "id": "permutations",
    "title": {
     "es": "Permutaciones",
-    "en": "Permutations"
+    "en": "Permutations",
+    "pt": "Permutações",
+    "fr": "Permutations",
+    "de": "Permutationen"
    },
    "latex": "P=n!",
    "expression": "n!",
@@ -706,7 +892,10 @@
      "symbol": "n",
      "label": {
       "es": "Elementos",
-      "en": "Items"
+      "en": "Items",
+      "pt": "Elementos",
+      "fr": "Éléments",
+      "de": "Elemente"
      },
      "default": "5",
      "range": "[0,)",
@@ -719,7 +908,10 @@
    "id": "permutations_of_k_items",
    "title": {
     "es": "Variaciones sin repetición",
-    "en": "Permutations of k items"
+    "en": "Permutations of k items",
+    "pt": "Arranjos de k elementos",
+    "fr": "Arrangements de k éléments",
+    "de": "Variationen von k Elementen"
    },
    "latex": "V=\\frac{n!}{\\left(n-k\\right)!}",
    "expression": "n!/(n-k)!",
@@ -733,7 +925,10 @@
      "symbol": "n",
      "label": {
       "es": "Elementos",
-      "en": "Items"
+      "en": "Items",
+      "pt": "Elementos",
+      "fr": "Éléments",
+      "de": "Elemente"
      },
      "default": "5",
      "range": "[0,)",
@@ -744,7 +939,10 @@
      "symbol": "k",
      "label": {
       "es": "Elegidos",
-      "en": "Chosen"
+      "en": "Chosen",
+      "pt": "Escolhidos",
+      "fr": "Choisis",
+      "de": "Ausgewählt"
      },
      "default": "2",
      "range": "[0,)",
@@ -763,7 +961,10 @@
    "id": "permutations_with_repetition",
    "title": {
     "es": "Variaciones con repetición",
-    "en": "Permutations with repetition"
+    "en": "Permutations with repetition",
+    "pt": "Permutações com repetição",
+    "fr": "Permutations avec répétition",
+    "de": "Variationen mit Wiederholung"
    },
    "latex": "V={n}^{k}",
    "expression": "n^k",
@@ -777,7 +978,10 @@
      "symbol": "n",
      "label": {
       "es": "Elementos",
-      "en": "Items"
+      "en": "Items",
+      "pt": "Elementos",
+      "fr": "Éléments",
+      "de": "Elemente"
      },
      "default": "5",
      "range": "[0,)",
@@ -788,7 +992,10 @@
      "symbol": "k",
      "label": {
       "es": "Elegidos",
-      "en": "Chosen"
+      "en": "Chosen",
+      "pt": "Escolhidos",
+      "fr": "Choisis",
+      "de": "Ausgewählt"
      },
      "default": "2",
      "range": "[0,)",
@@ -801,7 +1008,10 @@
    "id": "combinations_with_repetition",
    "title": {
     "es": "Combinaciones con repetición",
-    "en": "Combinations with repetition"
+    "en": "Combinations with repetition",
+    "pt": "Combinações com repetição",
+    "fr": "Combinaisons avec répétition",
+    "de": "Kombinationen mit Wiederholung"
    },
    "latex": "C=\\frac{\\left(n+k-1\\right)!}{k!\\,\\left(n-1\\right)!}",
    "expression": "(n+k-1)!/(k!*(n-1)!)",
@@ -815,7 +1025,10 @@
      "symbol": "n",
      "label": {
       "es": "Elementos",
-      "en": "Items"
+      "en": "Items",
+      "pt": "Elementos",
+      "fr": "Éléments",
+      "de": "Elemente"
      },
      "default": "5",
      "range": "[1,)",
@@ -826,7 +1039,10 @@
      "symbol": "k",
      "label": {
       "es": "Elegidos",
-      "en": "Chosen"
+      "en": "Chosen",
+      "pt": "Escolhidos",
+      "fr": "Choisis",
+      "de": "Ausgewählt"
      },
      "default": "2",
      "range": "[0,)",
@@ -839,7 +1055,10 @@
    "id": "direct_proportion",
    "title": {
     "es": "Regla de tres directa",
-    "en": "Direct proportion"
+    "en": "Direct proportion",
+    "pt": "Proporção direta",
+    "fr": "Proportion directe",
+    "de": "Direkte Proportion"
    },
    "latex": "x=\\frac{bc}{a}",
    "expression": "b*c/a",
@@ -853,7 +1072,10 @@
      "symbol": "a",
      "label": {
       "es": "Número a",
-      "en": "Number a"
+      "en": "Number a",
+      "pt": "Número a",
+      "fr": "Nombre a",
+      "de": "Zahl a"
      },
      "default": "4"
     },
@@ -862,7 +1084,10 @@
      "symbol": "b",
      "label": {
       "es": "Número b",
-      "en": "Number b"
+      "en": "Number b",
+      "pt": "Número b",
+      "fr": "Nombre b",
+      "de": "Zahl b"
      },
      "default": "9"
     },
@@ -871,7 +1096,10 @@
      "symbol": "c",
      "label": {
       "es": "Número c",
-      "en": "Number c"
+      "en": "Number c",
+      "pt": "Número c",
+      "fr": "Nombre c",
+      "de": "Zahl c"
      },
      "default": "6"
     }
@@ -882,7 +1110,10 @@
    "id": "inverse_proportion",
    "title": {
     "es": "Regla de tres inversa",
-    "en": "Inverse proportion"
+    "en": "Inverse proportion",
+    "pt": "Proporção inversa",
+    "fr": "Proportion inverse",
+    "de": "Umgekehrte Proportion"
    },
    "latex": "x=\\frac{ab}{c}",
    "expression": "a*b/c",
@@ -896,7 +1127,10 @@
      "symbol": "a",
      "label": {
       "es": "Número a",
-      "en": "Number a"
+      "en": "Number a",
+      "pt": "Número a",
+      "fr": "Nombre a",
+      "de": "Zahl a"
      },
      "default": "4"
     },
@@ -905,7 +1139,10 @@
      "symbol": "b",
      "label": {
       "es": "Número b",
-      "en": "Number b"
+      "en": "Number b",
+      "pt": "Número b",
+      "fr": "Nombre b",
+      "de": "Zahl b"
      },
      "default": "9"
     },
@@ -914,7 +1151,10 @@
      "symbol": "c",
      "label": {
       "es": "Número c",
-      "en": "Number c"
+      "en": "Number c",
+      "pt": "Número c",
+      "fr": "Nombre c",
+      "de": "Zahl c"
      },
      "default": "6"
     }
@@ -925,7 +1165,10 @@
    "id": "percentage_of_an_amount",
    "title": {
     "es": "Porcentaje de una cantidad",
-    "en": "Percentage of an amount"
+    "en": "Percentage of an amount",
+    "pt": "Percentagem de uma quantidade",
+    "fr": "Pourcentage d’une quantité",
+    "de": "Prozentwert einer Menge"
    },
    "latex": "x=\\frac{pn}{100}",
    "expression": "p*n/100",
@@ -939,7 +1182,10 @@
      "symbol": "p",
      "label": {
       "es": "Porcentaje",
-      "en": "Percentage"
+      "en": "Percentage",
+      "pt": "Percentagem",
+      "fr": "Pourcentage",
+      "de": "Prozentsatz"
      },
      "unit": "%",
      "default": "15"
@@ -949,7 +1195,10 @@
      "symbol": "n",
      "label": {
       "es": "Cantidad",
-      "en": "Amount"
+      "en": "Amount",
+      "pt": "Quantidade",
+      "fr": "Quantité",
+      "de": "Menge"
      },
      "default": "240"
     }
@@ -960,7 +1209,10 @@
    "id": "what_percentage_is_a_part",
    "title": {
     "es": "Qué porcentaje es una parte",
-    "en": "What percentage is a part"
+    "en": "What percentage is a part",
+    "pt": "Que percentagem é uma parte",
+    "fr": "Quel pourcentage représente une partie",
+    "de": "Wie viel Prozent ein Teil ausmacht"
    },
    "latex": "p=\\frac{100a}{b}",
    "expression": "100*a/b",
@@ -974,7 +1226,10 @@
      "symbol": "a",
      "label": {
       "es": "Parte",
-      "en": "Part"
+      "en": "Part",
+      "pt": "Parte",
+      "fr": "Partie",
+      "de": "Teil"
      },
      "default": "30"
     },
@@ -983,7 +1238,10 @@
      "symbol": "b",
      "label": {
       "es": "Total",
-      "en": "Total"
+      "en": "Total",
+      "pt": "Total",
+      "fr": "Total",
+      "de": "Gesamt"
      },
      "default": "120"
     }
@@ -994,7 +1252,10 @@
    "id": "geometric_mean_of_two_numbers",
    "title": {
     "es": "Media geométrica de dos números",
-    "en": "Geometric mean of two numbers"
+    "en": "Geometric mean of two numbers",
+    "pt": "Média geométrica de dois números",
+    "fr": "Moyenne géométrique de deux nombres",
+    "de": "Geometrisches Mittel zweier Zahlen"
    },
    "latex": "G=\\sqrt{ab}",
    "expression": "sqrt(a*b)",
@@ -1008,7 +1269,10 @@
      "symbol": "a",
      "label": {
       "es": "Número a",
-      "en": "Number a"
+      "en": "Number a",
+      "pt": "Número a",
+      "fr": "Nombre a",
+      "de": "Zahl a"
      },
      "default": "4"
     },
@@ -1017,7 +1281,10 @@
      "symbol": "b",
      "label": {
       "es": "Número b",
-      "en": "Number b"
+      "en": "Number b",
+      "pt": "Número b",
+      "fr": "Nombre b",
+      "de": "Zahl b"
      },
      "default": "9"
     }
@@ -1027,7 +1294,10 @@
    "id": "harmonic_mean_of_two_numbers",
    "title": {
     "es": "Media armónica de dos números",
-    "en": "Harmonic mean of two numbers"
+    "en": "Harmonic mean of two numbers",
+    "pt": "Média harmónica de dois números",
+    "fr": "Moyenne harmonique de deux nombres",
+    "de": "Harmonisches Mittel zweier Zahlen"
    },
    "latex": "H=\\frac{2ab}{a+b}",
    "expression": "2*a*b/(a+b)",
@@ -1041,7 +1311,10 @@
      "symbol": "a",
      "label": {
       "es": "Número a",
-      "en": "Number a"
+      "en": "Number a",
+      "pt": "Número a",
+      "fr": "Nombre a",
+      "de": "Zahl a"
      },
      "default": "4"
     },
@@ -1050,7 +1323,10 @@
      "symbol": "b",
      "label": {
       "es": "Número b",
-      "en": "Number b"
+      "en": "Number b",
+      "pt": "Número b",
+      "fr": "Nombre b",
+      "de": "Zahl b"
      },
      "default": "9"
     }
@@ -1060,7 +1336,10 @@
    "id": "22_determinant",
    "title": {
     "es": "Determinante 2×2",
-    "en": "2×2 determinant"
+    "en": "2×2 determinant",
+    "pt": "Determinante 2×2",
+    "fr": "Déterminant 2×2",
+    "de": "2×2-Determinante"
    },
    "latex": "D=ad-bc",
    "expression": "a*d-b*c",
@@ -1074,7 +1353,10 @@
      "symbol": "a",
      "label": {
       "es": "Número a",
-      "en": "Number a"
+      "en": "Number a",
+      "pt": "Número a",
+      "fr": "Nombre a",
+      "de": "Zahl a"
      },
      "default": "4"
     },
@@ -1083,7 +1365,10 @@
      "symbol": "b",
      "label": {
       "es": "Número b",
-      "en": "Number b"
+      "en": "Number b",
+      "pt": "Número b",
+      "fr": "Nombre b",
+      "de": "Zahl b"
      },
      "default": "9"
     },
@@ -1092,7 +1377,10 @@
      "symbol": "c",
      "label": {
       "es": "Número c",
-      "en": "Number c"
+      "en": "Number c",
+      "pt": "Número c",
+      "fr": "Nombre c",
+      "de": "Zahl c"
      },
      "default": "6"
     },
@@ -1101,7 +1389,10 @@
      "symbol": "d",
      "label": {
       "es": "Número d",
-      "en": "Number d"
+      "en": "Number d",
+      "pt": "Número d",
+      "fr": "Nombre d",
+      "de": "Zahl d"
      },
      "default": "3"
     }
@@ -1112,7 +1403,10 @@
    "id": "33_determinant_sarrus",
    "title": {
     "es": "Determinante 3×3 (Sarrus)",
-    "en": "3×3 determinant (Sarrus)"
+    "en": "3×3 determinant (Sarrus)",
+    "pt": "Determinante 3×3 (Sarrus)",
+    "fr": "Déterminant 3×3 (Sarrus)",
+    "de": "3×3-Determinante (Sarrus)"
    },
    "latex": "D=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{12}a_{21}a_{33}-a_{11}a_{23}a_{32}",
    "expression": "a1*b2*c3+a2*b3*c1+a3*b1*c2-a3*b2*c1-a2*b1*c3-a1*b3*c2",
@@ -1126,7 +1420,10 @@
      "symbol": "a₁₁",
      "label": {
       "es": "Fila 1, columna 1",
-      "en": "Row 1, column 1"
+      "en": "Row 1, column 1",
+      "pt": "Linha 1, coluna 1",
+      "fr": "Ligne 1, colonne 1",
+      "de": "Zeile 1, Spalte 1"
      },
      "default": "2"
     },
@@ -1135,7 +1432,10 @@
      "symbol": "a₁₂",
      "label": {
       "es": "Fila 1, columna 2",
-      "en": "Row 1, column 2"
+      "en": "Row 1, column 2",
+      "pt": "Linha 1, coluna 2",
+      "fr": "Ligne 1, colonne 2",
+      "de": "Zeile 1, Spalte 2"
      },
      "default": "1"
     },
@@ -1144,7 +1444,10 @@
      "symbol": "a₁₃",
      "label": {
       "es": "Fila 1, columna 3",
-      "en": "Row 1, column 3"
+      "en": "Row 1, column 3",
+      "pt": "Linha 1, coluna 3",
+      "fr": "Ligne 1, colonne 3",
+      "de": "Zeile 1, Spalte 3"
      },
      "default": "3"
     },
@@ -1153,7 +1456,10 @@
      "symbol": "a₂₁",
      "label": {
       "es": "Fila 2, columna 1",
-      "en": "Row 2, column 1"
+      "en": "Row 2, column 1",
+      "pt": "Linha 2, coluna 1",
+      "fr": "Ligne 2, colonne 1",
+      "de": "Zeile 2, Spalte 1"
      },
      "default": "0"
     },
@@ -1162,7 +1468,10 @@
      "symbol": "a₂₂",
      "label": {
       "es": "Fila 2, columna 2",
-      "en": "Row 2, column 2"
+      "en": "Row 2, column 2",
+      "pt": "Linha 2, coluna 2",
+      "fr": "Ligne 2, colonne 2",
+      "de": "Zeile 2, Spalte 2"
      },
      "default": "4"
     },
@@ -1171,7 +1480,10 @@
      "symbol": "a₂₃",
      "label": {
       "es": "Fila 2, columna 3",
-      "en": "Row 2, column 3"
+      "en": "Row 2, column 3",
+      "pt": "Linha 2, coluna 3",
+      "fr": "Ligne 2, colonne 3",
+      "de": "Zeile 2, Spalte 3"
      },
      "default": "1"
     },
@@ -1180,7 +1492,10 @@
      "symbol": "a₃₁",
      "label": {
       "es": "Fila 3, columna 1",
-      "en": "Row 3, column 1"
+      "en": "Row 3, column 1",
+      "pt": "Linha 3, coluna 1",
+      "fr": "Ligne 3, colonne 1",
+      "de": "Zeile 3, Spalte 1"
      },
      "default": "5"
     },
@@ -1189,7 +1504,10 @@
      "symbol": "a₃₂",
      "label": {
       "es": "Fila 3, columna 2",
-      "en": "Row 3, column 2"
+      "en": "Row 3, column 2",
+      "pt": "Linha 3, coluna 2",
+      "fr": "Ligne 3, colonne 2",
+      "de": "Zeile 3, Spalte 2"
      },
      "default": "2"
     },
@@ -1198,7 +1516,10 @@
      "symbol": "a₃₃",
      "label": {
       "es": "Fila 3, columna 3",
-      "en": "Row 3, column 3"
+      "en": "Row 3, column 3",
+      "pt": "Linha 3, coluna 3",
+      "fr": "Ligne 3, colonne 3",
+      "de": "Zeile 3, Spalte 3"
      },
      "default": "6"
     }
@@ -1209,7 +1530,10 @@
    "id": "exponential_growth",
    "title": {
     "es": "Crecimiento exponencial",
-    "en": "Exponential growth"
+    "en": "Exponential growth",
+    "pt": "Crescimento exponencial",
+    "fr": "Croissance exponentielle",
+    "de": "Exponentielles Wachstum"
    },
    "latex": "N=a{e}^{kt}",
    "expression": "a*e^(k*t)",
@@ -1223,7 +1547,10 @@
      "symbol": "a",
      "label": {
       "es": "Valor inicial",
-      "en": "Initial value"
+      "en": "Initial value",
+      "pt": "Valor inicial",
+      "fr": "Valeur initiale",
+      "de": "Anfangswert"
      },
      "default": "100"
     },
@@ -1232,7 +1559,10 @@
      "symbol": "k",
      "label": {
       "es": "Tasa de crecimiento",
-      "en": "Growth rate"
+      "en": "Growth rate",
+      "pt": "Taxa de crescimento",
+      "fr": "Taux de croissance",
+      "de": "Wachstumsrate"
      },
      "default": "0.05"
     },
@@ -1241,7 +1571,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "default": "10",
      "range": "[0,)"
@@ -1253,7 +1586,10 @@
    "id": "doubling_time",
    "title": {
     "es": "Tiempo de duplicación",
-    "en": "Doubling time"
+    "en": "Doubling time",
+    "pt": "Tempo de duplicação",
+    "fr": "Temps de doublement",
+    "de": "Verdopplungszeit"
    },
    "latex": "T=\\frac{\\ln\\left(2\\right)}{k}",
    "expression": "ln(2)/k",
@@ -1267,7 +1603,10 @@
      "symbol": "k",
      "label": {
       "es": "Tasa de crecimiento",
-      "en": "Growth rate"
+      "en": "Growth rate",
+      "pt": "Taxa de crescimento",
+      "fr": "Taux de croissance",
+      "de": "Wachstumsrate"
      },
      "default": "0.05",
      "range": "(0,)"
@@ -1278,7 +1617,10 @@
    "id": "linear_interpolation",
    "title": {
     "es": "Interpolación lineal",
-    "en": "Linear interpolation"
+    "en": "Linear interpolation",
+    "pt": "Interpolação linear",
+    "fr": "Interpolation linéaire",
+    "de": "Lineare Interpolation"
    },
    "latex": "y=y_{1}+\\frac{\\left(x-x_{1}\\right)\\left(y_{2}-y_{1}\\right)}{x_{2}-x_{1}}",
    "expression": "y1+(x-x1)*(y2-y1)/(x2-x1)",
@@ -1292,7 +1634,10 @@
      "symbol": "x",
      "label": {
       "es": "Valor x",
-      "en": "Value x"
+      "en": "Value x",
+      "pt": "Valor x",
+      "fr": "Valeur x",
+      "de": "Wert x"
      },
      "default": "2.5"
     },
@@ -1301,7 +1646,10 @@
      "symbol": "x₁",
      "label": {
       "es": "x₁",
-      "en": "x₁"
+      "en": "x₁",
+      "pt": "x₁",
+      "fr": "x₁",
+      "de": "x₁"
      },
      "default": "2"
     },
@@ -1310,7 +1658,10 @@
      "symbol": "y₁",
      "label": {
       "es": "y₁",
-      "en": "y₁"
+      "en": "y₁",
+      "pt": "y₁",
+      "fr": "y₁",
+      "de": "y₁"
      },
      "default": "10"
     },
@@ -1319,7 +1670,10 @@
      "symbol": "x₂",
      "label": {
       "es": "x₂",
-      "en": "x₂"
+      "en": "x₂",
+      "pt": "x₂",
+      "fr": "x₂",
+      "de": "x₂"
      },
      "default": "3"
     },
@@ -1328,7 +1682,10 @@
      "symbol": "y₂",
      "label": {
       "es": "y₂",
-      "en": "y₂"
+      "en": "y₂",
+      "pt": "y₂",
+      "fr": "y₂",
+      "de": "y₂"
      },
      "default": "14"
     }
@@ -1338,7 +1695,10 @@
    "id": "fibonacci_number_binet",
    "title": {
     "es": "Número de Fibonacci (Binet)",
-    "en": "Fibonacci number (Binet)"
+    "en": "Fibonacci number (Binet)",
+    "pt": "Número de Fibonacci (Binet)",
+    "fr": "Nombre de Fibonacci (Binet)",
+    "de": "Fibonacci-Zahl (Binet)"
    },
    "latex": "F=\\frac{\\left(\\frac{1+\\sqrt{5}}{2}\\right)^{n}-\\left(\\frac{1-\\sqrt{5}}{2}\\right)^{n}}{\\sqrt{5}}",
    "expression": "(((1+sqrt(5))/2)^n-((1-sqrt(5))/2)^n)/sqrt(5)",
@@ -1352,7 +1712,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de términos",
-      "en": "Number of terms"
+      "en": "Number of terms",
+      "pt": "Número de termos",
+      "fr": "Nombre de termes",
+      "de": "Anzahl der Glieder"
      },
      "default": "10",
      "range": "[1,)",

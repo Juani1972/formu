@@ -5,7 +5,10 @@
   "icon": "bolt",
   "title": {
    "es": "Electricidad",
-   "en": "Electricity"
+   "en": "Electricity",
+   "pt": "Eletricidade",
+   "fr": "Électricité",
+   "de": "Elektrizität"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "ohm",
    "title": {
     "es": "Ley de Ohm",
-    "en": "Ohm’s law"
+    "en": "Ohm’s law",
+    "pt": "Lei de Ohm",
+    "fr": "Loi d’Ohm",
+    "de": "Ohmsches Gesetz"
    },
    "latex": "I=\\frac{V}{R}",
    "expression": "v/r",
@@ -27,7 +33,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "230"
@@ -37,7 +46,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -50,7 +62,10 @@
    "id": "electric_power",
    "title": {
     "es": "Potencia eléctrica",
-    "en": "Electric power"
+    "en": "Electric power",
+    "pt": "Potência elétrica",
+    "fr": "Puissance électrique",
+    "de": "Elektrische Leistung"
    },
    "latex": "P=VI",
    "expression": "v*i",
@@ -64,7 +79,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "230"
@@ -74,7 +92,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "10"
@@ -86,7 +107,10 @@
    "id": "parallel",
    "title": {
     "es": "Dos resistencias en paralelo",
-    "en": "Two resistors in parallel"
+    "en": "Two resistors in parallel",
+    "pt": "Duas resistências em paralelo",
+    "fr": "Deux résistances en parallèle",
+    "de": "Zwei Widerstände parallel"
    },
    "latex": "R=\\frac{R_1R_2}{R_1+R_2}",
    "expression": "r1*r2/(r1+r2)",
@@ -100,7 +124,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "100",
@@ -111,7 +138,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Resistencia 2",
-      "en": "Resistor 2"
+      "en": "Resistor 2",
+      "pt": "Resistência 2",
+      "fr": "Résistance 2",
+      "de": "Widerstand 2"
      },
      "unit": "Ω",
      "default": "220",
@@ -123,7 +153,10 @@
    "id": "energy_cost",
    "title": {
     "es": "Coste de la energía consumida",
-    "en": "Cost of energy used"
+    "en": "Cost of energy used",
+    "pt": "Custo da energia consumida",
+    "fr": "Coût de l’énergie consommée",
+    "de": "Kosten der verbrauchten Energie"
    },
    "latex": "C=\\frac{P\\,t}{1000}\\,p",
    "expression": "p*t*c/1000",
@@ -137,7 +170,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia",
-      "en": "Power"
+      "en": "Power",
+      "pt": "Potência",
+      "fr": "Puissance",
+      "de": "Leistung"
      },
      "unit": "W",
      "default": "1500",
@@ -148,7 +184,10 @@
      "symbol": "t",
      "label": {
       "es": "Horas de uso",
-      "en": "Hours used"
+      "en": "Hours used",
+      "pt": "Horas usadas",
+      "fr": "Heures d’utilisation",
+      "de": "Betriebsstunden"
      },
      "unit": "h",
      "default": "4",
@@ -159,7 +198,10 @@
      "symbol": "p",
      "label": {
       "es": "Precio del kWh",
-      "en": "Price per kWh"
+      "en": "Price per kWh",
+      "pt": "Preço por kWh",
+      "fr": "Prix du kWh",
+      "de": "Preis pro kWh"
      },
      "default": "0.15",
      "range": "[0,)"
@@ -171,7 +213,10 @@
    "id": "rc_time",
    "title": {
     "es": "Constante de tiempo RC",
-    "en": "RC time constant"
+    "en": "RC time constant",
+    "pt": "Constante de tempo RC",
+    "fr": "Constante de temps RC",
+    "de": "RC-Zeitkonstante"
    },
    "latex": "\\tau=RC",
    "expression": "r*c",
@@ -185,7 +230,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "10000",
@@ -196,7 +244,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "1E-5",
@@ -209,7 +260,10 @@
    "id": "voltage_from_ohms_law",
    "title": {
     "es": "Tensión con la ley de Ohm",
-    "en": "Voltage from Ohm’s law"
+    "en": "Voltage from Ohm’s law",
+    "pt": "Tensão pela lei de Ohm",
+    "fr": "Tension selon la loi d’Ohm",
+    "de": "Spannung nach dem ohmschen Gesetz"
    },
    "latex": "V=IR",
    "expression": "I*R",
@@ -223,7 +277,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -233,7 +290,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -246,7 +306,10 @@
    "id": "resistance_from_ohms_law",
    "title": {
     "es": "Resistencia con la ley de Ohm",
-    "en": "Resistance from Ohm’s law"
+    "en": "Resistance from Ohm’s law",
+    "pt": "Resistência pela lei de Ohm",
+    "fr": "Résistance selon la loi d’Ohm",
+    "de": "Widerstand nach dem ohmschen Gesetz"
    },
    "latex": "R=\\frac{V}{I}",
    "expression": "V/I",
@@ -260,7 +323,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -270,7 +336,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -281,7 +350,10 @@
    "id": "power_dissipated_in_a_resistor",
    "title": {
     "es": "Potencia disipada en una resistencia",
-    "en": "Power dissipated in a resistor"
+    "en": "Power dissipated in a resistor",
+    "pt": "Potência dissipada numa resistência",
+    "fr": "Puissance dissipée dans une résistance",
+    "de": "Verlustleistung eines Widerstands"
    },
    "latex": "P={I}^{2}R",
    "expression": "I^2*R",
@@ -295,7 +367,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -305,7 +380,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -318,7 +396,10 @@
    "id": "power_from_voltage_and_resistance",
    "title": {
     "es": "Potencia con tensión y resistencia",
-    "en": "Power from voltage and resistance"
+    "en": "Power from voltage and resistance",
+    "pt": "Potência a partir da tensão e da resistência",
+    "fr": "Puissance à partir de la tension et de la résistance",
+    "de": "Leistung aus Spannung und Widerstand"
    },
    "latex": "P=\\frac{{V}^{2}}{R}",
    "expression": "V^2/R",
@@ -332,7 +413,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "230"
@@ -342,7 +426,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -354,7 +441,10 @@
    "id": "current_drawn_by_an_appliance",
    "title": {
     "es": "Intensidad que consume un aparato",
-    "en": "Current drawn by an appliance"
+    "en": "Current drawn by an appliance",
+    "pt": "Corrente consumida por um aparelho",
+    "fr": "Courant consommé par un appareil",
+    "de": "Stromaufnahme eines Geräts"
    },
    "latex": "I=\\frac{P}{V}",
    "expression": "P/V",
@@ -368,7 +458,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia",
-      "en": "Power"
+      "en": "Power",
+      "pt": "Potência",
+      "fr": "Puissance",
+      "de": "Leistung"
      },
      "unit": "W",
      "default": "1500",
@@ -379,7 +472,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "230"
@@ -391,7 +487,10 @@
    "id": "electrical_energy_used",
    "title": {
     "es": "Energía eléctrica consumida",
-    "en": "Electrical energy used"
+    "en": "Electrical energy used",
+    "pt": "Energia elétrica consumida",
+    "fr": "Énergie électrique consommée",
+    "de": "Verbrauchte elektrische Energie"
    },
    "latex": "E=\\frac{Pt}{1000}",
    "expression": "P*t/1000",
@@ -405,7 +504,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia",
-      "en": "Power"
+      "en": "Power",
+      "pt": "Potência",
+      "fr": "Puissance",
+      "de": "Leistung"
      },
      "unit": "W",
      "default": "1500",
@@ -416,7 +518,10 @@
      "symbol": "t",
      "label": {
       "es": "Horas de uso",
-      "en": "Hours of use"
+      "en": "Hours of use",
+      "pt": "Horas de uso",
+      "fr": "Heures d’utilisation",
+      "de": "Nutzungsstunden"
      },
      "unit": "h",
      "default": "5",
@@ -429,7 +534,10 @@
    "id": "joule_heating",
    "title": {
     "es": "Calor por efecto Joule",
-    "en": "Joule heating"
+    "en": "Joule heating",
+    "pt": "Efeito Joule",
+    "fr": "Effet Joule",
+    "de": "Joulesche Wärme"
    },
    "latex": "Q={I}^{2}Rt",
    "expression": "I^2*R*t",
@@ -443,7 +551,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -453,7 +564,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -464,7 +578,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "60",
@@ -476,7 +593,10 @@
    "id": "electric_current",
    "title": {
     "es": "Intensidad de corriente",
-    "en": "Electric current"
+    "en": "Electric current",
+    "pt": "Corrente elétrica",
+    "fr": "Courant électrique",
+    "de": "Elektrischer Strom"
    },
    "latex": "I=\\frac{q}{t}",
    "expression": "q/t",
@@ -490,7 +610,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "0.001"
@@ -500,7 +623,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "0.1",
@@ -512,7 +638,10 @@
    "id": "resistance_of_a_wire",
    "title": {
     "es": "Resistencia de un conductor",
-    "en": "Resistance of a wire"
+    "en": "Resistance of a wire",
+    "pt": "Resistência de um fio",
+    "fr": "Résistance d’un fil",
+    "de": "Widerstand eines Drahts"
    },
    "latex": "R=\\frac{\\rho L}{S}",
    "expression": "r*l/S",
@@ -526,7 +655,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Resistividad",
-      "en": "Resistivity"
+      "en": "Resistivity",
+      "pt": "Resistividade",
+      "fr": "Résistivité",
+      "de": "Spezifischer Widerstand"
      },
      "unit": "Ω·m",
      "default": "1.68E-8",
@@ -537,7 +669,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del cable",
-      "en": "Wire length"
+      "en": "Wire length",
+      "pt": "Comprimento do fio",
+      "fr": "Longueur du fil",
+      "de": "Drahtlänge"
      },
      "unit": "m",
      "default": "50",
@@ -548,7 +683,10 @@
      "symbol": "S",
      "label": {
       "es": "Sección del cable",
-      "en": "Wire cross-section"
+      "en": "Wire cross-section",
+      "pt": "Secção do fio",
+      "fr": "Section du fil",
+      "de": "Drahtquerschnitt"
      },
      "unit": "m²",
      "default": "0.0000025",
@@ -561,7 +699,10 @@
    "id": "voltage_drop_in_a_single_phase_cable",
    "title": {
     "es": "Caída de tensión en un cable monofásico",
-    "en": "Voltage drop in a single-phase cable"
+    "en": "Voltage drop in a single-phase cable",
+    "pt": "Queda de tensão num cabo monofásico",
+    "fr": "Chute de tension dans un câble monophasé",
+    "de": "Spannungsabfall in einem einphasigen Kabel"
    },
    "latex": "\\Delta  V=\\frac{2 \\cdot 0.0178LI}{S}",
    "expression": "2*0.0178*l*I/S",
@@ -575,7 +716,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del cable",
-      "en": "Wire length"
+      "en": "Wire length",
+      "pt": "Comprimento do fio",
+      "fr": "Longueur du fil",
+      "de": "Drahtlänge"
      },
      "unit": "m",
      "default": "50",
@@ -586,7 +730,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "16"
@@ -596,7 +743,10 @@
      "symbol": "S",
      "label": {
       "es": "Sección del cable",
-      "en": "Wire cross-section"
+      "en": "Wire cross-section",
+      "pt": "Secção do fio",
+      "fr": "Section du fil",
+      "de": "Drahtquerschnitt"
      },
      "unit": "mm²",
      "default": "2.5",
@@ -609,7 +759,10 @@
    "id": "resistors_in_series",
    "title": {
     "es": "Resistencias en serie",
-    "en": "Resistors in series"
+    "en": "Resistors in series",
+    "pt": "Resistências em série",
+    "fr": "Résistances en série",
+    "de": "Widerstände in Reihe"
    },
    "latex": "R=R_{1}+R_{2}+R_{3}",
    "expression": "R1+R2+R3",
@@ -623,7 +776,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "1000",
@@ -634,7 +790,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Resistencia 2",
-      "en": "Resistor 2"
+      "en": "Resistor 2",
+      "pt": "Resistência 2",
+      "fr": "Résistance 2",
+      "de": "Widerstand 2"
      },
      "unit": "Ω",
      "default": "2000",
@@ -645,7 +804,10 @@
      "symbol": "R₃",
      "label": {
       "es": "Resistencia 3",
-      "en": "Resistor 3"
+      "en": "Resistor 3",
+      "pt": "Resistência 3",
+      "fr": "Résistance 3",
+      "de": "Widerstand 3"
      },
      "unit": "Ω",
      "default": "3000",
@@ -657,7 +819,10 @@
    "id": "three_resistors_in_parallel",
    "title": {
     "es": "Tres resistencias en paralelo",
-    "en": "Three resistors in parallel"
+    "en": "Three resistors in parallel",
+    "pt": "Três resistências em paralelo",
+    "fr": "Trois résistances en parallèle",
+    "de": "Drei Widerstände parallel"
    },
    "latex": "R=\\frac{1}{\\frac{1}{R_{1}}+\\frac{1}{R_{2}}+\\frac{1}{R_{3}}}",
    "expression": "1/(1/R1+1/R2+1/R3)",
@@ -671,7 +836,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "1000",
@@ -682,7 +850,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Resistencia 2",
-      "en": "Resistor 2"
+      "en": "Resistor 2",
+      "pt": "Resistência 2",
+      "fr": "Résistance 2",
+      "de": "Widerstand 2"
      },
      "unit": "Ω",
      "default": "2000",
@@ -693,7 +864,10 @@
      "symbol": "R₃",
      "label": {
       "es": "Resistencia 3",
-      "en": "Resistor 3"
+      "en": "Resistor 3",
+      "pt": "Resistência 3",
+      "fr": "Résistance 3",
+      "de": "Widerstand 3"
      },
      "unit": "Ω",
      "default": "3000",
@@ -705,7 +879,10 @@
    "id": "voltage_divider",
    "title": {
     "es": "Divisor de tensión",
-    "en": "Voltage divider"
+    "en": "Voltage divider",
+    "pt": "Divisor de tensão",
+    "fr": "Diviseur de tension",
+    "de": "Spannungsteiler"
    },
    "latex": "V_{2}=\\frac{VR_{2}}{R_{1}+R_{2}}",
    "expression": "V*R2/(R1+R2)",
@@ -719,7 +896,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -729,7 +909,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "1000",
@@ -740,7 +923,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Resistencia 2",
-      "en": "Resistor 2"
+      "en": "Resistor 2",
+      "pt": "Resistência 2",
+      "fr": "Résistance 2",
+      "de": "Widerstand 2"
      },
      "unit": "Ω",
      "default": "2000",
@@ -752,7 +938,10 @@
    "id": "current_divider",
    "title": {
     "es": "Divisor de corriente",
-    "en": "Current divider"
+    "en": "Current divider",
+    "pt": "Divisor de corrente",
+    "fr": "Diviseur de courant",
+    "de": "Stromteiler"
    },
    "latex": "I_{1}=\\frac{IR_{2}}{R_{1}+R_{2}}",
    "expression": "I*R2/(R1+R2)",
@@ -766,7 +955,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -776,7 +968,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "1000",
@@ -787,7 +982,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Resistencia 2",
-      "en": "Resistor 2"
+      "en": "Resistor 2",
+      "pt": "Resistência 2",
+      "fr": "Résistance 2",
+      "de": "Widerstand 2"
      },
      "unit": "Ω",
      "default": "2000",
@@ -799,7 +997,10 @@
    "id": "resistor_for_an_led",
    "title": {
     "es": "Resistencia para un LED",
-    "en": "Resistor for an LED"
+    "en": "Resistor for an LED",
+    "pt": "Resistência para um LED",
+    "fr": "Résistance pour une LED",
+    "de": "Vorwiderstand für eine LED"
    },
    "latex": "R=\\frac{V-V_{L}}{I}",
    "expression": "(V-V2)/I",
@@ -813,7 +1014,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -823,7 +1027,10 @@
      "symbol": "Vₗ",
      "label": {
       "es": "Tensión del LED",
-      "en": "LED voltage"
+      "en": "LED voltage",
+      "pt": "Tensão do LED",
+      "fr": "Tension de la LED",
+      "de": "LED-Spannung"
      },
      "unit": "V",
      "default": "2"
@@ -833,7 +1040,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad del LED",
-      "en": "LED current"
+      "en": "LED current",
+      "pt": "Corrente do LED",
+      "fr": "Courant de la LED",
+      "de": "LED-Strom"
      },
      "unit": "A",
      "default": "0.02",
@@ -853,7 +1063,10 @@
    "id": "current_with_internal_resistance",
    "title": {
     "es": "Intensidad con resistencia interna",
-    "en": "Current with internal resistance"
+    "en": "Current with internal resistance",
+    "pt": "Corrente com resistência interna",
+    "fr": "Courant avec résistance interne",
+    "de": "Strom mit Innenwiderstand"
    },
    "latex": "I=\\frac{V}{R+r}",
    "expression": "V/(R+r)",
@@ -867,7 +1080,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -877,7 +1093,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia de carga",
-      "en": "Load resistance"
+      "en": "Load resistance",
+      "pt": "Resistência de carga",
+      "fr": "Résistance de charge",
+      "de": "Lastwiderstand"
      },
      "unit": "Ω",
      "default": "10",
@@ -888,7 +1107,10 @@
      "symbol": "r",
      "label": {
       "es": "Resistencia interna",
-      "en": "Internal resistance"
+      "en": "Internal resistance",
+      "pt": "Resistência interna",
+      "fr": "Résistance interne",
+      "de": "Innenwiderstand"
      },
      "unit": "Ω",
      "default": "0.5",
@@ -901,7 +1123,10 @@
    "id": "battery_life",
    "title": {
     "es": "Duración de una batería",
-    "en": "Battery life"
+    "en": "Battery life",
+    "pt": "Duração da bateria",
+    "fr": "Autonomie d’une batterie",
+    "de": "Laufzeit eines Akkus"
    },
    "latex": "t=\\frac{Q}{I}",
    "expression": "Q/I",
@@ -915,7 +1140,10 @@
      "symbol": "Q",
      "label": {
       "es": "Capacidad de la batería",
-      "en": "Battery capacity"
+      "en": "Battery capacity",
+      "pt": "Capacidade da bateria",
+      "fr": "Capacité de la batterie",
+      "de": "Kapazität des Akkus"
      },
      "unit": "mAh",
      "default": "5000",
@@ -926,7 +1154,10 @@
      "symbol": "I",
      "label": {
       "es": "Consumo",
-      "en": "Current draw"
+      "en": "Current draw",
+      "pt": "Consumo de corrente",
+      "fr": "Consommation de courant",
+      "de": "Stromverbrauch"
      },
      "unit": "mA",
      "default": "250",
@@ -939,7 +1170,10 @@
    "id": "coulombs_law",
    "title": {
     "es": "Ley de Coulomb",
-    "en": "Coulomb’s law"
+    "en": "Coulomb’s law",
+    "pt": "Lei de Coulomb",
+    "fr": "Loi de Coulomb",
+    "de": "Coulombsches Gesetz"
    },
    "latex": "F=\\frac{k_eq_{1}q_{2}}{{d}^{2}}",
    "expression": "8.98755179E9*q1*q2/d^2",
@@ -953,7 +1187,10 @@
      "symbol": "q₁",
      "label": {
       "es": "Carga 1",
-      "en": "Charge 1"
+      "en": "Charge 1",
+      "pt": "Carga 1",
+      "fr": "Charge 1",
+      "de": "Ladung 1"
      },
      "unit": "C",
      "default": "0.000001"
@@ -963,7 +1200,10 @@
      "symbol": "q₂",
      "label": {
       "es": "Carga 2",
-      "en": "Charge 2"
+      "en": "Charge 2",
+      "pt": "Carga 2",
+      "fr": "Charge 2",
+      "de": "Ladung 2"
      },
      "unit": "C",
      "default": "0.000002"
@@ -973,7 +1213,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "0.1",
@@ -983,14 +1226,20 @@
    "keywords": "carga",
    "note": {
     "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
-    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C².",
+    "pt": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "fr": "kₑ : constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "de": "kₑ: Coulomb-Konstante, 8,988·10⁹ N·m²/C²."
    }
   },
   {
    "id": "electric_field_of_a_charge",
    "title": {
     "es": "Campo eléctrico de una carga",
-    "en": "Electric field of a charge"
+    "en": "Electric field of a charge",
+    "pt": "Campo elétrico de uma carga",
+    "fr": "Champ électrique d’une charge",
+    "de": "Elektrisches Feld einer Ladung"
    },
    "latex": "E=\\frac{k_eq}{{d}^{2}}",
    "expression": "8.98755179E9*q/d^2",
@@ -1004,7 +1253,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "0.000001"
@@ -1014,7 +1266,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "0.1",
@@ -1023,14 +1278,20 @@
    ],
    "note": {
     "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
-    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C².",
+    "pt": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "fr": "kₑ : constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "de": "kₑ: Coulomb-Konstante, 8,988·10⁹ N·m²/C²."
    }
   },
   {
    "id": "electric_potential_of_a_charge",
    "title": {
     "es": "Potencial de una carga",
-    "en": "Electric potential of a charge"
+    "en": "Electric potential of a charge",
+    "pt": "Potencial elétrico de uma carga",
+    "fr": "Potentiel électrique d’une charge",
+    "de": "Elektrisches Potential einer Ladung"
    },
    "latex": "V=\\frac{k_eq}{d}",
    "expression": "8.98755179E9*q/d",
@@ -1044,7 +1305,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "0.000001"
@@ -1054,7 +1318,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "0.1",
@@ -1063,14 +1330,20 @@
    ],
    "note": {
     "es": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
-    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C²."
+    "en": "kₑ: Coulomb constant, 8.988·10⁹ N·m²/C².",
+    "pt": "kₑ: constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "fr": "kₑ : constante de Coulomb, 8,988·10⁹ N·m²/C².",
+    "de": "kₑ: Coulomb-Konstante, 8,988·10⁹ N·m²/C²."
    }
   },
   {
    "id": "force_in_an_electric_field",
    "title": {
     "es": "Fuerza en un campo eléctrico",
-    "en": "Force in an electric field"
+    "en": "Force in an electric field",
+    "pt": "Força num campo elétrico",
+    "fr": "Force dans un champ électrique",
+    "de": "Kraft in einem elektrischen Feld"
    },
    "latex": "F=qE",
    "expression": "q*E",
@@ -1084,7 +1357,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "0.001"
@@ -1094,7 +1370,10 @@
      "symbol": "E",
      "label": {
       "es": "Campo eléctrico",
-      "en": "Electric field"
+      "en": "Electric field",
+      "pt": "Campo elétrico",
+      "fr": "Champ électrique",
+      "de": "Elektrisches Feld"
      },
      "unit": "V/m",
      "default": "1000"
@@ -1105,7 +1384,10 @@
    "id": "capacitance_of_a_parallel_plate_capacitor",
    "title": {
     "es": "Capacidad de un condensador plano",
-    "en": "Capacitance of a parallel-plate capacitor"
+    "en": "Capacitance of a parallel-plate capacitor",
+    "pt": "Capacidade de um condensador plano",
+    "fr": "Capacité d’un condensateur plan",
+    "de": "Kapazität eines Plattenkondensators"
    },
    "latex": "C=\\frac{\\varepsilon _{r}\\varepsilon_0A}{d}",
    "expression": "k*8.8541878E-12*A/d",
@@ -1119,7 +1401,10 @@
      "symbol": "εᵣ",
      "label": {
       "es": "Permitividad relativa",
-      "en": "Relative permittivity"
+      "en": "Relative permittivity",
+      "pt": "Permitividade relativa",
+      "fr": "Permittivité relative",
+      "de": "Relative Permittivität"
      },
      "default": "1",
      "range": "[1,)"
@@ -1129,7 +1414,10 @@
      "symbol": "A",
      "label": {
       "es": "Área de las placas",
-      "en": "Plate area"
+      "en": "Plate area",
+      "pt": "Área das placas",
+      "fr": "Surface des armatures",
+      "de": "Plattenfläche"
      },
      "unit": "m²",
      "default": "0.01",
@@ -1140,7 +1428,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "0.001",
@@ -1149,14 +1440,20 @@
    ],
    "note": {
     "es": "ε₀: permitividad del vacío, 8,854·10⁻¹² F/m.",
-    "en": "ε₀: vacuum permittivity, 8.854·10⁻¹² F/m."
+    "en": "ε₀: vacuum permittivity, 8.854·10⁻¹² F/m.",
+    "pt": "ε₀: permitividade do vácuo, 8,854·10⁻¹² F/m.",
+    "fr": "ε₀ : permittivité du vide, 8,854·10⁻¹² F/m.",
+    "de": "ε₀: Permittivität des Vakuums, 8,854·10⁻¹² F/m."
    }
   },
   {
    "id": "charge_on_a_capacitor",
    "title": {
     "es": "Carga de un condensador",
-    "en": "Charge on a capacitor"
+    "en": "Charge on a capacitor",
+    "pt": "Carga de um condensador",
+    "fr": "Charge d’un condensateur",
+    "de": "Ladung eines Kondensators"
    },
    "latex": "Q=CV",
    "expression": "C*V",
@@ -1170,7 +1467,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0001",
@@ -1181,7 +1481,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -1192,7 +1495,10 @@
    "id": "energy_stored_in_a_capacitor",
    "title": {
     "es": "Energía de un condensador",
-    "en": "Energy stored in a capacitor"
+    "en": "Energy stored in a capacitor",
+    "pt": "Energia armazenada num condensador",
+    "fr": "Énergie stockée dans un condensateur",
+    "de": "Energie in einem Kondensator"
    },
    "latex": "E=\\frac{C{V}^{2}}{2}",
    "expression": "C*V^2/2",
@@ -1206,7 +1512,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0001",
@@ -1217,7 +1526,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -1228,7 +1540,10 @@
    "id": "capacitors_in_series",
    "title": {
     "es": "Condensadores en serie",
-    "en": "Capacitors in series"
+    "en": "Capacitors in series",
+    "pt": "Condensadores em série",
+    "fr": "Condensateurs en série",
+    "de": "Kondensatoren in Reihe"
    },
    "latex": "C=\\frac{C_{1}C_{2}}{C_{1}+C_{2}}",
    "expression": "C1*C2/(C1+C2)",
@@ -1242,7 +1557,10 @@
      "symbol": "C₁",
      "label": {
       "es": "Capacidad 1",
-      "en": "Capacitance 1"
+      "en": "Capacitance 1",
+      "pt": "Capacidade 1",
+      "fr": "Capacité 1",
+      "de": "Kapazität 1"
      },
      "unit": "F",
      "default": "0.00001",
@@ -1253,7 +1571,10 @@
      "symbol": "C₂",
      "label": {
       "es": "Capacidad 2",
-      "en": "Capacitance 2"
+      "en": "Capacitance 2",
+      "pt": "Capacidade 2",
+      "fr": "Capacité 2",
+      "de": "Kapazität 2"
      },
      "unit": "F",
      "default": "0.000022",
@@ -1265,7 +1586,10 @@
    "id": "capacitors_in_parallel",
    "title": {
     "es": "Condensadores en paralelo",
-    "en": "Capacitors in parallel"
+    "en": "Capacitors in parallel",
+    "pt": "Condensadores em paralelo",
+    "fr": "Condensateurs en parallèle",
+    "de": "Kondensatoren parallel"
    },
    "latex": "C=C_{1}+C_{2}",
    "expression": "C1+C2",
@@ -1279,7 +1603,10 @@
      "symbol": "C₁",
      "label": {
       "es": "Capacidad 1",
-      "en": "Capacitance 1"
+      "en": "Capacitance 1",
+      "pt": "Capacidade 1",
+      "fr": "Capacité 1",
+      "de": "Kapazität 1"
      },
      "unit": "F",
      "default": "0.00001",
@@ -1290,7 +1617,10 @@
      "symbol": "C₂",
      "label": {
       "es": "Capacidad 2",
-      "en": "Capacitance 2"
+      "en": "Capacitance 2",
+      "pt": "Capacidade 2",
+      "fr": "Capacité 2",
+      "de": "Kapazität 2"
      },
      "unit": "F",
      "default": "0.000022",
@@ -1302,7 +1632,10 @@
    "id": "capacitor_charging_voltage",
    "title": {
     "es": "Tensión durante la carga de un condensador",
-    "en": "Capacitor charging voltage"
+    "en": "Capacitor charging voltage",
+    "pt": "Tensão de carga de um condensador",
+    "fr": "Tension de charge d’un condensateur",
+    "de": "Ladespannung eines Kondensators"
    },
    "latex": "v=V\\left(1-{e}^{\\frac{-t}{RC}}\\right)",
    "expression": "V*(1-exp(-t/(R*C)))",
@@ -1316,7 +1649,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "12"
@@ -1326,7 +1662,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "1",
@@ -1337,7 +1676,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "10000",
@@ -1348,7 +1690,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0001",
@@ -1361,7 +1706,10 @@
    "id": "energy_stored_in_an_inductor",
    "title": {
     "es": "Energía de una bobina",
-    "en": "Energy stored in an inductor"
+    "en": "Energy stored in an inductor",
+    "pt": "Energia armazenada numa bobina",
+    "fr": "Énergie stockée dans une bobine",
+    "de": "Energie in einer Spule"
    },
    "latex": "E=\\frac{L{I}^{2}}{2}",
    "expression": "L*I^2/2",
@@ -1375,7 +1723,10 @@
      "symbol": "L",
      "label": {
       "es": "Inductancia",
-      "en": "Inductance"
+      "en": "Inductance",
+      "pt": "Indutância",
+      "fr": "Inductance",
+      "de": "Induktivität"
      },
      "unit": "H",
      "default": "0.1",
@@ -1386,7 +1737,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -1397,7 +1751,10 @@
    "id": "rl_time_constant",
    "title": {
     "es": "Constante de tiempo RL",
-    "en": "RL time constant"
+    "en": "RL time constant",
+    "pt": "Constante de tempo RL",
+    "fr": "Constante de temps RL",
+    "de": "RL-Zeitkonstante"
    },
    "latex": "\\tau=\\frac{L}{R}",
    "expression": "L/R",
@@ -1411,7 +1768,10 @@
      "symbol": "L",
      "label": {
       "es": "Inductancia",
-      "en": "Inductance"
+      "en": "Inductance",
+      "pt": "Indutância",
+      "fr": "Inductance",
+      "de": "Induktivität"
      },
      "unit": "H",
      "default": "0.1",
@@ -1422,7 +1782,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -1434,7 +1797,10 @@
    "id": "inductive_reactance",
    "title": {
     "es": "Reactancia inductiva",
-    "en": "Inductive reactance"
+    "en": "Inductive reactance",
+    "pt": "Reatância indutiva",
+    "fr": "Réactance inductive",
+    "de": "Induktiver Blindwiderstand"
    },
    "latex": "X_{L}=2\\pi fL",
    "expression": "2*pi*f*L",
@@ -1448,7 +1814,10 @@
      "symbol": "f",
      "label": {
       "es": "Frecuencia",
-      "en": "Frequency"
+      "en": "Frequency",
+      "pt": "Frequência",
+      "fr": "Fréquence",
+      "de": "Frequenz"
      },
      "unit": "Hz",
      "default": "50",
@@ -1459,7 +1828,10 @@
      "symbol": "L",
      "label": {
       "es": "Inductancia",
-      "en": "Inductance"
+      "en": "Inductance",
+      "pt": "Indutância",
+      "fr": "Inductance",
+      "de": "Induktivität"
      },
      "unit": "H",
      "default": "0.1",
@@ -1472,7 +1844,10 @@
    "id": "capacitive_reactance",
    "title": {
     "es": "Reactancia capacitiva",
-    "en": "Capacitive reactance"
+    "en": "Capacitive reactance",
+    "pt": "Reatância capacitiva",
+    "fr": "Réactance capacitive",
+    "de": "Kapazitiver Blindwiderstand"
    },
    "latex": "X=\\frac{1}{2\\pi fC}",
    "expression": "1/(2*pi*f*C)",
@@ -1486,7 +1861,10 @@
      "symbol": "f",
      "label": {
       "es": "Frecuencia",
-      "en": "Frequency"
+      "en": "Frequency",
+      "pt": "Frequência",
+      "fr": "Fréquence",
+      "de": "Frequenz"
      },
      "unit": "Hz",
      "default": "50",
@@ -1497,7 +1875,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0001",
@@ -1510,7 +1891,10 @@
    "id": "series_rlc_impedance",
    "title": {
     "es": "Impedancia RLC en serie",
-    "en": "Series RLC impedance"
+    "en": "Series RLC impedance",
+    "pt": "Impedância RLC em série",
+    "fr": "Impédance RLC en série",
+    "de": "Impedanz einer RLC-Reihenschaltung"
    },
    "latex": "Z=\\sqrt{{R}^{2}+\\left(X_{L}-X_C\\right)^{2}}",
    "expression": "sqrt(R^2+(X1-X2)^2)",
@@ -1524,7 +1908,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "100",
@@ -1535,7 +1922,10 @@
      "symbol": "Xₗ",
      "label": {
       "es": "Reactancia inductiva",
-      "en": "Inductive reactance"
+      "en": "Inductive reactance",
+      "pt": "Reatância indutiva",
+      "fr": "Réactance inductive",
+      "de": "Induktiver Blindwiderstand"
      },
      "unit": "Ω",
      "default": "31.4",
@@ -1546,7 +1936,10 @@
      "symbol": "Xc",
      "label": {
       "es": "Reactancia capacitiva",
-      "en": "Capacitive reactance"
+      "en": "Capacitive reactance",
+      "pt": "Reatância capacitiva",
+      "fr": "Réactance capacitive",
+      "de": "Kapazitiver Blindwiderstand"
      },
      "unit": "Ω",
      "default": "20",
@@ -1559,7 +1952,10 @@
    "id": "lc_resonant_frequency",
    "title": {
     "es": "Frecuencia de resonancia LC",
-    "en": "LC resonant frequency"
+    "en": "LC resonant frequency",
+    "pt": "Frequência de ressonância LC",
+    "fr": "Fréquence de résonance LC",
+    "de": "LC-Resonanzfrequenz"
    },
    "latex": "f=\\frac{1}{2\\pi \\,\\sqrt{LC}}",
    "expression": "1/(2*pi*sqrt(L*C))",
@@ -1573,7 +1969,10 @@
      "symbol": "L",
      "label": {
       "es": "Inductancia",
-      "en": "Inductance"
+      "en": "Inductance",
+      "pt": "Indutância",
+      "fr": "Inductance",
+      "de": "Induktivität"
      },
      "unit": "H",
      "default": "0.1",
@@ -1584,7 +1983,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0001",
@@ -1597,7 +1999,10 @@
    "id": "rc_cutoff_frequency",
    "title": {
     "es": "Frecuencia de corte RC",
-    "en": "RC cutoff frequency"
+    "en": "RC cutoff frequency",
+    "pt": "Frequência de corte RC",
+    "fr": "Fréquence de coupure RC",
+    "de": "RC-Grenzfrequenz"
    },
    "latex": "f=\\frac{1}{2\\pi RC}",
    "expression": "1/(2*pi*R*C)",
@@ -1611,7 +2016,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia",
-      "en": "Resistance"
+      "en": "Resistance",
+      "pt": "Resistência",
+      "fr": "Résistance",
+      "de": "Widerstand"
      },
      "unit": "Ω",
      "default": "1000",
@@ -1622,7 +2030,10 @@
      "symbol": "C",
      "label": {
       "es": "Capacidad",
-      "en": "Capacitance"
+      "en": "Capacitance",
+      "pt": "Capacidade",
+      "fr": "Capacité",
+      "de": "Kapazität"
      },
      "unit": "F",
      "default": "0.0000001",
@@ -1635,7 +2046,10 @@
    "id": "rms_voltage",
    "title": {
     "es": "Tensión eficaz",
-    "en": "RMS voltage"
+    "en": "RMS voltage",
+    "pt": "Tensão eficaz",
+    "fr": "Tension efficace",
+    "de": "Effektivspannung"
    },
    "latex": "V=\\frac{V_{0}}{\\sqrt{2}}",
    "expression": "V0/sqrt(2)",
@@ -1649,7 +2063,10 @@
      "symbol": "V₀",
      "label": {
       "es": "Tensión de pico",
-      "en": "Peak voltage"
+      "en": "Peak voltage",
+      "pt": "Tensão de pico",
+      "fr": "Tension de crête",
+      "de": "Scheitelspannung"
      },
      "unit": "V",
      "default": "325"
@@ -1661,7 +2078,10 @@
    "id": "single_phase_real_power",
    "title": {
     "es": "Potencia activa monofásica",
-    "en": "Single-phase real power"
+    "en": "Single-phase real power",
+    "pt": "Potência ativa monofásica",
+    "fr": "Puissance active monophasée",
+    "de": "Einphasige Wirkleistung"
    },
    "latex": "P=VIc",
    "expression": "V*I*c",
@@ -1675,7 +2095,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "230"
@@ -1685,7 +2108,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "10"
@@ -1695,7 +2121,10 @@
      "symbol": "c",
      "label": {
       "es": "Factor de potencia",
-      "en": "Power factor"
+      "en": "Power factor",
+      "pt": "Fator de potência",
+      "fr": "Facteur de puissance",
+      "de": "Leistungsfaktor"
      },
      "default": "0.9",
      "range": "[0,1]"
@@ -1707,7 +2136,10 @@
    "id": "three_phase_real_power",
    "title": {
     "es": "Potencia activa trifásica",
-    "en": "Three-phase real power"
+    "en": "Three-phase real power",
+    "pt": "Potência ativa trifásica",
+    "fr": "Puissance active triphasée",
+    "de": "Dreiphasige Wirkleistung"
    },
    "latex": "P=\\sqrt{3}VIc",
    "expression": "sqrt(3)*V*I*c",
@@ -1721,7 +2153,10 @@
      "symbol": "V",
      "label": {
       "es": "Tensión",
-      "en": "Voltage"
+      "en": "Voltage",
+      "pt": "Tensão",
+      "fr": "Tension",
+      "de": "Spannung"
      },
      "unit": "V",
      "default": "400"
@@ -1731,7 +2166,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "10"
@@ -1741,7 +2179,10 @@
      "symbol": "c",
      "label": {
       "es": "Factor de potencia",
-      "en": "Power factor"
+      "en": "Power factor",
+      "pt": "Fator de potência",
+      "fr": "Facteur de puissance",
+      "de": "Leistungsfaktor"
      },
      "default": "0.9",
      "range": "[0,1]"
@@ -1753,7 +2194,10 @@
    "id": "transformer_ratio",
    "title": {
     "es": "Relación de un transformador",
-    "en": "Transformer ratio"
+    "en": "Transformer ratio",
+    "pt": "Relação de um transformador",
+    "fr": "Rapport d’un transformateur",
+    "de": "Übersetzung eines Transformators"
    },
    "latex": "V_{2}=\\frac{V_{1}N_{2}}{N_{1}}",
    "expression": "V1*N2/N1",
@@ -1767,7 +2211,10 @@
      "symbol": "V₁",
      "label": {
       "es": "Tensión del primario",
-      "en": "Primary voltage"
+      "en": "Primary voltage",
+      "pt": "Tensão do primário",
+      "fr": "Tension du primaire",
+      "de": "Primärspannung"
      },
      "unit": "V",
      "default": "230"
@@ -1777,7 +2224,10 @@
      "symbol": "N₁",
      "label": {
       "es": "Espiras del primario",
-      "en": "Primary turns"
+      "en": "Primary turns",
+      "pt": "Espiras do primário",
+      "fr": "Spires du primaire",
+      "de": "Primärwindungen"
      },
      "default": "1000",
      "range": "[1,)",
@@ -1788,7 +2238,10 @@
      "symbol": "N₂",
      "label": {
       "es": "Espiras del secundario",
-      "en": "Secondary turns"
+      "en": "Secondary turns",
+      "pt": "Espiras do secundário",
+      "fr": "Spires du secondaire",
+      "de": "Sekundärwindungen"
      },
      "default": "100",
      "range": "[1,)",
@@ -1800,7 +2253,10 @@
    "id": "force_on_a_charge_in_a_magnetic_field",
    "title": {
     "es": "Fuerza sobre una carga en un campo magnético",
-    "en": "Force on a charge in a magnetic field"
+    "en": "Force on a charge in a magnetic field",
+    "pt": "Força sobre uma carga num campo magnético",
+    "fr": "Force sur une charge dans un champ magnétique",
+    "de": "Kraft auf eine Ladung im Magnetfeld"
    },
    "latex": "F=qvB\\,\\sin\\left(\\theta \\right)",
    "expression": "q*v*B*sin(G*pi/180)",
@@ -1814,7 +2270,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "0.001"
@@ -1824,7 +2283,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "10"
@@ -1834,7 +2296,10 @@
      "symbol": "B",
      "label": {
       "es": "Campo magnético",
-      "en": "Magnetic field"
+      "en": "Magnetic field",
+      "pt": "Campo magnético",
+      "fr": "Champ magnétique",
+      "de": "Magnetfeld"
      },
      "unit": "T",
      "default": "0.5"
@@ -1844,7 +2309,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "90"
@@ -1856,7 +2324,10 @@
    "id": "force_on_a_current_carrying_wire",
    "title": {
     "es": "Fuerza sobre un conductor",
-    "en": "Force on a current-carrying wire"
+    "en": "Force on a current-carrying wire",
+    "pt": "Força sobre um fio com corrente",
+    "fr": "Force sur un fil parcouru par un courant",
+    "de": "Kraft auf einen stromführenden Leiter"
    },
    "latex": "F=BIL\\,\\sin\\left(\\theta \\right)",
    "expression": "B*I*l*sin(G*pi/180)",
@@ -1870,7 +2341,10 @@
      "symbol": "B",
      "label": {
       "es": "Campo magnético",
-      "en": "Magnetic field"
+      "en": "Magnetic field",
+      "pt": "Campo magnético",
+      "fr": "Champ magnétique",
+      "de": "Magnetfeld"
      },
      "unit": "T",
      "default": "0.5"
@@ -1880,7 +2354,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -1890,7 +2367,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del conductor",
-      "en": "Conductor length"
+      "en": "Conductor length",
+      "pt": "Comprimento do condutor",
+      "fr": "Longueur du conducteur",
+      "de": "Leiterlänge"
      },
      "unit": "m",
      "default": "0.5",
@@ -1901,7 +2381,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "90"
@@ -1913,7 +2396,10 @@
    "id": "radius_of_a_charge_in_a_magnetic_field",
    "title": {
     "es": "Radio de giro en un campo magnético",
-    "en": "Radius of a charge in a magnetic field"
+    "en": "Radius of a charge in a magnetic field",
+    "pt": "Raio de uma carga num campo magnético",
+    "fr": "Rayon d’une charge dans un champ magnétique",
+    "de": "Bahnradius einer Ladung im Magnetfeld"
    },
    "latex": "r=\\frac{mv}{qB}",
    "expression": "m*v/(q*B)",
@@ -1927,7 +2413,10 @@
      "symbol": "m",
      "label": {
       "es": "Masa",
-      "en": "Mass"
+      "en": "Mass",
+      "pt": "Massa",
+      "fr": "Masse",
+      "de": "Masse"
      },
      "unit": "kg",
      "default": "9.109E-31",
@@ -1938,7 +2427,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "m/s",
      "default": "1000000"
@@ -1948,7 +2440,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga",
-      "en": "Charge"
+      "en": "Charge",
+      "pt": "Carga",
+      "fr": "Charge",
+      "de": "Ladung"
      },
      "unit": "C",
      "default": "1.602E-19"
@@ -1958,7 +2453,10 @@
      "symbol": "B",
      "label": {
       "es": "Campo magnético",
-      "en": "Magnetic field"
+      "en": "Magnetic field",
+      "pt": "Campo magnético",
+      "fr": "Champ magnétique",
+      "de": "Magnetfeld"
      },
      "unit": "T",
      "default": "0.001"
@@ -1970,7 +2468,10 @@
    "id": "magnetic_field_of_a_wire",
    "title": {
     "es": "Campo magnético de un hilo",
-    "en": "Magnetic field of a wire"
+    "en": "Magnetic field of a wire",
+    "pt": "Campo magnético de um fio",
+    "fr": "Champ magnétique d’un fil",
+    "de": "Magnetfeld eines Drahts"
    },
    "latex": "B=\\frac{\\mu_0I}{2\\pi d}",
    "expression": "1.25663706E-6*I/(2*pi*d)",
@@ -1984,7 +2485,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -1994,7 +2498,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "0.1",
@@ -2004,14 +2511,20 @@
    "keywords": "biot savart",
    "note": {
     "es": "μ₀: permeabilidad del vacío, 1,2566·10⁻⁶ N/A².",
-    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A²."
+    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A².",
+    "pt": "μ₀: permeabilidade do vácuo, 1,2566·10⁻⁶ N/A².",
+    "fr": "μ₀ : perméabilité du vide, 1,2566·10⁻⁶ N/A².",
+    "de": "μ₀: Permeabilität des Vakuums, 1,2566·10⁻⁶ N/A²."
    }
   },
   {
    "id": "magnetic_field_of_a_solenoid",
    "title": {
     "es": "Campo magnético de un solenoide",
-    "en": "Magnetic field of a solenoid"
+    "en": "Magnetic field of a solenoid",
+    "pt": "Campo magnético de um solenoide",
+    "fr": "Champ magnétique d’un solénoïde",
+    "de": "Magnetfeld einer Zylinderspule"
    },
    "latex": "B=\\frac{\\mu_0NI}{L}",
    "expression": "1.25663706E-6*N*I/l",
@@ -2025,7 +2538,10 @@
      "symbol": "N",
      "label": {
       "es": "Número de espiras",
-      "en": "Number of turns"
+      "en": "Number of turns",
+      "pt": "Número de espiras",
+      "fr": "Nombre de spires",
+      "de": "Windungszahl"
      },
      "default": "500",
      "range": "[1,)",
@@ -2036,7 +2552,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Current"
+      "en": "Current",
+      "pt": "Corrente",
+      "fr": "Courant",
+      "de": "Stromstärke"
      },
      "unit": "A",
      "default": "2"
@@ -2046,7 +2565,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud del solenoide",
-      "en": "Solenoid length"
+      "en": "Solenoid length",
+      "pt": "Comprimento do solenoide",
+      "fr": "Longueur du solénoïde",
+      "de": "Spulenlänge"
      },
      "unit": "m",
      "default": "0.5",
@@ -2056,14 +2578,20 @@
    "keywords": "bobina electroimán",
    "note": {
     "es": "μ₀: permeabilidad del vacío, 1,2566·10⁻⁶ N/A².",
-    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A²."
+    "en": "μ₀: vacuum permeability, 1.2566·10⁻⁶ N/A².",
+    "pt": "μ₀: permeabilidade do vácuo, 1,2566·10⁻⁶ N/A².",
+    "fr": "μ₀ : perméabilité du vide, 1,2566·10⁻⁶ N/A².",
+    "de": "μ₀: Permeabilität des Vakuums, 1,2566·10⁻⁶ N/A²."
    }
   },
   {
    "id": "induced_emf_faraday",
    "title": {
     "es": "Fuerza electromotriz inducida (Faraday)",
-    "en": "Induced EMF (Faraday)"
+    "en": "Induced EMF (Faraday)",
+    "pt": "FEM induzida (Faraday)",
+    "fr": "FEM induite (Faraday)",
+    "de": "Induzierte Spannung (Faraday)"
    },
    "latex": "\\varepsilon=\\frac{-N\\Delta  \\Phi }{\\Delta  t}",
    "expression": "-N*F/t",
@@ -2077,7 +2605,10 @@
      "symbol": "N",
      "label": {
       "es": "Número de espiras",
-      "en": "Number of turns"
+      "en": "Number of turns",
+      "pt": "Número de espiras",
+      "fr": "Nombre de spires",
+      "de": "Windungszahl"
      },
      "default": "500",
      "range": "[1,)",
@@ -2088,7 +2619,10 @@
      "symbol": "ΔΦ",
      "label": {
       "es": "Variación del flujo",
-      "en": "Change in flux"
+      "en": "Change in flux",
+      "pt": "Variação do fluxo",
+      "fr": "Variation du flux",
+      "de": "Flussänderung"
      },
      "unit": "Wb",
      "default": "0.02"
@@ -2098,7 +2632,10 @@
      "symbol": "Δt",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "0.1",
@@ -2111,7 +2648,10 @@
    "id": "magnetic_flux",
    "title": {
     "es": "Flujo magnético",
-    "en": "Magnetic flux"
+    "en": "Magnetic flux",
+    "pt": "Fluxo magnético",
+    "fr": "Flux magnétique",
+    "de": "Magnetischer Fluss"
    },
    "latex": "\\Phi=BS\\,\\cos\\left(\\theta \\right)",
    "expression": "B*S*cos(G*pi/180)",
@@ -2125,7 +2665,10 @@
      "symbol": "B",
      "label": {
       "es": "Campo magnético",
-      "en": "Magnetic field"
+      "en": "Magnetic field",
+      "pt": "Campo magnético",
+      "fr": "Champ magnétique",
+      "de": "Magnetfeld"
      },
      "unit": "T",
      "default": "0.5"
@@ -2135,7 +2678,10 @@
      "symbol": "S",
      "label": {
       "es": "Sección de la espira",
-      "en": "Loop area"
+      "en": "Loop area",
+      "pt": "Área da espira",
+      "fr": "Surface de la spire",
+      "de": "Fläche der Schleife"
      },
      "unit": "m²",
      "default": "0.01",
@@ -2146,7 +2692,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo",
-      "en": "Angle"
+      "en": "Angle",
+      "pt": "Ângulo",
+      "fr": "Angle",
+      "de": "Winkel"
      },
      "unit": "°",
      "default": "0"
@@ -2157,7 +2706,10 @@
    "id": "inverting_amplifier_output",
    "title": {
     "es": "Tensión de salida de un amplificador inversor",
-    "en": "Inverting amplifier output"
+    "en": "Inverting amplifier output",
+    "pt": "Saída de um amplificador inversor",
+    "fr": "Sortie d’un amplificateur inverseur",
+    "de": "Ausgang eines invertierenden Verstärkers"
    },
    "latex": "V=\\frac{-V_{2}R_f}{R_{1}}",
    "expression": "-V2*R0/R1",
@@ -2171,7 +2723,10 @@
      "symbol": "V₂",
      "label": {
       "es": "Tensión de entrada",
-      "en": "Input voltage"
+      "en": "Input voltage",
+      "pt": "Tensão de entrada",
+      "fr": "Tension d’entrée",
+      "de": "Eingangsspannung"
      },
      "unit": "V",
      "default": "0.5"
@@ -2181,7 +2736,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Resistencia 1",
-      "en": "Resistor 1"
+      "en": "Resistor 1",
+      "pt": "Resistência 1",
+      "fr": "Résistance 1",
+      "de": "Widerstand 1"
      },
      "unit": "Ω",
      "default": "1000",
@@ -2192,7 +2750,10 @@
      "symbol": "Rf",
      "label": {
       "es": "Resistencia de realimentación",
-      "en": "Feedback resistor"
+      "en": "Feedback resistor",
+      "pt": "Resistência de realimentação",
+      "fr": "Résistance de contre-réaction",
+      "de": "Rückkopplungswiderstand"
      },
      "unit": "Ω",
      "default": "10000",
@@ -2205,7 +2766,10 @@
    "id": "gain_in_decibels",
    "title": {
     "es": "Ganancia en decibelios",
-    "en": "Gain in decibels"
+    "en": "Gain in decibels",
+    "pt": "Ganho em decibéis",
+    "fr": "Gain en décibels",
+    "de": "Verstärkung in Dezibel"
    },
    "latex": "G=10\\,\\log_{10}\\left(\\frac{P_{2}}{P_{1}}\\right)",
    "expression": "10*log(P2/P1)",
@@ -2219,7 +2783,10 @@
      "symbol": "P₁",
      "label": {
       "es": "Potencia de entrada",
-      "en": "Input power"
+      "en": "Input power",
+      "pt": "Potência de entrada",
+      "fr": "Puissance d’entrée",
+      "de": "Eingangsleistung"
      },
      "unit": "W",
      "default": "0.001",
@@ -2230,7 +2797,10 @@
      "symbol": "P₂",
      "label": {
       "es": "Potencia de salida",
-      "en": "Output power"
+      "en": "Output power",
+      "pt": "Potência de saída",
+      "fr": "Puissance de sortie",
+      "de": "Ausgangsleistung"
      },
      "unit": "W",
      "default": "1",

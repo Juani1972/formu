@@ -7,18 +7,27 @@
    "subject": "geometry",
    "title": {
     "es": "Área bajo una parábola",
-    "en": "Area under a parabola"
+    "en": "Area under a parabola",
+    "pt": "Área sob uma parábola",
+    "fr": "Aire sous une parabole",
+    "de": "Fläche unter einer Parabel"
    },
    "description": {
     "es": "La integral definida de ax² + bx + c.",
-    "en": "The definite integral of ax² + bx + c."
+    "en": "The definite integral of ax² + bx + c.",
+    "pt": "O integral definido de ax² + bx + c.",
+    "fr": "L’intégrale définie de ax² + bx + c.",
+    "de": "Das bestimmte Integral von ax² + bx + c."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -26,7 +35,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "0"
     },
@@ -34,7 +46,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "0"
     },
@@ -42,7 +57,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "0"
     },
@@ -50,7 +68,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "3"
     }
@@ -65,18 +86,27 @@
    "subject": "algebra",
    "title": {
     "es": "Regla de la potencia",
-    "en": "Power rule"
+    "en": "Power rule",
+    "pt": "Regra da potência",
+    "fr": "Règle de la puissance",
+    "de": "Potenzregel"
    },
    "description": {
     "es": "Primitiva de k·xⁿ.",
-    "en": "Antiderivative of k·xⁿ."
+    "en": "Antiderivative of k·xⁿ.",
+    "pt": "Primitiva de k·xⁿ.",
+    "fr": "Primitive de k·xⁿ.",
+    "de": "Stammfunktion von k·xⁿ."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Coeficiente k",
-      "en": "Coefficient k"
+      "en": "Coefficient k",
+      "pt": "Coeficiente k",
+      "fr": "Coefficient k",
+      "de": "Koeffizient k"
      },
      "default": "5"
     },
@@ -84,12 +114,18 @@
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "3",
      "hint": {
       "es": "Con n = −1 sale un logaritmo.",
-      "en": "With n = −1 you get a logarithm."
+      "en": "With n = −1 you get a logarithm.",
+      "pt": "Com n = −1 obtém-se um logaritmo.",
+      "fr": "Avec n = −1, on obtient un logarithme.",
+      "de": "Mit n = −1 ergibt sich ein Logarithmus."
      }
     }
    ],
@@ -101,18 +137,27 @@
    "subject": "algebra",
    "title": {
     "es": "Integración por partes",
-    "en": "Integration by parts"
+    "en": "Integration by parts",
+    "pt": "Integração por partes",
+    "fr": "Intégration par parties",
+    "de": "Partielle Integration"
    },
    "description": {
     "es": "xⁿ por una exponencial: se deriva la potencia y se integra eᵃˣ.",
-    "en": "xⁿ times an exponential: differentiate the power, integrate eᵃˣ."
+    "en": "xⁿ times an exponential: differentiate the power, integrate eᵃˣ.",
+    "pt": "xⁿ vezes uma exponencial: deriva a potência, integra eᵃˣ.",
+    "fr": "xⁿ fois une exponentielle : dérivez la puissance, intégrez eᵃˣ.",
+    "de": "xⁿ mal Exponentialfunktion: Leite die Potenz ab, integriere eᵃˣ."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     },
@@ -120,7 +165,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "-1"
     }
@@ -133,18 +181,27 @@
    "subject": "physics",
    "title": {
     "es": "Distancia a partir de la velocidad",
-    "en": "Distance from speed"
+    "en": "Distance from speed",
+    "pt": "Distância a partir da velocidade",
+    "fr": "Distance à partir de la vitesse",
+    "de": "Weg aus der Geschwindigkeit"
    },
    "description": {
     "es": "Integra v(t) = v₀ + a·t entre dos instantes.",
-    "en": "Integrate v(t) = v₀ + a·t between two instants."
+    "en": "Integrate v(t) = v₀ + a·t between two instants.",
+    "pt": "Integra v(t) = v₀ + a·t entre dois instantes.",
+    "fr": "Intégrez v(t) = v₀ + a·t entre deux instants.",
+    "de": "Integriere v(t) = v₀ + a·t zwischen zwei Zeitpunkten."
    },
    "fields": [
     {
      "id": "v",
      "label": {
       "es": "Velocidad inicial",
-      "en": "Initial speed"
+      "en": "Initial speed",
+      "pt": "Velocidade inicial",
+      "fr": "Vitesse initiale",
+      "de": "Anfangsgeschwindigkeit"
      },
      "unit": "m/s",
      "default": "5"
@@ -153,7 +210,10 @@
      "id": "a",
      "label": {
       "es": "Aceleración",
-      "en": "Acceleration"
+      "en": "Acceleration",
+      "pt": "Aceleração",
+      "fr": "Accélération",
+      "de": "Beschleunigung"
      },
      "unit": "m/s²",
      "default": "2"
@@ -162,7 +222,10 @@
      "id": "p",
      "label": {
       "es": "Instante inicial",
-      "en": "Start time"
+      "en": "Start time",
+      "pt": "Tempo inicial",
+      "fr": "Instant initial",
+      "de": "Anfangszeit"
      },
      "unit": "s",
      "default": "0"
@@ -171,7 +234,10 @@
      "id": "q",
      "label": {
       "es": "Instante final",
-      "en": "End time"
+      "en": "End time",
+      "pt": "Tempo final",
+      "fr": "Instant final",
+      "de": "Endzeit"
      },
      "unit": "s",
      "default": "4"
@@ -188,18 +254,27 @@
    "subject": "statistics",
    "title": {
     "es": "Área bajo la campana de Gauss",
-    "en": "Area under the bell curve"
+    "en": "Area under the bell curve",
+    "pt": "Área sob a curva em sino",
+    "fr": "Aire sous la courbe en cloche",
+    "de": "Fläche unter der Glockenkurve"
    },
    "description": {
     "es": "Probabilidad entre dos valores de una normal estándar.",
-    "en": "Probability between two values of a standard normal."
+    "en": "Probability between two values of a standard normal.",
+    "pt": "Probabilidade entre dois valores de uma normal padrão.",
+    "fr": "Probabilité entre deux valeurs d’une loi normale centrée réduite.",
+    "de": "Wahrscheinlichkeit zwischen zwei Werten der Standardnormalverteilung."
    },
    "fields": [
     {
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "-1"
     },
@@ -207,7 +282,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "1"
     }
@@ -222,18 +300,27 @@
    "subject": "algebra",
    "title": {
     "es": "Dos ecuaciones con dos incógnitas",
-    "en": "Two equations, two unknowns"
+    "en": "Two equations, two unknowns",
+    "pt": "Duas equações, duas incógnitas",
+    "fr": "Deux équations, deux inconnues",
+    "de": "Zwei Gleichungen, zwei Unbekannte"
    },
    "description": {
     "es": "Rellena los coeficientes de ax + by = c.",
-    "en": "Fill in the coefficients of ax + by = c."
+    "en": "Fill in the coefficients of ax + by = c.",
+    "pt": "Preenche os coeficientes de ax + by = c.",
+    "fr": "Remplissez les coefficients de ax + by = c.",
+    "de": "Gib die Koeffizienten von ax + by = c ein."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "a₁",
-      "en": "a₁"
+      "en": "a₁",
+      "pt": "a₁",
+      "fr": "a₁",
+      "de": "a₁"
      },
      "default": "2"
     },
@@ -241,7 +328,10 @@
      "id": "b",
      "label": {
       "es": "b₁",
-      "en": "b₁"
+      "en": "b₁",
+      "pt": "b₁",
+      "fr": "b₁",
+      "de": "b₁"
      },
      "default": "3"
     },
@@ -249,7 +339,10 @@
      "id": "c",
      "label": {
       "es": "c₁",
-      "en": "c₁"
+      "en": "c₁",
+      "pt": "c₁",
+      "fr": "c₁",
+      "de": "c₁"
      },
      "default": "7"
     },
@@ -257,7 +350,10 @@
      "id": "d",
      "label": {
       "es": "a₂",
-      "en": "a₂"
+      "en": "a₂",
+      "pt": "a₂",
+      "fr": "a₂",
+      "de": "a₂"
      },
      "default": "1"
     },
@@ -265,7 +361,10 @@
      "id": "f",
      "label": {
       "es": "b₂",
-      "en": "b₂"
+      "en": "b₂",
+      "pt": "b₂",
+      "fr": "b₂",
+      "de": "b₂"
      },
      "default": "-1"
     },
@@ -273,7 +372,10 @@
      "id": "g",
      "label": {
       "es": "c₂",
-      "en": "c₂"
+      "en": "c₂",
+      "pt": "c₂",
+      "fr": "c₂",
+      "de": "c₂"
      },
      "default": "1"
     }
@@ -293,18 +395,27 @@
    "subject": "chemistry",
    "title": {
     "es": "Problema de mezclas",
-    "en": "Mixture problem"
+    "en": "Mixture problem",
+    "pt": "Problema de misturas",
+    "fr": "Problème de mélange",
+    "de": "Mischungsaufgabe"
    },
    "description": {
     "es": "Cuánto de cada producto hace falta para conseguir una mezcla.",
-    "en": "How much of each product you need for a mixture."
+    "en": "How much of each product you need for a mixture.",
+    "pt": "Quanto é preciso de cada produto para uma mistura.",
+    "fr": "Quelle quantité de chaque produit pour un mélange.",
+    "de": "Wie viel du von jedem Produkt für eine Mischung brauchst."
    },
    "fields": [
     {
      "id": "p",
      "label": {
       "es": "Precio o riqueza del primero",
-      "en": "Price or strength of the first"
+      "en": "Price or strength of the first",
+      "pt": "Preço ou teor do primeiro",
+      "fr": "Prix ou teneur du premier",
+      "de": "Preis oder Gehalt des ersten"
      },
      "default": "6"
     },
@@ -312,7 +423,10 @@
      "id": "q",
      "label": {
       "es": "Precio o riqueza del segundo",
-      "en": "Price or strength of the second"
+      "en": "Price or strength of the second",
+      "pt": "Preço ou teor do segundo",
+      "fr": "Prix ou teneur du second",
+      "de": "Preis oder Gehalt des zweiten"
      },
      "default": "10"
     },
@@ -320,7 +434,10 @@
      "id": "r",
      "label": {
       "es": "Precio o riqueza de la mezcla",
-      "en": "Price or strength of the mixture"
+      "en": "Price or strength of the mixture",
+      "pt": "Preço ou teor da mistura",
+      "fr": "Prix ou teneur du mélange",
+      "de": "Preis oder Gehalt der Mischung"
      },
      "default": "7"
     },
@@ -328,7 +445,10 @@
      "id": "t",
      "label": {
       "es": "Cantidad total",
-      "en": "Total amount"
+      "en": "Total amount",
+      "pt": "Quantidade total",
+      "fr": "Quantité totale",
+      "de": "Gesamtmenge"
      },
      "default": "40"
     }
@@ -348,18 +468,27 @@
    "subject": "algebra",
    "title": {
     "es": "Suma y diferencia",
-    "en": "Sum and difference"
+    "en": "Sum and difference",
+    "pt": "Soma e diferença",
+    "fr": "Somme et différence",
+    "de": "Summe und Differenz"
    },
    "description": {
     "es": "Halla dos números conociendo su suma y su diferencia.",
-    "en": "Find two numbers from their sum and difference."
+    "en": "Find two numbers from their sum and difference.",
+    "pt": "Encontra dois números a partir da soma e da diferença.",
+    "fr": "Trouvez deux nombres à partir de leur somme et de leur différence.",
+    "de": "Finde zwei Zahlen aus ihrer Summe und Differenz."
    },
    "fields": [
     {
      "id": "s",
      "label": {
       "es": "Suma",
-      "en": "Sum"
+      "en": "Sum",
+      "pt": "Soma",
+      "fr": "Somme",
+      "de": "Summe"
      },
      "default": "50"
     },
@@ -367,7 +496,10 @@
      "id": "d",
      "label": {
       "es": "Diferencia",
-      "en": "Difference"
+      "en": "Difference",
+      "pt": "Diferença",
+      "fr": "Différence",
+      "de": "Differenz"
      },
      "default": "12"
     }
@@ -387,18 +519,27 @@
    "subject": "geometry",
    "title": {
     "es": "Corte de circunferencia y recta",
-    "en": "Circle and line intersection"
+    "en": "Circle and line intersection",
+    "pt": "Interseção de circunferência e reta",
+    "fr": "Intersection d’un cercle et d’une droite",
+    "de": "Schnitt von Kreis und Gerade"
    },
    "description": {
     "es": "Circunferencia de radio r y recta y = mx + n.",
-    "en": "Circle of radius r and line y = mx + n."
+    "en": "Circle of radius r and line y = mx + n.",
+    "pt": "Circunferência de raio r e reta y = mx + n.",
+    "fr": "Cercle de rayon r et droite y = mx + n.",
+    "de": "Kreis mit Radius r und Gerade y = mx + n."
    },
    "fields": [
     {
      "id": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "5"
     },
@@ -406,7 +547,10 @@
      "id": "m",
      "label": {
       "es": "Pendiente m",
-      "en": "Slope m"
+      "en": "Slope m",
+      "pt": "Inclinação m",
+      "fr": "Pente m",
+      "de": "Steigung m"
      },
      "default": "-1"
     },
@@ -414,7 +558,10 @@
      "id": "n",
      "label": {
       "es": "Ordenada n",
-      "en": "Intercept n"
+      "en": "Intercept n",
+      "pt": "Ordenada na origem n",
+      "fr": "Ordonnée à l’origine n",
+      "de": "Achsenabschnitt n"
      },
      "default": "7"
     }
@@ -434,18 +581,27 @@
    "subject": "physics",
    "title": {
     "es": "Onda senoidal",
-    "en": "Sine wave"
+    "en": "Sine wave",
+    "pt": "Onda sinusoidal",
+    "fr": "Onde sinusoïdale",
+    "de": "Sinuswelle"
    },
    "description": {
     "es": "Amplitud, frecuencia y fase.",
-    "en": "Amplitude, frequency and phase."
+    "en": "Amplitude, frequency and phase.",
+    "pt": "Amplitude, frequência e fase.",
+    "fr": "Amplitude, fréquence et phase.",
+    "de": "Amplitude, Frequenz und Phase."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Amplitud",
-      "en": "Amplitude"
+      "en": "Amplitude",
+      "pt": "Amplitude",
+      "fr": "Amplitude",
+      "de": "Amplitude"
      },
      "default": "2"
     },
@@ -453,7 +609,10 @@
      "id": "b",
      "label": {
       "es": "Frecuencia angular",
-      "en": "Angular frequency"
+      "en": "Angular frequency",
+      "pt": "Frequência angular",
+      "fr": "Pulsation",
+      "de": "Kreisfrequenz"
      },
      "default": "1"
     },
@@ -461,7 +620,10 @@
      "id": "c",
      "label": {
       "es": "Fase",
-      "en": "Phase"
+      "en": "Phase",
+      "pt": "Fase",
+      "fr": "Phase",
+      "de": "Phase"
      },
      "default": "0"
     }
@@ -474,18 +636,27 @@
    "subject": "physics",
    "title": {
     "es": "Oscilación amortiguada",
-    "en": "Damped oscillation"
+    "en": "Damped oscillation",
+    "pt": "Oscilação amortecida",
+    "fr": "Oscillation amortie",
+    "de": "Gedämpfte Schwingung"
    },
    "description": {
     "es": "Una onda que se apaga con el tiempo.",
-    "en": "A wave that fades over time."
+    "en": "A wave that fades over time.",
+    "pt": "Uma onda que se apaga com o tempo.",
+    "fr": "Une onde qui s’éteint avec le temps.",
+    "de": "Eine Welle, die mit der Zeit abklingt."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Amplitud",
-      "en": "Amplitude"
+      "en": "Amplitude",
+      "pt": "Amplitude",
+      "fr": "Amplitude",
+      "de": "Amplitude"
      },
      "default": "4"
     },
@@ -493,7 +664,10 @@
      "id": "k",
      "label": {
       "es": "Amortiguamiento",
-      "en": "Damping"
+      "en": "Damping",
+      "pt": "Amortecimento",
+      "fr": "Amortissement",
+      "de": "Dämpfung"
      },
      "default": "0.2"
     },
@@ -501,7 +675,10 @@
      "id": "b",
      "label": {
       "es": "Frecuencia angular",
-      "en": "Angular frequency"
+      "en": "Angular frequency",
+      "pt": "Frequência angular",
+      "fr": "Pulsation",
+      "de": "Kreisfrequenz"
      },
      "default": "3"
     }
@@ -514,18 +691,27 @@
    "subject": "algebra",
    "title": {
     "es": "Parábola",
-    "en": "Parabola"
+    "en": "Parabola",
+    "pt": "Parábola",
+    "fr": "Parabole",
+    "de": "Parabel"
    },
    "description": {
     "es": "Observa cómo cambian el vértice y los cortes.",
-    "en": "See how the vertex and the intercepts change."
+    "en": "See how the vertex and the intercepts change.",
+    "pt": "Vê como mudam o vértice e as interseções com os eixos.",
+    "fr": "Voyez comment changent le sommet et les intersections avec les axes.",
+    "de": "Sieh, wie sich Scheitelpunkt und Achsenschnittpunkte ändern."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -533,7 +719,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-2"
     },
@@ -541,7 +730,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "-3"
     }
@@ -554,18 +746,27 @@
    "subject": "algebra",
    "title": {
     "es": "Integral de una recta",
-    "en": "Integral of a line"
+    "en": "Integral of a line",
+    "pt": "Integral de uma reta",
+    "fr": "Intégrale d’une droite",
+    "de": "Integral einer Geraden"
    },
    "description": {
     "es": "Primitiva de ax + b.",
-    "en": "Antiderivative of ax + b."
+    "en": "Antiderivative of ax + b.",
+    "pt": "Primitiva de ax + b.",
+    "fr": "Primitive de ax + b.",
+    "de": "Stammfunktion von ax + b."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Pendiente a",
-      "en": "Slope a"
+      "en": "Slope a",
+      "pt": "Inclinação a",
+      "fr": "Pente a",
+      "de": "Steigung a"
      },
      "default": "3"
     },
@@ -573,7 +774,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "2"
     }
@@ -586,18 +790,27 @@
    "subject": "algebra",
    "title": {
     "es": "Integral de un polinomio de grado 3",
-    "en": "Integral of a cubic polynomial"
+    "en": "Integral of a cubic polynomial",
+    "pt": "Integral de um polinómio do terceiro grau",
+    "fr": "Intégrale d’un polynôme du troisième degré",
+    "de": "Integral eines kubischen Polynoms"
    },
    "description": {
     "es": "Primitiva de ax³ + bx² + cx + d.",
-    "en": "Antiderivative of ax³ + bx² + cx + d."
+    "en": "Antiderivative of ax³ + bx² + cx + d.",
+    "pt": "Primitiva de ax³ + bx² + cx + d.",
+    "fr": "Primitive de ax³ + bx² + cx + d.",
+    "de": "Stammfunktion von ax³ + bx² + cx + d."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "4"
     },
@@ -605,7 +818,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-3"
     },
@@ -613,7 +829,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "2"
     },
@@ -621,7 +840,10 @@
      "id": "d",
      "label": {
       "es": "Coeficiente d",
-      "en": "Coefficient d"
+      "en": "Coefficient d",
+      "pt": "Coeficiente d",
+      "fr": "Coefficient d",
+      "de": "Koeffizient d"
      },
      "default": "1"
     }
@@ -634,18 +856,27 @@
    "subject": "algebra",
    "title": {
     "es": "Integral de una exponencial",
-    "en": "Integral of an exponential"
+    "en": "Integral of an exponential",
+    "pt": "Integral de uma exponencial",
+    "fr": "Intégrale d’une exponentielle",
+    "de": "Integral einer Exponentialfunktion"
    },
    "description": {
     "es": "Primitiva de k·eᵃˣ.",
-    "en": "Antiderivative of k·eᵃˣ."
+    "en": "Antiderivative of k·eᵃˣ.",
+    "pt": "Primitiva de k·eᵃˣ.",
+    "fr": "Primitive de k·eᵃˣ.",
+    "de": "Stammfunktion von k·eᵃˣ."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "2"
     },
@@ -653,7 +884,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "3"
     }
@@ -666,18 +900,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Integral de un seno",
-    "en": "Integral of a sine"
+    "en": "Integral of a sine",
+    "pt": "Integral de um seno",
+    "fr": "Intégrale d’un sinus",
+    "de": "Integral eines Sinus"
    },
    "description": {
     "es": "Primitiva de k·sen(ax + b).",
-    "en": "Antiderivative of k·sin(ax + b)."
+    "en": "Antiderivative of k·sin(ax + b).",
+    "pt": "Primitiva de k·sin(ax + b).",
+    "fr": "Primitive de k·sin(ax + b).",
+    "de": "Stammfunktion von k·sin(ax + b)."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -685,7 +928,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -693,7 +939,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "0"
     }
@@ -706,18 +955,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Integral de un coseno",
-    "en": "Integral of a cosine"
+    "en": "Integral of a cosine",
+    "pt": "Integral de um cosseno",
+    "fr": "Intégrale d’un cosinus",
+    "de": "Integral eines Kosinus"
    },
    "description": {
     "es": "Primitiva de k·cos(ax + b).",
-    "en": "Antiderivative of k·cos(ax + b)."
+    "en": "Antiderivative of k·cos(ax + b).",
+    "pt": "Primitiva de k·cos(ax + b).",
+    "fr": "Primitive de k·cos(ax + b).",
+    "de": "Stammfunktion von k·cos(ax + b)."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -725,7 +983,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -733,7 +994,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "0"
     }
@@ -746,18 +1010,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Potencia de un seno",
-    "en": "Power of a sine"
+    "en": "Power of a sine",
+    "pt": "Potência de um seno",
+    "fr": "Puissance d’un sinus",
+    "de": "Potenz eines Sinus"
    },
    "description": {
     "es": "Primitiva de senⁿ(x), con la fórmula de reducción.",
-    "en": "Antiderivative of sinⁿ(x), with the reduction formula."
+    "en": "Antiderivative of sinⁿ(x), with the reduction formula.",
+    "pt": "Primitiva de sinⁿ(x), com a fórmula de redução.",
+    "fr": "Primitive de sinⁿ(x), avec la formule de réduction.",
+    "de": "Stammfunktion von sinⁿ(x) mit der Reduktionsformel."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     }
@@ -770,18 +1043,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Producto de senos y cosenos",
-    "en": "Product of sines and cosines"
+    "en": "Product of sines and cosines",
+    "pt": "Produto de senos e cossenos",
+    "fr": "Produit de sinus et de cosinus",
+    "de": "Produkt aus Sinus und Kosinus"
    },
    "description": {
     "es": "Primitiva de senᵐ(x)·cosⁿ(x). Funciona mejor si un exponente es impar.",
-    "en": "Antiderivative of sinᵐ(x)·cosⁿ(x). It works best if one exponent is odd."
+    "en": "Antiderivative of sinᵐ(x)·cosⁿ(x). It works best if one exponent is odd.",
+    "pt": "Primitiva de sinᵐ(x)·cosⁿ(x). It works best if one exponent is odd.",
+    "fr": "Primitive de sinᵐ(x)·cosⁿ(x). It works best if one exponent is odd.",
+    "de": "Stammfunktion von sinᵐ(x)·cosⁿ(x). It works best if one exponent is odd."
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Exponente del seno",
-      "en": "Exponent of sine"
+      "en": "Exponent of sine",
+      "pt": "Expoente do seno",
+      "fr": "Exposant du sinus",
+      "de": "Exponent des Sinus"
      },
      "default": "3"
     },
@@ -789,7 +1071,10 @@
      "id": "n",
      "label": {
       "es": "Exponente del coseno",
-      "en": "Exponent of cosine"
+      "en": "Exponent of cosine",
+      "pt": "Expoente do cosseno",
+      "fr": "Exposant du cosinus",
+      "de": "Exponent des Kosinus"
      },
      "default": "2"
     }
@@ -802,18 +1087,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Partes: polinomio por seno",
-    "en": "By parts: polynomial times sine"
+    "en": "By parts: polynomial times sine",
+    "pt": "Por partes: polinómio vezes seno",
+    "fr": "Par parties : polynôme fois sinus",
+    "de": "Partiell: Polynom mal Sinus"
    },
    "description": {
     "es": "Primitiva de xⁿ·sen(ax).",
-    "en": "Antiderivative of xⁿ·sin(ax)."
+    "en": "Antiderivative of xⁿ·sin(ax).",
+    "pt": "Primitiva de xⁿ·sin(ax).",
+    "fr": "Primitive de xⁿ·sin(ax).",
+    "de": "Stammfunktion von xⁿ·sin(ax)."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     },
@@ -821,7 +1115,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     }
@@ -834,18 +1131,27 @@
    "subject": "algebra",
    "title": {
     "es": "Partes: potencia por logaritmo",
-    "en": "By parts: power times logarithm"
+    "en": "By parts: power times logarithm",
+    "pt": "Por partes: potência vezes logaritmo",
+    "fr": "Par parties : puissance fois logarithme",
+    "de": "Partiell: Potenz mal Logarithmus"
    },
    "description": {
     "es": "Primitiva de xⁿ·ln(x).",
-    "en": "Antiderivative of xⁿ·ln(x)."
+    "en": "Antiderivative of xⁿ·ln(x).",
+    "pt": "Primitiva de xⁿ·ln(x).",
+    "fr": "Primitive de xⁿ·ln(x).",
+    "de": "Stammfunktion von xⁿ·ln(x)."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     }
@@ -858,18 +1164,27 @@
    "subject": "algebra",
    "title": {
     "es": "Exponencial por seno",
-    "en": "Exponential times sine"
+    "en": "Exponential times sine",
+    "pt": "Exponencial vezes seno",
+    "fr": "Exponentielle fois sinus",
+    "de": "Exponentialfunktion mal Sinus"
    },
    "description": {
     "es": "Primitiva de eᵃˣ·sen(bx).",
-    "en": "Antiderivative of eᵃˣ·sin(bx)."
+    "en": "Antiderivative of eᵃˣ·sin(bx).",
+    "pt": "Primitiva de eᵃˣ·sin(bx).",
+    "fr": "Primitive de eᵃˣ·sin(bx).",
+    "de": "Stammfunktion von eᵃˣ·sin(bx)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -877,7 +1192,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "3"
     }
@@ -890,18 +1208,27 @@
    "subject": "algebra",
    "title": {
     "es": "Fracción con denominador lineal",
-    "en": "Fraction with a linear denominator"
+    "en": "Fraction with a linear denominator",
+    "pt": "Fração com denominador linear",
+    "fr": "Fraction à dénominateur linéaire",
+    "de": "Bruch mit linearem Nenner"
    },
    "description": {
     "es": "Primitiva de k/(ax + b).",
-    "en": "Antiderivative of k/(ax + b)."
+    "en": "Antiderivative of k/(ax + b).",
+    "pt": "Primitiva de k/(ax + b).",
+    "fr": "Primitive de k/(ax + b).",
+    "de": "Stammfunktion von k/(ax + b)."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Numerador k",
-      "en": "Numerator k"
+      "en": "Numerator k",
+      "pt": "Numerador k",
+      "fr": "Numérateur k",
+      "de": "Zähler k"
      },
      "default": "5"
     },
@@ -909,7 +1236,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -917,7 +1247,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "1"
     }
@@ -930,18 +1263,27 @@
    "subject": "algebra",
    "title": {
     "es": "Fracciones simples",
-    "en": "Partial fractions"
+    "en": "Partial fractions",
+    "pt": "Frações simples",
+    "fr": "Éléments simples",
+    "de": "Partialbrüche"
    },
    "description": {
     "es": "Primitiva de (ax + b)/((x − p)(x − q)).",
-    "en": "Antiderivative of (ax + b)/((x − p)(x − q))."
+    "en": "Antiderivative of (ax + b)/((x − p)(x − q)).",
+    "pt": "Primitiva de (ax + b)/((x − p)(x − q)).",
+    "fr": "Primitive de (ax + b)/((x − p)(x − q)).",
+    "de": "Stammfunktion von (ax + b)/((x − p)(x − q))."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "3"
     },
@@ -949,7 +1291,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "5"
     },
@@ -957,7 +1302,10 @@
      "id": "p",
      "label": {
       "es": "Raíz p",
-      "en": "Root p"
+      "en": "Root p",
+      "pt": "Raiz p",
+      "fr": "Racine p",
+      "de": "Nullstelle p"
      },
      "default": "1"
     },
@@ -965,7 +1313,10 @@
      "id": "q",
      "label": {
       "es": "Raíz q",
-      "en": "Root q"
+      "en": "Root q",
+      "pt": "Raiz q",
+      "fr": "Racine q",
+      "de": "Nullstelle q"
      },
      "default": "-1"
     }
@@ -978,18 +1329,27 @@
    "subject": "algebra",
    "title": {
     "es": "Denominador de segundo grado",
-    "en": "Quadratic denominator"
+    "en": "Quadratic denominator",
+    "pt": "Denominador do segundo grau",
+    "fr": "Dénominateur du second degré",
+    "de": "Quadratischer Nenner"
    },
    "description": {
     "es": "Primitiva de 1/(ax² + bx + c).",
-    "en": "Antiderivative of 1/(ax² + bx + c)."
+    "en": "Antiderivative of 1/(ax² + bx + c).",
+    "pt": "Primitiva de 1/(ax² + bx + c).",
+    "fr": "Primitive de 1/(ax² + bx + c).",
+    "de": "Stammfunktion von 1/(ax² + bx + c)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -997,7 +1357,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "2"
     },
@@ -1005,7 +1368,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "5"
     }
@@ -1018,18 +1384,27 @@
    "subject": "algebra",
    "title": {
     "es": "Cambio de variable con exponencial",
-    "en": "Substitution with an exponential"
+    "en": "Substitution with an exponential",
+    "pt": "Substituição com uma exponencial",
+    "fr": "Substitution avec une exponentielle",
+    "de": "Substitution mit einer Exponentialfunktion"
    },
    "description": {
     "es": "Primitiva de x·e^(ax²).",
-    "en": "Antiderivative of x·e^(ax²)."
+    "en": "Antiderivative of x·e^(ax²).",
+    "pt": "Primitiva de x·e^(ax²).",
+    "fr": "Primitive de x·e^(ax²).",
+    "de": "Stammfunktion von x·e^(ax²)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "-1"
     }
@@ -1042,18 +1417,27 @@
    "subject": "algebra",
    "title": {
     "es": "Cambio de variable con raíz",
-    "en": "Substitution with a root"
+    "en": "Substitution with a root",
+    "pt": "Substituição com uma raiz",
+    "fr": "Substitution avec une racine",
+    "de": "Substitution mit einer Wurzel"
    },
    "description": {
     "es": "Primitiva de x·√(ax + b).",
-    "en": "Antiderivative of x·√(ax + b)."
+    "en": "Antiderivative of x·√(ax + b).",
+    "pt": "Primitiva de x·√(ax + b).",
+    "fr": "Primitive de x·√(ax + b).",
+    "de": "Stammfunktion von x·√(ax + b)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -1061,7 +1445,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "1"
     }
@@ -1074,18 +1461,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Área bajo un seno",
-    "en": "Area under a sine"
+    "en": "Area under a sine",
+    "pt": "Área sob um seno",
+    "fr": "Aire sous un sinus",
+    "de": "Fläche unter einem Sinus"
    },
    "description": {
     "es": "Área de k·sen(x) entre dos ángulos en radianes.",
-    "en": "Area of k·sin(x) between two angles in radians."
+    "en": "Area of k·sin(x) between two angles in radians.",
+    "pt": "Área de k·sin(x) entre dois ângulos em radianos.",
+    "fr": "Aire de k·sin(x) entre deux angles en radians.",
+    "de": "Fläche von k·sin(x) zwischen zwei Winkeln im Bogenmaß."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -1093,7 +1489,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "0"
     },
@@ -1101,7 +1500,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "π"
     }
@@ -1116,18 +1518,27 @@
    "subject": "geometry",
    "title": {
     "es": "Área entre una parábola y una recta",
-    "en": "Area between a parabola and a line"
+    "en": "Area between a parabola and a line",
+    "pt": "Área entre uma parábola e uma reta",
+    "fr": "Aire entre une parabole et une droite",
+    "de": "Fläche zwischen Parabel und Gerade"
    },
    "description": {
     "es": "Área entre y = mx + n y y = ax² desde un corte hasta el otro.",
-    "en": "Area between y = mx + n and y = ax² from one intersection to the other."
+    "en": "Area between y = mx + n and y = ax² from one intersection to the other.",
+    "pt": "Área entre y = mx + n e y = ax² de uma interseção à outra.",
+    "fr": "Aire entre y = mx + n et y = ax² d’une intersection à l’autre.",
+    "de": "Fläche zwischen y = mx + n und y = ax² von einem Schnittpunkt zum anderen."
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Pendiente m",
-      "en": "Slope m"
+      "en": "Slope m",
+      "pt": "Inclinação m",
+      "fr": "Pente m",
+      "de": "Steigung m"
      },
      "default": "1"
     },
@@ -1135,7 +1546,10 @@
      "id": "n",
      "label": {
       "es": "Ordenada n",
-      "en": "Intercept n"
+      "en": "Intercept n",
+      "pt": "Ordenada na origem n",
+      "fr": "Ordonnée à l’origine n",
+      "de": "Achsenabschnitt n"
      },
      "default": "2"
     },
@@ -1143,7 +1557,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -1151,7 +1568,10 @@
      "id": "p",
      "label": {
       "es": "Primer corte",
-      "en": "First intersection"
+      "en": "First intersection",
+      "pt": "Primeira interseção",
+      "fr": "Première intersection",
+      "de": "Erster Schnittpunkt"
      },
      "default": "-1"
     },
@@ -1159,7 +1579,10 @@
      "id": "q",
      "label": {
       "es": "Segundo corte",
-      "en": "Second intersection"
+      "en": "Second intersection",
+      "pt": "Segunda interseção",
+      "fr": "Deuxième intersection",
+      "de": "Zweiter Schnittpunkt"
      },
      "default": "2"
     }
@@ -1174,18 +1597,27 @@
    "subject": "geometry",
    "title": {
     "es": "Área de un semicírculo",
-    "en": "Area of a semicircle"
+    "en": "Area of a semicircle",
+    "pt": "Área de um semicírculo",
+    "fr": "Aire d’un demi-disque",
+    "de": "Fläche eines Halbkreises"
    },
    "description": {
     "es": "Integra √(r² − x²) entre −r y r.",
-    "en": "Integrate √(r² − x²) between −r and r."
+    "en": "Integrate √(r² − x²) between −r and r.",
+    "pt": "Integra √(r² − x²) entre −r e r.",
+    "fr": "Intégrez √(r² − x²) entre −r et r.",
+    "de": "Integriere √(r² − x²) zwischen −r und r."
    },
    "fields": [
     {
      "id": "r",
      "label": {
       "es": "Radio",
-      "en": "Radius"
+      "en": "Radius",
+      "pt": "Raio",
+      "fr": "Rayon",
+      "de": "Radius"
      },
      "default": "2"
     }
@@ -1200,18 +1632,27 @@
    "subject": "geometry",
    "title": {
     "es": "Volumen de revolución: cono",
-    "en": "Solid of revolution: cone"
+    "en": "Solid of revolution: cone",
+    "pt": "Sólido de revolução: cone",
+    "fr": "Solide de révolution : cône",
+    "de": "Rotationskörper: Kegel"
    },
    "description": {
     "es": "Gira la recta y = mx alrededor del eje x.",
-    "en": "Rotate the line y = mx around the x axis."
+    "en": "Rotate the line y = mx around the x axis.",
+    "pt": "Roda a reta y = mx em torno do eixo x.",
+    "fr": "Faites tourner la droite y = mx autour de l’axe x.",
+    "de": "Drehe die Gerade y = mx um die x-Achse."
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Pendiente m",
-      "en": "Slope m"
+      "en": "Slope m",
+      "pt": "Inclinação m",
+      "fr": "Pente m",
+      "de": "Steigung m"
      },
      "default": "0.5"
     },
@@ -1219,7 +1660,10 @@
      "id": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "default": "4"
     }
@@ -1234,18 +1678,27 @@
    "subject": "geometry",
    "title": {
     "es": "Volumen de revolución: raíz",
-    "en": "Solid of revolution: square root"
+    "en": "Solid of revolution: square root",
+    "pt": "Sólido de revolução: raiz quadrada",
+    "fr": "Solide de révolution : racine carrée",
+    "de": "Rotationskörper: Quadratwurzel"
    },
    "description": {
     "es": "Gira y = k·√x alrededor del eje x.",
-    "en": "Rotate y = k·√x around the x axis."
+    "en": "Rotate y = k·√x around the x axis.",
+    "pt": "Roda y = k·√x em torno do eixo x.",
+    "fr": "Faites tourner y = k·√x autour de l’axe x.",
+    "de": "Drehe y = k·√x um die x-Achse."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -1253,7 +1706,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "0"
     },
@@ -1261,7 +1717,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "4"
     }
@@ -1276,18 +1735,27 @@
    "subject": "geometry",
    "title": {
     "es": "Longitud de un arco de parábola",
-    "en": "Arc length of a parabola"
+    "en": "Arc length of a parabola",
+    "pt": "Comprimento de arco de uma parábola",
+    "fr": "Longueur d’arc d’une parabole",
+    "de": "Bogenlänge einer Parabel"
    },
    "description": {
     "es": "Longitud de y = ax² entre dos puntos.",
-    "en": "Length of y = ax² between two points."
+    "en": "Length of y = ax² between two points.",
+    "pt": "Comprimento de y = ax² entre dois pontos.",
+    "fr": "Longueur de y = ax² entre deux points.",
+    "de": "Länge von y = ax² zwischen zwei Punkten."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -1295,7 +1763,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "0"
     },
@@ -1303,7 +1774,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "1"
     }
@@ -1318,18 +1792,27 @@
    "subject": "statistics",
    "title": {
     "es": "Valor medio de una parábola",
-    "en": "Average value of a parabola"
+    "en": "Average value of a parabola",
+    "pt": "Valor médio de uma parábola",
+    "fr": "Valeur moyenne d’une parabole",
+    "de": "Mittelwert einer Parabel"
    },
    "description": {
     "es": "Media de ax² + b en un intervalo.",
-    "en": "Average of ax² + b over an interval."
+    "en": "Average of ax² + b over an interval.",
+    "pt": "Média de ax² + b num intervalo.",
+    "fr": "Moyenne de ax² + b sur un intervalle.",
+    "de": "Mittelwert von ax² + b in einem Intervall."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -1337,7 +1820,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "0"
     },
@@ -1345,7 +1831,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "0"
     },
@@ -1353,7 +1842,10 @@
      "id": "q",
      "label": {
       "es": "Hasta",
-      "en": "To"
+      "en": "To",
+      "pt": "Até",
+      "fr": "À",
+      "de": "Bis"
      },
      "default": "3"
     }
@@ -1368,18 +1860,27 @@
    "subject": "physics",
    "title": {
     "es": "Trabajo de un muelle",
-    "en": "Work done on a spring"
+    "en": "Work done on a spring",
+    "pt": "Trabalho sobre uma mola",
+    "fr": "Travail sur un ressort",
+    "de": "Arbeit an einer Feder"
    },
    "description": {
     "es": "Integra F = kx entre dos deformaciones.",
-    "en": "Integrate F = kx between two displacements."
+    "en": "Integrate F = kx between two displacements.",
+    "pt": "Integra F = kx entre dois deslocamentos.",
+    "fr": "Intégrez F = kx entre deux déplacements.",
+    "de": "Integriere F = kx zwischen zwei Auslenkungen."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Constante del muelle",
-      "en": "Spring constant"
+      "en": "Spring constant",
+      "pt": "Constante da mola",
+      "fr": "Constante de raideur",
+      "de": "Federkonstante"
      },
      "default": "200",
      "unit": "N/m"
@@ -1388,7 +1889,10 @@
      "id": "p",
      "label": {
       "es": "Deformación inicial",
-      "en": "Initial displacement"
+      "en": "Initial displacement",
+      "pt": "Deslocamento inicial",
+      "fr": "Déplacement initial",
+      "de": "Anfangsauslenkung"
      },
      "default": "0",
      "unit": "m"
@@ -1397,7 +1901,10 @@
      "id": "q",
      "label": {
       "es": "Deformación final",
-      "en": "Final displacement"
+      "en": "Final displacement",
+      "pt": "Deslocamento final",
+      "fr": "Déplacement final",
+      "de": "Endauslenkung"
      },
      "default": "0.1",
      "unit": "m"
@@ -1413,18 +1920,27 @@
    "subject": "thermodynamics",
    "title": {
     "es": "Trabajo al expandir un gas",
-    "en": "Work of an expanding gas"
+    "en": "Work of an expanding gas",
+    "pt": "Trabalho de um gás em expansão",
+    "fr": "Travail d’un gaz en détente",
+    "de": "Arbeit eines expandierenden Gases"
    },
    "description": {
     "es": "Expansión isotérmica: integra nRT/V.",
-    "en": "Isothermal expansion: integrate nRT/V."
+    "en": "Isothermal expansion: integrate nRT/V.",
+    "pt": "Expansão isotérmica: integra nRT/V.",
+    "fr": "Détente isotherme : intégrez nRT/V.",
+    "de": "Isotherme Expansion: Integriere nRT/V."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Moles",
-      "en": "Moles"
+      "en": "Moles",
+      "pt": "Moles",
+      "fr": "Moles",
+      "de": "Stoffmenge in Mol"
      },
      "default": "1",
      "unit": "mol"
@@ -1433,7 +1949,10 @@
      "id": "t",
      "label": {
       "es": "Temperatura",
-      "en": "Temperature"
+      "en": "Temperature",
+      "pt": "Temperatura",
+      "fr": "Température",
+      "de": "Temperatur"
      },
      "default": "300",
      "unit": "K"
@@ -1442,7 +1961,10 @@
      "id": "p",
      "label": {
       "es": "Volumen inicial",
-      "en": "Initial volume"
+      "en": "Initial volume",
+      "pt": "Volume inicial",
+      "fr": "Volume initial",
+      "de": "Anfangsvolumen"
      },
      "default": "1",
      "unit": "L"
@@ -1451,7 +1973,10 @@
      "id": "q",
      "label": {
       "es": "Volumen final",
-      "en": "Final volume"
+      "en": "Final volume",
+      "pt": "Volume final",
+      "fr": "Volume final",
+      "de": "Endvolumen"
      },
      "default": "2",
      "unit": "L"
@@ -1468,18 +1993,27 @@
    "subject": "electricity",
    "title": {
     "es": "Carga que pasa en un tiempo",
-    "en": "Charge that flows in a time"
+    "en": "Charge that flows in a time",
+    "pt": "Carga que passa num tempo",
+    "fr": "Charge qui circule pendant un temps",
+    "de": "Ladung, die in einer Zeit fließt"
    },
    "description": {
     "es": "Integra una corriente que decae: I₀·e^(−kt).",
-    "en": "Integrate a decaying current: I₀·e^(−kt)."
+    "en": "Integrate a decaying current: I₀·e^(−kt).",
+    "pt": "Integra uma corrente que diminui: I₀·e^(−kt).",
+    "fr": "Intégrez un courant décroissant : I₀·e^(−kt).",
+    "de": "Integriere einen abklingenden Strom: I₀·e^(−kt)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Intensidad inicial",
-      "en": "Initial current"
+      "en": "Initial current",
+      "pt": "Corrente inicial",
+      "fr": "Courant initial",
+      "de": "Anfangsstrom"
      },
      "default": "2",
      "unit": "A"
@@ -1488,7 +2022,10 @@
      "id": "k",
      "label": {
       "es": "Ritmo de caída",
-      "en": "Decay rate"
+      "en": "Decay rate",
+      "pt": "Taxa de decaimento",
+      "fr": "Taux de décroissance",
+      "de": "Abklingrate"
      },
      "default": "0.5",
      "unit": "1/s"
@@ -1497,7 +2034,10 @@
      "id": "q",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "default": "4",
      "unit": "s"
@@ -1514,18 +2054,27 @@
    "subject": "statistics",
    "title": {
     "es": "Cola de una exponencial",
-    "en": "Tail of an exponential"
+    "en": "Tail of an exponential",
+    "pt": "Cauda de uma exponencial",
+    "fr": "Queue d’une exponentielle",
+    "de": "Ausläufer einer Exponentialfunktion"
    },
    "description": {
     "es": "Integral impropia de λ·e^(−λx) desde un valor hasta infinito.",
-    "en": "Improper integral of λ·e^(−λx) from a value to infinity."
+    "en": "Improper integral of λ·e^(−λx) from a value to infinity.",
+    "pt": "Integral impróprio de λ·e^(−λx) de um valor até ao infinito.",
+    "fr": "Intégrale impropre de λ·e^(−λx) d’une valeur à l’infini.",
+    "de": "Uneigentliches Integral von λ·e^(−λx) von einem Wert bis unendlich."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Parámetro λ",
-      "en": "Parameter λ"
+      "en": "Parameter λ",
+      "pt": "Parâmetro λ",
+      "fr": "Paramètre λ",
+      "de": "Parameter λ"
      },
      "default": "0.5"
     },
@@ -1533,7 +2082,10 @@
      "id": "p",
      "label": {
       "es": "Desde",
-      "en": "From"
+      "en": "From",
+      "pt": "De",
+      "fr": "De",
+      "de": "Von"
      },
      "default": "2"
     }
@@ -1548,18 +2100,27 @@
    "subject": "algebra",
    "title": {
     "es": "Área infinita de una potencia",
-    "en": "Infinite area of a power"
+    "en": "Infinite area of a power",
+    "pt": "Área infinita de uma potência",
+    "fr": "Aire infinie d’une puissance",
+    "de": "Unendliche Fläche einer Potenz"
    },
    "description": {
     "es": "Integral impropia de 1/xⁿ. Converge si n es mayor que 1.",
-    "en": "Improper integral of 1/xⁿ. It converges if n is greater than 1."
+    "en": "Improper integral of 1/xⁿ. It converges if n is greater than 1.",
+    "pt": "Integral impróprio de 1/xⁿ. Converge se n for maior que 1.",
+    "fr": "Intégrale impropre de 1/xⁿ. Elle converge si n est supérieur à 1.",
+    "de": "Uneigentliches Integral von 1/xⁿ. Es konvergiert, wenn n größer als 1 ist."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     },
@@ -1567,7 +2128,10 @@
      "id": "p",
      "label": {
       "es": "Desde (mayor que 0)",
-      "en": "From (greater than 0)"
+      "en": "From (greater than 0)",
+      "pt": "De (maior que 0)",
+      "fr": "De (supérieur à 0)",
+      "de": "Von (größer als 0)"
      },
      "default": "1"
     }
@@ -1582,18 +2146,27 @@
    "subject": "algebra",
    "title": {
     "es": "Tres ecuaciones con tres incógnitas",
-    "en": "Three equations, three unknowns"
+    "en": "Three equations, three unknowns",
+    "pt": "Três equações, três incógnitas",
+    "fr": "Trois équations, trois inconnues",
+    "de": "Drei Gleichungen, drei Unbekannte"
    },
    "description": {
     "es": "Rellena los coeficientes de las tres ecuaciones.",
-    "en": "Fill in the coefficients of the three equations."
+    "en": "Fill in the coefficients of the three equations.",
+    "pt": "Preenche os coeficientes das três equações.",
+    "fr": "Remplissez les coefficients des trois équations.",
+    "de": "Gib die Koeffizienten der drei Gleichungen ein."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "x en la ecuación 1",
-      "en": "x in equation 1"
+      "en": "x in equation 1",
+      "pt": "x na equação 1",
+      "fr": "x dans l’équation 1",
+      "de": "x in Gleichung 1"
      },
      "default": "2"
     },
@@ -1601,7 +2174,10 @@
      "id": "b",
      "label": {
       "es": "y en la ecuación 1",
-      "en": "y in equation 1"
+      "en": "y in equation 1",
+      "pt": "y na equação 1",
+      "fr": "y dans l’équation 1",
+      "de": "y in Gleichung 1"
      },
      "default": "1"
     },
@@ -1609,7 +2185,10 @@
      "id": "c",
      "label": {
       "es": "z en la ecuación 1",
-      "en": "z in equation 1"
+      "en": "z in equation 1",
+      "pt": "z na equação 1",
+      "fr": "z dans l’équation 1",
+      "de": "z in Gleichung 1"
      },
      "default": "-1"
     },
@@ -1617,7 +2196,10 @@
      "id": "d",
      "label": {
       "es": "Resultado 1",
-      "en": "Result 1"
+      "en": "Result 1",
+      "pt": "Resultado 1",
+      "fr": "Résultat 1",
+      "de": "Ergebnis 1"
      },
      "default": "8"
     },
@@ -1625,7 +2207,10 @@
      "id": "f",
      "label": {
       "es": "x en la ecuación 2",
-      "en": "x in equation 2"
+      "en": "x in equation 2",
+      "pt": "x na equação 2",
+      "fr": "x dans l’équation 2",
+      "de": "x in Gleichung 2"
      },
      "default": "-3"
     },
@@ -1633,7 +2218,10 @@
      "id": "g",
      "label": {
       "es": "y en la ecuación 2",
-      "en": "y in equation 2"
+      "en": "y in equation 2",
+      "pt": "y na equação 2",
+      "fr": "y dans l’équation 2",
+      "de": "y in Gleichung 2"
      },
      "default": "-1"
     },
@@ -1641,7 +2229,10 @@
      "id": "h",
      "label": {
       "es": "z en la ecuación 2",
-      "en": "z in equation 2"
+      "en": "z in equation 2",
+      "pt": "z na equação 2",
+      "fr": "z dans l’équation 2",
+      "de": "z in Gleichung 2"
      },
      "default": "2"
     },
@@ -1649,7 +2240,10 @@
      "id": "i",
      "label": {
       "es": "Resultado 2",
-      "en": "Result 2"
+      "en": "Result 2",
+      "pt": "Resultado 2",
+      "fr": "Résultat 2",
+      "de": "Ergebnis 2"
      },
      "default": "-11"
     },
@@ -1657,7 +2251,10 @@
      "id": "j",
      "label": {
       "es": "x en la ecuación 3",
-      "en": "x in equation 3"
+      "en": "x in equation 3",
+      "pt": "x na equação 3",
+      "fr": "x dans l’équation 3",
+      "de": "x in Gleichung 3"
      },
      "default": "-2"
     },
@@ -1665,7 +2262,10 @@
      "id": "k",
      "label": {
       "es": "y en la ecuación 3",
-      "en": "y in equation 3"
+      "en": "y in equation 3",
+      "pt": "y na equação 3",
+      "fr": "y dans l’équation 3",
+      "de": "y in Gleichung 3"
      },
      "default": "1"
     },
@@ -1673,7 +2273,10 @@
      "id": "l",
      "label": {
       "es": "z en la ecuación 3",
-      "en": "z in equation 3"
+      "en": "z in equation 3",
+      "pt": "z na equação 3",
+      "fr": "z dans l’équation 3",
+      "de": "z in Gleichung 3"
      },
      "default": "2"
     },
@@ -1681,7 +2284,10 @@
      "id": "m",
      "label": {
       "es": "Resultado 3",
-      "en": "Result 3"
+      "en": "Result 3",
+      "pt": "Resultado 3",
+      "fr": "Résultat 3",
+      "de": "Ergebnis 3"
      },
      "default": "-3"
     }
@@ -1703,18 +2309,27 @@
    "subject": "algebra",
    "title": {
     "es": "Problema de edades",
-    "en": "Age problem"
+    "en": "Age problem",
+    "pt": "Problema de idades",
+    "fr": "Problème d’âges",
+    "de": "Altersaufgabe"
    },
    "description": {
     "es": "x es la edad del mayor e y la del menor.",
-    "en": "x is the older person’s age and y the younger one’s."
+    "en": "x is the older person’s age and y the younger one’s.",
+    "pt": "x é a idade da pessoa mais velha e y a da mais nova.",
+    "fr": "x est l’âge de la personne la plus âgée et y celui de la plus jeune.",
+    "de": "x ist das Alter der älteren Person, y das der jüngeren."
    },
    "fields": [
     {
      "id": "d",
      "label": {
       "es": "Diferencia de edad",
-      "en": "Age difference"
+      "en": "Age difference",
+      "pt": "Diferença de idades",
+      "fr": "Différence d’âge",
+      "de": "Altersunterschied"
      },
      "default": "30"
     },
@@ -1722,7 +2337,10 @@
      "id": "t",
      "label": {
       "es": "Dentro de cuántos años",
-      "en": "In how many years"
+      "en": "In how many years",
+      "pt": "Daqui a quantos anos",
+      "fr": "Dans combien d’années",
+      "de": "In wie vielen Jahren"
      },
      "default": "5"
     },
@@ -1730,7 +2348,10 @@
      "id": "k",
      "label": {
       "es": "Cuántas veces la edad del otro",
-      "en": "How many times the other’s age"
+      "en": "How many times the other’s age",
+      "pt": "Quantas vezes a idade do outro",
+      "fr": "Combien de fois l’âge de l’autre",
+      "de": "Wievielfaches Alter der anderen Person"
      },
      "default": "3"
     }
@@ -1750,18 +2371,27 @@
    "subject": "algebra",
    "title": {
     "es": "Gallinas y conejos",
-    "en": "Chickens and rabbits"
+    "en": "Chickens and rabbits",
+    "pt": "Galinhas e coelhos",
+    "fr": "Poules et lapins",
+    "de": "Hühner und Kaninchen"
    },
    "description": {
     "es": "x son animales de dos patas e y de cuatro.",
-    "en": "x are two-legged animals and y four-legged ones."
+    "en": "x are two-legged animals and y four-legged ones.",
+    "pt": "x são os animais de duas patas e y os de quatro.",
+    "fr": "x sont les animaux à deux pattes et y ceux à quatre.",
+    "de": "x sind die Tiere mit zwei Beinen, y die mit vier."
    },
    "fields": [
     {
      "id": "c",
      "label": {
       "es": "Cabezas",
-      "en": "Heads"
+      "en": "Heads",
+      "pt": "Cabeças",
+      "fr": "Têtes",
+      "de": "Köpfe"
      },
      "default": "35"
     },
@@ -1769,7 +2399,10 @@
      "id": "p",
      "label": {
       "es": "Patas",
-      "en": "Legs"
+      "en": "Legs",
+      "pt": "Patas",
+      "fr": "Pattes",
+      "de": "Beine"
      },
      "default": "94"
     }
@@ -1789,18 +2422,27 @@
    "subject": "finance",
    "title": {
     "es": "Monedas o billetes",
-    "en": "Coins or notes"
+    "en": "Coins or notes",
+    "pt": "Moedas ou notas",
+    "fr": "Pièces ou billets",
+    "de": "Münzen oder Scheine"
    },
    "description": {
     "es": "Cuántas piezas hay de cada valor.",
-    "en": "How many pieces there are of each value."
+    "en": "How many pieces there are of each value.",
+    "pt": "Quantas peças há de cada valor.",
+    "fr": "Combien de pièces de chaque valeur.",
+    "de": "Wie viele Stücke es von jedem Wert gibt."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Número de piezas",
-      "en": "Number of pieces"
+      "en": "Number of pieces",
+      "pt": "Número de peças",
+      "fr": "Nombre de pièces",
+      "de": "Anzahl der Stücke"
      },
      "default": "20"
     },
@@ -1808,7 +2450,10 @@
      "id": "a",
      "label": {
       "es": "Valor del primer tipo",
-      "en": "Value of the first type"
+      "en": "Value of the first type",
+      "pt": "Valor do primeiro tipo",
+      "fr": "Valeur du premier type",
+      "de": "Wert der ersten Sorte"
      },
      "default": "1"
     },
@@ -1816,7 +2461,10 @@
      "id": "b",
      "label": {
       "es": "Valor del segundo tipo",
-      "en": "Value of the second type"
+      "en": "Value of the second type",
+      "pt": "Valor do segundo tipo",
+      "fr": "Valeur du second type",
+      "de": "Wert der zweiten Sorte"
      },
      "default": "2"
     },
@@ -1824,7 +2472,10 @@
      "id": "t",
      "label": {
       "es": "Valor total",
-      "en": "Total value"
+      "en": "Total value",
+      "pt": "Valor total",
+      "fr": "Valeur totale",
+      "de": "Gesamtwert"
      },
      "default": "32"
     }
@@ -1844,18 +2495,27 @@
    "subject": "finance",
    "title": {
     "es": "Entradas de dos precios",
-    "en": "Tickets at two prices"
+    "en": "Tickets at two prices",
+    "pt": "Bilhetes a dois preços",
+    "fr": "Billets à deux tarifs",
+    "de": "Karten zu zwei Preisen"
    },
    "description": {
     "es": "Cuántas entradas se vendieron de cada precio.",
-    "en": "How many tickets were sold at each price."
+    "en": "How many tickets were sold at each price.",
+    "pt": "Quantos bilhetes se venderam a cada preço.",
+    "fr": "Combien de billets vendus à chaque tarif.",
+    "de": "Wie viele Karten zu jedem Preis verkauft wurden."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Entradas vendidas",
-      "en": "Tickets sold"
+      "en": "Tickets sold",
+      "pt": "Bilhetes vendidos",
+      "fr": "Billets vendus",
+      "de": "Verkaufte Karten"
      },
      "default": "200"
     },
@@ -1863,7 +2523,10 @@
      "id": "a",
      "label": {
       "es": "Precio normal",
-      "en": "Regular price"
+      "en": "Regular price",
+      "pt": "Preço normal",
+      "fr": "Plein tarif",
+      "de": "Normaler Preis"
      },
      "default": "12"
     },
@@ -1871,7 +2534,10 @@
      "id": "b",
      "label": {
       "es": "Precio reducido",
-      "en": "Reduced price"
+      "en": "Reduced price",
+      "pt": "Preço reduzido",
+      "fr": "Tarif réduit",
+      "de": "Ermäßigter Preis"
      },
      "default": "8"
     },
@@ -1879,7 +2545,10 @@
      "id": "t",
      "label": {
       "es": "Recaudación",
-      "en": "Total income"
+      "en": "Total income",
+      "pt": "Receita total",
+      "fr": "Recette totale",
+      "de": "Gesamteinnahmen"
      },
      "default": "2160"
     }
@@ -1899,18 +2568,27 @@
    "subject": "finance",
    "title": {
     "es": "Precio de dos productos",
-    "en": "Price of two products"
+    "en": "Price of two products",
+    "pt": "Preço de dois produtos",
+    "fr": "Prix de deux produits",
+    "de": "Preis zweier Produkte"
    },
    "description": {
     "es": "Dos compras distintas de los mismos productos.",
-    "en": "Two different purchases of the same products."
+    "en": "Two different purchases of the same products.",
+    "pt": "Duas compras diferentes dos mesmos produtos.",
+    "fr": "Deux achats différents des mêmes produits.",
+    "de": "Zwei verschiedene Einkäufe derselben Produkte."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Unidades del primero, compra 1",
-      "en": "Units of the first, purchase 1"
+      "en": "Units of the first, purchase 1",
+      "pt": "Unidades do primeiro, compra 1",
+      "fr": "Unités du premier, achat 1",
+      "de": "Stück vom ersten, Einkauf 1"
      },
      "default": "2"
     },
@@ -1918,7 +2596,10 @@
      "id": "b",
      "label": {
       "es": "Unidades del segundo, compra 1",
-      "en": "Units of the second, purchase 1"
+      "en": "Units of the second, purchase 1",
+      "pt": "Unidades do segundo, compra 1",
+      "fr": "Unités du second, achat 1",
+      "de": "Stück vom zweiten, Einkauf 1"
      },
      "default": "3"
     },
@@ -1926,7 +2607,10 @@
      "id": "c",
      "label": {
       "es": "Total de la compra 1",
-      "en": "Total of purchase 1"
+      "en": "Total of purchase 1",
+      "pt": "Total da compra 1",
+      "fr": "Total de l’achat 1",
+      "de": "Summe von Einkauf 1"
      },
      "default": "13"
     },
@@ -1934,7 +2618,10 @@
      "id": "d",
      "label": {
       "es": "Unidades del primero, compra 2",
-      "en": "Units of the first, purchase 2"
+      "en": "Units of the first, purchase 2",
+      "pt": "Unidades do primeiro, compra 2",
+      "fr": "Unités du premier, achat 2",
+      "de": "Stück vom ersten, Einkauf 2"
      },
      "default": "4"
     },
@@ -1942,7 +2629,10 @@
      "id": "f",
      "label": {
       "es": "Unidades del segundo, compra 2",
-      "en": "Units of the second, purchase 2"
+      "en": "Units of the second, purchase 2",
+      "pt": "Unidades do segundo, compra 2",
+      "fr": "Unités du second, achat 2",
+      "de": "Stück vom zweiten, Einkauf 2"
      },
      "default": "1"
     },
@@ -1950,7 +2640,10 @@
      "id": "g",
      "label": {
       "es": "Total de la compra 2",
-      "en": "Total of purchase 2"
+      "en": "Total of purchase 2",
+      "pt": "Total da compra 2",
+      "fr": "Total de l’achat 2",
+      "de": "Summe von Einkauf 2"
      },
      "default": "11"
     }
@@ -1970,18 +2663,27 @@
    "subject": "finance",
    "title": {
     "es": "Inversión en dos productos",
-    "en": "Investment in two products"
+    "en": "Investment in two products",
+    "pt": "Investimento em dois produtos",
+    "fr": "Placement en deux produits",
+    "de": "Anlage in zwei Produkten"
    },
    "description": {
     "es": "Reparte un capital para obtener un interés total.",
-    "en": "Split an amount to earn a given total interest."
+    "en": "Split an amount to earn a given total interest.",
+    "pt": "Reparte um montante para ganhar um total de juros.",
+    "fr": "Répartissez une somme pour gagner un total d’intérêts.",
+    "de": "Teile einen Betrag auf, um bestimmte Gesamtzinsen zu erhalten."
    },
    "fields": [
     {
      "id": "c",
      "label": {
       "es": "Capital total",
-      "en": "Total capital"
+      "en": "Total capital",
+      "pt": "Capital total",
+      "fr": "Capital total",
+      "de": "Gesamtkapital"
      },
      "default": "10000"
     },
@@ -1989,7 +2691,10 @@
      "id": "a",
      "label": {
       "es": "Interés del primero",
-      "en": "Rate of the first"
+      "en": "Rate of the first",
+      "pt": "Taxa do primeiro",
+      "fr": "Taux du premier",
+      "de": "Zinssatz des ersten"
      },
      "default": "2",
      "unit": "%"
@@ -1998,7 +2703,10 @@
      "id": "b",
      "label": {
       "es": "Interés del segundo",
-      "en": "Rate of the second"
+      "en": "Rate of the second",
+      "pt": "Taxa do segundo",
+      "fr": "Taux du second",
+      "de": "Zinssatz des zweiten"
      },
      "default": "5",
      "unit": "%"
@@ -2007,7 +2715,10 @@
      "id": "i",
      "label": {
       "es": "Intereses anuales",
-      "en": "Annual interest"
+      "en": "Annual interest",
+      "pt": "Juros anuais",
+      "fr": "Intérêts annuels",
+      "de": "Jährliche Zinsen"
      },
      "default": "350"
     }
@@ -2027,18 +2738,27 @@
    "subject": "physics",
    "title": {
     "es": "Dos trenes que se cruzan",
-    "en": "Two trains that meet"
+    "en": "Two trains that meet",
+    "pt": "Dois comboios que se encontram",
+    "fr": "Deux trains qui se croisent",
+    "de": "Zwei Züge, die sich treffen"
    },
    "description": {
     "es": "t es el tiempo y d la distancia desde la primera salida.",
-    "en": "t is the time and d the distance from the first station."
+    "en": "t is the time and d the distance from the first station.",
+    "pt": "t é o tempo e d a distância à primeira estação.",
+    "fr": "t est le temps et d la distance à la première gare.",
+    "de": "t ist die Zeit und d die Entfernung vom ersten Bahnhof."
    },
    "fields": [
     {
      "id": "v",
      "label": {
       "es": "Velocidad del primero",
-      "en": "Speed of the first"
+      "en": "Speed of the first",
+      "pt": "Velocidade do primeiro",
+      "fr": "Vitesse du premier",
+      "de": "Geschwindigkeit des ersten"
      },
      "default": "90",
      "unit": "km/h"
@@ -2047,7 +2767,10 @@
      "id": "w",
      "label": {
       "es": "Velocidad del segundo",
-      "en": "Speed of the second"
+      "en": "Speed of the second",
+      "pt": "Velocidade do segundo",
+      "fr": "Vitesse du second",
+      "de": "Geschwindigkeit des zweiten"
      },
      "default": "110",
      "unit": "km/h"
@@ -2056,7 +2779,10 @@
      "id": "l",
      "label": {
       "es": "Distancia entre salidas",
-      "en": "Distance between stations"
+      "en": "Distance between stations",
+      "pt": "Distância entre estações",
+      "fr": "Distance entre les gares",
+      "de": "Entfernung zwischen den Bahnhöfen"
      },
      "default": "400",
      "unit": "km"
@@ -2077,18 +2803,27 @@
    "subject": "physics",
    "title": {
     "es": "Barco y corriente",
-    "en": "Boat and current"
+    "en": "Boat and current",
+    "pt": "Barco e corrente",
+    "fr": "Bateau et courant",
+    "de": "Boot und Strömung"
    },
    "description": {
     "es": "x es la velocidad del barco e y la del agua.",
-    "en": "x is the speed of the boat and y that of the water."
+    "en": "x is the speed of the boat and y that of the water.",
+    "pt": "x é a velocidade do barco e y a da água.",
+    "fr": "x est la vitesse du bateau et y celle de l’eau.",
+    "de": "x ist die Geschwindigkeit des Boots und y die des Wassers."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Velocidad a favor",
-      "en": "Speed downstream"
+      "en": "Speed downstream",
+      "pt": "Velocidade a favor da corrente",
+      "fr": "Vitesse dans le sens du courant",
+      "de": "Geschwindigkeit stromabwärts"
      },
      "default": "18",
      "unit": "km/h"
@@ -2097,7 +2832,10 @@
      "id": "b",
      "label": {
       "es": "Velocidad en contra",
-      "en": "Speed upstream"
+      "en": "Speed upstream",
+      "pt": "Velocidade contra a corrente",
+      "fr": "Vitesse à contre-courant",
+      "de": "Geschwindigkeit stromaufwärts"
      },
      "default": "12",
      "unit": "km/h"
@@ -2118,18 +2856,27 @@
    "subject": "chemistry",
    "title": {
     "es": "Mezcla de dos disoluciones",
-    "en": "Mixing two solutions"
+    "en": "Mixing two solutions",
+    "pt": "Misturar duas soluções",
+    "fr": "Mélanger deux solutions",
+    "de": "Zwei Lösungen mischen"
    },
    "description": {
     "es": "Volúmenes de cada una para lograr una concentración.",
-    "en": "Volumes of each to reach a concentration."
+    "en": "Volumes of each to reach a concentration.",
+    "pt": "Volumes de cada uma para obter uma concentração.",
+    "fr": "Volumes de chacune pour obtenir une concentration.",
+    "de": "Volumen von jeder, um eine Konzentration zu erreichen."
    },
    "fields": [
     {
      "id": "v",
      "label": {
       "es": "Volumen final",
-      "en": "Final volume"
+      "en": "Final volume",
+      "pt": "Volume final",
+      "fr": "Volume final",
+      "de": "Endvolumen"
      },
      "default": "100",
      "unit": "mL"
@@ -2138,7 +2885,10 @@
      "id": "a",
      "label": {
       "es": "Concentración de la primera",
-      "en": "Concentration of the first"
+      "en": "Concentration of the first",
+      "pt": "Concentração da primeira",
+      "fr": "Concentration de la première",
+      "de": "Konzentration der ersten"
      },
      "default": "10",
      "unit": "%"
@@ -2147,7 +2897,10 @@
      "id": "b",
      "label": {
       "es": "Concentración de la segunda",
-      "en": "Concentration of the second"
+      "en": "Concentration of the second",
+      "pt": "Concentração da segunda",
+      "fr": "Concentration de la seconde",
+      "de": "Konzentration der zweiten"
      },
      "default": "40",
      "unit": "%"
@@ -2156,7 +2909,10 @@
      "id": "c",
      "label": {
       "es": "Concentración deseada",
-      "en": "Desired concentration"
+      "en": "Desired concentration",
+      "pt": "Concentração desejada",
+      "fr": "Concentration souhaitée",
+      "de": "Gewünschte Konzentration"
      },
      "default": "25",
      "unit": "%"
@@ -2177,18 +2933,27 @@
    "subject": "geometry",
    "title": {
     "es": "Dimensiones de un rectángulo",
-    "en": "Dimensions of a rectangle"
+    "en": "Dimensions of a rectangle",
+    "pt": "Dimensões de um retângulo",
+    "fr": "Dimensions d’un rectangle",
+    "de": "Maße eines Rechtecks"
    },
    "description": {
     "es": "Lados de un rectángulo con su perímetro y su área.",
-    "en": "Sides of a rectangle from its perimeter and area."
+    "en": "Sides of a rectangle from its perimeter and area.",
+    "pt": "Lados de um retângulo a partir do perímetro e da área.",
+    "fr": "Côtés d’un rectangle à partir du périmètre et de l’aire.",
+    "de": "Seiten eines Rechtecks aus Umfang und Fläche."
    },
    "fields": [
     {
      "id": "p",
      "label": {
       "es": "Perímetro",
-      "en": "Perimeter"
+      "en": "Perimeter",
+      "pt": "Perímetro",
+      "fr": "Périmètre",
+      "de": "Umfang"
      },
      "default": "20"
     },
@@ -2196,7 +2961,10 @@
      "id": "a",
      "label": {
       "es": "Área",
-      "en": "Area"
+      "en": "Area",
+      "pt": "Área",
+      "fr": "Aire",
+      "de": "Fläche"
      },
      "default": "24"
     }
@@ -2216,18 +2984,27 @@
    "subject": "algebra",
    "title": {
     "es": "Dos números: suma y producto",
-    "en": "Two numbers: sum and product"
+    "en": "Two numbers: sum and product",
+    "pt": "Dois números: soma e produto",
+    "fr": "Deux nombres : somme et produit",
+    "de": "Zwei Zahlen: Summe und Produkt"
    },
    "description": {
     "es": "Halla dos números con su suma y su producto.",
-    "en": "Find two numbers from their sum and product."
+    "en": "Find two numbers from their sum and product.",
+    "pt": "Encontra dois números a partir da soma e do produto.",
+    "fr": "Trouvez deux nombres à partir de leur somme et de leur produit.",
+    "de": "Finde zwei Zahlen aus ihrer Summe und ihrem Produkt."
    },
    "fields": [
     {
      "id": "s",
      "label": {
       "es": "Suma",
-      "en": "Sum"
+      "en": "Sum",
+      "pt": "Soma",
+      "fr": "Somme",
+      "de": "Summe"
      },
      "default": "7"
     },
@@ -2235,7 +3012,10 @@
      "id": "p",
      "label": {
       "es": "Producto",
-      "en": "Product"
+      "en": "Product",
+      "pt": "Produto",
+      "fr": "Produit",
+      "de": "Produkt"
      },
      "default": "12"
     }
@@ -2255,18 +3035,27 @@
    "subject": "analytic_geometry",
    "title": {
     "es": "Corte de dos rectas",
-    "en": "Intersection of two lines"
+    "en": "Intersection of two lines",
+    "pt": "Interseção de duas retas",
+    "fr": "Intersection de deux droites",
+    "de": "Schnittpunkt zweier Geraden"
    },
    "description": {
     "es": "Dónde se cortan y = mx + n e y = px + q.",
-    "en": "Where y = mx + n and y = px + q meet."
+    "en": "Where y = mx + n and y = px + q meet.",
+    "pt": "Onde se cruzam y = mx + n e y = px + q.",
+    "fr": "Où se coupent y = mx + n et y = px + q.",
+    "de": "Wo sich y = mx + n und y = px + q schneiden."
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Pendiente de la primera",
-      "en": "Slope of the first"
+      "en": "Slope of the first",
+      "pt": "Declive da primeira",
+      "fr": "Pente de la première",
+      "de": "Steigung der ersten"
      },
      "default": "2"
     },
@@ -2274,7 +3063,10 @@
      "id": "n",
      "label": {
       "es": "Ordenada de la primera",
-      "en": "Intercept of the first"
+      "en": "Intercept of the first",
+      "pt": "Ordenada na origem da primeira",
+      "fr": "Ordonnée à l’origine de la première",
+      "de": "Achsenabschnitt der ersten"
      },
      "default": "1"
     },
@@ -2282,7 +3074,10 @@
      "id": "p",
      "label": {
       "es": "Pendiente de la segunda",
-      "en": "Slope of the second"
+      "en": "Slope of the second",
+      "pt": "Declive da segunda",
+      "fr": "Pente de la seconde",
+      "de": "Steigung der zweiten"
      },
      "default": "-1"
     },
@@ -2290,7 +3085,10 @@
      "id": "q",
      "label": {
       "es": "Ordenada de la segunda",
-      "en": "Intercept of the second"
+      "en": "Intercept of the second",
+      "pt": "Ordenada na origem da segunda",
+      "fr": "Ordonnée à l’origine de la seconde",
+      "de": "Achsenabschnitt der zweiten"
      },
      "default": "4"
     }
@@ -2310,18 +3108,27 @@
    "subject": "analytic_geometry",
    "title": {
     "es": "Corte de parábola y recta",
-    "en": "Intersection of parabola and line"
+    "en": "Intersection of parabola and line",
+    "pt": "Interseção de parábola e reta",
+    "fr": "Intersection d’une parabole et d’une droite",
+    "de": "Schnitt von Parabel und Gerade"
    },
    "description": {
     "es": "Dónde se cortan y = ax² + bx + c e y = mx + n.",
-    "en": "Where y = ax² + bx + c and y = mx + n meet."
+    "en": "Where y = ax² + bx + c and y = mx + n meet.",
+    "pt": "Onde se cruzam y = ax² + bx + c e y = mx + n.",
+    "fr": "Où se coupent y = ax² + bx + c et y = mx + n.",
+    "de": "Wo sich y = ax² + bx + c und y = mx + n schneiden."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -2329,7 +3136,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "0"
     },
@@ -2337,7 +3147,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "-2"
     },
@@ -2345,7 +3158,10 @@
      "id": "m",
      "label": {
       "es": "Pendiente m",
-      "en": "Slope m"
+      "en": "Slope m",
+      "pt": "Inclinação m",
+      "fr": "Pente m",
+      "de": "Steigung m"
      },
      "default": "1"
     },
@@ -2353,7 +3169,10 @@
      "id": "n",
      "label": {
       "es": "Ordenada n",
-      "en": "Intercept n"
+      "en": "Intercept n",
+      "pt": "Ordenada na origem n",
+      "fr": "Ordonnée à l’origine n",
+      "de": "Achsenabschnitt n"
      },
      "default": "0"
     }
@@ -2373,18 +3192,27 @@
    "subject": "analytic_geometry",
    "title": {
     "es": "Recta que pasa por dos puntos",
-    "en": "Line through two points"
+    "en": "Line through two points",
+    "pt": "Reta por dois pontos",
+    "fr": "Droite passant par deux points",
+    "de": "Gerade durch zwei Punkte"
    },
    "description": {
     "es": "Halla m y n de y = mx + n.",
-    "en": "Find m and n in y = mx + n."
+    "en": "Find m and n in y = mx + n.",
+    "pt": "Encontra m e n em y = mx + n.",
+    "fr": "Trouvez m et n dans y = mx + n.",
+    "de": "Finde m und n in y = mx + n."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "x del primer punto",
-      "en": "x of the first point"
+      "en": "x of the first point",
+      "pt": "x do primeiro ponto",
+      "fr": "x du premier point",
+      "de": "x des ersten Punktes"
      },
      "default": "1"
     },
@@ -2392,7 +3220,10 @@
      "id": "b",
      "label": {
       "es": "y del primer punto",
-      "en": "y of the first point"
+      "en": "y of the first point",
+      "pt": "y do primeiro ponto",
+      "fr": "y du premier point",
+      "de": "y des ersten Punktes"
      },
      "default": "2"
     },
@@ -2400,7 +3231,10 @@
      "id": "c",
      "label": {
       "es": "x del segundo punto",
-      "en": "x of the second point"
+      "en": "x of the second point",
+      "pt": "x do segundo ponto",
+      "fr": "x du second point",
+      "de": "x des zweiten Punktes"
      },
      "default": "4"
     },
@@ -2408,7 +3242,10 @@
      "id": "d",
      "label": {
       "es": "y del segundo punto",
-      "en": "y of the second point"
+      "en": "y of the second point",
+      "pt": "y do segundo ponto",
+      "fr": "y du second point",
+      "de": "y des zweiten Punktes"
      },
      "default": "8"
     }
@@ -2428,18 +3265,27 @@
    "subject": "analytic_geometry",
    "title": {
     "es": "Parábola que pasa por tres puntos",
-    "en": "Parabola through three points"
+    "en": "Parabola through three points",
+    "pt": "Parábola por três pontos",
+    "fr": "Parabole passant par trois points",
+    "de": "Parabel durch drei Punkte"
    },
    "description": {
     "es": "Halla a, b y c de y = ax² + bx + c.",
-    "en": "Find a, b and c in y = ax² + bx + c."
+    "en": "Find a, b and c in y = ax² + bx + c.",
+    "pt": "Encontra a, b e c em y = ax² + bx + c.",
+    "fr": "Trouvez a, b et c dans y = ax² + bx + c.",
+    "de": "Finde a, b und c in y = ax² + bx + c."
    },
    "fields": [
     {
      "id": "p",
      "label": {
       "es": "x del punto 1",
-      "en": "x of point 1"
+      "en": "x of point 1",
+      "pt": "x do ponto 1",
+      "fr": "x du point 1",
+      "de": "x von Punkt 1"
      },
      "default": "0"
     },
@@ -2447,7 +3293,10 @@
      "id": "q",
      "label": {
       "es": "y del punto 1",
-      "en": "y of point 1"
+      "en": "y of point 1",
+      "pt": "y do ponto 1",
+      "fr": "y du point 1",
+      "de": "y von Punkt 1"
      },
      "default": "1"
     },
@@ -2455,7 +3304,10 @@
      "id": "r",
      "label": {
       "es": "x del punto 2",
-      "en": "x of point 2"
+      "en": "x of point 2",
+      "pt": "x do ponto 2",
+      "fr": "x du point 2",
+      "de": "x von Punkt 2"
      },
      "default": "1"
     },
@@ -2463,7 +3315,10 @@
      "id": "s",
      "label": {
       "es": "y del punto 2",
-      "en": "y of point 2"
+      "en": "y of point 2",
+      "pt": "y do ponto 2",
+      "fr": "y du point 2",
+      "de": "y von Punkt 2"
      },
      "default": "0"
     },
@@ -2471,7 +3326,10 @@
      "id": "t",
      "label": {
       "es": "x del punto 3",
-      "en": "x of point 3"
+      "en": "x of point 3",
+      "pt": "x do ponto 3",
+      "fr": "x du point 3",
+      "de": "x von Punkt 3"
      },
      "default": "3"
     },
@@ -2479,7 +3337,10 @@
      "id": "u",
      "label": {
       "es": "y del punto 3",
-      "en": "y of point 3"
+      "en": "y of point 3",
+      "pt": "y do ponto 3",
+      "fr": "y du point 3",
+      "de": "y von Punkt 3"
      },
      "default": "4"
     }
@@ -2501,18 +3362,27 @@
    "subject": "electricity",
    "title": {
     "es": "Circuito de dos mallas",
-    "en": "Two-loop circuit"
+    "en": "Two-loop circuit",
+    "pt": "Circuito de duas malhas",
+    "fr": "Circuit à deux mailles",
+    "de": "Stromkreis mit zwei Maschen"
    },
    "description": {
     "es": "x e y son las corrientes de malla; las dos comparten R₃.",
-    "en": "x and y are the loop currents; both share R₃."
+    "en": "x and y are the loop currents; both share R₃.",
+    "pt": "x e y são as correntes das malhas; ambas partilham R₃.",
+    "fr": "x et y sont les courants de maille ; R₃ est commune aux deux.",
+    "de": "x und y sind die Maschenströme; R₃ gehört zu beiden."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Resistencia R₁",
-      "en": "Resistor R₁"
+      "en": "Resistor R₁",
+      "pt": "Resistência R₁",
+      "fr": "Résistance R₁",
+      "de": "Widerstand R₁"
      },
      "default": "10",
      "unit": "Ω"
@@ -2521,7 +3391,10 @@
      "id": "b",
      "label": {
       "es": "Resistencia R₂",
-      "en": "Resistor R₂"
+      "en": "Resistor R₂",
+      "pt": "Resistência R₂",
+      "fr": "Résistance R₂",
+      "de": "Widerstand R₂"
      },
      "default": "20",
      "unit": "Ω"
@@ -2530,7 +3403,10 @@
      "id": "c",
      "label": {
       "es": "Resistencia común R₃",
-      "en": "Shared resistor R₃"
+      "en": "Shared resistor R₃",
+      "pt": "Resistência partilhada R₃",
+      "fr": "Résistance commune R₃",
+      "de": "Gemeinsamer Widerstand R₃"
      },
      "default": "30",
      "unit": "Ω"
@@ -2539,7 +3415,10 @@
      "id": "v",
      "label": {
       "es": "Pila de la malla 1",
-      "en": "Source in loop 1"
+      "en": "Source in loop 1",
+      "pt": "Fonte da malha 1",
+      "fr": "Source de la maille 1",
+      "de": "Quelle in Masche 1"
      },
      "default": "12",
      "unit": "V"
@@ -2548,7 +3427,10 @@
      "id": "w",
      "label": {
       "es": "Pila de la malla 2",
-      "en": "Source in loop 2"
+      "en": "Source in loop 2",
+      "pt": "Fonte da malha 2",
+      "fr": "Source de la maille 2",
+      "de": "Quelle in Masche 2"
      },
      "default": "0",
      "unit": "V"
@@ -2569,18 +3451,27 @@
    "subject": "finance",
    "title": {
     "es": "Equilibrio de oferta y demanda",
-    "en": "Supply and demand equilibrium"
+    "en": "Supply and demand equilibrium",
+    "pt": "Equilíbrio entre oferta e procura",
+    "fr": "Équilibre entre offre et demande",
+    "de": "Gleichgewicht von Angebot und Nachfrage"
    },
    "description": {
     "es": "p es el precio y q la cantidad.",
-    "en": "p is the price and q the quantity."
+    "en": "p is the price and q the quantity.",
+    "pt": "p é o preço e q a quantidade.",
+    "fr": "p est le prix et q la quantité.",
+    "de": "p ist der Preis und q die Menge."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Demanda con precio 0",
-      "en": "Demand at price 0"
+      "en": "Demand at price 0",
+      "pt": "Procura com preço 0",
+      "fr": "Demande au prix 0",
+      "de": "Nachfrage bei Preis 0"
      },
      "default": "100"
     },
@@ -2588,7 +3479,10 @@
      "id": "b",
      "label": {
       "es": "Caída de la demanda por unidad de precio",
-      "en": "Drop in demand per unit of price"
+      "en": "Drop in demand per unit of price",
+      "pt": "Queda da procura por unidade de preço",
+      "fr": "Baisse de la demande par unité de prix",
+      "de": "Rückgang der Nachfrage pro Preiseinheit"
      },
      "default": "2"
     },
@@ -2596,7 +3490,10 @@
      "id": "c",
      "label": {
       "es": "Oferta con precio 0",
-      "en": "Supply at price 0"
+      "en": "Supply at price 0",
+      "pt": "Oferta com preço 0",
+      "fr": "Offre au prix 0",
+      "de": "Angebot bei Preis 0"
      },
      "default": "10"
     },
@@ -2604,7 +3501,10 @@
      "id": "d",
      "label": {
       "es": "Subida de la oferta por unidad de precio",
-      "en": "Rise in supply per unit of price"
+      "en": "Rise in supply per unit of price",
+      "pt": "Subida da oferta por unidade de preço",
+      "fr": "Hausse de l’offre par unité de prix",
+      "de": "Anstieg des Angebots pro Preiseinheit"
      },
      "default": "4"
     }
@@ -2624,18 +3524,27 @@
    "subject": "analytic_geometry",
    "title": {
     "es": "Recta",
-    "en": "Line"
+    "en": "Line",
+    "pt": "Reta",
+    "fr": "Droite",
+    "de": "Gerade"
    },
    "description": {
     "es": "y = mx + n",
-    "en": "y = mx + n"
+    "en": "y = mx + n",
+    "pt": "y = mx + n",
+    "fr": "y = mx + n",
+    "de": "y = mx + n"
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Pendiente m",
-      "en": "Slope m"
+      "en": "Slope m",
+      "pt": "Inclinação m",
+      "fr": "Pente m",
+      "de": "Steigung m"
      },
      "default": "2"
     },
@@ -2643,7 +3552,10 @@
      "id": "n",
      "label": {
       "es": "Ordenada n",
-      "en": "Intercept n"
+      "en": "Intercept n",
+      "pt": "Ordenada na origem n",
+      "fr": "Ordonnée à l’origine n",
+      "de": "Achsenabschnitt n"
      },
      "default": "-1"
     }
@@ -2656,18 +3568,27 @@
    "subject": "algebra",
    "title": {
     "es": "Función cúbica",
-    "en": "Cubic function"
+    "en": "Cubic function",
+    "pt": "Função cúbica",
+    "fr": "Fonction cubique",
+    "de": "Kubische Funktion"
    },
    "description": {
     "es": "y = ax³ + bx² + cx + d",
-    "en": "y = ax³ + bx² + cx + d"
+    "en": "y = ax³ + bx² + cx + d",
+    "pt": "y = ax³ + bx² + cx + d",
+    "fr": "y = ax³ + bx² + cx + d",
+    "de": "y = ax³ + bx² + cx + d"
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -2675,7 +3596,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "0"
     },
@@ -2683,7 +3607,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "-3"
     },
@@ -2691,7 +3618,10 @@
      "id": "d",
      "label": {
       "es": "Coeficiente d",
-      "en": "Coefficient d"
+      "en": "Coefficient d",
+      "pt": "Coeficiente d",
+      "fr": "Coefficient d",
+      "de": "Koeffizient d"
      },
      "default": "0"
     }
@@ -2704,18 +3634,27 @@
    "subject": "algebra",
    "title": {
     "es": "Función exponencial",
-    "en": "Exponential function"
+    "en": "Exponential function",
+    "pt": "Função exponencial",
+    "fr": "Fonction exponentielle",
+    "de": "Exponentialfunktion"
    },
    "description": {
     "es": "y = k·aˣ. Crece si a es mayor que 1.",
-    "en": "y = k·aˣ. It grows if a is greater than 1."
+    "en": "y = k·aˣ. It grows if a is greater than 1.",
+    "pt": "y = k·aˣ. Cresce se a for maior que 1.",
+    "fr": "y = k·aˣ. Elle croît si a est supérieur à 1.",
+    "de": "y = k·aˣ. Sie wächst, wenn a größer als 1 ist."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Valor inicial k",
-      "en": "Initial value k"
+      "en": "Initial value k",
+      "pt": "Valor inicial k",
+      "fr": "Valeur initiale k",
+      "de": "Anfangswert k"
      },
      "default": "1"
     },
@@ -2723,7 +3662,10 @@
      "id": "a",
      "label": {
       "es": "Base a",
-      "en": "Base a"
+      "en": "Base a",
+      "pt": "Base a",
+      "fr": "Base a",
+      "de": "Basis a"
      },
      "default": "2"
     }
@@ -2736,18 +3678,27 @@
    "subject": "algebra",
    "title": {
     "es": "Función logarítmica",
-    "en": "Logarithmic function"
+    "en": "Logarithmic function",
+    "pt": "Função logarítmica",
+    "fr": "Fonction logarithme",
+    "de": "Logarithmusfunktion"
    },
    "description": {
     "es": "y = k·ln(x − b)",
-    "en": "y = k·ln(x − b)"
+    "en": "y = k·ln(x − b)",
+    "pt": "y = k·ln(x − b)",
+    "fr": "y = k·ln(x − b)",
+    "de": "y = k·ln(x − b)"
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "2"
     },
@@ -2755,7 +3706,10 @@
      "id": "b",
      "label": {
       "es": "Asíntota vertical b",
-      "en": "Vertical asymptote b"
+      "en": "Vertical asymptote b",
+      "pt": "Assíntota vertical b",
+      "fr": "Asymptote verticale b",
+      "de": "Senkrechte Asymptote b"
      },
      "default": "0"
     }
@@ -2768,18 +3722,27 @@
    "subject": "algebra",
    "title": {
     "es": "Hipérbola y sus asíntotas",
-    "en": "Hyperbola and its asymptotes"
+    "en": "Hyperbola and its asymptotes",
+    "pt": "Hipérbole e as suas assíntotas",
+    "fr": "Hyperbole et ses asymptotes",
+    "de": "Hyperbel und ihre Asymptoten"
    },
    "description": {
     "es": "y = k/(x − a) + b",
-    "en": "y = k/(x − a) + b"
+    "en": "y = k/(x − a) + b",
+    "pt": "y = k/(x − a) + b",
+    "fr": "y = k/(x − a) + b",
+    "de": "y = k/(x − a) + b"
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "4"
     },
@@ -2787,7 +3750,10 @@
      "id": "a",
      "label": {
       "es": "Asíntota vertical a",
-      "en": "Vertical asymptote a"
+      "en": "Vertical asymptote a",
+      "pt": "Assíntota vertical a",
+      "fr": "Asymptote verticale a",
+      "de": "Senkrechte Asymptote a"
      },
      "default": "1"
     },
@@ -2795,7 +3761,10 @@
      "id": "b",
      "label": {
       "es": "Asíntota horizontal b",
-      "en": "Horizontal asymptote b"
+      "en": "Horizontal asymptote b",
+      "pt": "Assíntota horizontal b",
+      "fr": "Asymptote horizontale b",
+      "de": "Waagerechte Asymptote b"
      },
      "default": "2"
     }
@@ -2808,18 +3777,27 @@
    "subject": "algebra",
    "title": {
     "es": "Función racional",
-    "en": "Rational function"
+    "en": "Rational function",
+    "pt": "Função racional",
+    "fr": "Fonction rationnelle",
+    "de": "Rationale Funktion"
    },
    "description": {
     "es": "y = (ax + b)/(x² − c)",
-    "en": "y = (ax + b)/(x² − c)"
+    "en": "y = (ax + b)/(x² − c)",
+    "pt": "y = (ax + b)/(x² − c)",
+    "fr": "y = (ax + b)/(x² − c)",
+    "de": "y = (ax + b)/(x² − c)"
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -2827,7 +3805,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "1"
     },
@@ -2835,7 +3816,10 @@
      "id": "c",
      "label": {
       "es": "Valor c",
-      "en": "Value c"
+      "en": "Value c",
+      "pt": "Valor c",
+      "fr": "Valeur c",
+      "de": "Wert c"
      },
      "default": "4"
     }
@@ -2848,18 +3832,27 @@
    "subject": "algebra",
    "title": {
     "es": "Raíz cuadrada",
-    "en": "Square root"
+    "en": "Square root",
+    "pt": "Raiz quadrada",
+    "fr": "Racine carrée",
+    "de": "Quadratwurzel"
    },
    "description": {
     "es": "y = k·√(x − a)",
-    "en": "y = k·√(x − a)"
+    "en": "y = k·√(x − a)",
+    "pt": "y = k·√(x − a)",
+    "fr": "y = k·√(x − a)",
+    "de": "y = k·√(x − a)"
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "2"
     },
@@ -2867,7 +3860,10 @@
      "id": "a",
      "label": {
       "es": "Inicio a",
-      "en": "Start a"
+      "en": "Start a",
+      "pt": "Início a",
+      "fr": "Départ a",
+      "de": "Beginn a"
      },
      "default": "-3"
     }
@@ -2880,18 +3876,27 @@
    "subject": "algebra",
    "title": {
     "es": "Valor absoluto",
-    "en": "Absolute value"
+    "en": "Absolute value",
+    "pt": "Valor absoluto",
+    "fr": "Valeur absolue",
+    "de": "Betrag"
    },
    "description": {
     "es": "y = k·abs(x − a) + b",
-    "en": "y = k·abs(x − a) + b"
+    "en": "y = k·abs(x − a) + b",
+    "pt": "y = k·abs(x − a) + b",
+    "fr": "y = k·abs(x − a) + b",
+    "de": "y = k·abs(x − a) + b"
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -2899,7 +3904,10 @@
      "id": "a",
      "label": {
       "es": "Vértice (x)",
-      "en": "Vertex (x)"
+      "en": "Vertex (x)",
+      "pt": "Vértice (x)",
+      "fr": "Sommet (x)",
+      "de": "Scheitelpunkt (x)"
      },
      "default": "2"
     },
@@ -2907,7 +3915,10 @@
      "id": "b",
      "label": {
       "es": "Vértice (y)",
-      "en": "Vertex (y)"
+      "en": "Vertex (y)",
+      "pt": "Vértice (y)",
+      "fr": "Sommet (y)",
+      "de": "Scheitelpunkt (y)"
      },
      "default": "-1"
     }
@@ -2920,18 +3931,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Tangente",
-    "en": "Tangent"
+    "en": "Tangent",
+    "pt": "Tangente",
+    "fr": "Tangente",
+    "de": "Tangens"
    },
    "description": {
     "es": "y = k·tan(ax), con sus asíntotas.",
-    "en": "y = k·tan(ax), with its asymptotes."
+    "en": "y = k·tan(ax), with its asymptotes.",
+    "pt": "y = k·tan(ax), com as suas assíntotas.",
+    "fr": "y = k·tan(ax), avec ses asymptotes.",
+    "de": "y = k·tan(ax) mit den Asymptoten."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "1"
     },
@@ -2939,7 +3959,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     }
@@ -2952,18 +3975,27 @@
    "subject": "waves",
    "title": {
     "es": "Suma de dos ondas",
-    "en": "Sum of two waves"
+    "en": "Sum of two waves",
+    "pt": "Soma de duas ondas",
+    "fr": "Somme de deux ondes",
+    "de": "Summe zweier Wellen"
    },
    "description": {
     "es": "Dos frecuencias parecidas producen batidos.",
-    "en": "Two similar frequencies produce beats."
+    "en": "Two similar frequencies produce beats.",
+    "pt": "Duas frequências parecidas produzem batimentos.",
+    "fr": "Deux fréquences proches produisent des battements.",
+    "de": "Zwei ähnliche Frequenzen erzeugen Schwebungen."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Amplitud 1",
-      "en": "Amplitude 1"
+      "en": "Amplitude 1",
+      "pt": "Amplitude 1",
+      "fr": "Amplitude 1",
+      "de": "Amplitude 1"
      },
      "default": "2"
     },
@@ -2971,7 +4003,10 @@
      "id": "b",
      "label": {
       "es": "Frecuencia angular 1",
-      "en": "Angular frequency 1"
+      "en": "Angular frequency 1",
+      "pt": "Frequência angular 1",
+      "fr": "Pulsation 1",
+      "de": "Kreisfrequenz 1"
      },
      "default": "5"
     },
@@ -2979,7 +4014,10 @@
      "id": "c",
      "label": {
       "es": "Amplitud 2",
-      "en": "Amplitude 2"
+      "en": "Amplitude 2",
+      "pt": "Amplitude 2",
+      "fr": "Amplitude 2",
+      "de": "Amplitude 2"
      },
      "default": "2"
     },
@@ -2987,7 +4025,10 @@
      "id": "d",
      "label": {
       "es": "Frecuencia angular 2",
-      "en": "Angular frequency 2"
+      "en": "Angular frequency 2",
+      "pt": "Frequência angular 2",
+      "fr": "Pulsation 2",
+      "de": "Kreisfrequenz 2"
      },
      "default": "6"
     }
@@ -3000,18 +4041,27 @@
    "subject": "statistics",
    "title": {
     "es": "Campana de Gauss",
-    "en": "Bell curve"
+    "en": "Bell curve",
+    "pt": "Curva em sino",
+    "fr": "Courbe en cloche",
+    "de": "Glockenkurve"
    },
    "description": {
     "es": "Densidad normal con media μ y desviación σ.",
-    "en": "Normal density with mean μ and deviation σ."
+    "en": "Normal density with mean μ and deviation σ.",
+    "pt": "Densidade normal com média μ e desvio σ.",
+    "fr": "Densité normale de moyenne μ et d’écart type σ.",
+    "de": "Normalverteilungsdichte mit Mittelwert μ und Abweichung σ."
    },
    "fields": [
     {
      "id": "m",
      "label": {
       "es": "Media μ",
-      "en": "Mean μ"
+      "en": "Mean μ",
+      "pt": "Média μ",
+      "fr": "Moyenne μ",
+      "de": "Mittelwert μ"
      },
      "default": "0"
     },
@@ -3019,7 +4069,10 @@
      "id": "s",
      "label": {
       "es": "Desviación σ",
-      "en": "Deviation σ"
+      "en": "Deviation σ",
+      "pt": "Desvio σ",
+      "fr": "Écart type σ",
+      "de": "Abweichung σ"
      },
      "default": "1"
     }
@@ -3032,18 +4085,27 @@
    "subject": "statistics",
    "title": {
     "es": "Crecimiento logístico",
-    "en": "Logistic growth"
+    "en": "Logistic growth",
+    "pt": "Crescimento logístico",
+    "fr": "Croissance logistique",
+    "de": "Logistisches Wachstum"
    },
    "description": {
     "es": "Crece deprisa al principio y se frena al llegar al máximo.",
-    "en": "It grows fast at first and slows near the maximum."
+    "en": "It grows fast at first and slows near the maximum.",
+    "pt": "Cresce depressa no início e abranda perto do máximo.",
+    "fr": "Elle croît vite au début puis ralentit près du maximum.",
+    "de": "Es wächst anfangs schnell und wird nahe dem Maximum langsamer."
    },
    "fields": [
     {
      "id": "l",
      "label": {
       "es": "Máximo",
-      "en": "Maximum"
+      "en": "Maximum",
+      "pt": "Máximo",
+      "fr": "Maximum",
+      "de": "Maximum"
      },
      "default": "8"
     },
@@ -3051,7 +4113,10 @@
      "id": "k",
      "label": {
       "es": "Ritmo de crecimiento",
-      "en": "Growth rate"
+      "en": "Growth rate",
+      "pt": "Ritmo de crescimento",
+      "fr": "Rythme de croissance",
+      "de": "Wachstumstempo"
      },
      "default": "1"
     },
@@ -3059,7 +4124,10 @@
      "id": "a",
      "label": {
       "es": "Momento central",
-      "en": "Midpoint"
+      "en": "Midpoint",
+      "pt": "Ponto médio",
+      "fr": "Point médian",
+      "de": "Mittelpunkt"
      },
      "default": "0"
     }
@@ -3072,18 +4140,27 @@
    "subject": "physics",
    "title": {
     "es": "Trayectoria de un proyectil",
-    "en": "Projectile trajectory"
+    "en": "Projectile trajectory",
+    "pt": "Trajetória de um projétil",
+    "fr": "Trajectoire d’un projectile",
+    "de": "Flugbahn eines Wurfs"
    },
    "description": {
     "es": "Altura según la distancia recorrida, sin rozamiento.",
-    "en": "Height against distance travelled, without air resistance."
+    "en": "Height against distance travelled, without air resistance.",
+    "pt": "Altura em função da distância percorrida, sem resistência do ar.",
+    "fr": "Hauteur selon la distance parcourue, sans résistance de l’air.",
+    "de": "Höhe über der zurückgelegten Strecke, ohne Luftwiderstand."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Ángulo de salida",
-      "en": "Launch angle"
+      "en": "Launch angle",
+      "pt": "Ângulo de lançamento",
+      "fr": "Angle de lancement",
+      "de": "Abwurfwinkel"
      },
      "default": "45",
      "unit": "°"
@@ -3092,7 +4169,10 @@
      "id": "v",
      "label": {
       "es": "Velocidad inicial",
-      "en": "Initial speed"
+      "en": "Initial speed",
+      "pt": "Velocidade inicial",
+      "fr": "Vitesse initiale",
+      "de": "Anfangsgeschwindigkeit"
      },
      "default": "9",
      "unit": "m/s"
@@ -3106,18 +4186,27 @@
    "subject": "thermodynamics",
    "title": {
     "es": "Enfriamiento de un objeto",
-    "en": "Cooling of an object"
+    "en": "Cooling of an object",
+    "pt": "Arrefecimento de um objeto",
+    "fr": "Refroidissement d’un objet",
+    "de": "Abkühlung eines Gegenstands"
    },
    "description": {
     "es": "Diferencia de temperatura que va cayendo con el tiempo.",
-    "en": "Temperature difference falling over time."
+    "en": "Temperature difference falling over time.",
+    "pt": "Diferença de temperatura que diminui com o tempo.",
+    "fr": "Différence de température qui diminue avec le temps.",
+    "de": "Temperaturdifferenz, die mit der Zeit abnimmt."
    },
    "fields": [
     {
      "id": "t",
      "label": {
       "es": "Temperatura ambiente",
-      "en": "Room temperature"
+      "en": "Room temperature",
+      "pt": "Temperatura ambiente",
+      "fr": "Température ambiante",
+      "de": "Raumtemperatur"
      },
      "default": "2"
     },
@@ -3125,7 +4214,10 @@
      "id": "d",
      "label": {
       "es": "Diferencia inicial",
-      "en": "Initial difference"
+      "en": "Initial difference",
+      "pt": "Diferença inicial",
+      "fr": "Différence initiale",
+      "de": "Anfangsdifferenz"
      },
      "default": "6"
     },
@@ -3133,7 +4225,10 @@
      "id": "k",
      "label": {
       "es": "Ritmo de enfriamiento",
-      "en": "Cooling rate"
+      "en": "Cooling rate",
+      "pt": "Ritmo de arrefecimento",
+      "fr": "Rythme de refroidissement",
+      "de": "Abkühlungsrate"
      },
      "default": "0.4"
     }
@@ -3146,18 +4241,27 @@
    "subject": "construction",
    "title": {
     "es": "Catenaria",
-    "en": "Catenary"
+    "en": "Catenary",
+    "pt": "Catenária",
+    "fr": "Chaînette",
+    "de": "Kettenlinie"
    },
    "description": {
     "es": "La forma de un cable que cuelga: y = a·cosh(x/a).",
-    "en": "The shape of a hanging cable: y = a·cosh(x/a)."
+    "en": "The shape of a hanging cable: y = a·cosh(x/a).",
+    "pt": "A forma de um cabo suspenso: y = a·cosh(x/a).",
+    "fr": "La forme d’un câble suspendu : y = a·cosh(x/a).",
+    "de": "Die Form eines hängenden Seils: y = a·cosh(x/a)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Parámetro a",
-      "en": "Parameter a"
+      "en": "Parameter a",
+      "pt": "Parâmetro a",
+      "fr": "Paramètre a",
+      "de": "Parameter a"
      },
      "default": "2"
     }
@@ -3170,18 +4274,27 @@
    "subject": "finance",
    "title": {
     "es": "Beneficio según el precio",
-    "en": "Profit against price"
+    "en": "Profit against price",
+    "pt": "Lucro em função do preço",
+    "fr": "Bénéfice selon le prix",
+    "de": "Gewinn in Abhängigkeit vom Preis"
    },
    "description": {
     "es": "(x − c)(a − bx): el máximo marca el mejor precio.",
-    "en": "(x − c)(a − bx): the maximum marks the best price."
+    "en": "(x − c)(a − bx): the maximum marks the best price.",
+    "pt": "(x − c)(a − bx): o máximo indica o melhor preço.",
+    "fr": "(x − c)(a − bx) : le maximum indique le meilleur prix.",
+    "de": "(x − c)(a − bx): Das Maximum zeigt den besten Preis."
    },
    "fields": [
     {
      "id": "c",
      "label": {
       "es": "Coste por unidad",
-      "en": "Cost per unit"
+      "en": "Cost per unit",
+      "pt": "Custo por unidade",
+      "fr": "Coût par unité",
+      "de": "Kosten pro Stück"
      },
      "default": "2"
     },
@@ -3189,7 +4302,10 @@
      "id": "a",
      "label": {
       "es": "Demanda con precio 0",
-      "en": "Demand at price 0"
+      "en": "Demand at price 0",
+      "pt": "Procura com preço 0",
+      "fr": "Demande au prix 0",
+      "de": "Nachfrage bei Preis 0"
      },
      "default": "10"
     },
@@ -3197,7 +4313,10 @@
      "id": "b",
      "label": {
       "es": "Caída de la demanda",
-      "en": "Drop in demand"
+      "en": "Drop in demand",
+      "pt": "Queda da procura",
+      "fr": "Baisse de la demande",
+      "de": "Rückgang der Nachfrage"
      },
      "default": "1"
     }
@@ -3210,18 +4329,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación de primer grado",
-    "en": "Linear equation"
+    "en": "Linear equation",
+    "pt": "Equação do primeiro grau",
+    "fr": "Équation du premier degré",
+    "de": "Lineare Gleichung"
    },
    "description": {
     "es": "Despeja x en ax + b = cx + d.",
-    "en": "Solve ax + b = cx + d for x."
+    "en": "Solve ax + b = cx + d for x.",
+    "pt": "Resolve ax + b = cx + d em ordem a x.",
+    "fr": "Résolvez ax + b = cx + d pour x.",
+    "de": "Löse ax + b = cx + d nach x auf."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "5"
     },
@@ -3229,7 +4357,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "-3"
     },
@@ -3237,7 +4368,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "2"
     },
@@ -3245,7 +4379,10 @@
      "id": "d",
      "label": {
       "es": "Término d",
-      "en": "Constant d"
+      "en": "Constant d",
+      "pt": "Constante d",
+      "fr": "Constante d",
+      "de": "Konstante d"
      },
      "default": "9"
     }
@@ -3259,18 +4396,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación de segundo grado",
-    "en": "Quadratic equation"
+    "en": "Quadratic equation",
+    "pt": "Equação do segundo grau",
+    "fr": "Équation du second degré",
+    "de": "Quadratische Gleichung"
    },
    "description": {
     "es": "Resuelve ax² + bx + c = 0 paso a paso.",
-    "en": "Solve ax² + bx + c = 0 step by step."
+    "en": "Solve ax² + bx + c = 0 step by step.",
+    "pt": "Resolve ax² + bx + c = 0 passo a passo.",
+    "fr": "Résolvez ax² + bx + c = 0 pas à pas.",
+    "de": "Löse ax² + bx + c = 0 Schritt für Schritt."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -3278,7 +4424,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-5"
     },
@@ -3286,7 +4435,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "6"
     }
@@ -3300,18 +4452,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación de tercer grado",
-    "en": "Cubic equation"
+    "en": "Cubic equation",
+    "pt": "Equação do terceiro grau",
+    "fr": "Équation du troisième degré",
+    "de": "Kubische Gleichung"
    },
    "description": {
     "es": "Resuelve ax³ + bx² + cx + d = 0.",
-    "en": "Solve ax³ + bx² + cx + d = 0."
+    "en": "Solve ax³ + bx² + cx + d = 0.",
+    "pt": "Resolve ax³ + bx² + cx + d = 0.",
+    "fr": "Résolvez ax³ + bx² + cx + d = 0.",
+    "de": "Löse ax³ + bx² + cx + d = 0."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -3319,7 +4480,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-6"
     },
@@ -3327,7 +4491,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "11"
     },
@@ -3335,7 +4502,10 @@
      "id": "d",
      "label": {
       "es": "Coeficiente d",
-      "en": "Coefficient d"
+      "en": "Coefficient d",
+      "pt": "Coeficiente d",
+      "fr": "Coefficient d",
+      "de": "Koeffizient d"
      },
      "default": "-6"
     }
@@ -3349,18 +4519,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación bicuadrada",
-    "en": "Biquadratic equation"
+    "en": "Biquadratic equation",
+    "pt": "Equação biquadrada",
+    "fr": "Équation bicarrée",
+    "de": "Biquadratische Gleichung"
    },
    "description": {
     "es": "Resuelve ax⁴ + bx² + c = 0.",
-    "en": "Solve ax⁴ + bx² + c = 0."
+    "en": "Solve ax⁴ + bx² + c = 0.",
+    "pt": "Resolve ax⁴ + bx² + c = 0.",
+    "fr": "Résolvez ax⁴ + bx² + c = 0.",
+    "de": "Löse ax⁴ + bx² + c = 0."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "1"
     },
@@ -3368,7 +4547,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-5"
     },
@@ -3376,7 +4558,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "4"
     }
@@ -3390,18 +4575,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación exponencial",
-    "en": "Exponential equation"
+    "en": "Exponential equation",
+    "pt": "Equação exponencial",
+    "fr": "Équation exponentielle",
+    "de": "Exponentialgleichung"
    },
    "description": {
     "es": "Halla x en k·aˣ = c.",
-    "en": "Find x in k·aˣ = c."
+    "en": "Find x in k·aˣ = c.",
+    "pt": "Encontra x em k·aˣ = c.",
+    "fr": "Trouvez x dans k·aˣ = c.",
+    "de": "Finde x in k·aˣ = c."
    },
    "fields": [
     {
      "id": "k",
      "label": {
       "es": "Factor k",
-      "en": "Factor k"
+      "en": "Factor k",
+      "pt": "Fator k",
+      "fr": "Facteur k",
+      "de": "Faktor k"
      },
      "default": "3"
     },
@@ -3409,7 +4603,10 @@
      "id": "a",
      "label": {
       "es": "Base a",
-      "en": "Base a"
+      "en": "Base a",
+      "pt": "Base a",
+      "fr": "Base a",
+      "de": "Basis a"
      },
      "default": "2"
     },
@@ -3417,7 +4614,10 @@
      "id": "c",
      "label": {
       "es": "Resultado c",
-      "en": "Result c"
+      "en": "Result c",
+      "pt": "Resultado c",
+      "fr": "Résultat c",
+      "de": "Ergebnis c"
      },
      "default": "48"
     }
@@ -3431,18 +4631,27 @@
    "subject": "algebra",
    "title": {
     "es": "Ecuación con raíz",
-    "en": "Equation with a root"
+    "en": "Equation with a root",
+    "pt": "Equação com uma raiz",
+    "fr": "Équation avec une racine",
+    "de": "Gleichung mit einer Wurzel"
    },
    "description": {
     "es": "Halla x en √(ax + b) = c.",
-    "en": "Find x in √(ax + b) = c."
+    "en": "Find x in √(ax + b) = c.",
+    "pt": "Encontra x em √(ax + b) = c.",
+    "fr": "Trouvez x dans √(ax + b) = c.",
+    "de": "Finde x in √(ax + b) = c."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -3450,7 +4659,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "3"
     },
@@ -3458,7 +4670,10 @@
      "id": "c",
      "label": {
       "es": "Resultado c",
-      "en": "Result c"
+      "en": "Result c",
+      "pt": "Resultado c",
+      "fr": "Résultat c",
+      "de": "Ergebnis c"
      },
      "default": "5"
     }
@@ -3472,18 +4687,27 @@
    "subject": "algebra",
    "title": {
     "es": "Derivada de un polinomio",
-    "en": "Derivative of a polynomial"
+    "en": "Derivative of a polynomial",
+    "pt": "Derivada de um polinómio",
+    "fr": "Dérivée d’un polynôme",
+    "de": "Ableitung eines Polynoms"
    },
    "description": {
     "es": "Deriva ax³ + bx² + cx + d.",
-    "en": "Differentiate ax³ + bx² + cx + d."
+    "en": "Differentiate ax³ + bx² + cx + d.",
+    "pt": "Deriva ax³ + bx² + cx + d.",
+    "fr": "Dérivez ax³ + bx² + cx + d.",
+    "de": "Leite ax³ + bx² + cx + d ab."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -3491,7 +4715,10 @@
      "id": "b",
      "label": {
       "es": "Coeficiente b",
-      "en": "Coefficient b"
+      "en": "Coefficient b",
+      "pt": "Coeficiente b",
+      "fr": "Coefficient b",
+      "de": "Koeffizient b"
      },
      "default": "-4"
     },
@@ -3499,7 +4726,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "1"
     },
@@ -3507,7 +4737,10 @@
      "id": "d",
      "label": {
       "es": "Coeficiente d",
-      "en": "Coefficient d"
+      "en": "Coefficient d",
+      "pt": "Coeficiente d",
+      "fr": "Coefficient d",
+      "de": "Koeffizient d"
      },
      "default": "7"
     }
@@ -3521,18 +4754,27 @@
    "subject": "trigonometry",
    "title": {
     "es": "Derivada de un producto",
-    "en": "Derivative of a product"
+    "en": "Derivative of a product",
+    "pt": "Derivada de um produto",
+    "fr": "Dérivée d’un produit",
+    "de": "Ableitung eines Produkts"
    },
    "description": {
     "es": "Deriva xⁿ·sen(ax).",
-    "en": "Differentiate xⁿ·sin(ax)."
+    "en": "Differentiate xⁿ·sin(ax).",
+    "pt": "Deriva xⁿ·sin(ax).",
+    "fr": "Dérivez xⁿ·sin(ax).",
+    "de": "Leite xⁿ·sin(ax) ab."
    },
    "fields": [
     {
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "2"
     },
@@ -3540,7 +4782,10 @@
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "3"
     }
@@ -3554,18 +4799,27 @@
    "subject": "algebra",
    "title": {
     "es": "Derivada de un cociente",
-    "en": "Derivative of a quotient"
+    "en": "Derivative of a quotient",
+    "pt": "Derivada de um quociente",
+    "fr": "Dérivée d’un quotient",
+    "de": "Ableitung eines Quotienten"
    },
    "description": {
     "es": "Deriva (ax + b)/(cx + d).",
-    "en": "Differentiate (ax + b)/(cx + d)."
+    "en": "Differentiate (ax + b)/(cx + d).",
+    "pt": "Deriva (ax + b)/(cx + d).",
+    "fr": "Dérivez (ax + b)/(cx + d).",
+    "de": "Leite (ax + b)/(cx + d) ab."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -3573,7 +4827,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "1"
     },
@@ -3581,7 +4838,10 @@
      "id": "c",
      "label": {
       "es": "Coeficiente c",
-      "en": "Coefficient c"
+      "en": "Coefficient c",
+      "pt": "Coeficiente c",
+      "fr": "Coefficient c",
+      "de": "Koeffizient c"
      },
      "default": "1"
     },
@@ -3589,7 +4849,10 @@
      "id": "d",
      "label": {
       "es": "Término d",
-      "en": "Constant d"
+      "en": "Constant d",
+      "pt": "Constante d",
+      "fr": "Constante d",
+      "de": "Konstante d"
      },
      "default": "-3"
     }
@@ -3603,18 +4866,27 @@
    "subject": "algebra",
    "title": {
     "es": "Regla de la cadena",
-    "en": "Chain rule"
+    "en": "Chain rule",
+    "pt": "Regra da cadeia",
+    "fr": "Dérivée d’une fonction composée",
+    "de": "Kettenregel"
    },
    "description": {
     "es": "Deriva (ax² + b)ⁿ.",
-    "en": "Differentiate (ax² + b)ⁿ."
+    "en": "Differentiate (ax² + b)ⁿ.",
+    "pt": "Deriva (ax² + b)ⁿ.",
+    "fr": "Dérivez (ax² + b)ⁿ.",
+    "de": "Leite (ax² + b)ⁿ ab."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "3"
     },
@@ -3622,7 +4894,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "1"
     },
@@ -3630,7 +4905,10 @@
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "5"
     }
@@ -3644,18 +4922,27 @@
    "subject": "algebra",
    "title": {
     "es": "Potencia de un binomio",
-    "en": "Power of a binomial"
+    "en": "Power of a binomial",
+    "pt": "Potência de um binómio",
+    "fr": "Puissance d’un binôme",
+    "de": "Potenz eines Binoms"
    },
    "description": {
     "es": "Desarrolla (ax + b)ⁿ (binomio de Newton).",
-    "en": "Expand (ax + b)ⁿ (binomial theorem)."
+    "en": "Expand (ax + b)ⁿ (binomial theorem).",
+    "pt": "Desenvolve (ax + b)ⁿ (binómio de Newton).",
+    "fr": "Développez (ax + b)ⁿ (binôme de Newton).",
+    "de": "Multipliziere (ax + b)ⁿ aus (binomischer Lehrsatz)."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Coeficiente a",
-      "en": "Coefficient a"
+      "en": "Coefficient a",
+      "pt": "Coeficiente a",
+      "fr": "Coefficient a",
+      "de": "Koeffizient a"
      },
      "default": "2"
     },
@@ -3663,7 +4950,10 @@
      "id": "b",
      "label": {
       "es": "Término b",
-      "en": "Constant b"
+      "en": "Constant b",
+      "pt": "Constante b",
+      "fr": "Constante b",
+      "de": "Konstante b"
      },
      "default": "-1"
     },
@@ -3671,7 +4961,10 @@
      "id": "n",
      "label": {
       "es": "Exponente n",
-      "en": "Exponent n"
+      "en": "Exponent n",
+      "pt": "Expoente n",
+      "fr": "Exposant n",
+      "de": "Exponent n"
      },
      "default": "4"
     }
@@ -3685,18 +4978,27 @@
    "subject": "algebra",
    "title": {
     "es": "Simplificar una fracción algebraica",
-    "en": "Simplify an algebraic fraction"
+    "en": "Simplify an algebraic fraction",
+    "pt": "Simplificar uma fração algébrica",
+    "fr": "Simplifier une fraction algébrique",
+    "de": "Einen algebraischen Bruch vereinfachen"
    },
    "description": {
     "es": "(x² − a²)/(x − a): se reduce al dividir por el factor común.",
-    "en": "(x² − a²)/(x − a): it reduces after dividing by the common factor."
+    "en": "(x² − a²)/(x − a): it reduces after dividing by the common factor.",
+    "pt": "(x² − a²)/(x − a): reduz-se ao dividir pelo fator comum.",
+    "fr": "(x² − a²)/(x − a) : elle se réduit en divisant par le facteur commun.",
+    "de": "(x² − a²)/(x − a): Er lässt sich durch den gemeinsamen Faktor kürzen."
    },
    "fields": [
     {
      "id": "a",
      "label": {
       "es": "Valor a",
-      "en": "Value a"
+      "en": "Value a",
+      "pt": "Valor a",
+      "fr": "Valeur a",
+      "de": "Wert a"
      },
      "default": "3"
     }

@@ -5,7 +5,10 @@
   "icon": "home",
   "title": {
    "es": "Vida diaria, coche e informática",
-   "en": "Everyday, car and computing"
+   "en": "Everyday, car and computing",
+   "pt": "Dia a dia, carro e informática",
+   "fr": "Quotidien, voiture et informatique",
+   "de": "Alltag, Auto und Computer"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "fuel_consumption",
    "title": {
     "es": "Consumo de combustible",
-    "en": "Fuel consumption"
+    "en": "Fuel consumption",
+    "pt": "Consumo de combustível",
+    "fr": "Consommation de carburant",
+    "de": "Kraftstoffverbrauch"
    },
    "latex": "c=\\frac{100l}{d}",
    "expression": "100*l/d",
@@ -27,7 +33,10 @@
      "symbol": "l",
      "label": {
       "es": "Litros repostados",
-      "en": "Liters filled"
+      "en": "Liters filled",
+      "pt": "Litros abastecidos",
+      "fr": "Litres mis dans le réservoir",
+      "de": "Getankte Liter"
      },
      "unit": "L",
      "default": "40",
@@ -38,7 +47,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia recorrida",
-      "en": "Distance driven"
+      "en": "Distance driven",
+      "pt": "Distância percorrida",
+      "fr": "Distance parcourue",
+      "de": "Gefahrene Strecke"
      },
      "unit": "km",
      "default": "650",
@@ -51,7 +63,10 @@
    "id": "fuel_cost_of_a_trip",
    "title": {
     "es": "Coste de combustible de un viaje",
-    "en": "Fuel cost of a trip"
+    "en": "Fuel cost of a trip",
+    "pt": "Custo de combustível de uma viagem",
+    "fr": "Coût du carburant d’un trajet",
+    "de": "Kraftstoffkosten einer Fahrt"
    },
    "latex": "C=\\frac{cdp}{100}",
    "expression": "c*d*p/100",
@@ -65,7 +80,10 @@
      "symbol": "c",
      "label": {
       "es": "Consumo",
-      "en": "Fuel consumption"
+      "en": "Fuel consumption",
+      "pt": "Consumo",
+      "fr": "Consommation",
+      "de": "Verbrauch"
      },
      "unit": "L/100 km",
      "default": "6",
@@ -76,7 +94,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia del viaje",
-      "en": "Trip distance"
+      "en": "Trip distance",
+      "pt": "Distância da viagem",
+      "fr": "Distance du trajet",
+      "de": "Länge der Fahrt"
      },
      "unit": "km",
      "default": "300",
@@ -87,7 +108,10 @@
      "symbol": "p",
      "label": {
       "es": "Precio del litro",
-      "en": "Price per liter"
+      "en": "Price per liter",
+      "pt": "Preço por litro",
+      "fr": "Prix au litre",
+      "de": "Preis pro Liter"
      },
      "default": "1.5",
      "range": "[0,)"
@@ -99,7 +123,10 @@
    "id": "travel_time",
    "title": {
     "es": "Tiempo de un viaje",
-    "en": "Travel time"
+    "en": "Travel time",
+    "pt": "Tempo de viagem",
+    "fr": "Durée du trajet",
+    "de": "Fahrzeit"
    },
    "latex": "t=\\frac{d}{v}",
    "expression": "d/v",
@@ -113,7 +140,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia del viaje",
-      "en": "Trip distance"
+      "en": "Trip distance",
+      "pt": "Distância da viagem",
+      "fr": "Distance du trajet",
+      "de": "Länge der Fahrt"
      },
      "unit": "km",
      "default": "300",
@@ -124,7 +154,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad",
-      "en": "Speed"
+      "en": "Speed",
+      "pt": "Velocidade",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit"
      },
      "unit": "km/h",
      "default": "100",
@@ -137,7 +170,10 @@
    "id": "trip_cost_per_person",
    "title": {
     "es": "Coste del viaje por persona",
-    "en": "Trip cost per person"
+    "en": "Trip cost per person",
+    "pt": "Custo da viagem por pessoa",
+    "fr": "Coût du trajet par personne",
+    "de": "Fahrtkosten pro Person"
    },
    "latex": "C=\\frac{cdp}{100n}",
    "expression": "c*d*p/(100*n)",
@@ -151,7 +187,10 @@
      "symbol": "c",
      "label": {
       "es": "Consumo",
-      "en": "Fuel consumption"
+      "en": "Fuel consumption",
+      "pt": "Consumo",
+      "fr": "Consommation",
+      "de": "Verbrauch"
      },
      "unit": "L/100 km",
      "default": "6",
@@ -162,7 +201,10 @@
      "symbol": "d",
      "label": {
       "es": "Distancia del viaje",
-      "en": "Trip distance"
+      "en": "Trip distance",
+      "pt": "Distância da viagem",
+      "fr": "Distance du trajet",
+      "de": "Länge der Fahrt"
      },
      "unit": "km",
      "default": "300",
@@ -173,7 +215,10 @@
      "symbol": "p",
      "label": {
       "es": "Precio del litro",
-      "en": "Price per liter"
+      "en": "Price per liter",
+      "pt": "Preço por litro",
+      "fr": "Prix au litre",
+      "de": "Preis pro Liter"
      },
      "default": "1.5",
      "range": "[0,)"
@@ -183,7 +228,10 @@
      "symbol": "n",
      "label": {
       "es": "Personas",
-      "en": "People"
+      "en": "People",
+      "pt": "Pessoas",
+      "fr": "Personnes",
+      "de": "Personen"
      },
      "default": "4",
      "range": "[1,)",
@@ -196,7 +244,10 @@
    "id": "bill_with_tip_per_person",
    "title": {
     "es": "Cuenta con propina por persona",
-    "en": "Bill with tip per person"
+    "en": "Bill with tip per person",
+    "pt": "Conta com gorjeta por pessoa",
+    "fr": "Addition avec pourboire par personne",
+    "de": "Rechnung mit Trinkgeld pro Person"
    },
    "latex": "C=\\frac{t\\left(1+\\frac{q}{100}\\right)}{n}",
    "expression": "t*(1+q/100)/n",
@@ -210,7 +261,10 @@
      "symbol": "t",
      "label": {
       "es": "Total de la cuenta",
-      "en": "Bill total"
+      "en": "Bill total",
+      "pt": "Total da conta",
+      "fr": "Total de l’addition",
+      "de": "Rechnungsbetrag"
      },
      "default": "80",
      "range": "[0,)"
@@ -220,7 +274,10 @@
      "symbol": "q",
      "label": {
       "es": "Propina",
-      "en": "Tip"
+      "en": "Tip",
+      "pt": "Gorjeta",
+      "fr": "Pourboire",
+      "de": "Trinkgeld"
      },
      "unit": "%",
      "default": "10",
@@ -231,7 +288,10 @@
      "symbol": "n",
      "label": {
       "es": "Personas",
-      "en": "People"
+      "en": "People",
+      "pt": "Pessoas",
+      "fr": "Personnes",
+      "de": "Personen"
      },
      "default": "4",
      "range": "[1,)",
@@ -244,7 +304,10 @@
    "id": "scale_a_recipe",
    "title": {
     "es": "Ajustar una receta",
-    "en": "Scale a recipe"
+    "en": "Scale a recipe",
+    "pt": "Ajustar uma receita",
+    "fr": "Adapter une recette",
+    "de": "Rezept umrechnen"
    },
    "latex": "x=\\frac{ar_{2}}{r_{1}}",
    "expression": "a*r2/r1",
@@ -258,7 +321,10 @@
      "symbol": "a",
      "label": {
       "es": "Cantidad de la receta",
-      "en": "Amount in the recipe"
+      "en": "Amount in the recipe",
+      "pt": "Quantidade na receita",
+      "fr": "Quantité de la recette",
+      "de": "Menge im Rezept"
      },
      "default": "250",
      "range": "[0,)"
@@ -268,7 +334,10 @@
      "symbol": "r₁",
      "label": {
       "es": "Raciones de la receta",
-      "en": "Servings in the recipe"
+      "en": "Servings in the recipe",
+      "pt": "Porções da receita",
+      "fr": "Portions de la recette",
+      "de": "Portionen im Rezept"
      },
      "default": "4",
      "range": "(0,)"
@@ -278,7 +347,10 @@
      "symbol": "r₂",
      "label": {
       "es": "Raciones que quieres",
-      "en": "Servings you want"
+      "en": "Servings you want",
+      "pt": "Porções desejadas",
+      "fr": "Portions souhaitées",
+      "de": "Gewünschte Portionen"
      },
      "default": "6",
      "range": "[0,)"
@@ -290,7 +362,10 @@
    "id": "price_per_kilogram",
    "title": {
     "es": "Precio por kilo",
-    "en": "Price per kilogram"
+    "en": "Price per kilogram",
+    "pt": "Preço por quilo",
+    "fr": "Prix au kilo",
+    "de": "Preis pro Kilogramm"
    },
    "latex": "P=\\frac{1000x}{y}",
    "expression": "1000*x/y",
@@ -304,7 +379,10 @@
      "symbol": "x",
      "label": {
       "es": "Precio",
-      "en": "Price"
+      "en": "Price",
+      "pt": "Preço",
+      "fr": "Prix",
+      "de": "Preis"
      },
      "default": "3.5",
      "range": "[0,)"
@@ -314,7 +392,10 @@
      "symbol": "y",
      "label": {
       "es": "Cantidad del envase",
-      "en": "Package amount"
+      "en": "Package amount",
+      "pt": "Quantidade da embalagem",
+      "fr": "Quantité du paquet",
+      "de": "Packungsinhalt"
      },
      "unit": "g",
      "default": "400",
@@ -327,7 +408,10 @@
    "id": "body_mass_index",
    "title": {
     "es": "Índice de masa corporal",
-    "en": "Body mass index"
+    "en": "Body mass index",
+    "pt": "Índice de massa corporal",
+    "fr": "Indice de masse corporelle",
+    "de": "Body-Mass-Index"
    },
    "latex": "\\mathrm{IMC}=\\frac{m}{{h}^{2}}",
    "expression": "m/h^2",
@@ -341,7 +425,10 @@
      "symbol": "m",
      "label": {
       "es": "Peso",
-      "en": "Weight"
+      "en": "Weight",
+      "pt": "Peso",
+      "fr": "Poids",
+      "de": "Gewicht"
      },
      "unit": "kg",
      "default": "70",
@@ -352,7 +439,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura",
-      "en": "Height"
+      "en": "Height",
+      "pt": "Altura",
+      "fr": "Taille",
+      "de": "Größe"
      },
      "unit": "m",
      "default": "1.75",
@@ -362,14 +452,20 @@
    "keywords": "bmi peso salud",
    "note": {
     "es": "Orientativo para adultos; no distingue músculo de grasa.",
-    "en": "A rough guide for adults; it does not separate muscle from fat."
+    "en": "A rough guide for adults; it does not separate muscle from fat.",
+    "pt": "É uma orientação para adultos; não distingue músculo de gordura.",
+    "fr": "Simple repère pour les adultes ; il ne distingue pas le muscle de la graisse.",
+    "de": "Nur ein Richtwert für Erwachsene; er unterscheidet nicht zwischen Muskeln und Fett."
    }
   },
   {
    "id": "running_pace_to_speed",
    "title": {
     "es": "Ritmo de carrera a velocidad",
-    "en": "Running pace to speed"
+    "en": "Running pace to speed",
+    "pt": "Do ritmo de corrida à velocidade",
+    "fr": "De l’allure de course à la vitesse",
+    "de": "Lauftempo in Geschwindigkeit"
    },
    "latex": "v=\\frac{60}{T}",
    "expression": "60/T",
@@ -383,7 +479,10 @@
      "symbol": "T",
      "label": {
       "es": "Ritmo por kilómetro",
-      "en": "Pace per kilometer"
+      "en": "Pace per kilometer",
+      "pt": "Ritmo por quilómetro",
+      "fr": "Allure au kilomètre",
+      "de": "Tempo pro Kilometer"
      },
      "unit": "min",
      "default": "5",
@@ -396,7 +495,10 @@
    "id": "cost_of_running_an_appliance",
    "title": {
     "es": "Coste de un aparato eléctrico",
-    "en": "Cost of running an appliance"
+    "en": "Cost of running an appliance",
+    "pt": "Custo de usar um aparelho",
+    "fr": "Coût d’utilisation d’un appareil",
+    "de": "Stromkosten eines Geräts"
    },
    "latex": "C=\\frac{PHDz}{1000}",
    "expression": "P*H*D*z/1000",
@@ -410,7 +512,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia del aparato",
-      "en": "Appliance power"
+      "en": "Appliance power",
+      "pt": "Potência do aparelho",
+      "fr": "Puissance de l’appareil",
+      "de": "Leistung des Geräts"
      },
      "unit": "W",
      "default": "100",
@@ -421,7 +526,10 @@
      "symbol": "H",
      "label": {
       "es": "Horas al día",
-      "en": "Hours per day"
+      "en": "Hours per day",
+      "pt": "Horas por dia",
+      "fr": "Heures par jour",
+      "de": "Stunden pro Tag"
      },
      "unit": "h",
      "default": "5",
@@ -432,7 +540,10 @@
      "symbol": "D",
      "label": {
       "es": "Días",
-      "en": "Days"
+      "en": "Days",
+      "pt": "Dias",
+      "fr": "Jours",
+      "de": "Tage"
      },
      "default": "30",
      "range": "[0,)"
@@ -442,7 +553,10 @@
      "symbol": "z",
      "label": {
       "es": "Precio del kWh",
-      "en": "Price per kWh"
+      "en": "Price per kWh",
+      "pt": "Preço por kWh",
+      "fr": "Prix du kWh",
+      "de": "Preis pro kWh"
      },
      "default": "0.15",
      "range": "[0,)"
@@ -454,7 +568,10 @@
    "id": "download_time",
    "title": {
     "es": "Tiempo de descarga",
-    "en": "Download time"
+    "en": "Download time",
+    "pt": "Tempo de transferência",
+    "fr": "Temps de téléchargement",
+    "de": "Downloadzeit"
    },
    "latex": "t=\\frac{8s}{b}",
    "expression": "8*s/b",
@@ -468,7 +585,10 @@
      "symbol": "s",
      "label": {
       "es": "Tamaño del archivo",
-      "en": "File size"
+      "en": "File size",
+      "pt": "Tamanho do ficheiro",
+      "fr": "Taille du fichier",
+      "de": "Dateigröße"
      },
      "unit": "MB",
      "default": "2000",
@@ -479,7 +599,10 @@
      "symbol": "b",
      "label": {
       "es": "Velocidad de la conexión",
-      "en": "Connection speed"
+      "en": "Connection speed",
+      "pt": "Velocidade da ligação",
+      "fr": "Débit de la connexion",
+      "de": "Verbindungsgeschwindigkeit"
      },
      "unit": "Mbit/s",
      "default": "300",
@@ -492,7 +615,10 @@
    "id": "screen_pixel_density",
    "title": {
     "es": "Densidad de píxeles de una pantalla",
-    "en": "Screen pixel density"
+    "en": "Screen pixel density",
+    "pt": "Densidade de píxeis de um ecrã",
+    "fr": "Densité de pixels d’un écran",
+    "de": "Pixeldichte eines Bildschirms"
    },
    "latex": "d=\\frac{\\sqrt{{w}^{2}+{h}^{2}}}{i}",
    "expression": "sqrt(w^2+h^2)/i",
@@ -506,7 +632,10 @@
      "symbol": "w",
      "label": {
       "es": "Ancho en píxeles",
-      "en": "Width in pixels"
+      "en": "Width in pixels",
+      "pt": "Largura em píxeis",
+      "fr": "Largeur en pixels",
+      "de": "Breite in Pixeln"
      },
      "default": "1920",
      "range": "[1,)",
@@ -517,7 +646,10 @@
      "symbol": "h",
      "label": {
       "es": "Alto en píxeles",
-      "en": "Height in pixels"
+      "en": "Height in pixels",
+      "pt": "Altura em píxeis",
+      "fr": "Hauteur en pixels",
+      "de": "Höhe in Pixeln"
      },
      "default": "1080",
      "range": "[1,)",
@@ -528,7 +660,10 @@
      "symbol": "i",
      "label": {
       "es": "Diagonal en pulgadas",
-      "en": "Diagonal in inches"
+      "en": "Diagonal in inches",
+      "pt": "Diagonal em polegadas",
+      "fr": "Diagonale en pouces",
+      "de": "Diagonale in Zoll"
      },
      "unit": "″",
      "default": "24",
@@ -541,7 +676,10 @@
    "id": "uncompressed_image_size",
    "title": {
     "es": "Tamaño de una imagen sin comprimir",
-    "en": "Uncompressed image size"
+    "en": "Uncompressed image size",
+    "pt": "Tamanho de uma imagem sem compressão",
+    "fr": "Taille d’une image non compressée",
+    "de": "Größe eines unkomprimierten Bilds"
    },
    "latex": "S=\\frac{whk}{8000000}",
    "expression": "w*h*k/8000000",
@@ -555,7 +693,10 @@
      "symbol": "w",
      "label": {
       "es": "Ancho en píxeles",
-      "en": "Width in pixels"
+      "en": "Width in pixels",
+      "pt": "Largura em píxeis",
+      "fr": "Largeur en pixels",
+      "de": "Breite in Pixeln"
      },
      "default": "1920",
      "range": "[1,)",
@@ -566,7 +707,10 @@
      "symbol": "h",
      "label": {
       "es": "Alto en píxeles",
-      "en": "Height in pixels"
+      "en": "Height in pixels",
+      "pt": "Altura em píxeis",
+      "fr": "Hauteur en pixels",
+      "de": "Höhe in Pixeln"
      },
      "default": "1080",
      "range": "[1,)",
@@ -577,7 +721,10 @@
      "symbol": "k",
      "label": {
       "es": "Bits por píxel",
-      "en": "Bits per pixel"
+      "en": "Bits per pixel",
+      "pt": "Bits por píxel",
+      "fr": "Bits par pixel",
+      "de": "Bits pro Pixel"
      },
      "default": "24",
      "range": "[1,)",
@@ -590,7 +737,10 @@
    "id": "uncompressed_audio_size",
    "title": {
     "es": "Tamaño de un audio sin comprimir",
-    "en": "Uncompressed audio size"
+    "en": "Uncompressed audio size",
+    "pt": "Tamanho de um áudio sem compressão",
+    "fr": "Taille d’un audio non compressé",
+    "de": "Größe einer unkomprimierten Audiodatei"
    },
    "latex": "S=\\frac{fgot}{8000000}",
    "expression": "f*g*o*t/8000000",
@@ -604,7 +754,10 @@
      "symbol": "f",
      "label": {
       "es": "Muestras por segundo",
-      "en": "Samples per second"
+      "en": "Samples per second",
+      "pt": "Amostras por segundo",
+      "fr": "Échantillons par seconde",
+      "de": "Abtastwerte pro Sekunde"
      },
      "unit": "Hz",
      "default": "44100",
@@ -615,7 +768,10 @@
      "symbol": "g",
      "label": {
       "es": "Bits por muestra",
-      "en": "Bits per sample"
+      "en": "Bits per sample",
+      "pt": "Bits por amostra",
+      "fr": "Bits par échantillon",
+      "de": "Bits pro Abtastwert"
      },
      "default": "16",
      "range": "[1,)",
@@ -626,7 +782,10 @@
      "symbol": "o",
      "label": {
       "es": "Canales",
-      "en": "Channels"
+      "en": "Channels",
+      "pt": "Canais",
+      "fr": "Canaux",
+      "de": "Kanäle"
      },
      "default": "2",
      "range": "[1,)",
@@ -637,7 +796,10 @@
      "symbol": "t",
      "label": {
       "es": "Duración",
-      "en": "Duration"
+      "en": "Duration",
+      "pt": "Duração",
+      "fr": "Durée",
+      "de": "Dauer"
      },
      "unit": "s",
      "default": "180",
@@ -650,7 +812,10 @@
    "id": "password_entropy",
    "title": {
     "es": "Entropía de una contraseña",
-    "en": "Password entropy"
+    "en": "Password entropy",
+    "pt": "Entropia de uma palavra-passe",
+    "fr": "Entropie d’un mot de passe",
+    "de": "Entropie eines Passworts"
    },
    "latex": "E=\\frac{H\\,\\ln\\left(N\\right)}{\\ln\\left(2\\right)}",
    "expression": "j1*ln(N)/ln(2)",
@@ -664,7 +829,10 @@
      "symbol": "H",
      "label": {
       "es": "Longitud de la contraseña",
-      "en": "Password length"
+      "en": "Password length",
+      "pt": "Comprimento da palavra-passe",
+      "fr": "Longueur du mot de passe",
+      "de": "Passwortlänge"
      },
      "default": "12",
      "range": "[1,)",
@@ -675,7 +843,10 @@
      "symbol": "N",
      "label": {
       "es": "Símbolos posibles",
-      "en": "Possible symbols"
+      "en": "Possible symbols",
+      "pt": "Símbolos possíveis",
+      "fr": "Symboles possibles",
+      "de": "Mögliche Zeichen"
      },
      "default": "62",
      "range": "[1,)",
@@ -688,7 +859,10 @@
    "id": "terabytes_to_tebibytes",
    "title": {
     "es": "TB del fabricante a TiB",
-    "en": "Terabytes to tebibytes"
+    "en": "Terabytes to tebibytes",
+    "pt": "Terabytes para tebibytes",
+    "fr": "Téraoctets en tébioctets",
+    "de": "Terabyte in Tebibyte"
    },
    "latex": "x=\\frac{t \\cdot {10}^{12}}{{2}^{40}}",
    "expression": "t*10^12/2^40",
@@ -702,7 +876,10 @@
      "symbol": "t",
      "label": {
       "es": "Bytes en TB del fabricante",
-      "en": "Manufacturer terabytes"
+      "en": "Manufacturer terabytes",
+      "pt": "Terabytes do fabricante",
+      "fr": "Téraoctets du fabricant",
+      "de": "Terabyte laut Hersteller"
      },
      "unit": "TB",
      "default": "1",
@@ -715,7 +892,10 @@
    "id": "km_h_to_m_s",
    "title": {
     "es": "km/h a m/s",
-    "en": "km/h to m/s"
+    "en": "km/h to m/s",
+    "pt": "km/h to m/s",
+    "fr": "km/h to m/s",
+    "de": "km/h to m/s"
    },
    "latex": "v=\\frac{u}{3.6}",
    "expression": "u/3.6",
@@ -729,7 +909,10 @@
      "symbol": "u",
      "label": {
       "es": "Kilómetros por hora",
-      "en": "Kilometers per hour"
+      "en": "Kilometers per hour",
+      "pt": "Quilómetros por hora",
+      "fr": "Kilomètres par heure",
+      "de": "Kilometer pro Stunde"
      },
      "unit": "km/h",
      "default": "120",
@@ -742,7 +925,10 @@
    "id": "miles_to_kilometers",
    "title": {
     "es": "Millas a kilómetros",
-    "en": "Miles to kilometers"
+    "en": "Miles to kilometers",
+    "pt": "Milhas para quilómetros",
+    "fr": "Miles en kilomètres",
+    "de": "Meilen in Kilometer"
    },
    "latex": "x=u \\cdot 1.609344",
    "expression": "u*1.609344",
@@ -756,7 +942,10 @@
      "symbol": "u",
      "label": {
       "es": "Millas",
-      "en": "Miles"
+      "en": "Miles",
+      "pt": "Milhas",
+      "fr": "Miles",
+      "de": "Meilen"
      },
      "unit": "mi",
      "default": "10",
@@ -769,7 +958,10 @@
    "id": "kilometers_to_miles",
    "title": {
     "es": "Kilómetros a millas",
-    "en": "Kilometers to miles"
+    "en": "Kilometers to miles",
+    "pt": "Quilómetros para milhas",
+    "fr": "Kilomètres en miles",
+    "de": "Kilometer in Meilen"
    },
    "latex": "x=\\frac{u}{1.609344}",
    "expression": "u/1.609344",
@@ -783,7 +975,10 @@
      "symbol": "u",
      "label": {
       "es": "Kilómetros",
-      "en": "Kilometers"
+      "en": "Kilometers",
+      "pt": "Quilómetros",
+      "fr": "Kilomètres",
+      "de": "Kilometer"
      },
      "unit": "km",
      "default": "10",
@@ -796,7 +991,10 @@
    "id": "inches_to_centimeters",
    "title": {
     "es": "Pulgadas a centímetros",
-    "en": "Inches to centimeters"
+    "en": "Inches to centimeters",
+    "pt": "Polegadas para centímetros",
+    "fr": "Pouces en centimètres",
+    "de": "Zoll in Zentimeter"
    },
    "latex": "x=u \\cdot 2.54",
    "expression": "u*2.54",
@@ -810,7 +1008,10 @@
      "symbol": "u",
      "label": {
       "es": "Pulgadas",
-      "en": "Inches"
+      "en": "Inches",
+      "pt": "Polegadas",
+      "fr": "Pouces",
+      "de": "Zoll"
      },
      "unit": "in",
      "default": "10",
@@ -823,7 +1024,10 @@
    "id": "pounds_to_kilograms",
    "title": {
     "es": "Libras a kilogramos",
-    "en": "Pounds to kilograms"
+    "en": "Pounds to kilograms",
+    "pt": "Libras para quilogramas",
+    "fr": "Livres en kilogrammes",
+    "de": "Pfund in Kilogramm"
    },
    "latex": "x=u \\cdot 0.45359237",
    "expression": "u*0.45359237",
@@ -837,7 +1041,10 @@
      "symbol": "u",
      "label": {
       "es": "Libras",
-      "en": "Pounds"
+      "en": "Pounds",
+      "pt": "Libras",
+      "fr": "Livres",
+      "de": "Pfund (lb)"
      },
      "unit": "lb",
      "default": "10",
@@ -850,7 +1057,10 @@
    "id": "metric_horsepower_to_kilowatts",
    "title": {
     "es": "Caballos de vapor a kilovatios",
-    "en": "Metric horsepower to kilowatts"
+    "en": "Metric horsepower to kilowatts",
+    "pt": "Cavalos-vapor para quilowatts",
+    "fr": "Chevaux-vapeur en kilowatts",
+    "de": "PS in Kilowatt"
    },
    "latex": "P=u \\cdot 0.73549875",
    "expression": "u*0.73549875",
@@ -864,7 +1074,10 @@
      "symbol": "u",
      "label": {
       "es": "Caballos de vapor (CV)",
-      "en": "Metric horsepower"
+      "en": "Metric horsepower",
+      "pt": "Cavalos-vapor",
+      "fr": "Chevaux-vapeur",
+      "de": "PS"
      },
      "unit": "CV",
      "default": "100",

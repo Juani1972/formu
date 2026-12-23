@@ -5,7 +5,10 @@
   "icon": "graphic_eq",
   "title": {
    "es": "Ondas, sonido y óptica",
-   "en": "Waves, sound and optics"
+   "en": "Waves, sound and optics",
+   "pt": "Ondas, som e ótica",
+   "fr": "Ondes, son et optique",
+   "de": "Wellen, Schall und Optik"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "wavelength",
    "title": {
     "es": "Longitud de onda",
-    "en": "Wavelength"
+    "en": "Wavelength",
+    "pt": "Comprimento de onda",
+    "fr": "Longueur d’onde",
+    "de": "Wellenlänge"
    },
    "latex": "\\lambda=\\frac{v}{f}",
    "expression": "v/f",
@@ -27,7 +33,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -38,7 +47,10 @@
      "symbol": "f",
      "label": {
       "es": "Frecuencia",
-      "en": "Frequency"
+      "en": "Frequency",
+      "pt": "Frequência",
+      "fr": "Fréquence",
+      "de": "Frequenz"
      },
      "unit": "Hz",
      "default": "440",
@@ -50,7 +62,10 @@
    "id": "wave_speed",
    "title": {
     "es": "Velocidad de una onda",
-    "en": "Wave speed"
+    "en": "Wave speed",
+    "pt": "Velocidade de uma onda",
+    "fr": "Vitesse d’une onde",
+    "de": "Geschwindigkeit einer Welle"
    },
    "latex": "v=\\lambda f",
    "expression": "l*f",
@@ -64,7 +79,10 @@
      "symbol": "λ",
      "label": {
       "es": "Longitud de onda",
-      "en": "Wavelength"
+      "en": "Wavelength",
+      "pt": "Comprimento de onda",
+      "fr": "Longueur d’onde",
+      "de": "Wellenlänge"
      },
      "unit": "m",
      "default": "0.5",
@@ -75,7 +93,10 @@
      "symbol": "f",
      "label": {
       "es": "Frecuencia",
-      "en": "Frequency"
+      "en": "Frequency",
+      "pt": "Frequência",
+      "fr": "Fréquence",
+      "de": "Frequenz"
      },
      "unit": "Hz",
      "default": "440",
@@ -87,7 +108,10 @@
    "id": "speed_of_sound_in_air",
    "title": {
     "es": "Velocidad del sonido en el aire",
-    "en": "Speed of sound in air"
+    "en": "Speed of sound in air",
+    "pt": "Velocidade do som no ar",
+    "fr": "Vitesse du son dans l’air",
+    "de": "Schallgeschwindigkeit in Luft"
    },
    "latex": "v=331.3\\,\\sqrt{1+\\frac{c}{273.15}}",
    "expression": "331.3*sqrt(1+c/273.15)",
@@ -101,7 +125,10 @@
      "symbol": "c",
      "label": {
       "es": "Temperatura del aire",
-      "en": "Air temperature"
+      "en": "Air temperature",
+      "pt": "Temperatura do ar",
+      "fr": "Température de l’air",
+      "de": "Lufttemperatur"
      },
      "unit": "°C",
      "default": "20",
@@ -114,7 +141,10 @@
    "id": "wave_speed_on_a_string",
    "title": {
     "es": "Velocidad de una onda en una cuerda",
-    "en": "Wave speed on a string"
+    "en": "Wave speed on a string",
+    "pt": "Velocidade de uma onda numa corda",
+    "fr": "Vitesse d’une onde sur une corde",
+    "de": "Wellengeschwindigkeit auf einer Saite"
    },
    "latex": "v=\\sqrt{\\frac{T}{\\mu }}",
    "expression": "sqrt(T/u)",
@@ -128,7 +158,10 @@
      "symbol": "T",
      "label": {
       "es": "Tensión de la cuerda",
-      "en": "String tension"
+      "en": "String tension",
+      "pt": "Tensão da corda",
+      "fr": "Tension de la corde",
+      "de": "Spannkraft der Saite"
      },
      "unit": "N",
      "default": "80",
@@ -139,7 +172,10 @@
      "symbol": "μ",
      "label": {
       "es": "Masa por metro de cuerda",
-      "en": "Mass per meter of string"
+      "en": "Mass per meter of string",
+      "pt": "Massa por metro de corda",
+      "fr": "Masse par mètre de corde",
+      "de": "Masse pro Meter Saite"
      },
      "unit": "kg/m",
      "default": "0.001",
@@ -152,7 +188,10 @@
    "id": "frequency_of_a_string",
    "title": {
     "es": "Frecuencia de una cuerda",
-    "en": "Frequency of a string"
+    "en": "Frequency of a string",
+    "pt": "Frequência de uma corda",
+    "fr": "Fréquence d’une corde",
+    "de": "Frequenz einer Saite"
    },
    "latex": "f=\\frac{n\\,\\sqrt{\\frac{T}{\\mu }}}{2L}",
    "expression": "n*sqrt(T/u)/(2*L)",
@@ -166,7 +205,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de armónico",
-      "en": "Harmonic number"
+      "en": "Harmonic number",
+      "pt": "Número do harmónico",
+      "fr": "Rang de l’harmonique",
+      "de": "Nummer der Harmonischen"
      },
      "default": "1",
      "range": "[1,)",
@@ -177,7 +219,10 @@
      "symbol": "T",
      "label": {
       "es": "Tensión de la cuerda",
-      "en": "String tension"
+      "en": "String tension",
+      "pt": "Tensão da corda",
+      "fr": "Tension de la corde",
+      "de": "Spannkraft der Saite"
      },
      "unit": "N",
      "default": "80",
@@ -188,7 +233,10 @@
      "symbol": "μ",
      "label": {
       "es": "Masa por metro de cuerda",
-      "en": "Mass per meter of string"
+      "en": "Mass per meter of string",
+      "pt": "Massa por metro de corda",
+      "fr": "Masse par mètre de corde",
+      "de": "Masse pro Meter Saite"
      },
      "unit": "kg/m",
      "default": "0.001",
@@ -199,7 +247,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "0.65",
@@ -212,7 +263,10 @@
    "id": "frequency_of_an_open_pipe",
    "title": {
     "es": "Frecuencia de un tubo abierto",
-    "en": "Frequency of an open pipe"
+    "en": "Frequency of an open pipe",
+    "pt": "Frequência de um tubo aberto",
+    "fr": "Fréquence d’un tuyau ouvert",
+    "de": "Frequenz einer offenen Pfeife"
    },
    "latex": "f=\\frac{nv}{2L}",
    "expression": "n*v/(2*L)",
@@ -226,7 +280,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de armónico",
-      "en": "Harmonic number"
+      "en": "Harmonic number",
+      "pt": "Número do harmónico",
+      "fr": "Rang de l’harmonique",
+      "de": "Nummer der Harmonischen"
      },
      "default": "1",
      "range": "[1,)",
@@ -237,7 +294,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -248,7 +308,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "0.65",
@@ -261,7 +324,10 @@
    "id": "frequency_of_a_closed_pipe",
    "title": {
     "es": "Frecuencia de un tubo cerrado",
-    "en": "Frequency of a closed pipe"
+    "en": "Frequency of a closed pipe",
+    "pt": "Frequência de um tubo fechado",
+    "fr": "Fréquence d’un tuyau fermé",
+    "de": "Frequenz einer gedeckten Pfeife"
    },
    "latex": "f=\\frac{\\left(2n-1\\right)v}{4L}",
    "expression": "(2*n-1)*v/(4*L)",
@@ -275,7 +341,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de armónico",
-      "en": "Harmonic number"
+      "en": "Harmonic number",
+      "pt": "Número do harmónico",
+      "fr": "Rang de l’harmonique",
+      "de": "Nummer der Harmonischen"
      },
      "default": "1",
      "range": "[1,)",
@@ -286,7 +355,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -297,7 +369,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "0.65",
@@ -310,7 +385,10 @@
    "id": "doppler_effect",
    "title": {
     "es": "Efecto Doppler",
-    "en": "Doppler effect"
+    "en": "Doppler effect",
+    "pt": "Efeito Doppler",
+    "fr": "Effet Doppler",
+    "de": "Doppler-Effekt"
    },
    "latex": "f'=\\frac{f\\left(v+v_{o}\\right)}{v-v_{s}}",
    "expression": "f*(v+v1)/(v-v2)",
@@ -324,7 +402,10 @@
      "symbol": "f",
      "label": {
       "es": "Frecuencia",
-      "en": "Frequency"
+      "en": "Frequency",
+      "pt": "Frequência",
+      "fr": "Fréquence",
+      "de": "Frequenz"
      },
      "unit": "Hz",
      "default": "440",
@@ -335,7 +416,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -346,7 +430,10 @@
      "symbol": "vₒ",
      "label": {
       "es": "Velocidad del observador",
-      "en": "Observer speed"
+      "en": "Observer speed",
+      "pt": "Velocidade do observador",
+      "fr": "Vitesse de l’observateur",
+      "de": "Geschwindigkeit des Beobachters"
      },
      "unit": "m/s",
      "default": "0"
@@ -356,7 +443,10 @@
      "symbol": "vₛ",
      "label": {
       "es": "Velocidad de la fuente",
-      "en": "Source speed"
+      "en": "Source speed",
+      "pt": "Velocidade da fonte",
+      "fr": "Vitesse de la source",
+      "de": "Geschwindigkeit der Quelle"
      },
      "unit": "m/s",
      "default": "30"
@@ -365,7 +455,10 @@
    "keywords": "sirena ambulancia",
    "note": {
     "es": "Velocidades positivas cuando se acercan.",
-    "en": "Speeds are positive when approaching."
+    "en": "Speeds are positive when approaching.",
+    "pt": "As velocidades são positivas quando se aproximam.",
+    "fr": "Les vitesses sont positives lors d’un rapprochement.",
+    "de": "Geschwindigkeiten sind bei Annäherung positiv."
    },
    "conditions": [
     {
@@ -383,7 +476,10 @@
    "id": "beat_frequency",
    "title": {
     "es": "Frecuencia de los batidos",
-    "en": "Beat frequency"
+    "en": "Beat frequency",
+    "pt": "Frequência de batimento",
+    "fr": "Fréquence de battement",
+    "de": "Schwebungsfrequenz"
    },
    "latex": "f=\\left|f_{1}-f_{2}\\right|",
    "expression": "abs(f1-f2)",
@@ -397,7 +493,10 @@
      "symbol": "f₁",
      "label": {
       "es": "Frecuencia 1",
-      "en": "Frequency 1"
+      "en": "Frequency 1",
+      "pt": "Frequência 1",
+      "fr": "Fréquence 1",
+      "de": "Frequenz 1"
      },
      "unit": "Hz",
      "default": "440",
@@ -408,7 +507,10 @@
      "symbol": "f₂",
      "label": {
       "es": "Frecuencia 2",
-      "en": "Frequency 2"
+      "en": "Frequency 2",
+      "pt": "Frequência 2",
+      "fr": "Fréquence 2",
+      "de": "Frequenz 2"
      },
      "unit": "Hz",
      "default": "443",
@@ -421,7 +523,10 @@
    "id": "frequency_of_a_musical_note",
    "title": {
     "es": "Frecuencia de una nota musical",
-    "en": "Frequency of a musical note"
+    "en": "Frequency of a musical note",
+    "pt": "Frequência de uma nota musical",
+    "fr": "Fréquence d’une note de musique",
+    "de": "Frequenz eines Tons"
    },
    "latex": "f=440 \\cdot {2}^{\\frac{k}{12}}",
    "expression": "440*2^(k/12)",
@@ -435,7 +540,10 @@
      "symbol": "k",
      "label": {
       "es": "Semitonos desde La4",
-      "en": "Semitones from A4"
+      "en": "Semitones from A4",
+      "pt": "Semitons a partir do lá 440 (A4)",
+      "fr": "Demi-tons depuis le la 440 (A4)",
+      "de": "Halbtöne ab dem Kammerton (A4)"
      },
      "default": "3"
     }
@@ -446,7 +554,10 @@
    "id": "distance_from_an_echo",
    "title": {
     "es": "Distancia por el eco",
-    "en": "Distance from an echo"
+    "en": "Distance from an echo",
+    "pt": "Distância a partir de um eco",
+    "fr": "Distance à partir d’un écho",
+    "de": "Entfernung aus einem Echo"
    },
    "latex": "d=\\frac{vt}{2}",
    "expression": "v*t/2",
@@ -460,7 +571,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -471,7 +585,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "3",
@@ -484,7 +601,10 @@
    "id": "distance_to_lightning",
    "title": {
     "es": "Distancia de un rayo",
-    "en": "Distance to lightning"
+    "en": "Distance to lightning",
+    "pt": "Distância de um relâmpago",
+    "fr": "Distance d’un éclair",
+    "de": "Entfernung eines Blitzes"
    },
    "latex": "d=vt",
    "expression": "v*t",
@@ -498,7 +618,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de la onda",
-      "en": "Wave speed"
+      "en": "Wave speed",
+      "pt": "Velocidade da onda",
+      "fr": "Vitesse de l’onde",
+      "de": "Geschwindigkeit der Welle"
      },
      "unit": "m/s",
      "default": "340",
@@ -509,7 +632,10 @@
      "symbol": "t",
      "label": {
       "es": "Tiempo",
-      "en": "Time"
+      "en": "Time",
+      "pt": "Tempo",
+      "fr": "Temps",
+      "de": "Zeit"
      },
      "unit": "s",
      "default": "3",
@@ -522,7 +648,10 @@
    "id": "intensity_of_a_spherical_wave",
    "title": {
     "es": "Intensidad de una onda esférica",
-    "en": "Intensity of a spherical wave"
+    "en": "Intensity of a spherical wave",
+    "pt": "Intensidade de uma onda esférica",
+    "fr": "Intensité d’une onde sphérique",
+    "de": "Intensität einer Kugelwelle"
    },
    "latex": "I=\\frac{P}{4\\pi {r}^{2}}",
    "expression": "P/(4*pi*r^2)",
@@ -536,7 +665,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia",
-      "en": "Power"
+      "en": "Power",
+      "pt": "Potência",
+      "fr": "Puissance",
+      "de": "Leistung"
      },
      "unit": "W",
      "default": "10",
@@ -547,7 +679,10 @@
      "symbol": "r",
      "label": {
       "es": "Distancia",
-      "en": "Distance"
+      "en": "Distance",
+      "pt": "Distância",
+      "fr": "Distance",
+      "de": "Abstand"
      },
      "unit": "m",
      "default": "5",
@@ -559,7 +694,10 @@
    "id": "sound_intensity_level",
    "title": {
     "es": "Nivel de intensidad sonora",
-    "en": "Sound intensity level"
+    "en": "Sound intensity level",
+    "pt": "Nível de intensidade sonora",
+    "fr": "Niveau d’intensité sonore",
+    "de": "Schallintensitätspegel"
    },
    "latex": "L=10\\,\\log_{10}\\left(\\frac{I}{10^{-12}}\\right)",
    "expression": "10*log(I/1E-12)",
@@ -573,7 +711,10 @@
      "symbol": "I",
      "label": {
       "es": "Intensidad",
-      "en": "Intensity"
+      "en": "Intensity",
+      "pt": "Intensidade",
+      "fr": "Intensité",
+      "de": "Intensität"
      },
      "unit": "W/m²",
      "default": "0.001",
@@ -586,7 +727,10 @@
    "id": "sound_level_at_another_distance",
    "title": {
     "es": "Nivel sonoro a otra distancia",
-    "en": "Sound level at another distance"
+    "en": "Sound level at another distance",
+    "pt": "Nível sonoro a outra distância",
+    "fr": "Niveau sonore à une autre distance",
+    "de": "Schallpegel in anderer Entfernung"
    },
    "latex": "L_{2}=L_{1}-20\\,\\log_{10}\\left(\\frac{r_{2}}{r_{1}}\\right)",
    "expression": "L1-20*log(r2/r1)",
@@ -600,7 +744,10 @@
      "symbol": "L₁",
      "label": {
       "es": "Nivel 1",
-      "en": "Level 1"
+      "en": "Level 1",
+      "pt": "Nível 1",
+      "fr": "Niveau 1",
+      "de": "Niveau 1"
      },
      "unit": "dB",
      "default": "80"
@@ -610,7 +757,10 @@
      "symbol": "r₁",
      "label": {
       "es": "Distancia 1",
-      "en": "Distance 1"
+      "en": "Distance 1",
+      "pt": "Distância 1",
+      "fr": "Distance 1",
+      "de": "Abstand 1"
      },
      "unit": "m",
      "default": "2",
@@ -621,7 +771,10 @@
      "symbol": "r₂",
      "label": {
       "es": "Distancia 2",
-      "en": "Distance 2"
+      "en": "Distance 2",
+      "pt": "Distância 2",
+      "fr": "Distance 2",
+      "de": "Abstand 2"
      },
      "unit": "m",
      "default": "20",
@@ -634,7 +787,10 @@
    "id": "sum_of_two_sound_levels",
    "title": {
     "es": "Suma de dos niveles sonoros",
-    "en": "Sum of two sound levels"
+    "en": "Sum of two sound levels",
+    "pt": "Soma de dois níveis sonoros",
+    "fr": "Somme de deux niveaux sonores",
+    "de": "Summe zweier Schallpegel"
    },
    "latex": "L=10\\,\\log_{10}\\left({10}^{\\frac{L_{1}}{10}}+{10}^{\\frac{L_{2}}{10}}\\right)",
    "expression": "10*log(10^(L1/10)+10^(L2/10))",
@@ -648,7 +804,10 @@
      "symbol": "L₁",
      "label": {
       "es": "Nivel 1",
-      "en": "Level 1"
+      "en": "Level 1",
+      "pt": "Nível 1",
+      "fr": "Niveau 1",
+      "de": "Niveau 1"
      },
      "unit": "dB",
      "default": "80"
@@ -658,7 +817,10 @@
      "symbol": "L₂",
      "label": {
       "es": "Nivel 2",
-      "en": "Level 2"
+      "en": "Level 2",
+      "pt": "Nível 2",
+      "fr": "Niveau 2",
+      "de": "Niveau 2"
      },
      "unit": "dB",
      "default": "80"
@@ -670,7 +832,10 @@
    "id": "reverberation_time_sabine",
    "title": {
     "es": "Tiempo de reverberación (Sabine)",
-    "en": "Reverberation time (Sabine)"
+    "en": "Reverberation time (Sabine)",
+    "pt": "Tempo de reverberação (Sabine)",
+    "fr": "Temps de réverbération (Sabine)",
+    "de": "Nachhallzeit (Sabine)"
    },
    "latex": "T=\\frac{0.161V}{A}",
    "expression": "0.161*V/S",
@@ -684,7 +849,10 @@
      "symbol": "V",
      "label": {
       "es": "Volumen de la sala",
-      "en": "Room volume"
+      "en": "Room volume",
+      "pt": "Volume da sala",
+      "fr": "Volume de la salle",
+      "de": "Raumvolumen"
      },
      "unit": "m³",
      "default": "200",
@@ -695,7 +863,10 @@
      "symbol": "A",
      "label": {
       "es": "Absorción de la sala",
-      "en": "Room absorption"
+      "en": "Room absorption",
+      "pt": "Absorção da sala",
+      "fr": "Absorption de la salle",
+      "de": "Absorption des Raums"
      },
      "unit": "m²",
      "default": "40",
@@ -708,7 +879,10 @@
    "id": "snells_law_refraction",
    "title": {
     "es": "Ley de Snell (refracción)",
-    "en": "Snell’s law (refraction)"
+    "en": "Snell’s law (refraction)",
+    "pt": "Lei de Snell (refração)",
+    "fr": "Loi de Snell-Descartes (réfraction)",
+    "de": "Snelliussches Brechungsgesetz"
    },
    "latex": "\\theta _{2}=\\arcsin\\left(\\frac{n_{1}\\,\\sin\\left(\\theta _{1}\\right)}{n_{2}}\\right)",
    "expression": "(180/pi*(asin(n1*sin(A*pi/180)/n2)))",
@@ -722,7 +896,10 @@
      "symbol": "n₁",
      "label": {
       "es": "Índice de refracción 1",
-      "en": "Refractive index 1"
+      "en": "Refractive index 1",
+      "pt": "Índice de refração 1",
+      "fr": "Indice de réfraction 1",
+      "de": "Brechungsindex 1"
      },
      "default": "1",
      "range": "[0,)"
@@ -732,7 +909,10 @@
      "symbol": "n₂",
      "label": {
       "es": "Índice de refracción 2",
-      "en": "Refractive index 2"
+      "en": "Refractive index 2",
+      "pt": "Índice de refração 2",
+      "fr": "Indice de réfraction 2",
+      "de": "Brechungsindex 2"
      },
      "default": "1.5",
      "range": "(0,)"
@@ -742,7 +922,10 @@
      "symbol": "θ₁",
      "label": {
       "es": "Ángulo de incidencia",
-      "en": "Angle of incidence"
+      "en": "Angle of incidence",
+      "pt": "Ângulo de incidência",
+      "fr": "Angle d’incidence",
+      "de": "Einfallswinkel"
      },
      "unit": "°",
      "default": "40",
@@ -761,7 +944,10 @@
    "id": "critical_angle",
    "title": {
     "es": "Ángulo límite de reflexión total",
-    "en": "Critical angle"
+    "en": "Critical angle",
+    "pt": "Ângulo crítico",
+    "fr": "Angle critique",
+    "de": "Grenzwinkel"
    },
    "latex": "\\theta=\\arcsin\\left(\\frac{n_{2}}{n_{1}}\\right)",
    "expression": "(180/pi*(asin(n2/n1)))",
@@ -775,7 +961,10 @@
      "symbol": "n₁",
      "label": {
       "es": "Índice de refracción 1",
-      "en": "Refractive index 1"
+      "en": "Refractive index 1",
+      "pt": "Índice de refração 1",
+      "fr": "Indice de réfraction 1",
+      "de": "Brechungsindex 1"
      },
      "default": "1.5",
      "range": "(0,)"
@@ -785,7 +974,10 @@
      "symbol": "n₂",
      "label": {
       "es": "Índice de refracción 2",
-      "en": "Refractive index 2"
+      "en": "Refractive index 2",
+      "pt": "Índice de refração 2",
+      "fr": "Indice de réfraction 2",
+      "de": "Brechungsindex 2"
      },
      "default": "1",
      "range": "[0,)"
@@ -803,7 +995,10 @@
    "id": "brewsters_angle",
    "title": {
     "es": "Ángulo de Brewster",
-    "en": "Brewster’s angle"
+    "en": "Brewster’s angle",
+    "pt": "Ângulo de Brewster",
+    "fr": "Angle de Brewster",
+    "de": "Brewster-Winkel"
    },
    "latex": "\\theta=\\arctan\\left(\\frac{n_{2}}{n_{1}}\\right)",
    "expression": "(180/pi*(atan(n2/n1)))",
@@ -817,7 +1012,10 @@
      "symbol": "n₁",
      "label": {
       "es": "Índice de refracción 1",
-      "en": "Refractive index 1"
+      "en": "Refractive index 1",
+      "pt": "Índice de refração 1",
+      "fr": "Indice de réfraction 1",
+      "de": "Brechungsindex 1"
      },
      "default": "1",
      "range": "(0,)"
@@ -827,7 +1025,10 @@
      "symbol": "n₂",
      "label": {
       "es": "Índice de refracción 2",
-      "en": "Refractive index 2"
+      "en": "Refractive index 2",
+      "pt": "Índice de refração 2",
+      "fr": "Indice de réfraction 2",
+      "de": "Brechungsindex 2"
      },
      "default": "1.5",
      "range": "[0,)"
@@ -839,7 +1040,10 @@
    "id": "speed_of_light_in_a_medium",
    "title": {
     "es": "Velocidad de la luz en un medio",
-    "en": "Speed of light in a medium"
+    "en": "Speed of light in a medium",
+    "pt": "Velocidade da luz num meio",
+    "fr": "Vitesse de la lumière dans un milieu",
+    "de": "Lichtgeschwindigkeit in einem Medium"
    },
    "latex": "v=\\frac{c}{n}",
    "expression": "299792458/n",
@@ -853,7 +1057,10 @@
      "symbol": "n",
      "label": {
       "es": "Índice de refracción",
-      "en": "Refractive index"
+      "en": "Refractive index",
+      "pt": "Índice de refração",
+      "fr": "Indice de réfraction",
+      "de": "Brechungsindex"
      },
      "default": "1.5",
      "range": "(0,)"
@@ -862,14 +1069,20 @@
    "keywords": "refracción",
    "note": {
     "es": "c: velocidad de la luz, 299 792 458 m/s.",
-    "en": "c: speed of light, 299,792,458 m/s."
+    "en": "c: speed of light, 299,792,458 m/s.",
+    "pt": "c: velocidade da luz, 299 792 458 m/s.",
+    "fr": "c : vitesse de la lumière, 299 792 458 m/s.",
+    "de": "c: Lichtgeschwindigkeit, 299 792 458 m/s."
    }
   },
   {
    "id": "image_distance_of_a_lens",
    "title": {
     "es": "Posición de la imagen de una lente",
-    "en": "Image distance of a lens"
+    "en": "Image distance of a lens",
+    "pt": "Distância da imagem de uma lente",
+    "fr": "Distance de l’image d’une lentille",
+    "de": "Bildweite einer Linse"
    },
    "latex": "s'=\\frac{fs}{s-f}",
    "expression": "f*s/(s-f)",
@@ -883,7 +1096,10 @@
      "symbol": "f",
      "label": {
       "es": "Distancia focal",
-      "en": "Focal length"
+      "en": "Focal length",
+      "pt": "Distância focal",
+      "fr": "Distance focale",
+      "de": "Brennweite"
      },
      "unit": "m",
      "default": "0.2"
@@ -893,7 +1109,10 @@
      "symbol": "s",
      "label": {
       "es": "Distancia al objeto",
-      "en": "Object distance"
+      "en": "Object distance",
+      "pt": "Distância do objeto",
+      "fr": "Distance de l’objet",
+      "de": "Gegenstandsweite"
      },
      "unit": "m",
      "default": "0.5"
@@ -905,7 +1124,10 @@
    "id": "magnification_of_a_lens",
    "title": {
     "es": "Aumento de una lente",
-    "en": "Magnification of a lens"
+    "en": "Magnification of a lens",
+    "pt": "Ampliação de uma lente",
+    "fr": "Grandissement d’une lentille",
+    "de": "Abbildungsmaßstab einer Linse"
    },
    "latex": "m=\\frac{-s'}{s}",
    "expression": "-s1/s",
@@ -919,7 +1141,10 @@
      "symbol": "s",
      "label": {
       "es": "Distancia al objeto",
-      "en": "Object distance"
+      "en": "Object distance",
+      "pt": "Distância do objeto",
+      "fr": "Distance de l’objet",
+      "de": "Gegenstandsweite"
      },
      "unit": "m",
      "default": "0.5"
@@ -929,7 +1154,10 @@
      "symbol": "s′",
      "label": {
       "es": "Distancia a la imagen",
-      "en": "Image distance"
+      "en": "Image distance",
+      "pt": "Distância da imagem",
+      "fr": "Distance de l’image",
+      "de": "Bildweite"
      },
      "unit": "m",
      "default": "0.333"
@@ -940,7 +1168,10 @@
    "id": "lens_power",
    "title": {
     "es": "Potencia de una lente",
-    "en": "Lens power"
+    "en": "Lens power",
+    "pt": "Potência de uma lente",
+    "fr": "Vergence d’une lentille",
+    "de": "Brechkraft einer Linse"
    },
    "latex": "P=\\frac{1}{f}",
    "expression": "1/f",
@@ -954,7 +1185,10 @@
      "symbol": "f",
      "label": {
       "es": "Distancia focal",
-      "en": "Focal length"
+      "en": "Focal length",
+      "pt": "Distância focal",
+      "fr": "Distance focale",
+      "de": "Brennweite"
      },
      "unit": "m",
      "default": "0.2"
@@ -966,7 +1200,10 @@
    "id": "lensmakers_equation",
    "title": {
     "es": "Ecuación del constructor de lentes",
-    "en": "Lensmaker’s equation"
+    "en": "Lensmaker’s equation",
+    "pt": "Equação do fabricante de lentes",
+    "fr": "Formule de l’opticien",
+    "de": "Linsenschleiferformel"
    },
    "latex": "f=\\frac{1}{\\left(n-1\\right)\\left(\\frac{1}{R_{1}}-\\frac{1}{R_{2}}\\right)}",
    "expression": "1/((n-1)*(1/R1-1/R2))",
@@ -980,7 +1217,10 @@
      "symbol": "n",
      "label": {
       "es": "Índice de refracción",
-      "en": "Refractive index"
+      "en": "Refractive index",
+      "pt": "Índice de refração",
+      "fr": "Indice de réfraction",
+      "de": "Brechungsindex"
      },
      "default": "1.5",
      "range": "[0,)"
@@ -990,7 +1230,10 @@
      "symbol": "R₁",
      "label": {
       "es": "Radio de la cara 1",
-      "en": "Radius of surface 1"
+      "en": "Radius of surface 1",
+      "pt": "Raio da superfície 1",
+      "fr": "Rayon de la surface 1",
+      "de": "Radius der Fläche 1"
      },
      "unit": "m",
      "default": "0.2"
@@ -1000,7 +1243,10 @@
      "symbol": "R₂",
      "label": {
       "es": "Radio de la cara 2",
-      "en": "Radius of surface 2"
+      "en": "Radius of surface 2",
+      "pt": "Raio da superfície 2",
+      "fr": "Rayon de la surface 2",
+      "de": "Radius der Fläche 2"
      },
      "unit": "m",
      "default": "-0.2"
@@ -1011,7 +1257,10 @@
    "id": "focal_length_of_a_mirror",
    "title": {
     "es": "Distancia focal de un espejo",
-    "en": "Focal length of a mirror"
+    "en": "Focal length of a mirror",
+    "pt": "Distância focal de um espelho",
+    "fr": "Distance focale d’un miroir",
+    "de": "Brennweite eines Spiegels"
    },
    "latex": "f=\\frac{R}{2}",
    "expression": "R/2",
@@ -1025,7 +1274,10 @@
      "symbol": "R",
      "label": {
       "es": "Radio de curvatura",
-      "en": "Radius of curvature"
+      "en": "Radius of curvature",
+      "pt": "Raio de curvatura",
+      "fr": "Rayon de courbure",
+      "de": "Krümmungsradius"
      },
      "unit": "m",
      "default": "0.4"
@@ -1037,7 +1289,10 @@
    "id": "telescope_magnification",
    "title": {
     "es": "Aumento de un telescopio",
-    "en": "Telescope magnification"
+    "en": "Telescope magnification",
+    "pt": "Ampliação de um telescópio",
+    "fr": "Grossissement d’un télescope",
+    "de": "Vergrößerung eines Teleskops"
    },
    "latex": "M=\\frac{f_{o}}{f_{e}}",
    "expression": "f1/f2",
@@ -1051,7 +1306,10 @@
      "symbol": "fₒ",
      "label": {
       "es": "Focal del objetivo",
-      "en": "Objective focal length"
+      "en": "Objective focal length",
+      "pt": "Distância focal da objetiva",
+      "fr": "Focale de l’objectif",
+      "de": "Brennweite des Objektivs"
      },
      "unit": "m",
      "default": "1"
@@ -1061,7 +1319,10 @@
      "symbol": "fₑ",
      "label": {
       "es": "Focal del ocular",
-      "en": "Eyepiece focal length"
+      "en": "Eyepiece focal length",
+      "pt": "Distância focal da ocular",
+      "fr": "Focale de l’oculaire",
+      "de": "Brennweite des Okulars"
      },
      "unit": "m",
      "default": "0.025"
@@ -1072,7 +1333,10 @@
    "id": "resolution_limit_rayleigh",
    "title": {
     "es": "Límite de resolución (Rayleigh)",
-    "en": "Resolution limit (Rayleigh)"
+    "en": "Resolution limit (Rayleigh)",
+    "pt": "Limite de resolução (Rayleigh)",
+    "fr": "Limite de résolution (Rayleigh)",
+    "de": "Auflösungsgrenze (Rayleigh)"
    },
    "latex": "\\theta=\\arcsin\\left(\\frac{1.22\\lambda }{D}\\right)",
    "expression": "(180/pi*(asin(1.22*l/D)))",
@@ -1086,7 +1350,10 @@
      "symbol": "λ",
      "label": {
       "es": "Longitud de onda",
-      "en": "Wavelength"
+      "en": "Wavelength",
+      "pt": "Comprimento de onda",
+      "fr": "Longueur d’onde",
+      "de": "Wellenlänge"
      },
      "unit": "m",
      "default": "5.5E-7",
@@ -1097,7 +1364,10 @@
      "symbol": "D",
      "label": {
       "es": "Diámetro de la abertura",
-      "en": "Aperture diameter"
+      "en": "Aperture diameter",
+      "pt": "Diâmetro da abertura",
+      "fr": "Diamètre de l’ouverture",
+      "de": "Durchmesser der Öffnung"
      },
      "unit": "m",
      "default": "0.1",
@@ -1116,7 +1386,10 @@
    "id": "fringe_spacing_young",
    "title": {
     "es": "Separación de franjas (Young)",
-    "en": "Fringe spacing (Young)"
+    "en": "Fringe spacing (Young)",
+    "pt": "Distância entre franjas (Young)",
+    "fr": "Interfrange (Young)",
+    "de": "Streifenabstand (Young)"
    },
    "latex": "\\Delta  y=\\frac{\\lambda L}{d}",
    "expression": "l*L/d",
@@ -1130,7 +1403,10 @@
      "symbol": "λ",
      "label": {
       "es": "Longitud de onda",
-      "en": "Wavelength"
+      "en": "Wavelength",
+      "pt": "Comprimento de onda",
+      "fr": "Longueur d’onde",
+      "de": "Wellenlänge"
      },
      "unit": "m",
      "default": "5.5E-7",
@@ -1141,7 +1417,10 @@
      "symbol": "L",
      "label": {
       "es": "Distancia a la pantalla",
-      "en": "Distance to the screen"
+      "en": "Distance to the screen",
+      "pt": "Distância ao ecrã",
+      "fr": "Distance à l’écran",
+      "de": "Abstand zum Schirm"
      },
      "unit": "m",
      "default": "2",
@@ -1152,7 +1431,10 @@
      "symbol": "d",
      "label": {
       "es": "Separación entre rendijas",
-      "en": "Slit separation"
+      "en": "Slit separation",
+      "pt": "Distância entre fendas",
+      "fr": "Écart entre les fentes",
+      "de": "Spaltabstand"
      },
      "unit": "m",
      "default": "0.0002",
@@ -1165,7 +1447,10 @@
    "id": "diffraction_grating_angle",
    "title": {
     "es": "Ángulo de una red de difracción",
-    "en": "Diffraction grating angle"
+    "en": "Diffraction grating angle",
+    "pt": "Ângulo de uma rede de difração",
+    "fr": "Angle d’un réseau de diffraction",
+    "de": "Winkel eines Beugungsgitters"
    },
    "latex": "\\theta=\\arcsin\\left(\\frac{m\\lambda }{d}\\right)",
    "expression": "(180/pi*(asin(m*l/d)))",
@@ -1179,7 +1464,10 @@
      "symbol": "m",
      "label": {
       "es": "Orden de la franja",
-      "en": "Fringe order"
+      "en": "Fringe order",
+      "pt": "Ordem da franja",
+      "fr": "Ordre de la frange",
+      "de": "Ordnung des Streifens"
      },
      "default": "1",
      "range": "[0,)",
@@ -1190,7 +1478,10 @@
      "symbol": "λ",
      "label": {
       "es": "Longitud de onda",
-      "en": "Wavelength"
+      "en": "Wavelength",
+      "pt": "Comprimento de onda",
+      "fr": "Longueur d’onde",
+      "de": "Wellenlänge"
      },
      "unit": "m",
      "default": "5.5E-7",
@@ -1201,7 +1492,10 @@
      "symbol": "d",
      "label": {
       "es": "Separación entre rendijas",
-      "en": "Slit separation"
+      "en": "Slit separation",
+      "pt": "Distância entre fendas",
+      "fr": "Écart entre les fentes",
+      "de": "Spaltabstand"
      },
      "unit": "m",
      "default": "0.000002",
@@ -1219,7 +1513,10 @@
    "id": "maluss_law",
    "title": {
     "es": "Ley de Malus",
-    "en": "Malus’s law"
+    "en": "Malus’s law",
+    "pt": "Lei de Malus",
+    "fr": "Loi de Malus",
+    "de": "Gesetz von Malus"
    },
    "latex": "I=I_{0}\\,\\cos^{2}\\left(\\theta \\right)",
    "expression": "I0*cos(B*pi/180)^2",
@@ -1233,7 +1530,10 @@
      "symbol": "I₀",
      "label": {
       "es": "Intensidad inicial",
-      "en": "Initial intensity"
+      "en": "Initial intensity",
+      "pt": "Intensidade inicial",
+      "fr": "Intensité initiale",
+      "de": "Anfangsintensität"
      },
      "unit": "W/m²",
      "default": "10",
@@ -1244,7 +1544,10 @@
      "symbol": "θ",
      "label": {
       "es": "Ángulo entre polarizadores",
-      "en": "Angle between polarizers"
+      "en": "Angle between polarizers",
+      "pt": "Ângulo entre polarizadores",
+      "fr": "Angle entre les polariseurs",
+      "de": "Winkel zwischen den Polarisatoren"
      },
      "unit": "°",
      "default": "30"
@@ -1256,7 +1559,10 @@
    "id": "hyperfocal_distance",
    "title": {
     "es": "Distancia hiperfocal",
-    "en": "Hyperfocal distance"
+    "en": "Hyperfocal distance",
+    "pt": "Distância hiperfocal",
+    "fr": "Distance hyperfocale",
+    "de": "Hyperfokale Distanz"
    },
    "latex": "H=\\frac{{f}^{2}}{Nk}+f",
    "expression": "f^2/(N*k)+f",
@@ -1270,7 +1576,10 @@
      "symbol": "f",
      "label": {
       "es": "Distancia focal",
-      "en": "Focal length"
+      "en": "Focal length",
+      "pt": "Distância focal",
+      "fr": "Distance focale",
+      "de": "Brennweite"
      },
      "unit": "mm",
      "default": "50",
@@ -1281,7 +1590,10 @@
      "symbol": "N",
      "label": {
       "es": "Número f",
-      "en": "f-number"
+      "en": "f-number",
+      "pt": "Número f",
+      "fr": "Nombre d’ouverture",
+      "de": "Blendenzahl"
      },
      "default": "8",
      "range": "(0,)"
@@ -1291,7 +1603,10 @@
      "symbol": "k",
      "label": {
       "es": "Círculo de confusión",
-      "en": "Circle of confusion"
+      "en": "Circle of confusion",
+      "pt": "Círculo de confusão",
+      "fr": "Cercle de confusion",
+      "de": "Zerstreuungskreis"
      },
      "unit": "mm",
      "default": "0.03",
@@ -1304,7 +1619,10 @@
    "id": "lens_angle_of_view",
    "title": {
     "es": "Ángulo de visión de un objetivo",
-    "en": "Lens angle of view"
+    "en": "Lens angle of view",
+    "pt": "Ângulo de visão de uma lente",
+    "fr": "Angle de champ d’un objectif",
+    "de": "Bildwinkel eines Objektivs"
    },
    "latex": "\\alpha=2\\,\\arctan\\left(\\frac{w}{2f}\\right)",
    "expression": "2*(180/pi*(atan(w/(2*f))))",
@@ -1318,7 +1636,10 @@
      "symbol": "w",
      "label": {
       "es": "Ancho del sensor",
-      "en": "Sensor width"
+      "en": "Sensor width",
+      "pt": "Largura do sensor",
+      "fr": "Largeur du capteur",
+      "de": "Sensorbreite"
      },
      "unit": "mm",
      "default": "36",
@@ -1329,7 +1650,10 @@
      "symbol": "f",
      "label": {
       "es": "Distancia focal",
-      "en": "Focal length"
+      "en": "Focal length",
+      "pt": "Distância focal",
+      "fr": "Distance focale",
+      "de": "Brennweite"
      },
      "unit": "mm",
      "default": "50",

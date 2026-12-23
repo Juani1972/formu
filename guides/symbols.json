@@ -1,109 +1,148 @@
 {
-  "schema": 1,
-  "symbols": [
-    {
-      "symbol": "∫",
-      "latex": "\\int",
-      "help": {
-        "es": "Integral: suma continua; con límites, el área entre la curva y el eje.",
-        "en": "Integral: continuous sum; with limits, the area between the curve and the axis."
-      }
-    },
-    {
-      "symbol": "d/dx",
-      "latex": "\\frac{d}{dx}",
-      "help": {
-        "es": "Derivada: la pendiente de la curva en cada punto.",
-        "en": "Derivative: the slope of the curve at each point."
-      }
-    },
-    {
-      "symbol": "√",
-      "latex": "\\sqrt{x}",
-      "help": {
-        "es": "Raíz cuadrada. Con números negativos no da un número real.",
-        "en": "Square root. Negative numbers have no real square root."
-      }
-    },
-    {
-      "symbol": "^",
-      "latex": "x^{n}",
-      "help": {
-        "es": "Potencia: 2^3 es 8. Los exponentes negativos van entre paréntesis.",
-        "en": "Power: 2^3 is 8. Put negative exponents in parentheses."
-      }
-    },
-    {
-      "symbol": "π",
-      "latex": "\\pi",
-      "help": {
-        "es": "Número pi: 3,14159…",
-        "en": "The number pi: 3.14159…"
-      }
-    },
-    {
-      "symbol": "e",
-      "latex": "e",
-      "help": {
-        "es": "Número e, base de los logaritmos naturales: 2,71828…",
-        "en": "The number e, base of natural logarithms: 2.71828…"
-      }
-    },
-    {
-      "symbol": "∞",
-      "latex": "\\infty",
-      "help": {
-        "es": "Infinito: solo se usa en los límites de integración.",
-        "en": "Infinity: only for integration limits."
-      }
-    },
-    {
-      "symbol": "ln",
-      "latex": "\\ln x",
-      "help": {
-        "es": "Logaritmo natural (base e). Solo admite números positivos.",
-        "en": "Natural logarithm (base e). Positive numbers only."
-      }
-    },
-    {
-      "symbol": "log",
-      "latex": "\\log_{10}x",
-      "help": {
-        "es": "Logaritmo decimal (base 10).",
-        "en": "Decimal logarithm (base 10)."
-      }
-    },
-    {
-      "symbol": "sin",
-      "latex": "\\sin x",
-      "help": {
-        "es": "Seno. En la calculadora puedes usar grados o radianes; en integrales y gráficas, siempre radianes.",
-        "en": "Sine. The calculator accepts degrees or radians; integrals and graphs always use radians."
-      }
-    },
-    {
-      "symbol": "asin",
-      "latex": "\\arcsin x",
-      "help": {
-        "es": "Arcoseno: el ángulo cuyo seno es x (entre −1 y 1).",
-        "en": "Arcsine: the angle whose sine is x (between −1 and 1)."
-      }
-    },
-    {
-      "symbol": "abs",
-      "latex": "\\left|x\\right|",
-      "help": {
-        "es": "Valor absoluto: el número sin su signo.",
-        "en": "Absolute value: the number without its sign."
-      }
-    },
-    {
-      "symbol": "!",
-      "latex": "n!",
-      "help": {
-        "es": "Factorial: 5! = 5·4·3·2·1. Solo enteros positivos.",
-        "en": "Factorial: 5! = 5·4·3·2·1. Positive integers only."
-      }
-    }
-  ]
+ "schema": 1,
+ "symbols": [
+  {
+   "symbol": "∫",
+   "latex": "\\int",
+   "help": {
+    "es": "Integral: suma continua; con límites, el área entre la curva y el eje.",
+    "en": "Integral: continuous sum; with limits, the area between the curve and the axis.",
+    "pt": "Integral: soma contínua; com limites, a área entre a curva e o eixo.",
+    "fr": "Intégrale : somme continue ; avec des bornes, l’aire entre la courbe et l’axe.",
+    "de": "Integral: stetige Summe; mit Grenzen die Fläche zwischen Kurve und Achse."
+   }
+  },
+  {
+   "symbol": "d/dx",
+   "latex": "\\frac{d}{dx}",
+   "help": {
+    "es": "Derivada: la pendiente de la curva en cada punto.",
+    "en": "Derivative: the slope of the curve at each point.",
+    "pt": "Derivada: o declive da curva em cada ponto.",
+    "fr": "Dérivée : la pente de la courbe en chaque point.",
+    "de": "Ableitung: die Steigung der Kurve in jedem Punkt."
+   }
+  },
+  {
+   "symbol": "√",
+   "latex": "\\sqrt{x}",
+   "help": {
+    "es": "Raíz cuadrada. Con números negativos no da un número real.",
+    "en": "Square root. Negative numbers have no real square root.",
+    "pt": "Raiz quadrada. Os números negativos não têm raiz quadrada real.",
+    "fr": "Racine carrée. Les nombres négatifs n’ont pas de racine carrée réelle.",
+    "de": "Quadratwurzel. Negative Zahlen haben keine reelle Quadratwurzel."
+   }
+  },
+  {
+   "symbol": "^",
+   "latex": "x^{n}",
+   "help": {
+    "es": "Potencia: 2^3 es 8. Los exponentes negativos van entre paréntesis.",
+    "en": "Power: 2^3 is 8. Put negative exponents in parentheses.",
+    "pt": "Potência: 2^3 é 8. Põe os expoentes negativos entre parênteses.",
+    "fr": "Puissance : 2^3 vaut 8. Mettez les exposants négatifs entre parenthèses.",
+    "de": "Potenz: 2^3 ist 8. Setz negative Exponenten in Klammern."
+   }
+  },
+  {
+   "symbol": "π",
+   "latex": "\\pi",
+   "help": {
+    "es": "Número pi: 3,14159…",
+    "en": "The number pi: 3.14159…",
+    "pt": "O número pi: 3,14159…",
+    "fr": "Le nombre pi : 3,14159…",
+    "de": "Die Zahl Pi: 3,14159…"
+   }
+  },
+  {
+   "symbol": "e",
+   "latex": "e",
+   "help": {
+    "es": "Número e, base de los logaritmos naturales: 2,71828…",
+    "en": "The number e, base of natural logarithms: 2.71828…",
+    "pt": "O número e, base dos logaritmos naturais: 2,71828…",
+    "fr": "Le nombre e, base des logarithmes naturels : 2,71828…",
+    "de": "Die Zahl e, Basis des natürlichen Logarithmus: 2,71828…"
+   }
+  },
+  {
+   "symbol": "∞",
+   "latex": "\\infty",
+   "help": {
+    "es": "Infinito: solo se usa en los límites de integración.",
+    "en": "Infinity: only for integration limits.",
+    "pt": "Infinito: só para os limites de integração.",
+    "fr": "Infini : seulement pour les bornes d’intégration.",
+    "de": "Unendlich: nur für Integrationsgrenzen."
+   }
+  },
+  {
+   "symbol": "ln",
+   "latex": "\\ln x",
+   "help": {
+    "es": "Logaritmo natural (base e). Solo admite números positivos.",
+    "en": "Natural logarithm (base e). Positive numbers only.",
+    "pt": "Logaritmo natural (base e). Só números positivos.",
+    "fr": "Logarithme naturel (base e). Nombres positifs seulement.",
+    "de": "Natürlicher Logarithmus (Basis e). Nur positive Zahlen."
+   }
+  },
+  {
+   "symbol": "log",
+   "latex": "\\log_{10}x",
+   "help": {
+    "es": "Logaritmo decimal (base 10).",
+    "en": "Decimal logarithm (base 10).",
+    "pt": "Logaritmo decimal (base 10).",
+    "fr": "Logarithme décimal (base 10).",
+    "de": "Dekadischer Logarithmus (Basis 10)."
+   }
+  },
+  {
+   "symbol": "sin",
+   "latex": "\\sin x",
+   "help": {
+    "es": "Seno. En la calculadora puedes usar grados o radianes; en integrales y gráficas, siempre radianes.",
+    "en": "Sine. The calculator accepts degrees or radians; integrals and graphs always use radians.",
+    "pt": "Seno. A calculadora aceita graus ou radianos; os integrais e os gráficos usam sempre radianos.",
+    "fr": "Sinus. La calculatrice accepte degrés ou radians ; les intégrales et les graphiques sont toujours en radians.",
+    "de": "Sinus. Der Rechner nimmt Grad oder Bogenmaß; Integrale und Graphen verwenden immer das Bogenmaß."
+   }
+  },
+  {
+   "symbol": "asin",
+   "latex": "\\arcsin x",
+   "help": {
+    "es": "Arcoseno: el ángulo cuyo seno es x (entre −1 y 1).",
+    "en": "Arcsine: the angle whose sine is x (between −1 and 1).",
+    "pt": "Arco seno: o ângulo cujo seno é x (entre −1 e 1).",
+    "fr": "Arc sinus : l’angle dont le sinus est x (entre −1 et 1).",
+    "de": "Arkussinus: der Winkel, dessen Sinus x ist (zwischen −1 und 1)."
+   }
+  },
+  {
+   "symbol": "abs",
+   "latex": "\\left|x\\right|",
+   "help": {
+    "es": "Valor absoluto: el número sin su signo.",
+    "en": "Absolute value: the number without its sign.",
+    "pt": "Valor absoluto: o número sem o sinal.",
+    "fr": "Valeur absolue : le nombre sans son signe.",
+    "de": "Betrag: die Zahl ohne ihr Vorzeichen."
+   }
+  },
+  {
+   "symbol": "!",
+   "latex": "n!",
+   "help": {
+    "es": "Factorial: 5! = 5·4·3·2·1. Solo enteros positivos.",
+    "en": "Factorial: 5! = 5·4·3·2·1. Positive integers only.",
+    "pt": "Fatorial: 5! = 5·4·3·2·1. Só inteiros positivos.",
+    "fr": "Factorielle : 5! = 5·4·3·2·1. Entiers positifs seulement.",
+    "de": "Fakultät: 5! = 5·4·3·2·1. Nur positive ganze Zahlen."
+   }
+  }
+ ]
 }

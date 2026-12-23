@@ -5,7 +5,10 @@
   "icon": "construction",
   "title": {
    "es": "Construcción e ingeniería",
-   "en": "Construction and engineering"
+   "en": "Construction and engineering",
+   "pt": "Construção e engenharia",
+   "fr": "Construction et ingénierie",
+   "de": "Bau und Technik"
   }
  },
  "formulas": [
@@ -13,7 +16,10 @@
    "id": "concrete_volume_for_a_slab",
    "title": {
     "es": "Volumen de hormigón de una losa",
-    "en": "Concrete volume for a slab"
+    "en": "Concrete volume for a slab",
+    "pt": "Volume de betão para uma laje",
+    "fr": "Volume de béton d’une dalle",
+    "de": "Betonvolumen einer Platte"
    },
    "latex": "V=Lwh",
    "expression": "l*w*h",
@@ -27,7 +33,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -38,7 +47,10 @@
      "symbol": "w",
      "label": {
       "es": "Anchura",
-      "en": "Width"
+      "en": "Width",
+      "pt": "Largura",
+      "fr": "Largeur",
+      "de": "Breite"
      },
      "unit": "m",
      "default": "3",
@@ -49,7 +61,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura o espesor",
-      "en": "Height or thickness"
+      "en": "Height or thickness",
+      "pt": "Altura ou espessura",
+      "fr": "Hauteur ou épaisseur",
+      "de": "Höhe oder Dicke"
      },
      "unit": "m",
      "default": "0.15",
@@ -62,7 +77,10 @@
    "id": "wall_area_of_a_room",
    "title": {
     "es": "Superficie de las paredes de una habitación",
-    "en": "Wall area of a room"
+    "en": "Wall area of a room",
+    "pt": "Área das paredes de uma divisão",
+    "fr": "Surface des murs d’une pièce",
+    "de": "Wandfläche eines Raums"
    },
    "latex": "S=2\\left(L+w\\right)h",
    "expression": "2*(l+w)*h",
@@ -76,7 +94,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -87,7 +108,10 @@
      "symbol": "w",
      "label": {
       "es": "Anchura",
-      "en": "Width"
+      "en": "Width",
+      "pt": "Largura",
+      "fr": "Largeur",
+      "de": "Breite"
      },
      "unit": "m",
      "default": "3",
@@ -98,7 +122,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura de la pared",
-      "en": "Wall height"
+      "en": "Wall height",
+      "pt": "Altura da parede",
+      "fr": "Hauteur des murs",
+      "de": "Wandhöhe"
      },
      "unit": "m",
      "default": "2.5",
@@ -111,7 +138,10 @@
    "id": "liters_of_paint",
    "title": {
     "es": "Litros de pintura",
-    "en": "Liters of paint"
+    "en": "Liters of paint",
+    "pt": "Litros de tinta",
+    "fr": "Litres de peinture",
+    "de": "Liter Farbe"
    },
    "latex": "V=\\frac{Sn}{r}",
    "expression": "S*n/r",
@@ -125,7 +155,10 @@
      "symbol": "S",
      "label": {
       "es": "Superficie",
-      "en": "Area"
+      "en": "Area",
+      "pt": "Superfície",
+      "fr": "Surface",
+      "de": "Fläche"
      },
      "unit": "m²",
      "default": "20",
@@ -136,7 +169,10 @@
      "symbol": "n",
      "label": {
       "es": "Número de manos",
-      "en": "Number of coats"
+      "en": "Number of coats",
+      "pt": "Número de demãos",
+      "fr": "Nombre de couches",
+      "de": "Anzahl der Anstriche"
      },
      "default": "2",
      "range": "[0,)"
@@ -146,7 +182,10 @@
      "symbol": "r",
      "label": {
       "es": "Rendimiento de la pintura",
-      "en": "Paint coverage"
+      "en": "Paint coverage",
+      "pt": "Rendimento da tinta",
+      "fr": "Pouvoir couvrant de la peinture",
+      "de": "Ergiebigkeit der Farbe"
      },
      "unit": "m²/L",
      "default": "10",
@@ -159,7 +198,10 @@
    "id": "number_of_tiles",
    "title": {
     "es": "Número de baldosas",
-    "en": "Number of tiles"
+    "en": "Number of tiles",
+    "pt": "Número de ladrilhos",
+    "fr": "Nombre de carreaux",
+    "de": "Anzahl der Fliesen"
    },
    "latex": "N=\\frac{S\\left(1+\\frac{p}{100}\\right)}{ab}",
    "expression": "S*(1+p/100)/(a*b)",
@@ -173,7 +215,10 @@
      "symbol": "S",
      "label": {
       "es": "Superficie",
-      "en": "Area"
+      "en": "Area",
+      "pt": "Superfície",
+      "fr": "Surface",
+      "de": "Fläche"
      },
      "unit": "m²",
      "default": "20",
@@ -184,7 +229,10 @@
      "symbol": "p",
      "label": {
       "es": "Desperdicio",
-      "en": "Waste"
+      "en": "Waste",
+      "pt": "Desperdício",
+      "fr": "Pertes",
+      "de": "Verschnitt"
      },
      "unit": "%",
      "default": "10",
@@ -195,7 +243,10 @@
      "symbol": "a",
      "label": {
       "es": "Largo de la baldosa",
-      "en": "Tile length"
+      "en": "Tile length",
+      "pt": "Comprimento do ladrilho",
+      "fr": "Longueur du carreau",
+      "de": "Fliesenlänge"
      },
      "unit": "m",
      "default": "0.6",
@@ -206,7 +257,10 @@
      "symbol": "b",
      "label": {
       "es": "Ancho de la baldosa",
-      "en": "Tile width"
+      "en": "Tile width",
+      "pt": "Largura do ladrilho",
+      "fr": "Largeur du carreau",
+      "de": "Fliesenbreite"
      },
      "unit": "m",
      "default": "0.3",
@@ -219,7 +273,10 @@
    "id": "number_of_steps",
    "title": {
     "es": "Número de peldaños",
-    "en": "Number of steps"
+    "en": "Number of steps",
+    "pt": "Número de degraus",
+    "fr": "Nombre de marches",
+    "de": "Anzahl der Stufen"
    },
    "latex": "N=\\frac{H}{c}",
    "expression": "H/c",
@@ -233,7 +290,10 @@
      "symbol": "H",
      "label": {
       "es": "Altura total de la escalera",
-      "en": "Total stair height"
+      "en": "Total stair height",
+      "pt": "Altura total da escada",
+      "fr": "Hauteur totale de l’escalier",
+      "de": "Gesamthöhe der Treppe"
      },
      "unit": "m",
      "default": "2.8",
@@ -244,7 +304,10 @@
      "symbol": "c",
      "label": {
       "es": "Altura de cada peldaño",
-      "en": "Riser height"
+      "en": "Riser height",
+      "pt": "Altura de cada degrau",
+      "fr": "Hauteur de chaque marche",
+      "de": "Höhe jeder Stufe"
      },
      "unit": "m",
      "default": "0.175",
@@ -257,7 +320,10 @@
    "id": "stair_comfort_blondel",
    "title": {
     "es": "Comodidad de una escalera (Blondel)",
-    "en": "Stair comfort (Blondel)"
+    "en": "Stair comfort (Blondel)",
+    "pt": "Conforto da escada (Blondel)",
+    "fr": "Confort de l’escalier (Blondel)",
+    "de": "Bequemlichkeit der Treppe (Blondel)"
    },
    "latex": "B=2h+t",
    "expression": "2*h+t",
@@ -271,7 +337,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura del peldaño",
-      "en": "Riser height"
+      "en": "Riser height",
+      "pt": "Altura do degrau",
+      "fr": "Hauteur de marche",
+      "de": "Stufenhöhe"
      },
      "unit": "cm",
      "default": "17.5",
@@ -282,7 +351,10 @@
      "symbol": "t",
      "label": {
       "es": "Huella del peldaño",
-      "en": "Tread depth"
+      "en": "Tread depth",
+      "pt": "Profundidade do degrau",
+      "fr": "Giron",
+      "de": "Auftrittstiefe"
      },
      "unit": "cm",
      "default": "28",
@@ -292,14 +364,20 @@
    "keywords": "peldaño huella",
    "note": {
     "es": "Cómoda entre 63 y 65 cm.",
-    "en": "Comfortable between 63 and 65 cm."
+    "en": "Comfortable between 63 and 65 cm.",
+    "pt": "Confortável entre 63 e 65 cm.",
+    "fr": "Confortable entre 63 et 65 cm.",
+    "de": "Bequem zwischen 63 und 65 cm."
    }
   },
   {
    "id": "ramp_slope",
    "title": {
     "es": "Pendiente de una rampa",
-    "en": "Ramp slope"
+    "en": "Ramp slope",
+    "pt": "Inclinação de uma rampa",
+    "fr": "Pente d’une rampe",
+    "de": "Neigung einer Rampe"
    },
    "latex": "p=\\frac{100d}{q}",
    "expression": "100*d/q",
@@ -313,7 +391,10 @@
      "symbol": "d",
      "label": {
       "es": "Desnivel",
-      "en": "Rise"
+      "en": "Rise",
+      "pt": "Desnível",
+      "fr": "Dénivelé",
+      "de": "Höhenunterschied"
      },
      "unit": "m",
      "default": "0.5"
@@ -323,7 +404,10 @@
      "symbol": "q",
      "label": {
       "es": "Longitud horizontal",
-      "en": "Horizontal length"
+      "en": "Horizontal length",
+      "pt": "Comprimento horizontal",
+      "fr": "Longueur horizontale",
+      "de": "Horizontale Länge"
      },
      "unit": "m",
      "default": "6",
@@ -336,7 +420,10 @@
    "id": "weight_of_a_round_bar",
    "title": {
     "es": "Peso de una barra redonda",
-    "en": "Weight of a round bar"
+    "en": "Weight of a round bar",
+    "pt": "Peso de um varão redondo",
+    "fr": "Poids d’une barre ronde",
+    "de": "Gewicht eines Rundstabs"
    },
    "latex": "m=\\frac{\\pi {D}^{2}L\\rho }{4}",
    "expression": "pi*D^2*l*m/4",
@@ -350,7 +437,10 @@
      "symbol": "D",
      "label": {
       "es": "Diámetro",
-      "en": "Diameter"
+      "en": "Diameter",
+      "pt": "Diâmetro",
+      "fr": "Diamètre",
+      "de": "Durchmesser"
      },
      "unit": "m",
      "default": "0.012",
@@ -361,7 +451,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -372,7 +465,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del material",
-      "en": "Material density"
+      "en": "Material density",
+      "pt": "Densidade do material",
+      "fr": "Masse volumique du matériau",
+      "de": "Dichte des Materials"
      },
      "unit": "kg/m³",
      "default": "7850",
@@ -385,7 +481,10 @@
    "id": "weight_of_a_sheet",
    "title": {
     "es": "Peso de una chapa",
-    "en": "Weight of a sheet"
+    "en": "Weight of a sheet",
+    "pt": "Peso de uma chapa",
+    "fr": "Poids d’une tôle",
+    "de": "Gewicht eines Blechs"
    },
    "latex": "m=Lwh\\rho ",
    "expression": "l*w*h*m",
@@ -399,7 +498,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "2",
@@ -410,7 +512,10 @@
      "symbol": "w",
      "label": {
       "es": "Anchura",
-      "en": "Width"
+      "en": "Width",
+      "pt": "Largura",
+      "fr": "Largeur",
+      "de": "Breite"
      },
      "unit": "m",
      "default": "1",
@@ -421,7 +526,10 @@
      "symbol": "h",
      "label": {
       "es": "Altura o espesor",
-      "en": "Height or thickness"
+      "en": "Height or thickness",
+      "pt": "Altura ou espessura",
+      "fr": "Hauteur ou épaisseur",
+      "de": "Höhe oder Dicke"
      },
      "unit": "m",
      "default": "0.003",
@@ -432,7 +540,10 @@
      "symbol": "ρ",
      "label": {
       "es": "Densidad del material",
-      "en": "Material density"
+      "en": "Material density",
+      "pt": "Densidade do material",
+      "fr": "Masse volumique du matériau",
+      "de": "Dichte des Materials"
      },
      "unit": "kg/m³",
      "default": "7850",
@@ -445,7 +556,10 @@
    "id": "mechanical_stress",
    "title": {
     "es": "Tensión mecánica",
-    "en": "Mechanical stress"
+    "en": "Mechanical stress",
+    "pt": "Tensão mecânica",
+    "fr": "Contrainte mécanique",
+    "de": "Mechanische Spannung"
    },
    "latex": "\\sigma=\\frac{F}{A}",
    "expression": "F/A",
@@ -459,7 +573,10 @@
      "symbol": "F",
      "label": {
       "es": "Fuerza",
-      "en": "Force"
+      "en": "Force",
+      "pt": "Força",
+      "fr": "Force",
+      "de": "Kraft"
      },
      "unit": "N",
      "default": "10000"
@@ -469,7 +586,10 @@
      "symbol": "A",
      "label": {
       "es": "Sección",
-      "en": "Cross-section"
+      "en": "Cross-section",
+      "pt": "Secção",
+      "fr": "Section",
+      "de": "Querschnitt"
      },
      "unit": "m²",
      "default": "0.0001",
@@ -482,7 +602,10 @@
    "id": "strain",
    "title": {
     "es": "Deformación unitaria",
-    "en": "Strain"
+    "en": "Strain",
+    "pt": "Deformação unitária",
+    "fr": "Déformation relative",
+    "de": "Dehnung"
    },
    "latex": "\\varepsilon=\\frac{\\Delta  L}{L_{0}}",
    "expression": "j1/L0",
@@ -496,7 +619,10 @@
      "symbol": "ΔL",
      "label": {
       "es": "Alargamiento",
-      "en": "Elongation"
+      "en": "Elongation",
+      "pt": "Alongamento",
+      "fr": "Allongement",
+      "de": "Längenänderung"
      },
      "unit": "m",
      "default": "0.001"
@@ -506,7 +632,10 @@
      "symbol": "L₀",
      "label": {
       "es": "Longitud inicial",
-      "en": "Original length"
+      "en": "Original length",
+      "pt": "Comprimento original",
+      "fr": "Longueur initiale",
+      "de": "Ursprüngliche Länge"
      },
      "unit": "m",
      "default": "2",
@@ -518,7 +647,10 @@
    "id": "elongation_of_a_bar",
    "title": {
     "es": "Alargamiento de una barra",
-    "en": "Elongation of a bar"
+    "en": "Elongation of a bar",
+    "pt": "Alongamento de uma barra",
+    "fr": "Allongement d’une barre",
+    "de": "Längenänderung eines Stabs"
    },
    "latex": "\\Delta  L=\\frac{FL}{AE}",
    "expression": "F*l/(A*E)",
@@ -532,7 +664,10 @@
      "symbol": "F",
      "label": {
       "es": "Fuerza",
-      "en": "Force"
+      "en": "Force",
+      "pt": "Força",
+      "fr": "Force",
+      "de": "Kraft"
      },
      "unit": "N",
      "default": "10000"
@@ -542,7 +677,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -553,7 +691,10 @@
      "symbol": "A",
      "label": {
       "es": "Sección",
-      "en": "Cross-section"
+      "en": "Cross-section",
+      "pt": "Secção",
+      "fr": "Section",
+      "de": "Querschnitt"
      },
      "unit": "m²",
      "default": "0.0001",
@@ -564,7 +705,10 @@
      "symbol": "E",
      "label": {
       "es": "Módulo de Young",
-      "en": "Young’s modulus"
+      "en": "Young’s modulus",
+      "pt": "Módulo de Young",
+      "fr": "Module de Young",
+      "de": "Elastizitätsmodul"
      },
      "unit": "Pa",
      "default": "2.1E11",
@@ -577,7 +721,10 @@
    "id": "safety_factor",
    "title": {
     "es": "Coeficiente de seguridad",
-    "en": "Safety factor"
+    "en": "Safety factor",
+    "pt": "Fator de segurança",
+    "fr": "Coefficient de sécurité",
+    "de": "Sicherheitsfaktor"
    },
    "latex": "n=\\frac{R}{\\sigma }",
    "expression": "R/s",
@@ -591,7 +738,10 @@
      "symbol": "R",
      "label": {
       "es": "Resistencia del material",
-      "en": "Material strength"
+      "en": "Material strength",
+      "pt": "Resistência do material",
+      "fr": "Résistance du matériau",
+      "de": "Festigkeit des Materials"
      },
      "unit": "Pa",
      "default": "2.5E8",
@@ -602,7 +752,10 @@
      "symbol": "σ",
      "label": {
       "es": "Tensión de trabajo",
-      "en": "Working stress"
+      "en": "Working stress",
+      "pt": "Tensão de trabalho",
+      "fr": "Contrainte de service",
+      "de": "Betriebsspannung"
      },
      "unit": "Pa",
      "default": "1E8",
@@ -614,7 +767,10 @@
    "id": "second_moment_of_area_of_a_rectangle",
    "title": {
     "es": "Momento de inercia de una sección rectangular",
-    "en": "Second moment of area of a rectangle"
+    "en": "Second moment of area of a rectangle",
+    "pt": "Momento de inércia de um retângulo",
+    "fr": "Moment quadratique d’un rectangle",
+    "de": "Flächenträgheitsmoment eines Rechtecks"
    },
    "latex": "I=\\frac{b{h}^{3}}{12}",
    "expression": "b*k^3/12",
@@ -628,7 +784,10 @@
      "symbol": "b",
      "label": {
       "es": "Ancho de la sección",
-      "en": "Section width"
+      "en": "Section width",
+      "pt": "Largura da secção",
+      "fr": "Largeur de la section",
+      "de": "Breite des Querschnitts"
      },
      "unit": "m",
      "default": "0.1",
@@ -639,7 +798,10 @@
      "symbol": "h",
      "label": {
       "es": "Canto de la sección",
-      "en": "Section depth"
+      "en": "Section depth",
+      "pt": "Altura da secção",
+      "fr": "Hauteur de la section",
+      "de": "Höhe des Querschnitts"
      },
      "unit": "m",
      "default": "0.2",
@@ -652,7 +814,10 @@
    "id": "section_modulus_of_a_rectangle",
    "title": {
     "es": "Módulo resistente de una sección rectangular",
-    "en": "Section modulus of a rectangle"
+    "en": "Section modulus of a rectangle",
+    "pt": "Módulo resistente de um retângulo",
+    "fr": "Module de flexion d’un rectangle",
+    "de": "Widerstandsmoment eines Rechtecks"
    },
    "latex": "W=\\frac{b{h}^{2}}{6}",
    "expression": "b*k^2/6",
@@ -666,7 +831,10 @@
      "symbol": "b",
      "label": {
       "es": "Ancho de la sección",
-      "en": "Section width"
+      "en": "Section width",
+      "pt": "Largura da secção",
+      "fr": "Largeur de la section",
+      "de": "Breite des Querschnitts"
      },
      "unit": "m",
      "default": "0.1",
@@ -677,7 +845,10 @@
      "symbol": "h",
      "label": {
       "es": "Canto de la sección",
-      "en": "Section depth"
+      "en": "Section depth",
+      "pt": "Altura da secção",
+      "fr": "Hauteur de la section",
+      "de": "Höhe des Querschnitts"
      },
      "unit": "m",
      "default": "0.2",
@@ -690,7 +861,10 @@
    "id": "maximum_moment_in_a_simply_supported_beam",
    "title": {
     "es": "Momento máximo en una viga apoyada",
-    "en": "Maximum moment in a simply supported beam"
+    "en": "Maximum moment in a simply supported beam",
+    "pt": "Momento máximo numa viga simplesmente apoiada",
+    "fr": "Moment maximal d’une poutre sur deux appuis",
+    "de": "Maximales Moment eines Einfeldträgers"
    },
    "latex": "M=\\frac{q{L}^{2}}{8}",
    "expression": "Q*l^2/8",
@@ -704,7 +878,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga repartida",
-      "en": "Distributed load"
+      "en": "Distributed load",
+      "pt": "Carga distribuída",
+      "fr": "Charge répartie",
+      "de": "Streckenlast"
      },
      "unit": "N/m",
      "default": "5000"
@@ -714,7 +891,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -727,7 +907,10 @@
    "id": "deflection_of_a_simply_supported_beam",
    "title": {
     "es": "Flecha de una viga apoyada",
-    "en": "Deflection of a simply supported beam"
+    "en": "Deflection of a simply supported beam",
+    "pt": "Flecha de uma viga simplesmente apoiada",
+    "fr": "Flèche d’une poutre sur deux appuis",
+    "de": "Durchbiegung eines Einfeldträgers"
    },
    "latex": "f=\\frac{5q{L}^{4}}{384EI}",
    "expression": "5*Q*l^4/(384*E*I)",
@@ -741,7 +924,10 @@
      "symbol": "q",
      "label": {
       "es": "Carga repartida",
-      "en": "Distributed load"
+      "en": "Distributed load",
+      "pt": "Carga distribuída",
+      "fr": "Charge répartie",
+      "de": "Streckenlast"
      },
      "unit": "N/m",
      "default": "5000"
@@ -751,7 +937,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -762,7 +951,10 @@
      "symbol": "E",
      "label": {
       "es": "Módulo de Young",
-      "en": "Young’s modulus"
+      "en": "Young’s modulus",
+      "pt": "Módulo de Young",
+      "fr": "Module de Young",
+      "de": "Elastizitätsmodul"
      },
      "unit": "Pa",
      "default": "2.1E11",
@@ -773,7 +965,10 @@
      "symbol": "I",
      "label": {
       "es": "Momento de inercia de la sección",
-      "en": "Second moment of area"
+      "en": "Second moment of area",
+      "pt": "Momento de inércia da secção",
+      "fr": "Moment quadratique",
+      "de": "Flächenträgheitsmoment"
      },
      "unit": "m⁴",
      "default": "0.00001",
@@ -786,7 +981,10 @@
    "id": "bending_stress",
    "title": {
     "es": "Tensión por flexión",
-    "en": "Bending stress"
+    "en": "Bending stress",
+    "pt": "Tensão de flexão",
+    "fr": "Contrainte de flexion",
+    "de": "Biegespannung"
    },
    "latex": "\\sigma=\\frac{6M}{b{h}^{2}}",
    "expression": "6*M/(b*k^2)",
@@ -800,7 +998,10 @@
      "symbol": "M",
      "label": {
       "es": "Momento flector",
-      "en": "Bending moment"
+      "en": "Bending moment",
+      "pt": "Momento fletor",
+      "fr": "Moment fléchissant",
+      "de": "Biegemoment"
      },
      "unit": "N·m",
      "default": "10000"
@@ -810,7 +1011,10 @@
      "symbol": "b",
      "label": {
       "es": "Ancho de la sección",
-      "en": "Section width"
+      "en": "Section width",
+      "pt": "Largura da secção",
+      "fr": "Largeur de la section",
+      "de": "Breite des Querschnitts"
      },
      "unit": "m",
      "default": "0.1",
@@ -821,7 +1025,10 @@
      "symbol": "h",
      "label": {
       "es": "Canto de la sección",
-      "en": "Section depth"
+      "en": "Section depth",
+      "pt": "Altura da secção",
+      "fr": "Hauteur de la section",
+      "de": "Höhe des Querschnitts"
      },
      "unit": "m",
      "default": "0.2",
@@ -834,7 +1041,10 @@
    "id": "critical_buckling_load_euler",
    "title": {
     "es": "Carga crítica de pandeo (Euler)",
-    "en": "Critical buckling load (Euler)"
+    "en": "Critical buckling load (Euler)",
+    "pt": "Carga crítica de encurvadura (Euler)",
+    "fr": "Charge critique de flambement (Euler)",
+    "de": "Kritische Knicklast (Euler)"
    },
    "latex": "P=\\frac{{\\pi }^{2}EI}{\\left(KL\\right)^{2}}",
    "expression": "pi^2*E*I/(K*l)^2",
@@ -848,7 +1058,10 @@
      "symbol": "E",
      "label": {
       "es": "Módulo de Young",
-      "en": "Young’s modulus"
+      "en": "Young’s modulus",
+      "pt": "Módulo de Young",
+      "fr": "Module de Young",
+      "de": "Elastizitätsmodul"
      },
      "unit": "Pa",
      "default": "2.1E11",
@@ -859,7 +1072,10 @@
      "symbol": "I",
      "label": {
       "es": "Momento de inercia de la sección",
-      "en": "Second moment of area"
+      "en": "Second moment of area",
+      "pt": "Momento de inércia da secção",
+      "fr": "Moment quadratique",
+      "de": "Flächenträgheitsmoment"
      },
      "unit": "m⁴",
      "default": "0.00001",
@@ -870,7 +1086,10 @@
      "symbol": "K",
      "label": {
       "es": "Factor de longitud efectiva",
-      "en": "Effective length factor"
+      "en": "Effective length factor",
+      "pt": "Fator de comprimento efetivo",
+      "fr": "Coefficient de longueur de flambement",
+      "de": "Knicklängenbeiwert"
      },
      "default": "1",
      "range": "(0,)"
@@ -880,7 +1099,10 @@
      "symbol": "L",
      "label": {
       "es": "Longitud",
-      "en": "Length"
+      "en": "Length",
+      "pt": "Comprimento",
+      "fr": "Longueur",
+      "de": "Länge"
      },
      "unit": "m",
      "default": "5",
@@ -893,7 +1115,10 @@
    "id": "gear_speed",
    "title": {
     "es": "Velocidad de un engranaje",
-    "en": "Gear speed"
+    "en": "Gear speed",
+    "pt": "Velocidade de uma engrenagem",
+    "fr": "Vitesse d’un engrenage",
+    "de": "Drehzahl eines Getriebes"
    },
    "latex": "n_{2}=\\frac{n_{1}z_{1}}{z_{2}}",
    "expression": "n1*z1/z2",
@@ -907,7 +1132,10 @@
      "symbol": "n₁",
      "label": {
       "es": "Velocidad del piñón",
-      "en": "Driver speed"
+      "en": "Driver speed",
+      "pt": "Velocidade da roda motora",
+      "fr": "Vitesse de la roue menante",
+      "de": "Drehzahl des Antriebsrads"
      },
      "unit": "rpm",
      "default": "1500",
@@ -918,7 +1146,10 @@
      "symbol": "z₁",
      "label": {
       "es": "Dientes del piñón",
-      "en": "Driver teeth"
+      "en": "Driver teeth",
+      "pt": "Dentes da roda motora",
+      "fr": "Dents de la roue menante",
+      "de": "Zähne des Antriebsrads"
      },
      "default": "20",
      "range": "[1,)",
@@ -929,7 +1160,10 @@
      "symbol": "z₂",
      "label": {
       "es": "Dientes de la rueda",
-      "en": "Driven teeth"
+      "en": "Driven teeth",
+      "pt": "Dentes da roda movida",
+      "fr": "Dents de la roue menée",
+      "de": "Zähne des Abtriebsrads"
      },
      "default": "60",
      "range": "[1,)",
@@ -942,7 +1176,10 @@
    "id": "torque_from_power",
    "title": {
     "es": "Par motor a partir de la potencia",
-    "en": "Torque from power"
+    "en": "Torque from power",
+    "pt": "Binário a partir da potência",
+    "fr": "Couple à partir de la puissance",
+    "de": "Drehmoment aus der Leistung"
    },
    "latex": "M=\\frac{60P}{2\\pi N}",
    "expression": "60*P/(2*pi*N)",
@@ -956,7 +1193,10 @@
      "symbol": "P",
      "label": {
       "es": "Potencia",
-      "en": "Power"
+      "en": "Power",
+      "pt": "Potência",
+      "fr": "Puissance",
+      "de": "Leistung"
      },
      "unit": "W",
      "default": "5000",
@@ -967,7 +1207,10 @@
      "symbol": "N",
      "label": {
       "es": "Velocidad de giro",
-      "en": "Rotation speed"
+      "en": "Rotation speed",
+      "pt": "Velocidade de rotação",
+      "fr": "Vitesse de rotation",
+      "de": "Drehzahl"
      },
      "unit": "rpm",
      "default": "1500",
@@ -980,7 +1223,10 @@
    "id": "spindle_speed",
    "title": {
     "es": "Velocidad de giro para mecanizar",
-    "en": "Spindle speed"
+    "en": "Spindle speed",
+    "pt": "Velocidade do fuso",
+    "fr": "Vitesse de broche",
+    "de": "Spindeldrehzahl"
    },
    "latex": "N=\\frac{1000v}{\\pi D}",
    "expression": "1000*v/(pi*D)",
@@ -994,7 +1240,10 @@
      "symbol": "v",
      "label": {
       "es": "Velocidad de corte",
-      "en": "Cutting speed"
+      "en": "Cutting speed",
+      "pt": "Velocidade de corte",
+      "fr": "Vitesse de coupe",
+      "de": "Schnittgeschwindigkeit"
      },
      "unit": "m/min",
      "default": "30",
@@ -1005,7 +1254,10 @@
      "symbol": "D",
      "label": {
       "es": "Diámetro de la broca o pieza",
-      "en": "Drill or workpiece diameter"
+      "en": "Drill or workpiece diameter",
+      "pt": "Diâmetro da broca ou da peça",
+      "fr": "Diamètre du foret ou de la pièce",
+      "de": "Durchmesser des Bohrers oder Werkstücks"
      },
      "unit": "mm",
      "default": "10",
@@ -1018,7 +1270,10 @@
    "id": "heating_power_for_a_room",
    "title": {
     "es": "Potencia de calefacción de una habitación",
-    "en": "Heating power for a room"
+    "en": "Heating power for a room",
+    "pt": "Potência de aquecimento de uma divisão",
+    "fr": "Puissance de chauffage d’une pièce",
+    "de": "Heizleistung für einen Raum"
    },
    "latex": "P=Sj",
    "expression": "S*j",
@@ -1032,7 +1287,10 @@
      "symbol": "S",
      "label": {
       "es": "Superficie de la habitación",
-      "en": "Room area"
+      "en": "Room area",
+      "pt": "Área da divisão",
+      "fr": "Surface de la pièce",
+      "de": "Raumfläche"
      },
      "unit": "m²",
      "default": "20",
@@ -1043,7 +1301,10 @@
      "symbol": "j",
      "label": {
       "es": "Potencia por metro cuadrado",
-      "en": "Power per square meter"
+      "en": "Power per square meter",
+      "pt": "Potência por metro quadrado",
+      "fr": "Puissance par mètre carré",
+      "de": "Leistung pro Quadratmeter"
      },
      "unit": "W/m²",
      "default": "100",
