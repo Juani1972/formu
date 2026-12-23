@@ -9,7 +9,18 @@
     "en": "Integral: continuous sum; with limits, the area between the curve and the axis.",
     "pt": "Integral: soma contínua; com limites, a área entre a curva e o eixo.",
     "fr": "Intégrale : somme continue ; avec des bornes, l’aire entre la courbe et l’axe.",
-    "de": "Integral: stetige Summe; mit Grenzen die Fläche zwischen Kurve und Achse."
+    "de": "Integral: stetige Summe; mit Grenzen die Fläche zwischen Kurve und Achse.",
+    "it": "Integrale: somma continua; con gli estremi, l’area tra la curva e l’asse.",
+    "nl": "Integraal: continue som; met grenzen de oppervlakte tussen de kromme en de as.",
+    "sv": "Integral: kontinuerlig summa; med gränser arean mellan kurvan och axeln.",
+    "da": "Integral: kontinuert sum; med grænser arealet mellem kurven og aksen.",
+    "nb": "Integral: kontinuerlig sum; med grenser er det arealet mellom kurven og aksen.",
+    "ru": "Интеграл: непрерывная сумма; с пределами — площадь между кривой и осью.",
+    "uk": "Інтеграл: неперервна сума; з межами — площа між кривою та віссю.",
+    "bg": "Интеграл: непрекъсната сума; с граници е лицето между кривата и оста.",
+    "pl": "Całka: ciągła suma; z granicami to pole między krzywą a osią.",
+    "cs": "Integrál: spojitý součet; s mezemi obsah mezi křivkou a osou.",
+    "sk": "Integrál: spojitý súčet; s hranicami obsah medzi krivkou a osou."
    }
   },
   {
@@ -20,7 +31,18 @@
     "en": "Derivative: the slope of the curve at each point.",
     "pt": "Derivada: o declive da curva em cada ponto.",
     "fr": "Dérivée : la pente de la courbe en chaque point.",
-    "de": "Ableitung: die Steigung der Kurve in jedem Punkt."
+    "de": "Ableitung: die Steigung der Kurve in jedem Punkt.",
+    "it": "Derivata: la pendenza della curva in ogni punto.",
+    "nl": "Afgeleide: de helling van de kromme in elk punt.",
+    "sv": "Derivata: kurvans lutning i varje punkt.",
+    "da": "Afledet: kurvens hældning i hvert punkt.",
+    "nb": "Derivert: stigningen til kurven i hvert punkt.",
+    "ru": "Производная: наклон кривой в каждой точке.",
+    "uk": "Похідна: нахил кривої в кожній точці.",
+    "bg": "Производна: наклонът на кривата във всяка точка.",
+    "pl": "Pochodna: nachylenie krzywej w każdym punkcie.",
+    "cs": "Derivace: sklon křivky v každém bodě.",
+    "sk": "Derivácia: sklon krivky v každom bode."
    }
   },
   {
@@ -31,7 +53,18 @@
     "en": "Square root. Negative numbers have no real square root.",
     "pt": "Raiz quadrada. Os números negativos não têm raiz quadrada real.",
     "fr": "Racine carrée. Les nombres négatifs n’ont pas de racine carrée réelle.",
-    "de": "Quadratwurzel. Negative Zahlen haben keine reelle Quadratwurzel."
+    "de": "Quadratwurzel. Negative Zahlen haben keine reelle Quadratwurzel.",
+    "it": "Radice quadrata. I numeri negativi non hanno radice quadrata reale.",
+    "nl": "Vierkantswortel. Negatieve getallen hebben geen reële vierkantswortel.",
+    "sv": "Kvadratrot. Negativa tal har ingen reell kvadratrot.",
+    "da": "Kvadratrod. Negative tal har ingen reel kvadratrod.",
+    "nb": "Kvadratrot. Negative tall har ingen reell kvadratrot.",
+    "ru": "Квадратный корень. У отрицательных чисел нет действительного корня.",
+    "uk": "Квадратний корінь. Від’ємні числа не мають дійсного кореня.",
+    "bg": "Квадратен корен. Отрицателните числа нямат реален квадратен корен.",
+    "pl": "Pierwiastek kwadratowy. Liczby ujemne nie mają pierwiastka rzeczywistego.",
+    "cs": "Druhá odmocnina. Záporná čísla nemají reálnou odmocninu.",
+    "sk": "Druhá odmocnina. Záporné čísla nemajú reálnu odmocninu."
    }
   },
   {
@@ -42,7 +75,18 @@
     "en": "Power: 2^3 is 8. Put negative exponents in parentheses.",
     "pt": "Potência: 2^3 é 8. Põe os expoentes negativos entre parênteses.",
     "fr": "Puissance : 2^3 vaut 8. Mettez les exposants négatifs entre parenthèses.",
-    "de": "Potenz: 2^3 ist 8. Setz negative Exponenten in Klammern."
+    "de": "Potenz: 2^3 ist 8. Setz negative Exponenten in Klammern.",
+    "it": "Potenza: 2^3 è 8. Metti gli esponenti negativi tra parentesi.",
+    "nl": "Macht: 2^3 is 8. Zet negatieve exponenten tussen haakjes.",
+    "sv": "Potens: 2^3 är 8. Sätt negativa exponenter inom parentes.",
+    "da": "Potens: 2^3 er 8. Sæt negative eksponenter i parentes.",
+    "nb": "Potens: 2^3 er 8. Sett negative eksponenter i parentes.",
+    "ru": "Степень: 2^3 равно 8. Отрицательные показатели ставьте в скобки.",
+    "uk": "Степінь: 2^3 дорівнює 8. Від’ємні показники беріть у дужки.",
+    "bg": "Степен: 2^3 е 8. Слагай отрицателните показатели в скоби.",
+    "pl": "Potęga: 2^3 to 8. Ujemne wykładniki bierz w nawias.",
+    "cs": "Mocnina: 2^3 je 8. Záporné exponenty dávej do závorek.",
+    "sk": "Mocnina: 2^3 je 8. Záporné exponenty dávaj do zátvoriek."
    }
   },
   {
@@ -53,7 +97,18 @@
     "en": "The number pi: 3.14159…",
     "pt": "O número pi: 3,14159…",
     "fr": "Le nombre pi : 3,14159…",
-    "de": "Die Zahl Pi: 3,14159…"
+    "de": "Die Zahl Pi: 3,14159…",
+    "it": "Il numero pi greco: 3,14159…",
+    "nl": "Het getal pi: 3,14159…",
+    "sv": "Talet pi: 3,14159…",
+    "da": "Tallet pi: 3,14159…",
+    "nb": "Tallet pi: 3,14159…",
+    "ru": "Число пи: 3,14159…",
+    "uk": "Число пі: 3,14159…",
+    "bg": "Числото пи: 3,14159…",
+    "pl": "Liczba pi: 3,14159…",
+    "cs": "Číslo pí: 3,14159…",
+    "sk": "Číslo pí: 3,14159…"
    }
   },
   {
@@ -64,7 +119,18 @@
     "en": "The number e, base of natural logarithms: 2.71828…",
     "pt": "O número e, base dos logaritmos naturais: 2,71828…",
     "fr": "Le nombre e, base des logarithmes naturels : 2,71828…",
-    "de": "Die Zahl e, Basis des natürlichen Logarithmus: 2,71828…"
+    "de": "Die Zahl e, Basis des natürlichen Logarithmus: 2,71828…",
+    "it": "Il numero e, base dei logaritmi naturali: 2,71828…",
+    "nl": "Het getal e, grondtal van de natuurlijke logaritme: 2,71828…",
+    "sv": "Talet e, basen för naturliga logaritmer: 2,71828…",
+    "da": "Tallet e, grundtal for den naturlige logaritme: 2,71828…",
+    "nb": "Tallet e, grunntallet for naturlige logaritmer: 2,71828…",
+    "ru": "Число e, основание натуральных логарифмов: 2,71828…",
+    "uk": "Число e, основа натуральних логарифмів: 2,71828…",
+    "bg": "Числото e, основа на натуралните логаритми: 2,71828…",
+    "pl": "Liczba e, podstawa logarytmów naturalnych: 2,71828…",
+    "cs": "Číslo e, základ přirozených logaritmů: 2,71828…",
+    "sk": "Číslo e, základ prirodzených logaritmov: 2,71828…"
    }
   },
   {
@@ -75,7 +141,18 @@
     "en": "Infinity: only for integration limits.",
     "pt": "Infinito: só para os limites de integração.",
     "fr": "Infini : seulement pour les bornes d’intégration.",
-    "de": "Unendlich: nur für Integrationsgrenzen."
+    "de": "Unendlich: nur für Integrationsgrenzen.",
+    "it": "Infinito: solo per gli estremi di integrazione.",
+    "nl": "Oneindig: alleen voor integratiegrenzen.",
+    "sv": "Oändligheten: bara för integrationsgränser.",
+    "da": "Uendelig: kun til integrationsgrænser.",
+    "nb": "Uendelig: bare for integrasjonsgrenser.",
+    "ru": "Бесконечность: только для пределов интегрирования.",
+    "uk": "Нескінченність: лише для меж інтегрування.",
+    "bg": "Безкрайност: само за граници на интегриране.",
+    "pl": "Nieskończoność: tylko w granicach całkowania.",
+    "cs": "Nekonečno: jen pro meze integrálu.",
+    "sk": "Nekonečno: len pre hranice integrálu."
    }
   },
   {
@@ -86,7 +163,18 @@
     "en": "Natural logarithm (base e). Positive numbers only.",
     "pt": "Logaritmo natural (base e). Só números positivos.",
     "fr": "Logarithme naturel (base e). Nombres positifs seulement.",
-    "de": "Natürlicher Logarithmus (Basis e). Nur positive Zahlen."
+    "de": "Natürlicher Logarithmus (Basis e). Nur positive Zahlen.",
+    "it": "Logaritmo naturale (base e). Solo numeri positivi.",
+    "nl": "Natuurlijke logaritme (grondtal e). Alleen positieve getallen.",
+    "sv": "Naturlig logaritm (bas e). Endast positiva tal.",
+    "da": "Naturlig logaritme (grundtal e). Kun positive tal.",
+    "nb": "Naturlig logaritme (grunntall e). Bare positive tall.",
+    "ru": "Натуральный логарифм (основание e). Только положительные числа.",
+    "uk": "Натуральний логарифм (основа e). Лише додатні числа.",
+    "bg": "Натурален логаритъм (основа e). Само положителни числа.",
+    "pl": "Logarytm naturalny (podstawa e). Tylko liczby dodatnie.",
+    "cs": "Přirozený logaritmus (základ e). Jen kladná čísla.",
+    "sk": "Prirodzený logaritmus (základ e). Len kladné čísla."
    }
   },
   {
@@ -97,7 +185,18 @@
     "en": "Decimal logarithm (base 10).",
     "pt": "Logaritmo decimal (base 10).",
     "fr": "Logarithme décimal (base 10).",
-    "de": "Dekadischer Logarithmus (Basis 10)."
+    "de": "Dekadischer Logarithmus (Basis 10).",
+    "it": "Logaritmo decimale (base 10).",
+    "nl": "Decimale logaritme (grondtal 10).",
+    "sv": "Tiologaritm (bas 10).",
+    "da": "Titalslogaritme (grundtal 10).",
+    "nb": "Tierlogaritme (grunntall 10).",
+    "ru": "Десятичный логарифм (основание 10).",
+    "uk": "Десятковий логарифм (основа 10).",
+    "bg": "Десетичен логаритъм (основа 10).",
+    "pl": "Logarytm dziesiętny (podstawa 10).",
+    "cs": "Dekadický logaritmus (základ 10).",
+    "sk": "Dekadický logaritmus (základ 10)."
    }
   },
   {
@@ -108,7 +207,18 @@
     "en": "Sine. The calculator accepts degrees or radians; integrals and graphs always use radians.",
     "pt": "Seno. A calculadora aceita graus ou radianos; os integrais e os gráficos usam sempre radianos.",
     "fr": "Sinus. La calculatrice accepte degrés ou radians ; les intégrales et les graphiques sont toujours en radians.",
-    "de": "Sinus. Der Rechner nimmt Grad oder Bogenmaß; Integrale und Graphen verwenden immer das Bogenmaß."
+    "de": "Sinus. Der Rechner nimmt Grad oder Bogenmaß; Integrale und Graphen verwenden immer das Bogenmaß.",
+    "it": "Seno. La calcolatrice accetta gradi o radianti; integrali e grafici usano sempre i radianti.",
+    "nl": "Sinus. De rekenmachine accepteert graden of radialen; integralen en grafieken gebruiken altijd radialen.",
+    "sv": "Sinus. Räknaren tar grader eller radianer; integraler och grafer använder alltid radianer.",
+    "da": "Sinus. Lommeregneren tager grader eller radianer; integraler og grafer bruger altid radianer.",
+    "nb": "Sinus. Kalkulatoren tar grader eller radianer; integraler og grafer bruker alltid radianer.",
+    "ru": "Синус. Калькулятор принимает градусы или радианы; интегралы и графики всегда в радианах.",
+    "uk": "Синус. Калькулятор приймає градуси або радіани; інтеграли й графіки завжди в радіанах.",
+    "bg": "Синус. Калкулаторът приема градуси или радиани; интегралите и графиките винаги са в радиани.",
+    "pl": "Sinus. Kalkulator przyjmuje stopnie lub radiany; całki i wykresy zawsze w radianach.",
+    "cs": "Sinus. Kalkulačka bere stupně i radiány; integrály a grafy vždy používají radiány.",
+    "sk": "Sínus. Kalkulačka berie stupne aj radiány; integrály a grafy vždy používajú radiány."
    }
   },
   {
@@ -119,7 +229,18 @@
     "en": "Arcsine: the angle whose sine is x (between −1 and 1).",
     "pt": "Arco seno: o ângulo cujo seno é x (entre −1 e 1).",
     "fr": "Arc sinus : l’angle dont le sinus est x (entre −1 et 1).",
-    "de": "Arkussinus: der Winkel, dessen Sinus x ist (zwischen −1 und 1)."
+    "de": "Arkussinus: der Winkel, dessen Sinus x ist (zwischen −1 und 1).",
+    "it": "Arcoseno: l’angolo il cui seno è x (tra −1 e 1).",
+    "nl": "Arcsinus: de hoek waarvan de sinus x is (tussen −1 en 1).",
+    "sv": "Arcussinus: vinkeln vars sinus är x (mellan −1 och 1).",
+    "da": "Arcsinus: vinklen, hvis sinus er x (mellem −1 og 1).",
+    "nb": "Arcsinus: vinkelen der sinus er x (mellom −1 og 1).",
+    "ru": "Арксинус: угол, синус которого равен x (от −1 до 1).",
+    "uk": "Арксинус: кут, синус якого дорівнює x (від −1 до 1).",
+    "bg": "Аркуссинус: ъгълът, чийто синус е x (между −1 и 1).",
+    "pl": "Arcus sinus: kąt, którego sinus to x (między −1 a 1).",
+    "cs": "Arkussinus: úhel, jehož sinus je x (mezi −1 a 1).",
+    "sk": "Arkussínus: uhol, ktorého sínus je x (medzi −1 a 1)."
    }
   },
   {
@@ -130,7 +251,18 @@
     "en": "Absolute value: the number without its sign.",
     "pt": "Valor absoluto: o número sem o sinal.",
     "fr": "Valeur absolue : le nombre sans son signe.",
-    "de": "Betrag: die Zahl ohne ihr Vorzeichen."
+    "de": "Betrag: die Zahl ohne ihr Vorzeichen.",
+    "it": "Valore assoluto: il numero senza segno.",
+    "nl": "Absolute waarde: het getal zonder teken.",
+    "sv": "Absolutbelopp: talet utan tecken.",
+    "da": "Absolut værdi: tallet uden fortegn.",
+    "nb": "Absoluttverdi: tallet uten fortegn.",
+    "ru": "Модуль: число без знака.",
+    "uk": "Модуль: число без знака.",
+    "bg": "Абсолютна стойност: числото без знака.",
+    "pl": "Wartość bezwzględna: liczba bez znaku.",
+    "cs": "Absolutní hodnota: číslo bez znaménka.",
+    "sk": "Absolútna hodnota: číslo bez znamienka."
    }
   },
   {
@@ -141,7 +273,18 @@
     "en": "Factorial: 5! = 5·4·3·2·1. Positive integers only.",
     "pt": "Fatorial: 5! = 5·4·3·2·1. Só inteiros positivos.",
     "fr": "Factorielle : 5! = 5·4·3·2·1. Entiers positifs seulement.",
-    "de": "Fakultät: 5! = 5·4·3·2·1. Nur positive ganze Zahlen."
+    "de": "Fakultät: 5! = 5·4·3·2·1. Nur positive ganze Zahlen.",
+    "it": "Fattoriale: 5! = 5·4·3·2·1. Solo interi positivi.",
+    "nl": "Faculteit: 5! = 5·4·3·2·1. Alleen positieve gehele getallen.",
+    "sv": "Fakultet: 5! = 5·4·3·2·1. Endast positiva heltal.",
+    "da": "Fakultet: 5! = 5·4·3·2·1. Kun positive heltal.",
+    "nb": "Fakultet: 5! = 5·4·3·2·1. Bare positive heltall.",
+    "ru": "Факториал: 5! = 5·4·3·2·1. Только положительные целые.",
+    "uk": "Факторіал: 5! = 5·4·3·2·1. Лише додатні цілі.",
+    "bg": "Факториел: 5! = 5·4·3·2·1. Само положителни цели числа.",
+    "pl": "Silnia: 5! = 5·4·3·2·1. Tylko dodatnie liczby całkowite.",
+    "cs": "Faktoriál: 5! = 5·4·3·2·1. Jen kladná celá čísla.",
+    "sk": "Faktoriál: 5! = 5·4·3·2·1. Len kladné celé čísla."
    }
   }
  ]

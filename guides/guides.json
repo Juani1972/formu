@@ -9,7 +9,18 @@
     "en": "How to choose an integration method",
     "pt": "Como escolher um método de integração",
     "fr": "Choisir une méthode d’intégration",
-    "de": "Welche Integrationsmethode passt?"
+    "de": "Welche Integrationsmethode passt?",
+    "it": "Come scegliere un metodo di integrazione",
+    "nl": "Hoe kies je een integratiemethode",
+    "sv": "Så väljer du integrationsmetod",
+    "da": "Sådan vælger du integrationsmetode",
+    "nb": "Slik velger du integrasjonsmetode",
+    "ru": "Как выбрать метод интегрирования",
+    "uk": "Як вибрати метод інтегрування",
+    "bg": "Как да избереш метод за интегриране",
+    "pl": "Jak wybrać metodę całkowania",
+    "cs": "Jak vybrat metodu integrace",
+    "sk": "Ako vybrať metódu integrovania"
    },
    "steps": [
     {
@@ -18,14 +29,36 @@
       "en": "Check the table",
       "pt": "Consulta a tabela",
       "fr": "Regardez le tableau",
-      "de": "Sieh in der Tabelle nach"
+      "de": "Sieh in der Tabelle nach",
+      "it": "Guarda la tabella",
+      "nl": "Kijk in de tabel",
+      "sv": "Titta i tabellen",
+      "da": "Se i tabellen",
+      "nb": "Se i tabellen",
+      "ru": "Посмотрите таблицу",
+      "uk": "Подивіться таблицю",
+      "bg": "Погледни таблицата",
+      "pl": "Sprawdź tabelę",
+      "cs": "Podívej se do tabulky",
+      "sk": "Pozri sa do tabuľky"
      },
      "text": {
       "es": "Potencias, exponenciales, senos y cosenos salen directamente.",
       "en": "Powers, exponentials, sines and cosines come straight from the table.",
       "pt": "Potências, exponenciais, senos e cossenos saem diretamente da tabela.",
       "fr": "Puissances, exponentielles, sinus et cosinus se lisent directement dans le tableau.",
-      "de": "Potenzen, Exponentialfunktionen, Sinus und Kosinus stehen direkt in der Tabelle."
+      "de": "Potenzen, Exponentialfunktionen, Sinus und Kosinus stehen direkt in der Tabelle.",
+      "it": "Potenze, esponenziali, seni e coseni si leggono direttamente nella tabella.",
+      "nl": "Machten, exponentiële functies, sinussen en cosinussen staan direct in de tabel.",
+      "sv": "Potenser, exponentialfunktioner, sinus och cosinus finns direkt i tabellen.",
+      "da": "Potenser, eksponentialfunktioner, sinus og cosinus findes direkte i tabellen.",
+      "nb": "Potenser, eksponentialfunksjoner, sinus og cosinus står rett i tabellen.",
+      "ru": "Степени, экспоненты, синусы и косинусы берутся прямо из таблицы.",
+      "uk": "Степені, експоненти, синуси й косинуси беруться просто з таблиці.",
+      "bg": "Степени, експоненти, синуси и косинуси се вземат направо от таблицата.",
+      "pl": "Potęgi, funkcje wykładnicze, sinusy i cosinusy są wprost w tabeli.",
+      "cs": "Mocniny, exponenciály, siny a kosiny jsou přímo v tabulce.",
+      "sk": "Mocniny, exponenciály, sínusy a kosínusy sú priamo v tabuľke."
      },
      "latex": "\\int x^{n}\\,dx=\\frac{x^{n+1}}{n+1}+C"
     },
@@ -35,14 +68,36 @@
       "en": "Is there a function and its derivative?",
       "pt": "Há uma função e a sua derivada?",
       "fr": "Y a-t-il une fonction et sa dérivée ?",
-      "de": "Gibt es eine Funktion und ihre Ableitung?"
+      "de": "Gibt es eine Funktion und ihre Ableitung?",
+      "it": "C’è una funzione con la sua derivata?",
+      "nl": "Is er een functie met haar afgeleide?",
+      "sv": "Finns en funktion och dess derivata?",
+      "da": "Er der en funktion og dens afledede?",
+      "nb": "Er det en funksjon og den deriverte?",
+      "ru": "Есть функция и её производная?",
+      "uk": "Є функція та її похідна?",
+      "bg": "Има ли функция и нейната производна?",
+      "pl": "Czy jest funkcja i jej pochodna?",
+      "cs": "Je tam funkce a její derivace?",
+      "sk": "Je tam funkcia a jej derivácia?"
      },
      "text": {
       "es": "Entonces prueba un cambio de variable.",
       "en": "Then try a substitution.",
       "pt": "Então tenta uma substituição.",
       "fr": "Essayez alors une substitution.",
-      "de": "Dann versuch eine Substitution."
+      "de": "Dann versuch eine Substitution.",
+      "it": "Allora prova una sostituzione.",
+      "nl": "Probeer dan een substitutie.",
+      "sv": "Prova då en substitution.",
+      "da": "Så prøv en substitution.",
+      "nb": "Prøv da en substitusjon.",
+      "ru": "Тогда попробуйте замену.",
+      "uk": "Тоді спробуйте заміну.",
+      "bg": "Тогава опитай субституция.",
+      "pl": "Spróbuj podstawienia.",
+      "cs": "Pak zkus substituci.",
+      "sk": "Potom skús substitúciu."
      },
      "latex": "\\int f(g(x))\\,g\\'(x)\\,dx=\\int f(u)\\,du"
     },
@@ -52,14 +107,36 @@
       "en": "Is it a product?",
       "pt": "É um produto?",
       "fr": "Est-ce un produit ?",
-      "de": "Ist es ein Produkt?"
+      "de": "Ist es ein Produkt?",
+      "it": "È un prodotto?",
+      "nl": "Is het een product?",
+      "sv": "Är det en produkt?",
+      "da": "Er det et produkt?",
+      "nb": "Er det et produkt?",
+      "ru": "Это произведение?",
+      "uk": "Це добуток?",
+      "bg": "Произведение ли е?",
+      "pl": "Czy to iloczyn?",
+      "cs": "Je to součin?",
+      "sk": "Je to súčin?"
      },
      "text": {
       "es": "Polinomio por exponencial, seno o logaritmo: por partes.",
       "en": "Polynomial times exponential, sine or logarithm: by parts.",
       "pt": "Polinómio vezes exponencial, seno ou logaritmo: por partes.",
       "fr": "Polynôme fois exponentielle, sinus ou logarithme : par parties.",
-      "de": "Polynom mal Exponentialfunktion, Sinus oder Logarithmus: partiell."
+      "de": "Polynom mal Exponentialfunktion, Sinus oder Logarithmus: partiell.",
+      "it": "Polinomio per esponenziale, seno o logaritmo: per parti.",
+      "nl": "Polynoom maal exponentieel, sinus of logaritme: partieel.",
+      "sv": "Polynom gånger exponentialfunktion, sinus eller logaritm: partiellt.",
+      "da": "Polynomium gange eksponentialfunktion, sinus eller logaritme: partielt.",
+      "nb": "Polynom ganger eksponentialfunksjon, sinus eller logaritme: delvis.",
+      "ru": "Многочлен на экспоненту, синус или логарифм: по частям.",
+      "uk": "Многочлен на експоненту, синус або логарифм: частинами.",
+      "bg": "Полином по експонента, синус или логаритъм: по части.",
+      "pl": "Wielomian razy funkcja wykładnicza, sinus lub logarytm: przez części.",
+      "cs": "Polynom krát exponenciála, sinus nebo logaritmus: per partes.",
+      "sk": "Polynóm krát exponenciála, sínus alebo logaritmus: per partes."
      },
      "latex": "\\int f\\,g'\\,dx=f\\,g-\\int f'g\\,dx"
     },
@@ -69,14 +146,36 @@
       "en": "Is it a fraction of polynomials?",
       "pt": "É uma fração de polinómios?",
       "fr": "Est-ce une fraction de polynômes ?",
-      "de": "Ist es ein Bruch aus Polynomen?"
+      "de": "Ist es ein Bruch aus Polynomen?",
+      "it": "È una frazione di polinomi?",
+      "nl": "Is het een breuk van polynomen?",
+      "sv": "Är det ett bråk av polynom?",
+      "da": "Er det en brøk af polynomier?",
+      "nb": "Er det en brøk av polynomer?",
+      "ru": "Это дробь из многочленов?",
+      "uk": "Це дріб із многочленів?",
+      "bg": "Дроб от полиноми ли е?",
+      "pl": "Czy to ułamek wielomianów?",
+      "cs": "Je to podíl polynomů?",
+      "sk": "Je to podiel polynómov?"
      },
      "text": {
       "es": "Divide si hace falta y descompón en fracciones simples.",
       "en": "Divide if needed and split into partial fractions.",
       "pt": "Divide se for preciso e separa em frações simples.",
       "fr": "Divisez si besoin et décomposez en éléments simples.",
-      "de": "Falls nötig dividieren und in Partialbrüche zerlegen."
+      "de": "Falls nötig dividieren und in Partialbrüche zerlegen.",
+      "it": "Dividi se serve e scomponi in fratti semplici.",
+      "nl": "Deel zo nodig en splits in partieelbreuken.",
+      "sv": "Dividera vid behov och dela upp i partialbråk.",
+      "da": "Divider om nødvendigt, og del op i partialbrøker.",
+      "nb": "Divider om nødvendig, og del opp i delbrøker.",
+      "ru": "При необходимости разделите и разложите на простые дроби.",
+      "uk": "За потреби поділіть і розкладіть на прості дроби.",
+      "bg": "Раздели, ако трябва, и разложи на елементарни дроби.",
+      "pl": "Podziel, jeśli trzeba, i rozłóż na ułamki proste.",
+      "cs": "Podle potřeby vyděl a rozlož na parciální zlomky.",
+      "sk": "Podľa potreby vydeľ a rozlož na parciálne zlomky."
      },
      "latex": "\\frac{1}{x^{2}-1}=\\frac{1}{2(x-1)}-\\frac{1}{2(x+1)}"
     },
@@ -86,14 +185,36 @@
       "en": "Nothing works?",
       "pt": "Nada resulta?",
       "fr": "Rien ne marche ?",
-      "de": "Nichts klappt?"
+      "de": "Nichts klappt?",
+      "it": "Non funziona niente?",
+      "nl": "Werkt niets?",
+      "sv": "Fungerar inget?",
+      "da": "Virker intet?",
+      "nb": "Virker ingenting?",
+      "ru": "Ничего не помогает?",
+      "uk": "Нічого не допомагає?",
+      "bg": "Нищо не помага?",
+      "pl": "Nic nie działa?",
+      "cs": "Nic nefunguje?",
+      "sk": "Nič nefunguje?"
      },
      "text": {
       "es": "Algunas funciones no tienen primitiva elemental. Pon límites y calcula el valor aproximado.",
       "en": "Some functions have no elementary antiderivative. Set limits and compute an approximate value.",
       "pt": "Algumas funções não têm primitiva elementar. Indica limites e calcula um valor aproximado.",
       "fr": "Certaines fonctions n’ont pas de primitive élémentaire. Fixez des bornes et calculez une valeur approchée.",
-      "de": "Manche Funktionen haben keine elementare Stammfunktion. Gib Grenzen an und berechne einen Näherungswert."
+      "de": "Manche Funktionen haben keine elementare Stammfunktion. Gib Grenzen an und berechne einen Näherungswert.",
+      "it": "Alcune funzioni non hanno una primitiva elementare. Metti gli estremi e calcola un valore approssimato.",
+      "nl": "Sommige functies hebben geen elementaire primitieve. Geef grenzen op en bereken een benadering.",
+      "sv": "Vissa funktioner saknar elementär primitiv funktion. Ange gränser och beräkna ett närmevärde.",
+      "da": "Nogle funktioner har ingen elementær stamfunktion. Angiv grænser, og beregn en tilnærmet værdi.",
+      "nb": "Noen funksjoner har ingen elementær antiderivert. Sett grenser og regn ut en tilnærmet verdi.",
+      "ru": "У некоторых функций нет элементарной первообразной. Задайте пределы и вычислите приближённое значение.",
+      "uk": "Деякі функції не мають елементарної первісної. Задайте межі й обчисліть наближене значення.",
+      "bg": "Някои функции нямат елементарна примитивна. Задай граници и пресметни приближена стойност.",
+      "pl": "Niektóre funkcje nie mają elementarnej funkcji pierwotnej. Podaj granice i oblicz wartość przybliżoną.",
+      "cs": "Některé funkce nemají elementární primitivní funkci. Zadej meze a spočítej přibližnou hodnotu.",
+      "sk": "Niektoré funkcie nemajú elementárnu primitívnu funkciu. Zadaj hranice a vypočítaj približnú hodnotu."
      },
      "latex": "\\int e^{-x^{2}}dx"
     }
@@ -107,7 +228,18 @@
     "en": "Improper integrals",
     "pt": "Integrais impróprios",
     "fr": "Intégrales impropres",
-    "de": "Uneigentliche Integrale"
+    "de": "Uneigentliche Integrale",
+    "it": "Integrali impropri",
+    "nl": "Oneigenlijke integralen",
+    "sv": "Generaliserade integraler",
+    "da": "Uegentlige integraler",
+    "nb": "Uegentlige integraler",
+    "ru": "Несобственные интегралы",
+    "uk": "Невласні інтеграли",
+    "bg": "Несобствени интеграли",
+    "pl": "Całki niewłaściwe",
+    "cs": "Nevlastní integrály",
+    "sk": "Nevlastné integrály"
    },
    "steps": [
     {
@@ -116,14 +248,36 @@
       "en": "Infinite limit",
       "pt": "Limite infinito",
       "fr": "Borne infinie",
-      "de": "Unendliche Grenze"
+      "de": "Unendliche Grenze",
+      "it": "Estremo infinito",
+      "nl": "Oneindige grens",
+      "sv": "Oändlig gräns",
+      "da": "Uendelig grænse",
+      "nb": "Uendelig grense",
+      "ru": "Бесконечный предел",
+      "uk": "Нескінченна межа",
+      "bg": "Безкрайна граница",
+      "pl": "Nieskończona granica",
+      "cs": "Nekonečná mez",
+      "sk": "Nekonečná hranica"
      },
      "text": {
       "es": "Escribe ∞ en el límite. La integral converge si la función baja lo bastante rápido.",
       "en": "Type ∞ as the limit. It converges if the function falls fast enough.",
       "pt": "Escreve ∞ como limite. Converge se a função descer depressa o suficiente.",
       "fr": "Écrivez ∞ comme borne. Elle converge si la fonction décroît assez vite.",
-      "de": "Gib ∞ als Grenze ein. Es konvergiert, wenn die Funktion schnell genug fällt."
+      "de": "Gib ∞ als Grenze ein. Es konvergiert, wenn die Funktion schnell genug fällt.",
+      "it": "Scrivi ∞ come estremo. Converge se la funzione scende abbastanza in fretta.",
+      "nl": "Typ ∞ als grens. De integraal convergeert als de functie snel genoeg daalt.",
+      "sv": "Skriv ∞ som gräns. Den konvergerar om funktionen avtar tillräckligt snabbt.",
+      "da": "Skriv ∞ som grænse. Det konvergerer, hvis funktionen falder hurtigt nok.",
+      "nb": "Skriv ∞ som grense. Det konvergerer hvis funksjonen avtar raskt nok.",
+      "ru": "Введите ∞ как предел. Интеграл сходится, если функция убывает достаточно быстро.",
+      "uk": "Введіть ∞ як межу. Інтеграл збігається, якщо функція спадає досить швидко.",
+      "bg": "Въведи ∞ като граница. Интегралът е сходящ, ако функцията намалява достатъчно бързо.",
+      "pl": "Wpisz ∞ jako granicę. Całka jest zbieżna, jeśli funkcja maleje dość szybko.",
+      "cs": "Zadej ∞ jako mez. Integrál konverguje, když funkce klesá dost rychle.",
+      "sk": "Zadaj ∞ ako hranicu. Integrál konverguje, ak funkcia klesá dosť rýchlo."
      },
      "latex": "\\int_{1}^{\\infty}\\frac{dx}{x^{2}}=1"
     },
@@ -133,14 +287,36 @@
       "en": "Point where the function blows up",
       "pt": "Ponto onde a função dispara",
       "fr": "Point où la fonction explose",
-      "de": "Stelle, an der die Funktion explodiert"
+      "de": "Stelle, an der die Funktion explodiert",
+      "it": "Punto in cui la funzione esplode",
+      "nl": "Punt waar de functie ontploft",
+      "sv": "Punkt där funktionen skenar",
+      "da": "Punkt hvor funktionen går mod uendelig",
+      "nb": "Punkt der funksjonen går mot uendelig",
+      "ru": "Точка, где функция уходит в бесконечность",
+      "uk": "Точка, де функція прямує до нескінченності",
+      "bg": "Точка, в която функцията клони към безкрайност",
+      "pl": "Punkt, w którym funkcja ucieka do nieskończoności",
+      "cs": "Bod, kde funkce roste do nekonečna",
+      "sk": "Bod, kde funkcia rastie do nekonečna"
      },
      "text": {
       "es": "La app parte el intervalo en ese punto y comprueba cada trozo.",
       "en": "The app splits the interval at that point and checks each piece.",
       "pt": "A app divide o intervalo nesse ponto e verifica cada parte.",
       "fr": "L’app coupe l’intervalle en ce point et vérifie chaque morceau.",
-      "de": "Die App teilt das Intervall an dieser Stelle und prüft jeden Teil."
+      "de": "Die App teilt das Intervall an dieser Stelle und prüft jeden Teil.",
+      "it": "L’app divide l’intervallo in quel punto e controlla ogni parte.",
+      "nl": "De app splitst het interval in dat punt en controleert elk deel.",
+      "sv": "Appen delar intervallet i den punkten och kontrollerar varje del.",
+      "da": "Appen deler intervallet i det punkt og tjekker hver del.",
+      "nb": "Appen deler intervallet i det punktet og sjekker hver del.",
+      "ru": "Приложение делит отрезок в этой точке и проверяет каждую часть.",
+      "uk": "Застосунок ділить відрізок у цій точці й перевіряє кожну частину.",
+      "bg": "Приложението дели интервала в тази точка и проверява всяка част.",
+      "pl": "Aplikacja dzieli przedział w tym punkcie i sprawdza każdą część.",
+      "cs": "Aplikace v tom bodě rozdělí interval a ověří každou část.",
+      "sk": "Aplikácia v tom bode rozdelí interval a overí každú časť."
      },
      "latex": "\\int_{0}^{1}\\frac{dx}{\\sqrt{x}}=2"
     },
@@ -150,14 +326,36 @@
       "en": "Divergent",
       "pt": "Divergente",
       "fr": "Divergente",
-      "de": "Divergent"
+      "de": "Divergent",
+      "it": "Divergente",
+      "nl": "Divergent",
+      "sv": "Divergent",
+      "da": "Divergent",
+      "nb": "Divergent",
+      "ru": "Расходится",
+      "uk": "Розбігається",
+      "bg": "Разходящ",
+      "pl": "Rozbieżna",
+      "cs": "Divergentní",
+      "sk": "Divergentný"
      },
      "text": {
       "es": "Si el área crece sin límite, no hay resultado, aunque las dos mitades parezcan anularse.",
       "en": "If the area grows without bound there is no result, even if both halves seem to cancel.",
       "pt": "Se a área cresce sem limite, não há resultado, mesmo que as duas metades pareçam anular-se.",
       "fr": "Si l’aire croît sans limite, il n’y a pas de résultat, même si les deux moitiés semblent s’annuler.",
-      "de": "Wächst die Fläche unbegrenzt, gibt es kein Ergebnis, auch wenn sich beide Hälften scheinbar aufheben."
+      "de": "Wächst die Fläche unbegrenzt, gibt es kein Ergebnis, auch wenn sich beide Hälften scheinbar aufheben.",
+      "it": "Se l’area cresce senza limite non c’è risultato, anche se le due metà sembrano annullarsi.",
+      "nl": "Als de oppervlakte onbeperkt groeit is er geen resultaat, ook al lijken beide helften elkaar op te heffen.",
+      "sv": "Om arean växer obegränsat finns inget resultat, även om halvorna tycks ta ut varandra.",
+      "da": "Hvis arealet vokser ubegrænset, er der intet resultat, selv om halvdelene ser ud til at ophæve hinanden.",
+      "nb": "Hvis arealet vokser uten grense, finnes det ikke noe resultat, selv om halvdelene ser ut til å oppheve hverandre.",
+      "ru": "Если площадь растёт без предела, результата нет, даже если половины вроде бы сокращаются.",
+      "uk": "Якщо площа зростає без межі, результату немає, навіть якщо половини нібито скорочуються.",
+      "bg": "Ако лицето расте неограничено, няма резултат, дори двете половини да изглежда, че се съкращават.",
+      "pl": "Jeśli pole rośnie bez ograniczeń, nie ma wyniku, nawet gdy obie połowy zdają się znosić.",
+      "cs": "Pokud obsah roste bez omezení, výsledek neexistuje, i když se obě poloviny zdánlivě ruší.",
+      "sk": "Ak obsah rastie bez obmedzenia, výsledok neexistuje, aj keď sa obe polovice zdanlivo rušia."
      },
      "latex": "\\int_{-1}^{1}\\frac{dx}{x}"
     }
@@ -171,7 +369,18 @@
     "en": "How to read the solution of a system",
     "pt": "Como ler a solução de um sistema",
     "fr": "Lire la solution d’un système",
-    "de": "Die Lösung eines Systems verstehen"
+    "de": "Die Lösung eines Systems verstehen",
+    "it": "Come leggere la soluzione di un sistema",
+    "nl": "Hoe lees je de oplossing van een stelsel",
+    "sv": "Så läser du lösningen till ett system",
+    "da": "Sådan læser du løsningen til et ligningssystem",
+    "nb": "Slik leser du løsningen av et likningssystem",
+    "ru": "Как читать решение системы",
+    "uk": "Як читати розв’язок системи",
+    "bg": "Как да четеш решението на система",
+    "pl": "Jak czytać rozwiązanie układu",
+    "cs": "Jak číst řešení soustavy",
+    "sk": "Ako čítať riešenie sústavy"
    },
    "steps": [
     {
@@ -180,14 +389,36 @@
       "en": "One solution",
       "pt": "Uma solução",
       "fr": "Une solution",
-      "de": "Eine Lösung"
+      "de": "Eine Lösung",
+      "it": "Una soluzione",
+      "nl": "Eén oplossing",
+      "sv": "En lösning",
+      "da": "Én løsning",
+      "nb": "Én løsning",
+      "ru": "Одно решение",
+      "uk": "Один розв’язок",
+      "bg": "Едно решение",
+      "pl": "Jedno rozwiązanie",
+      "cs": "Jedno řešení",
+      "sk": "Jedno riešenie"
      },
      "text": {
       "es": "Hay tantas ecuaciones independientes como incógnitas.",
       "en": "There are as many independent equations as unknowns.",
       "pt": "Há tantas equações independentes como incógnitas.",
       "fr": "Il y a autant d’équations indépendantes que d’inconnues.",
-      "de": "Es gibt so viele unabhängige Gleichungen wie Unbekannte."
+      "de": "Es gibt so viele unabhängige Gleichungen wie Unbekannte.",
+      "it": "Ci sono tante equazioni indipendenti quante incognite.",
+      "nl": "Er zijn evenveel onafhankelijke vergelijkingen als onbekenden.",
+      "sv": "Det finns lika många oberoende ekvationer som obekanta.",
+      "da": "Der er lige så mange uafhængige ligninger som ubekendte.",
+      "nb": "Det er like mange uavhengige likninger som ukjente.",
+      "ru": "Независимых уравнений столько же, сколько неизвестных.",
+      "uk": "Незалежних рівнянь стільки ж, скільки невідомих.",
+      "bg": "Има толкова независими уравнения, колкото и неизвестни.",
+      "pl": "Niezależnych równań jest tyle, ile niewiadomych.",
+      "cs": "Nezávislých rovnic je tolik co neznámých.",
+      "sk": "Nezávislých rovníc je toľko, koľko neznámych."
      },
      "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)=n"
     },
@@ -197,14 +428,36 @@
       "en": "Infinitely many solutions",
       "pt": "Infinitas soluções",
       "fr": "Une infinité de solutions",
-      "de": "Unendlich viele Lösungen"
+      "de": "Unendlich viele Lösungen",
+      "it": "Infinite soluzioni",
+      "nl": "Oneindig veel oplossingen",
+      "sv": "Oändligt många lösningar",
+      "da": "Uendeligt mange løsninger",
+      "nb": "Uendelig mange løsninger",
+      "ru": "Бесконечно много решений",
+      "uk": "Безліч розв’язків",
+      "bg": "Безкрайно много решения",
+      "pl": "Nieskończenie wiele rozwiązań",
+      "cs": "Nekonečně mnoho řešení",
+      "sk": "Nekonečne veľa riešení"
      },
      "text": {
       "es": "Sobra alguna incógnita: queda en función de un parámetro t.",
       "en": "Some unknown is free: it depends on a parameter t.",
       "pt": "Alguma incógnita é livre: depende de um parâmetro t.",
       "fr": "Une inconnue est libre : elle dépend d’un paramètre t.",
-      "de": "Eine Unbekannte ist frei: Sie hängt von einem Parameter t ab."
+      "de": "Eine Unbekannte ist frei: Sie hängt von einem Parameter t ab.",
+      "it": "Qualche incognita è libera: dipende da un parametro t.",
+      "nl": "Een onbekende is vrij: die hangt af van een parameter t.",
+      "sv": "Någon obekant är fri: den beror på en parameter t.",
+      "da": "En ubekendt er fri: den afhænger af en parameter t.",
+      "nb": "En ukjent er fri: den avhenger av en parameter t.",
+      "ru": "Одно из неизвестных свободно: зависит от параметра t.",
+      "uk": "Одне з невідомих вільне: залежить від параметра t.",
+      "bg": "Някое неизвестно е свободно: зависи от параметър t.",
+      "pl": "Któraś niewiadoma jest dowolna: zależy od parametru t.",
+      "cs": "Některá neznámá je volná: závisí na parametru t.",
+      "sk": "Niektorá neznáma je voľná: závisí od parametra t."
      },
      "latex": "\\operatorname{rg}(A)=\\operatorname{rg}(A|b)<n"
     },
@@ -214,14 +467,36 @@
       "en": "No solution",
       "pt": "Sem solução",
       "fr": "Aucune solution",
-      "de": "Keine Lösung"
+      "de": "Keine Lösung",
+      "it": "Nessuna soluzione",
+      "nl": "Geen oplossing",
+      "sv": "Ingen lösning",
+      "da": "Ingen løsning",
+      "nb": "Ingen løsning",
+      "ru": "Нет решений",
+      "uk": "Немає розв’язків",
+      "bg": "Няма решение",
+      "pl": "Brak rozwiązań",
+      "cs": "Žádné řešení",
+      "sk": "Žiadne riešenie"
      },
      "text": {
       "es": "Las ecuaciones se contradicen.",
       "en": "The equations contradict each other.",
       "pt": "As equações contradizem-se.",
       "fr": "Les équations se contredisent.",
-      "de": "Die Gleichungen widersprechen sich."
+      "de": "Die Gleichungen widersprechen sich.",
+      "it": "Le equazioni si contraddicono.",
+      "nl": "De vergelijkingen spreken elkaar tegen.",
+      "sv": "Ekvationerna motsäger varandra.",
+      "da": "Ligningerne modsiger hinanden.",
+      "nb": "Likningene motsier hverandre.",
+      "ru": "Уравнения противоречат друг другу.",
+      "uk": "Рівняння суперечать одне одному.",
+      "bg": "Уравненията си противоречат.",
+      "pl": "Równania są ze sobą sprzeczne.",
+      "cs": "Rovnice si odporují.",
+      "sk": "Rovnice si odporujú."
      },
      "latex": "\\operatorname{rg}(A)<\\operatorname{rg}(A|b)"
     },
@@ -231,14 +506,36 @@
       "en": "Ill-conditioned",
       "pt": "Mal condicionado",
       "fr": "Mal conditionné",
-      "de": "Schlecht konditioniert"
+      "de": "Schlecht konditioniert",
+      "it": "Mal condizionato",
+      "nl": "Slecht geconditioneerd",
+      "sv": "Illa konditionerat",
+      "da": "Dårligt konditioneret",
+      "nb": "Dårlig kondisjonert",
+      "ru": "Плохо обусловлена",
+      "uk": "Погано обумовлена",
+      "bg": "Лошо обусловена",
+      "pl": "Źle uwarunkowany",
+      "cs": "Špatně podmíněná",
+      "sk": "Zle podmienená"
      },
      "text": {
       "es": "Un cambio mínimo en los datos cambia mucho la solución: no te fíes de los últimos decimales.",
       "en": "A tiny change in the data changes the solution a lot: do not trust the last decimals.",
       "pt": "Uma mudança minúscula nos dados altera muito a solução: não confies nas últimas casas decimais.",
       "fr": "Un tout petit changement des données modifie beaucoup la solution : ne vous fiez pas aux dernières décimales.",
-      "de": "Eine winzige Änderung der Daten ändert die Lösung stark: Verlass dich nicht auf die letzten Dezimalstellen."
+      "de": "Eine winzige Änderung der Daten ändert die Lösung stark: Verlass dich nicht auf die letzten Dezimalstellen.",
+      "it": "Una minima variazione dei dati cambia molto la soluzione: non fidarti degli ultimi decimali.",
+      "nl": "Een kleine verandering in de gegevens verandert de oplossing sterk: vertrouw de laatste decimalen niet.",
+      "sv": "En liten ändring i data ändrar lösningen mycket: lita inte på de sista decimalerna.",
+      "da": "En lille ændring i data ændrer løsningen meget: stol ikke på de sidste decimaler.",
+      "nb": "En ørliten endring i dataene endrer løsningen mye: ikke stol på de siste desimalene.",
+      "ru": "Крошечное изменение данных сильно меняет решение: не доверяйте последним знакам.",
+      "uk": "Крихітна зміна даних сильно змінює розв’язок: не довіряйте останнім знакам.",
+      "bg": "Съвсем малка промяна в данните променя много решението: не вярвай на последните знаци.",
+      "pl": "Drobna zmiana danych bardzo zmienia rozwiązanie: nie ufaj ostatnim cyfrom.",
+      "cs": "Nepatrná změna dat hodně změní řešení: nevěř posledním číslicím.",
+      "sk": "Nepatrná zmena údajov veľmi zmení riešenie: never posledným čísliciam."
      }
     }
    ]
@@ -251,7 +548,18 @@
     "en": "Getting the most out of the graph",
     "pt": "Tirar partido do gráfico",
     "fr": "Tirer parti du graphique",
-    "de": "Den Graphen gut nutzen"
+    "de": "Den Graphen gut nutzen",
+    "it": "Sfruttare al meglio il grafico",
+    "nl": "Alles uit de grafiek halen",
+    "sv": "Få ut mest av grafen",
+    "da": "Få mest ud af grafen",
+    "nb": "Få mest mulig ut av grafen",
+    "ru": "Как получить максимум от графика",
+    "uk": "Як отримати максимум від графіка",
+    "bg": "Как да използваш графиката докрай",
+    "pl": "Jak w pełni wykorzystać wykres",
+    "cs": "Jak z grafu vytěžit maximum",
+    "sk": "Ako z grafu vyťažiť maximum"
    },
    "steps": [
     {
@@ -260,14 +568,36 @@
       "en": "Move around",
       "pt": "Mover",
       "fr": "Se déplacer",
-      "de": "Bewegen"
+      "de": "Bewegen",
+      "it": "Muoversi",
+      "nl": "Verplaatsen",
+      "sv": "Flytta dig",
+      "da": "Flyt rundt",
+      "nb": "Flytt deg rundt",
+      "ru": "Перемещение",
+      "uk": "Переміщення",
+      "bg": "Придвижване",
+      "pl": "Przesuwanie",
+      "cs": "Pohyb",
+      "sk": "Pohyb"
      },
      "text": {
       "es": "Arrastra con un dedo y usa dos para acercar o alejar.",
       "en": "Drag with one finger and pinch with two to zoom.",
       "pt": "Arrasta com um dedo e junta ou afasta dois para fazer zoom.",
       "fr": "Faites glisser avec un doigt et pincez avec deux pour zoomer.",
-      "de": "Zieh mit einem Finger und zoome mit zwei."
+      "de": "Zieh mit einem Finger und zoome mit zwei.",
+      "it": "Trascina con un dito e pizzica con due per lo zoom.",
+      "nl": "Sleep met één vinger en knijp met twee om te zoomen.",
+      "sv": "Dra med ett finger och nyp med två för att zooma.",
+      "da": "Træk med én finger, og knib med to for at zoome.",
+      "nb": "Dra med én finger, og knip med to for å zoome.",
+      "ru": "Двигайте одним пальцем, масштабируйте двумя.",
+      "uk": "Рухайте одним пальцем, масштабуйте двома.",
+      "bg": "Плъзгай с един пръст и щипни с два за мащабиране.",
+      "pl": "Przeciągaj jednym palcem, a dwoma powiększaj.",
+      "cs": "Posouvej jedním prstem, dvěma přibližuj.",
+      "sk": "Posúvaj jedným prstom, dvoma približuj."
      }
     },
     {
@@ -276,14 +606,36 @@
       "en": "Tap the curve",
       "pt": "Toca na curva",
       "fr": "Touchez la courbe",
-      "de": "Tippe auf die Kurve"
+      "de": "Tippe auf die Kurve",
+      "it": "Tocca la curva",
+      "nl": "Tik op de kromme",
+      "sv": "Tryck på kurvan",
+      "da": "Tryk på kurven",
+      "nb": "Trykk på kurven",
+      "ru": "Коснитесь кривой",
+      "uk": "Торкніться кривої",
+      "bg": "Докосни кривата",
+      "pl": "Dotknij krzywej",
+      "cs": "Klepni na křivku",
+      "sk": "Ťukni na krivku"
      },
      "text": {
       "es": "Verás las coordenadas del punto.",
       "en": "You will see the coordinates of the point.",
       "pt": "Verás as coordenadas do ponto.",
       "fr": "Vous verrez les coordonnées du point.",
-      "de": "Du siehst die Koordinaten des Punktes."
+      "de": "Du siehst die Koordinaten des Punktes.",
+      "it": "Vedrai le coordinate del punto.",
+      "nl": "Je ziet de coördinaten van het punt.",
+      "sv": "Du ser punktens koordinater.",
+      "da": "Du ser punktets koordinater.",
+      "nb": "Du ser koordinatene til punktet.",
+      "ru": "Вы увидите координаты точки.",
+      "uk": "Ви побачите координати точки.",
+      "bg": "Ще видиш координатите на точката.",
+      "pl": "Zobaczysz współrzędne punktu.",
+      "cs": "Uvidíš souřadnice bodu.",
+      "sk": "Uvidíš súradnice bodu."
      }
     },
     {
@@ -292,14 +644,36 @@
       "en": "Key points",
       "pt": "Pontos notáveis",
       "fr": "Points remarquables",
-      "de": "Besondere Punkte"
+      "de": "Besondere Punkte",
+      "it": "Punti notevoli",
+      "nl": "Bijzondere punten",
+      "sv": "Viktiga punkter",
+      "da": "Vigtige punkter",
+      "nb": "Viktige punkter",
+      "ru": "Особые точки",
+      "uk": "Особливі точки",
+      "bg": "Важни точки",
+      "pl": "Ważne punkty",
+      "cs": "Důležité body",
+      "sk": "Dôležité body"
      },
      "text": {
       "es": "Raíces, máximos y mínimos se marcan solos dentro de lo que se ve.",
       "en": "Roots, maxima and minima are marked within the visible range.",
       "pt": "As raízes, os máximos e os mínimos aparecem marcados na zona visível.",
       "fr": "Racines, maximums et minimums sont marqués dans la zone visible.",
-      "de": "Nullstellen, Maxima und Minima sind im sichtbaren Bereich markiert."
+      "de": "Nullstellen, Maxima und Minima sind im sichtbaren Bereich markiert.",
+      "it": "Radici, massimi e minimi sono segnati nella zona visibile.",
+      "nl": "Nulpunten, maxima en minima zijn gemarkeerd in het zichtbare gebied.",
+      "sv": "Nollställen, maximum och minimum markeras i det synliga området.",
+      "da": "Rødder, maksimum og minimum er markeret i det synlige område.",
+      "nb": "Nullpunkter, maksimum og minimum er merket i det synlige området.",
+      "ru": "Корни, максимумы и минимумы отмечены в видимой области.",
+      "uk": "Корені, максимуми й мінімуми позначено у видимій області.",
+      "bg": "Корените, максимумите и минимумите са отбелязани във видимата област.",
+      "pl": "Miejsca zerowe, maksima i minima są zaznaczone w widocznym obszarze.",
+      "cs": "Kořeny, maxima a minima jsou vyznačeny ve viditelné oblasti.",
+      "sk": "Korene, maximá a minimá sú vyznačené vo viditeľnej oblasti."
      }
     }
    ]
@@ -312,7 +686,18 @@
     "en": "How to write expressions",
     "pt": "Como escrever expressões",
     "fr": "Écrire des expressions",
-    "de": "So schreibst du Ausdrücke"
+    "de": "So schreibst du Ausdrücke",
+    "it": "Come scrivere le espressioni",
+    "nl": "Hoe schrijf je uitdrukkingen",
+    "sv": "Så skriver du uttryck",
+    "da": "Sådan skriver du udtryk",
+    "nb": "Slik skriver du uttrykk",
+    "ru": "Как записывать выражения",
+    "uk": "Як записувати вирази",
+    "bg": "Как се пишат изрази",
+    "pl": "Jak zapisywać wyrażenia",
+    "cs": "Jak psát výrazy",
+    "sk": "Ako písať výrazy"
    },
    "steps": [
     {
@@ -321,14 +706,36 @@
       "en": "You can omit the product sign",
       "pt": "Podes omitir o sinal de multiplicar",
       "fr": "Le signe de multiplication est facultatif",
-      "de": "Das Malzeichen darf fehlen"
+      "de": "Das Malzeichen darf fehlen",
+      "it": "Puoi omettere il segno di moltiplicazione",
+      "nl": "Je mag het maalteken weglaten",
+      "sv": "Du kan utelämna gångertecknet",
+      "da": "Du kan udelade gangetegnet",
+      "nb": "Du kan utelate gangetegnet",
+      "ru": "Знак умножения можно опускать",
+      "uk": "Знак множення можна пропускати",
+      "bg": "Може да пропуснеш знака за умножение",
+      "pl": "Znak mnożenia można pominąć",
+      "cs": "Znak násobení můžeš vynechat",
+      "sk": "Znak násobenia môžeš vynechať"
      },
      "text": {
       "es": "2x es 2·x y x sen x es x·sen(x).",
       "en": "2x is 2·x and x sin x is x·sin(x).",
       "pt": "2x é 2·x e x sin x é x·sin(x).",
       "fr": "2x vaut 2·x et x sin x vaut x·sin(x).",
-      "de": "2x ist 2·x und x sin x ist x·sin(x)."
+      "de": "2x ist 2·x und x sin x ist x·sin(x).",
+      "it": "2x è 2·x e x sin x è x·sin(x).",
+      "nl": "2x is 2·x en x sin x is x·sin(x).",
+      "sv": "2x är 2·x och x sin x är x·sin(x).",
+      "da": "2x er 2·x, og x sin x er x·sin(x).",
+      "nb": "2x er 2·x, og x sin x er x·sin(x).",
+      "ru": "2x — это 2·x, а x sin x — это x·sin(x).",
+      "uk": "2x — це 2·x, а x sin x — це x·sin(x).",
+      "bg": "2x е 2·x, а x sin x е x·sin(x).",
+      "pl": "2x to 2·x, a x sin x to x·sin(x).",
+      "cs": "2x je 2·x a x sin x je x·sin(x).",
+      "sk": "2x je 2·x a x sin x je x·sin(x)."
      },
      "latex": "2x\\,\\sin x"
     },
@@ -338,14 +745,36 @@
       "en": "Use parentheses in fractions",
       "pt": "Usa parênteses nas frações",
       "fr": "Mettez des parenthèses dans les fractions",
-      "de": "Setz bei Brüchen Klammern"
+      "de": "Setz bei Brüchen Klammern",
+      "it": "Usa le parentesi nelle frazioni",
+      "nl": "Gebruik haakjes in breuken",
+      "sv": "Använd parenteser i bråk",
+      "da": "Brug parenteser i brøker",
+      "nb": "Bruk parenteser i brøker",
+      "ru": "Ставьте скобки в дробях",
+      "uk": "Ставте дужки в дробах",
+      "bg": "Слагай скоби в дробите",
+      "pl": "Używaj nawiasów w ułamkach",
+      "cs": "Ve zlomcích používej závorky",
+      "sk": "V zlomkoch používaj zátvorky"
      },
      "text": {
       "es": "1/2x se lee como (1/2)·x. Para dividir entre 2x escribe 1/(2x).",
       "en": "1/2x is read as (1/2)·x. To divide by 2x type 1/(2x).",
       "pt": "1/2x lê-se como (1/2)·x. Para dividir por 2x escreve 1/(2x).",
       "fr": "1/2x se lit (1/2)·x. Pour diviser par 2x, écrivez 1/(2x).",
-      "de": "1/2x wird als (1/2)·x gelesen. Um durch 2x zu teilen, schreib 1/(2x)."
+      "de": "1/2x wird als (1/2)·x gelesen. Um durch 2x zu teilen, schreib 1/(2x).",
+      "it": "1/2x si legge come (1/2)·x. Per dividere per 2x scrivi 1/(2x).",
+      "nl": "1/2x wordt gelezen als (1/2)·x. Typ 1/(2x) om door 2x te delen.",
+      "sv": "1/2x läses som (1/2)·x. Skriv 1/(2x) för att dividera med 2x.",
+      "da": "1/2x læses som (1/2)·x. Skriv 1/(2x) for at dividere med 2x.",
+      "nb": "1/2x leses som (1/2)·x. Skriv 1/(2x) for å dele på 2x.",
+      "ru": "1/2x читается как (1/2)·x. Чтобы делить на 2x, введите 1/(2x).",
+      "uk": "1/2x читається як (1/2)·x. Щоб ділити на 2x, введіть 1/(2x).",
+      "bg": "1/2x се чете като (1/2)·x. За да делиш на 2x, въведи 1/(2x).",
+      "pl": "1/2x czyta się jako (1/2)·x. Aby dzielić przez 2x, wpisz 1/(2x).",
+      "cs": "1/2x se čte jako (1/2)·x. Chceš-li dělit 2x, napiš 1/(2x).",
+      "sk": "1/2x sa číta ako (1/2)·x. Ak chceš deliť 2x, napíš 1/(2x)."
      },
      "latex": "\\frac{1}{2x}"
     },
@@ -355,14 +784,36 @@
       "en": "Comma or point",
       "pt": "Vírgula ou ponto",
       "fr": "Virgule ou point",
-      "de": "Komma oder Punkt"
+      "de": "Komma oder Punkt",
+      "it": "Virgola o punto",
+      "nl": "Komma of punt",
+      "sv": "Komma eller punkt",
+      "da": "Komma eller punktum",
+      "nb": "Komma eller punktum",
+      "ru": "Запятая или точка",
+      "uk": "Кома чи крапка",
+      "bg": "Запетая или точка",
+      "pl": "Przecinek czy kropka",
+      "cs": "Čárka nebo tečka",
+      "sk": "Čiarka alebo bodka"
      },
      "text": {
       "es": "Para los decimales valen los dos: 0,5 o 0.5.",
       "en": "Both work for decimals: 0,5 or 0.5.",
       "pt": "Ambos servem para os decimais: 0,5 ou 0.5.",
       "fr": "Les deux marchent pour les décimales : 0,5 ou 0.5.",
-      "de": "Beides geht bei Dezimalzahlen: 0,5 oder 0.5."
+      "de": "Beides geht bei Dezimalzahlen: 0,5 oder 0.5.",
+      "it": "Vanno bene entrambi per i decimali: 0,5 o 0.5.",
+      "nl": "Beide werken voor decimalen: 0,5 of 0.5.",
+      "sv": "Båda fungerar för decimaler: 0,5 eller 0.5.",
+      "da": "Begge virker til decimaler: 0,5 eller 0.5.",
+      "nb": "Begge virker for desimaler: 0,5 eller 0.5.",
+      "ru": "Для десятичных подходит и то и другое: 0,5 или 0.5.",
+      "uk": "Для десяткових підходить і те, й інше: 0,5 або 0.5.",
+      "bg": "И двете работят за десетични: 0,5 или 0.5.",
+      "pl": "Oba działają w ułamkach dziesiętnych: 0,5 lub 0.5.",
+      "cs": "Pro desetinná čísla funguje obojí: 0,5 nebo 0.5.",
+      "sk": "Pri desatinných číslach funguje oboje: 0,5 alebo 0.5."
      }
     }
    ]
