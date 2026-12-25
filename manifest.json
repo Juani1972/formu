@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "version": "2026.12.23.2",
+  "version": "2026.12.25",
   "minAppVersion": 1,
   "files": [
+    {
+      "path": "about_en.json",
+      "sha256": "c628c806f50cf138122533fd3510c9fbb405c976ffa41e19a8cc099b616beeba",
+      "bytes": 55007
+    },
+    {
+      "path": "about_es.json",
+      "sha256": "a89840a656f3742b227d828ab7977a49440e5ba5566fe7c4b5f176d3ac10a45f",
+      "bytes": 56399
+    },
     {
       "path": "errors_en.json",
       "sha256": "fceb2f4e1b181a59b10105b087e2ae5956c5f54d3cbfbb278879a5bf0ae3c856",
@@ -95,8 +105,8 @@
     },
     {
       "path": "guides/symbols.json",
-      "sha256": "24cb41d24f3a82154dec02f69737f9aab3fc9971d02a6f583eaa42a90c592588",
-      "bytes": 27717
+      "sha256": "7b690065d8f14122ba67270b54995809830f1862319ae02c0c5f3c5a5885fdd1",
+      "bytes": 48291
     },
     {
       "path": "templates.json",

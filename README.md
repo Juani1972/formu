@@ -19,6 +19,7 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 | `guides/guides.json` | Guías paso a paso: `scope` es `integral`, `system`, `plot`, `calc` o `general` |
 | `guides/symbols.json` | Ayuda de cada símbolo |
 | `errors_xx.json` | Errores en lenguaje claro; crea `errors_fr.json`, etc. para otros idiomas |
+| `about_xx.json` | Para qué sirve cada fórmula, en una frase. Un archivo por idioma; si falta el del móvil, la app no enseña esa frase |
 
 - **`mode`** (plantillas `calc`): `calculate`, `solve`, `derive`, `simplify` o `expand`.
 - **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
