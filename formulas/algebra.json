@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "quadratic_plus",
+   "level": 2,
    "title": {
     "es": "Ecuación de segundo grado (raíz +)",
     "en": "Quadratic formula (+ root)",
@@ -202,6 +203,7 @@
   },
   {
    "id": "quadratic_minus",
+   "level": 2,
    "title": {
     "es": "Ecuación de segundo grado (raíz −)",
     "en": "Quadratic formula (− root)",
@@ -341,6 +343,7 @@
   },
   {
    "id": "arithmetic_sum",
+   "level": 2,
    "title": {
     "es": "Suma de una progresión aritmética",
     "en": "Sum of an arithmetic sequence",
@@ -481,6 +484,7 @@
   },
   {
    "id": "geometric_sum",
+   "level": 2,
    "title": {
     "es": "Suma de una progresión geométrica",
     "en": "Sum of a geometric sequence",
@@ -628,6 +632,7 @@
   },
   {
    "id": "log_base",
+   "level": 3,
    "title": {
     "es": "Cambio de base de un logaritmo",
     "en": "Logarithm change of base",
@@ -735,6 +740,7 @@
   },
   {
    "id": "combinations",
+   "level": 3,
    "title": {
     "es": "Combinaciones",
     "en": "Combinations",
@@ -851,6 +857,7 @@
   },
   {
    "id": "discriminant_of_a_quadratic",
+   "level": 2,
    "title": {
     "es": "Discriminante de una ecuación de segundo grado",
     "en": "Discriminant of a quadratic",
@@ -989,6 +996,7 @@
   },
   {
    "id": "vertex_of_a_parabola_x",
+   "level": 2,
    "title": {
     "es": "Vértice de la parábola (x)",
     "en": "Vertex of a parabola (x)",
@@ -1094,6 +1102,7 @@
   },
   {
    "id": "vertex_of_a_parabola_y",
+   "level": 2,
    "title": {
     "es": "Vértice de la parábola (y)",
     "en": "Vertex of a parabola (y)",
@@ -1232,6 +1241,7 @@
   },
   {
    "id": "sum_of_the_roots_vieta",
+   "level": 3,
    "title": {
     "es": "Suma de las raíces (Vieta)",
     "en": "Sum of the roots (Vieta)",
@@ -1337,6 +1347,7 @@
   },
   {
    "id": "product_of_the_roots_vieta",
+   "level": 3,
    "title": {
     "es": "Producto de las raíces (Vieta)",
     "en": "Product of the roots (Vieta)",
@@ -1442,6 +1453,7 @@
   },
   {
    "id": "general_term_of_an_arithmetic_sequence",
+   "level": 2,
    "title": {
     "es": "Término general de una progresión aritmética",
     "en": "General term of an arithmetic sequence",
@@ -1582,6 +1594,7 @@
   },
   {
    "id": "general_term_of_a_geometric_sequence",
+   "level": 2,
    "title": {
     "es": "Término general de una progresión geométrica",
     "en": "General term of a geometric sequence",
@@ -1722,6 +1735,7 @@
   },
   {
    "id": "sum_of_an_infinite_geometric_series",
+   "level": 3,
    "title": {
     "es": "Suma de infinitos términos geométricos",
     "en": "Sum of an infinite geometric series",
@@ -1857,6 +1871,7 @@
   },
   {
    "id": "sum_of_the_first_n_numbers",
+   "level": 2,
    "title": {
     "es": "Suma de los primeros n números",
     "en": "Sum of the first n numbers",
@@ -1932,6 +1947,7 @@
   },
   {
    "id": "sum_of_the_first_n_odd_numbers",
+   "level": 2,
    "title": {
     "es": "Suma de los primeros n impares",
     "en": "Sum of the first n odd numbers",
@@ -2006,6 +2022,7 @@
   },
   {
    "id": "sum_of_the_first_n_squares",
+   "level": 3,
    "title": {
     "es": "Suma de los primeros n cuadrados",
     "en": "Sum of the first n squares",
@@ -2080,6 +2097,7 @@
   },
   {
    "id": "sum_of_the_first_n_cubes",
+   "level": 3,
    "title": {
     "es": "Suma de los primeros n cubos",
     "en": "Sum of the first n cubes",
@@ -2154,6 +2172,7 @@
   },
   {
    "id": "permutations",
+   "level": 3,
    "title": {
     "es": "Permutaciones",
     "en": "Permutations",
@@ -2229,6 +2248,7 @@
   },
   {
    "id": "permutations_of_k_items",
+   "level": 3,
    "title": {
     "es": "Variaciones sin repetición",
     "en": "Permutations of k items",
@@ -2345,6 +2365,7 @@
   },
   {
    "id": "permutations_with_repetition",
+   "level": 3,
    "title": {
     "es": "Variaciones con repetición",
     "en": "Permutations with repetition",
@@ -2455,6 +2476,7 @@
   },
   {
    "id": "combinations_with_repetition",
+   "level": 4,
    "title": {
     "es": "Combinaciones con repetición",
     "en": "Combinations with repetition",
@@ -2565,6 +2587,7 @@
   },
   {
    "id": "direct_proportion",
+   "level": 1,
    "title": {
     "es": "Regla de tres directa",
     "en": "Direct proportion",
@@ -2704,6 +2727,7 @@
   },
   {
    "id": "inverse_proportion",
+   "level": 2,
    "title": {
     "es": "Regla de tres inversa",
     "en": "Inverse proportion",
@@ -2843,6 +2867,7 @@
   },
   {
    "id": "percentage_of_an_amount",
+   "level": 1,
    "title": {
     "es": "Porcentaje de una cantidad",
     "en": "Percentage of an amount",
@@ -2950,6 +2975,7 @@
   },
   {
    "id": "what_percentage_is_a_part",
+   "level": 1,
    "title": {
     "es": "Qué porcentaje es una parte",
     "en": "What percentage is a part",
@@ -3056,6 +3082,7 @@
   },
   {
    "id": "geometric_mean_of_two_numbers",
+   "level": 2,
    "title": {
     "es": "Media geométrica de dos números",
     "en": "Geometric mean of two numbers",
@@ -3161,6 +3188,7 @@
   },
   {
    "id": "harmonic_mean_of_two_numbers",
+   "level": 3,
    "title": {
     "es": "Media armónica de dos números",
     "en": "Harmonic mean of two numbers",
@@ -3266,6 +3294,7 @@
   },
   {
    "id": "22_determinant",
+   "level": 3,
    "title": {
     "es": "Determinante 2×2",
     "en": "2×2 determinant",
@@ -3438,6 +3467,7 @@
   },
   {
    "id": "33_determinant_sarrus",
+   "level": 3,
    "title": {
     "es": "Determinante 3×3 (Sarrus)",
     "en": "3×3 determinant (Sarrus)",
@@ -3775,6 +3805,7 @@
   },
   {
    "id": "exponential_growth",
+   "level": 3,
    "title": {
     "es": "Crecimiento exponencial",
     "en": "Exponential growth",
@@ -3915,6 +3946,7 @@
   },
   {
    "id": "doubling_time",
+   "level": 3,
    "title": {
     "es": "Tiempo de duplicación",
     "en": "Doubling time",
@@ -3988,6 +4020,7 @@
   },
   {
    "id": "linear_interpolation",
+   "level": 3,
    "title": {
     "es": "Interpolación lineal",
     "en": "Linear interpolation",
@@ -4192,6 +4225,7 @@
   },
   {
    "id": "fibonacci_number_binet",
+   "level": 4,
    "title": {
     "es": "Número de Fibonacci (Binet)",
     "en": "Fibonacci number (Binet)",

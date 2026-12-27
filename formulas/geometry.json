@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "circle_area",
+   "level": 1,
    "title": {
     "es": "Área del círculo",
     "en": "Area of a circle",
@@ -109,6 +110,7 @@
   },
   {
    "id": "pythagoras",
+   "level": 2,
    "title": {
     "es": "Teorema de Pitágoras",
     "en": "Pythagorean theorem",
@@ -217,6 +219,7 @@
   },
   {
    "id": "triangle_heron",
+   "level": 2,
    "title": {
     "es": "Área de un triángulo (Herón)",
     "en": "Triangle area (Heron)",
@@ -404,6 +407,7 @@
   },
   {
    "id": "sphere_volume",
+   "level": 2,
    "title": {
     "es": "Volumen de la esfera",
     "en": "Volume of a sphere",
@@ -478,6 +482,7 @@
   },
   {
    "id": "cone_volume",
+   "level": 2,
    "title": {
     "es": "Volumen del cono",
     "en": "Volume of a cone",
@@ -586,6 +591,7 @@
   },
   {
    "id": "law_cosines",
+   "level": 3,
    "title": {
     "es": "Teorema del coseno",
     "en": "Law of cosines",
@@ -728,6 +734,7 @@
   },
   {
    "id": "distance",
+   "level": 2,
    "title": {
     "es": "Distancia entre dos puntos",
     "en": "Distance between two points",
@@ -899,6 +906,7 @@
   },
   {
    "id": "area_of_a_rectangle",
+   "level": 1,
    "title": {
     "es": "Área del rectángulo",
     "en": "Area of a rectangle",
@@ -1006,6 +1014,7 @@
   },
   {
    "id": "perimeter_of_a_rectangle",
+   "level": 1,
    "title": {
     "es": "Perímetro del rectángulo",
     "en": "Perimeter of a rectangle",
@@ -1113,6 +1122,7 @@
   },
   {
    "id": "diagonal_of_a_rectangle",
+   "level": 2,
    "title": {
     "es": "Diagonal del rectángulo",
     "en": "Diagonal of a rectangle",
@@ -1220,6 +1230,7 @@
   },
   {
    "id": "area_of_a_square",
+   "level": 1,
    "title": {
     "es": "Área del cuadrado",
     "en": "Area of a square",
@@ -1293,6 +1304,7 @@
   },
   {
    "id": "diagonal_of_a_square",
+   "level": 2,
    "title": {
     "es": "Diagonal del cuadrado",
     "en": "Diagonal of a square",
@@ -1366,6 +1378,7 @@
   },
   {
    "id": "area_of_a_triangle",
+   "level": 1,
    "title": {
     "es": "Área del triángulo",
     "en": "Area of a triangle",
@@ -1473,6 +1486,7 @@
   },
   {
    "id": "triangle_area_from_two_sides_and_the_angle",
+   "level": 3,
    "title": {
     "es": "Área del triángulo con dos lados y su ángulo",
     "en": "Triangle area from two sides and the angle",
@@ -1615,6 +1629,7 @@
   },
   {
    "id": "area_of_an_equilateral_triangle",
+   "level": 2,
    "title": {
     "es": "Área del triángulo equilátero",
     "en": "Area of an equilateral triangle",
@@ -1688,6 +1703,7 @@
   },
   {
    "id": "height_of_an_equilateral_triangle",
+   "level": 2,
    "title": {
     "es": "Altura del triángulo equilátero",
     "en": "Height of an equilateral triangle",
@@ -1761,6 +1777,7 @@
   },
   {
    "id": "inradius_of_a_triangle",
+   "level": 3,
    "title": {
     "es": "Radio de la circunferencia inscrita en un triángulo",
     "en": "Inradius of a triangle",
@@ -1920,6 +1937,7 @@
   },
   {
    "id": "circumradius_of_a_triangle",
+   "level": 3,
    "title": {
     "es": "Radio de la circunferencia circunscrita a un triángulo",
     "en": "Circumradius of a triangle",
@@ -2079,6 +2097,7 @@
   },
   {
    "id": "area_of_a_parallelogram",
+   "level": 1,
    "title": {
     "es": "Área del paralelogramo",
     "en": "Area of a parallelogram",
@@ -2187,6 +2206,7 @@
   },
   {
    "id": "area_of_a_rhombus",
+   "level": 1,
    "title": {
     "es": "Área del rombo",
     "en": "Area of a rhombus",
@@ -2294,6 +2314,7 @@
   },
   {
    "id": "area_of_a_trapezoid",
+   "level": 2,
    "title": {
     "es": "Área del trapecio",
     "en": "Area of a trapezoid",
@@ -2436,6 +2457,7 @@
   },
   {
    "id": "area_of_a_regular_polygon",
+   "level": 2,
    "title": {
     "es": "Área de un polígono regular",
     "en": "Area of a regular polygon",
@@ -2545,6 +2567,7 @@
   },
   {
    "id": "apothem_of_a_regular_polygon",
+   "level": 2,
    "title": {
     "es": "Apotema de un polígono regular",
     "en": "Apothem of a regular polygon",
@@ -2653,6 +2676,7 @@
   },
   {
    "id": "interior_angle_of_a_regular_polygon",
+   "level": 2,
    "title": {
     "es": "Ángulo interior de un polígono regular",
     "en": "Interior angle of a regular polygon",
@@ -2727,6 +2751,7 @@
   },
   {
    "id": "sum_of_interior_angles",
+   "level": 2,
    "title": {
     "es": "Suma de los ángulos interiores",
     "en": "Sum of interior angles",
@@ -2801,6 +2826,7 @@
   },
   {
    "id": "number_of_diagonals_of_a_polygon",
+   "level": 2,
    "title": {
     "es": "Número de diagonales de un polígono",
     "en": "Number of diagonals of a polygon",
@@ -2875,6 +2901,7 @@
   },
   {
    "id": "circumference_of_a_circle",
+   "level": 1,
    "title": {
     "es": "Longitud de la circunferencia",
     "en": "Circumference of a circle",
@@ -2949,6 +2976,7 @@
   },
   {
    "id": "area_of_an_annulus",
+   "level": 2,
    "title": {
     "es": "Área de la corona circular",
     "en": "Area of an annulus",
@@ -3063,6 +3091,7 @@
   },
   {
    "id": "arc_length",
+   "level": 2,
    "title": {
     "es": "Longitud de un arco",
     "en": "Arc length",
@@ -3171,6 +3200,7 @@
   },
   {
    "id": "area_of_a_circular_sector",
+   "level": 2,
    "title": {
     "es": "Área del sector circular",
     "en": "Area of a circular sector",
@@ -3279,6 +3309,7 @@
   },
   {
    "id": "area_of_a_circular_segment",
+   "level": 3,
    "title": {
     "es": "Área del segmento circular",
     "en": "Area of a circular segment",
@@ -3387,6 +3418,7 @@
   },
   {
    "id": "chord_length",
+   "level": 3,
    "title": {
     "es": "Longitud de una cuerda",
     "en": "Chord length",
@@ -3495,6 +3527,7 @@
   },
   {
    "id": "area_of_an_ellipse",
+   "level": 3,
    "title": {
     "es": "Área de la elipse",
     "en": "Area of an ellipse",
@@ -3602,6 +3635,7 @@
   },
   {
    "id": "perimeter_of_an_ellipse_ramanujan",
+   "level": 4,
    "title": {
     "es": "Perímetro de la elipse (Ramanujan)",
     "en": "Perimeter of an ellipse (Ramanujan)",
@@ -3709,6 +3743,7 @@
   },
   {
    "id": "volume_of_a_cube",
+   "level": 1,
    "title": {
     "es": "Volumen del cubo",
     "en": "Volume of a cube",
@@ -3782,6 +3817,7 @@
   },
   {
    "id": "surface_area_of_a_cube",
+   "level": 2,
    "title": {
     "es": "Superficie del cubo",
     "en": "Surface area of a cube",
@@ -3855,6 +3891,7 @@
   },
   {
    "id": "diagonal_of_a_cube",
+   "level": 2,
    "title": {
     "es": "Diagonal del cubo",
     "en": "Diagonal of a cube",
@@ -3928,6 +3965,7 @@
   },
   {
    "id": "volume_of_a_box_cuboid",
+   "level": 1,
    "title": {
     "es": "Volumen de una caja (ortoedro)",
     "en": "Volume of a box (cuboid)",
@@ -4070,6 +4108,7 @@
   },
   {
    "id": "surface_area_of_a_box_cuboid",
+   "level": 2,
    "title": {
     "es": "Superficie de una caja (ortoedro)",
     "en": "Surface area of a box (cuboid)",
@@ -4211,6 +4250,7 @@
   },
   {
    "id": "diagonal_of_a_box_cuboid",
+   "level": 2,
    "title": {
     "es": "Diagonal de una caja (ortoedro)",
     "en": "Diagonal of a box (cuboid)",
@@ -4352,6 +4392,7 @@
   },
   {
    "id": "volume_of_a_cylinder",
+   "level": 2,
    "title": {
     "es": "Volumen del cilindro",
     "en": "Volume of a cylinder",
@@ -4460,6 +4501,7 @@
   },
   {
    "id": "total_surface_area_of_a_cylinder",
+   "level": 2,
    "title": {
     "es": "Superficie total del cilindro",
     "en": "Total surface area of a cylinder",
@@ -4567,6 +4609,7 @@
   },
   {
    "id": "lateral_surface_area_of_a_cylinder",
+   "level": 2,
    "title": {
     "es": "Superficie lateral del cilindro",
     "en": "Lateral surface area of a cylinder",
@@ -4674,6 +4717,7 @@
   },
   {
    "id": "surface_area_of_a_sphere",
+   "level": 2,
    "title": {
     "es": "Superficie de la esfera",
     "en": "Surface area of a sphere",
@@ -4747,6 +4791,7 @@
   },
   {
    "id": "total_surface_area_of_a_cone",
+   "level": 2,
    "title": {
     "es": "Superficie total del cono",
     "en": "Total surface area of a cone",
@@ -4854,6 +4899,7 @@
   },
   {
    "id": "slant_height_of_a_cone",
+   "level": 2,
    "title": {
     "es": "Generatriz del cono",
     "en": "Slant height of a cone",
@@ -4961,6 +5007,7 @@
   },
   {
    "id": "volume_of_a_pyramid",
+   "level": 2,
    "title": {
     "es": "Volumen de la pirámide",
     "en": "Volume of a pyramid",
@@ -5068,6 +5115,7 @@
   },
   {
    "id": "volume_of_a_prism",
+   "level": 2,
    "title": {
     "es": "Volumen del prisma",
     "en": "Volume of a prism",
@@ -5175,6 +5223,7 @@
   },
   {
    "id": "volume_of_a_truncated_cone",
+   "level": 3,
    "title": {
     "es": "Volumen del tronco de cono",
     "en": "Volume of a truncated cone",
@@ -5317,6 +5366,7 @@
   },
   {
    "id": "volume_of_a_spherical_cap",
+   "level": 3,
    "title": {
     "es": "Volumen del casquete esférico",
     "en": "Volume of a spherical cap",
@@ -5430,6 +5480,7 @@
   },
   {
    "id": "area_of_a_spherical_cap",
+   "level": 4,
    "title": {
     "es": "Área del casquete esférico",
     "en": "Area of a spherical cap",
@@ -5543,6 +5594,7 @@
   },
   {
    "id": "volume_of_a_torus",
+   "level": 4,
    "title": {
     "es": "Volumen del toro",
     "en": "Volume of a torus",
@@ -5651,6 +5703,7 @@
   },
   {
    "id": "surface_area_of_a_torus",
+   "level": 4,
    "title": {
     "es": "Superficie del toro",
     "en": "Surface area of a torus",
@@ -5758,6 +5811,7 @@
   },
   {
    "id": "volume_of_an_ellipsoid",
+   "level": 4,
    "title": {
     "es": "Volumen del elipsoide",
     "en": "Volume of an ellipsoid",
@@ -5899,6 +5953,7 @@
   },
   {
    "id": "volume_of_a_regular_tetrahedron",
+   "level": 3,
    "title": {
     "es": "Volumen del tetraedro regular",
     "en": "Volume of a regular tetrahedron",
@@ -5972,6 +6027,7 @@
   },
   {
    "id": "volume_of_a_regular_octahedron",
+   "level": 3,
    "title": {
     "es": "Volumen del octaedro regular",
     "en": "Volume of a regular octahedron",

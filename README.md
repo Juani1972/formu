@@ -24,6 +24,7 @@ Sin el paso 2 la app rechaza el cambio y sigue con la versión que tenía.
 - **`mode`** (plantillas `calc`): `calculate`, `solve`, `derive`, `simplify` o `expand`.
 - **Textos:** `{"es": "…", "en": "…"}`. Se pueden añadir los demás idiomas de la app (`fr`, `de`…).
 - **`id` de los campos de una fórmula:** una letra, o una letra y un número (`m`, `v0`), igual que en `expression`.
+- **Edad:** `level` dice cuándo se suele estudiar la fórmula: 1 (6–11 años), 2 (12–15), 3 (16–17) o 4 (18 o más).
 - **Opcionales:** `symbol` en cada campo (la letra que sale en la fórmula, `λ`) y `keywords` en la fórmula (otras palabras para el buscador).
 - **`range`** (campo): valores posibles, como intervalo. `[0,1]` de 0 a 1; `(0,)` mayor que 0; `[0,)` 0 o más; `(0,180)` entre 0 y 180 sin llegar. Sin `range` vale cualquiera.
 - **`integer`: `true`** (campo): solo números enteros.

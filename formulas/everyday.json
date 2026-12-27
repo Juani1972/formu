@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "fuel_consumption",
+   "level": 2,
    "title": {
     "es": "Consumo de combustible",
     "en": "Fuel consumption",
@@ -145,6 +146,7 @@
   },
   {
    "id": "fuel_cost_of_a_trip",
+   "level": 2,
    "title": {
     "es": "Coste de combustible de un viaje",
     "en": "Fuel cost of a trip",
@@ -289,6 +291,7 @@
   },
   {
    "id": "travel_time",
+   "level": 1,
    "title": {
     "es": "Tiempo de un viaje",
     "en": "Travel time",
@@ -399,6 +402,7 @@
   },
   {
    "id": "trip_cost_per_person",
+   "level": 1,
    "title": {
     "es": "Coste del viaje por persona",
     "en": "Trip cost per person",
@@ -578,6 +582,7 @@
   },
   {
    "id": "bill_with_tip_per_person",
+   "level": 2,
    "title": {
     "es": "Cuenta con propina por persona",
     "en": "Bill with tip per person",
@@ -722,6 +727,7 @@
   },
   {
    "id": "scale_a_recipe",
+   "level": 1,
    "title": {
     "es": "Ajustar una receta",
     "en": "Scale a recipe",
@@ -864,6 +870,7 @@
   },
   {
    "id": "price_per_kilogram",
+   "level": 1,
    "title": {
     "es": "Precio por kilo",
     "en": "Price per kilogram",
@@ -973,6 +980,7 @@
   },
   {
    "id": "body_mass_index",
+   "level": 2,
    "title": {
     "es": "Índice de masa corporal",
     "en": "Body mass index",
@@ -1111,6 +1119,7 @@
   },
   {
    "id": "running_pace_to_speed",
+   "level": 2,
    "title": {
     "es": "Ritmo de carrera a velocidad",
     "en": "Running pace to speed",
@@ -1186,6 +1195,7 @@
   },
   {
    "id": "cost_of_running_an_appliance",
+   "level": 2,
    "title": {
     "es": "Coste de un aparato eléctrico",
     "en": "Cost of running an appliance",
@@ -1364,6 +1374,7 @@
   },
   {
    "id": "download_time",
+   "level": 2,
    "title": {
     "es": "Tiempo de descarga",
     "en": "Download time",
@@ -1474,6 +1485,7 @@
   },
   {
    "id": "screen_pixel_density",
+   "level": 2,
    "title": {
     "es": "Densidad de píxeles de una pantalla",
     "en": "Screen pixel density",
@@ -1619,6 +1631,7 @@
   },
   {
    "id": "uncompressed_image_size",
+   "level": 3,
    "title": {
     "es": "Tamaño de una imagen sin comprimir",
     "en": "Uncompressed image size",
@@ -1764,6 +1777,7 @@
   },
   {
    "id": "uncompressed_audio_size",
+   "level": 3,
    "title": {
     "es": "Tamaño de un audio sin comprimir",
     "en": "Uncompressed audio size",
@@ -1944,6 +1958,7 @@
   },
   {
    "id": "password_entropy",
+   "level": 4,
    "title": {
     "es": "Entropía de una contraseña",
     "en": "Password entropy",
@@ -2054,6 +2069,7 @@
   },
   {
    "id": "terabytes_to_tebibytes",
+   "level": 3,
    "title": {
     "es": "TB del fabricante a TiB",
     "en": "Terabytes to tebibytes",
@@ -2129,6 +2145,7 @@
   },
   {
    "id": "km_h_to_m_s",
+   "level": 2,
    "title": {
     "es": "km/h a m/s",
     "en": "km/h to m/s",
@@ -2204,6 +2221,7 @@
   },
   {
    "id": "miles_to_kilometers",
+   "level": 1,
    "title": {
     "es": "Millas a kilómetros",
     "en": "Miles to kilometers",
@@ -2279,6 +2297,7 @@
   },
   {
    "id": "kilometers_to_miles",
+   "level": 1,
    "title": {
     "es": "Kilómetros a millas",
     "en": "Kilometers to miles",
@@ -2354,6 +2373,7 @@
   },
   {
    "id": "inches_to_centimeters",
+   "level": 1,
    "title": {
     "es": "Pulgadas a centímetros",
     "en": "Inches to centimeters",
@@ -2429,6 +2449,7 @@
   },
   {
    "id": "pounds_to_kilograms",
+   "level": 1,
    "title": {
     "es": "Libras a kilogramos",
     "en": "Pounds to kilograms",
@@ -2504,6 +2525,7 @@
   },
   {
    "id": "metric_horsepower_to_kilowatts",
+   "level": 2,
    "title": {
     "es": "Caballos de vapor a kilovatios",
     "en": "Metric horsepower to kilowatts",

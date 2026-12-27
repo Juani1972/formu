@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "ohm",
+   "level": 2,
    "title": {
     "es": "Ley de Ohm",
     "en": "Ohm’s law",
@@ -144,6 +145,7 @@
   },
   {
    "id": "electric_power",
+   "level": 2,
    "title": {
     "es": "Potencia eléctrica",
     "en": "Electric power",
@@ -252,6 +254,7 @@
   },
   {
    "id": "parallel",
+   "level": 2,
    "title": {
     "es": "Dos resistencias en paralelo",
     "en": "Two resistors in parallel",
@@ -361,6 +364,7 @@
   },
   {
    "id": "energy_cost",
+   "level": 2,
    "title": {
     "es": "Coste de la energía consumida",
     "en": "Cost of energy used",
@@ -505,6 +509,7 @@
   },
   {
    "id": "rc_time",
+   "level": 4,
    "title": {
     "es": "Constante de tiempo RC",
     "en": "RC time constant",
@@ -615,6 +620,7 @@
   },
   {
    "id": "voltage_from_ohms_law",
+   "level": 2,
    "title": {
     "es": "Tensión con la ley de Ohm",
     "en": "Voltage from Ohm’s law",
@@ -724,6 +730,7 @@
   },
   {
    "id": "resistance_from_ohms_law",
+   "level": 2,
    "title": {
     "es": "Resistencia con la ley de Ohm",
     "en": "Resistance from Ohm’s law",
@@ -831,6 +838,7 @@
   },
   {
    "id": "power_dissipated_in_a_resistor",
+   "level": 2,
    "title": {
     "es": "Potencia disipada en una resistencia",
     "en": "Power dissipated in a resistor",
@@ -940,6 +948,7 @@
   },
   {
    "id": "power_from_voltage_and_resistance",
+   "level": 2,
    "title": {
     "es": "Potencia con tensión y resistencia",
     "en": "Power from voltage and resistance",
@@ -1048,6 +1057,7 @@
   },
   {
    "id": "current_drawn_by_an_appliance",
+   "level": 2,
    "title": {
     "es": "Intensidad que consume un aparato",
     "en": "Current drawn by an appliance",
@@ -1157,6 +1167,7 @@
   },
   {
    "id": "electrical_energy_used",
+   "level": 2,
    "title": {
     "es": "Energía eléctrica consumida",
     "en": "Electrical energy used",
@@ -1267,6 +1278,7 @@
   },
   {
    "id": "joule_heating",
+   "level": 2,
    "title": {
     "es": "Calor por efecto Joule",
     "en": "Joule heating",
@@ -1410,6 +1422,7 @@
   },
   {
    "id": "electric_current",
+   "level": 2,
    "title": {
     "es": "Intensidad de corriente",
     "en": "Electric current",
@@ -1518,6 +1531,7 @@
   },
   {
    "id": "resistance_of_a_wire",
+   "level": 3,
    "title": {
     "es": "Resistencia de un conductor",
     "en": "Resistance of a wire",
@@ -1663,6 +1677,7 @@
   },
   {
    "id": "voltage_drop_in_a_single_phase_cable",
+   "level": 3,
    "title": {
     "es": "Caída de tensión en un cable monofásico",
     "en": "Voltage drop in a single-phase cable",
@@ -1807,6 +1822,7 @@
   },
   {
    "id": "resistors_in_series",
+   "level": 2,
    "title": {
     "es": "Resistencias en serie",
     "en": "Resistors in series",
@@ -1951,6 +1967,7 @@
   },
   {
    "id": "three_resistors_in_parallel",
+   "level": 2,
    "title": {
     "es": "Tres resistencias en paralelo",
     "en": "Three resistors in parallel",
@@ -2095,6 +2112,7 @@
   },
   {
    "id": "voltage_divider",
+   "level": 3,
    "title": {
     "es": "Divisor de tensión",
     "en": "Voltage divider",
@@ -2238,6 +2256,7 @@
   },
   {
    "id": "current_divider",
+   "level": 3,
    "title": {
     "es": "Divisor de corriente",
     "en": "Current divider",
@@ -2381,6 +2400,7 @@
   },
   {
    "id": "resistor_for_an_led",
+   "level": 3,
    "title": {
     "es": "Resistencia para un LED",
     "en": "Resistor for an LED",
@@ -2531,6 +2551,7 @@
   },
   {
    "id": "current_with_internal_resistance",
+   "level": 3,
    "title": {
     "es": "Intensidad con resistencia interna",
     "en": "Current with internal resistance",
@@ -2675,6 +2696,7 @@
   },
   {
    "id": "battery_life",
+   "level": 2,
    "title": {
     "es": "Duración de una batería",
     "en": "Battery life",
@@ -2785,6 +2807,7 @@
   },
   {
    "id": "coulombs_law",
+   "level": 3,
    "title": {
     "es": "Ley de Coulomb",
     "en": "Coulomb’s law",
@@ -2956,6 +2979,7 @@
   },
   {
    "id": "electric_field_of_a_charge",
+   "level": 3,
    "title": {
     "es": "Campo eléctrico de una carga",
     "en": "Electric field of a charge",
@@ -3092,6 +3116,7 @@
   },
   {
    "id": "electric_potential_of_a_charge",
+   "level": 3,
    "title": {
     "es": "Potencial de una carga",
     "en": "Electric potential of a charge",
@@ -3228,6 +3253,7 @@
   },
   {
    "id": "force_in_an_electric_field",
+   "level": 3,
    "title": {
     "es": "Fuerza en un campo eléctrico",
     "en": "Force in an electric field",
@@ -3335,6 +3361,7 @@
   },
   {
    "id": "capacitance_of_a_parallel_plate_capacitor",
+   "level": 3,
    "title": {
     "es": "Capacidad de un condensador plano",
     "en": "Capacitance of a parallel-plate capacitor",
@@ -3506,6 +3533,7 @@
   },
   {
    "id": "charge_on_a_capacitor",
+   "level": 3,
    "title": {
     "es": "Carga de un condensador",
     "en": "Charge on a capacitor",
@@ -3614,6 +3642,7 @@
   },
   {
    "id": "energy_stored_in_a_capacitor",
+   "level": 3,
    "title": {
     "es": "Energía de un condensador",
     "en": "Energy stored in a capacitor",
@@ -3722,6 +3751,7 @@
   },
   {
    "id": "capacitors_in_series",
+   "level": 3,
    "title": {
     "es": "Condensadores en serie",
     "en": "Capacitors in series",
@@ -3831,6 +3861,7 @@
   },
   {
    "id": "capacitors_in_parallel",
+   "level": 3,
    "title": {
     "es": "Condensadores en paralelo",
     "en": "Capacitors in parallel",
@@ -3940,6 +3971,7 @@
   },
   {
    "id": "capacitor_charging_voltage",
+   "level": 4,
    "title": {
     "es": "Tensión durante la carga de un condensador",
     "en": "Capacitor charging voltage",
@@ -4119,6 +4151,7 @@
   },
   {
    "id": "energy_stored_in_an_inductor",
+   "level": 4,
    "title": {
     "es": "Energía de una bobina",
     "en": "Energy stored in an inductor",
@@ -4227,6 +4260,7 @@
   },
   {
    "id": "rl_time_constant",
+   "level": 4,
    "title": {
     "es": "Constante de tiempo RL",
     "en": "RL time constant",
@@ -4336,6 +4370,7 @@
   },
   {
    "id": "inductive_reactance",
+   "level": 4,
    "title": {
     "es": "Reactancia inductiva",
     "en": "Inductive reactance",
@@ -4446,6 +4481,7 @@
   },
   {
    "id": "capacitive_reactance",
+   "level": 4,
    "title": {
     "es": "Reactancia capacitiva",
     "en": "Capacitive reactance",
@@ -4556,6 +4592,7 @@
   },
   {
    "id": "series_rlc_impedance",
+   "level": 4,
    "title": {
     "es": "Impedancia RLC en serie",
     "en": "Series RLC impedance",
@@ -4701,6 +4738,7 @@
   },
   {
    "id": "lc_resonant_frequency",
+   "level": 4,
    "title": {
     "es": "Frecuencia de resonancia LC",
     "en": "LC resonant frequency",
@@ -4811,6 +4849,7 @@
   },
   {
    "id": "rc_cutoff_frequency",
+   "level": 4,
    "title": {
     "es": "Frecuencia de corte RC",
     "en": "RC cutoff frequency",
@@ -4921,6 +4960,7 @@
   },
   {
    "id": "rms_voltage",
+   "level": 3,
    "title": {
     "es": "Tensión eficaz",
     "en": "RMS voltage",
@@ -4995,6 +5035,7 @@
   },
   {
    "id": "single_phase_real_power",
+   "level": 4,
    "title": {
     "es": "Potencia activa monofásica",
     "en": "Single-phase real power",
@@ -5137,6 +5178,7 @@
   },
   {
    "id": "three_phase_real_power",
+   "level": 4,
    "title": {
     "es": "Potencia activa trifásica",
     "en": "Three-phase real power",
@@ -5279,6 +5321,7 @@
   },
   {
    "id": "transformer_ratio",
+   "level": 3,
    "title": {
     "es": "Relación de un transformador",
     "en": "Transformer ratio",
@@ -5422,6 +5465,7 @@
   },
   {
    "id": "force_on_a_charge_in_a_magnetic_field",
+   "level": 3,
    "title": {
     "es": "Fuerza sobre una carga en un campo magnético",
     "en": "Force on a charge in a magnetic field",
@@ -5598,6 +5642,7 @@
   },
   {
    "id": "force_on_a_current_carrying_wire",
+   "level": 3,
    "title": {
     "es": "Fuerza sobre un conductor",
     "en": "Force on a current-carrying wire",
@@ -5775,6 +5820,7 @@
   },
   {
    "id": "radius_of_a_charge_in_a_magnetic_field",
+   "level": 3,
    "title": {
     "es": "Radio de giro en un campo magnético",
     "en": "Radius of a charge in a magnetic field",
@@ -5952,6 +5998,7 @@
   },
   {
    "id": "magnetic_field_of_a_wire",
+   "level": 3,
    "title": {
     "es": "Campo magnético de un hilo",
     "en": "Magnetic field of a wire",
@@ -6089,6 +6136,7 @@
   },
   {
    "id": "magnetic_field_of_a_solenoid",
+   "level": 3,
    "title": {
     "es": "Campo magnético de un solenoide",
     "en": "Magnetic field of a solenoid",
@@ -6261,6 +6309,7 @@
   },
   {
    "id": "induced_emf_faraday",
+   "level": 3,
    "title": {
     "es": "Fuerza electromotriz inducida (Faraday)",
     "en": "Induced EMF (Faraday)",
@@ -6405,6 +6454,7 @@
   },
   {
    "id": "magnetic_flux",
+   "level": 3,
    "title": {
     "es": "Flujo magnético",
     "en": "Magnetic flux",
@@ -6547,6 +6597,7 @@
   },
   {
    "id": "inverting_amplifier_output",
+   "level": 4,
    "title": {
     "es": "Tensión de salida de un amplificador inversor",
     "en": "Inverting amplifier output",
@@ -6691,6 +6742,7 @@
   },
   {
    "id": "gain_in_decibels",
+   "level": 4,
    "title": {
     "es": "Ganancia en decibelios",
     "en": "Gain in decibels",

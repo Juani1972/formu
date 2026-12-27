@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "moles",
+   "level": 2,
    "title": {
     "es": "Cantidad de sustancia",
     "en": "Amount of substance",
@@ -145,6 +146,7 @@
   },
   {
    "id": "molarity",
+   "level": 2,
    "title": {
     "es": "Molaridad",
     "en": "Molarity",
@@ -255,6 +257,7 @@
   },
   {
    "id": "ideal_gas",
+   "level": 2,
    "title": {
     "es": "Gas ideal (presión)",
     "en": "Ideal gas (pressure)",
@@ -428,6 +431,7 @@
   },
   {
    "id": "dilution",
+   "level": 3,
    "title": {
     "es": "Dilución (volumen que hay que tomar)",
     "en": "Dilution (volume to take)",
@@ -573,6 +577,7 @@
   },
   {
    "id": "ph",
+   "level": 3,
    "title": {
     "es": "pH a partir de la concentración",
     "en": "pH from concentration",
@@ -648,6 +653,7 @@
   },
   {
    "id": "mass_from_moles",
+   "level": 2,
    "title": {
     "es": "Masa a partir de los moles",
     "en": "Mass from moles",
@@ -757,6 +763,7 @@
   },
   {
    "id": "number_of_molecules",
+   "level": 2,
    "title": {
     "es": "Número de moléculas",
     "en": "Number of molecules",
@@ -860,6 +867,7 @@
   },
   {
    "id": "mass_percent",
+   "level": 2,
    "title": {
     "es": "Porcentaje en masa",
     "en": "Mass percent",
@@ -975,6 +983,7 @@
   },
   {
    "id": "volume_percent",
+   "level": 2,
    "title": {
     "es": "Porcentaje en volumen",
     "en": "Volume percent",
@@ -1091,6 +1100,7 @@
   },
   {
    "id": "concentration_in_g_l",
+   "level": 2,
    "title": {
     "es": "Concentración en g/L",
     "en": "Concentration in g/L",
@@ -1200,6 +1210,7 @@
   },
   {
    "id": "molality",
+   "level": 3,
    "title": {
     "es": "Molalidad",
     "en": "Molality",
@@ -1309,6 +1320,7 @@
   },
   {
    "id": "mole_fraction",
+   "level": 3,
    "title": {
     "es": "Fracción molar",
     "en": "Mole fraction",
@@ -1418,6 +1430,7 @@
   },
   {
    "id": "parts_per_million",
+   "level": 3,
    "title": {
     "es": "Partes por millón",
     "en": "Parts per million",
@@ -1527,6 +1540,7 @@
   },
   {
    "id": "molarity_from_purity_and_density",
+   "level": 3,
    "title": {
     "es": "Molaridad a partir de la riqueza y la densidad",
     "en": "Molarity from purity and density",
@@ -1672,6 +1686,7 @@
   },
   {
    "id": "mass_to_prepare_a_solution",
+   "level": 3,
    "title": {
     "es": "Masa para preparar una disolución",
     "en": "Mass to prepare a solution",
@@ -1817,6 +1832,7 @@
   },
   {
    "id": "h_concentration_from_ph",
+   "level": 3,
    "title": {
     "es": "Concentración de H⁺ a partir del pH",
     "en": "H⁺ concentration from pH",
@@ -1890,6 +1906,7 @@
   },
   {
    "id": "poh_from_ph",
+   "level": 3,
    "title": {
     "es": "pOH a partir del pH",
     "en": "pOH from pH",
@@ -1991,6 +2008,7 @@
   },
   {
    "id": "ph_of_a_weak_acid",
+   "level": 3,
    "title": {
     "es": "pH de un ácido débil",
     "en": "pH of a weak acid",
@@ -2128,6 +2146,7 @@
   },
   {
    "id": "buffer_ph_henderson_hasselbalch",
+   "level": 4,
    "title": {
     "es": "pH de una disolución reguladora (Henderson-Hasselbalch)",
     "en": "Buffer pH (Henderson-Hasselbalch)",
@@ -2271,6 +2290,7 @@
   },
   {
    "id": "neutralization_acid_concentration",
+   "level": 3,
    "title": {
     "es": "Neutralización: concentración del ácido",
     "en": "Neutralization: acid concentration",
@@ -2416,6 +2436,7 @@
   },
   {
    "id": "reaction_yield",
+   "level": 3,
    "title": {
     "es": "Rendimiento de una reacción",
     "en": "Reaction yield",
@@ -2525,6 +2546,7 @@
   },
   {
    "id": "nernst_equation",
+   "level": 4,
    "title": {
     "es": "Ecuación de Nernst",
     "en": "Nernst equation",
@@ -2731,6 +2753,7 @@
   },
   {
    "id": "mass_deposited_in_electrolysis_faraday",
+   "level": 3,
    "title": {
     "es": "Masa depositada en una electrólisis (Faraday)",
     "en": "Mass deposited in electrolysis (Faraday)",
@@ -2937,6 +2960,7 @@
   },
   {
    "id": "gibbs_free_energy",
+   "level": 3,
    "title": {
     "es": "Energía libre de Gibbs",
     "en": "Gibbs free energy",
@@ -3080,6 +3104,7 @@
   },
   {
    "id": "equilibrium_constant_from_g",
+   "level": 4,
    "title": {
     "es": "Constante de equilibrio a partir de ΔG°",
     "en": "Equilibrium constant from ΔG°",
@@ -3216,6 +3241,7 @@
   },
   {
    "id": "gibbs_energy_from_k",
+   "level": 4,
    "title": {
     "es": "Energía de Gibbs a partir de K",
     "en": "Gibbs energy from K",
@@ -3352,6 +3378,7 @@
   },
   {
    "id": "arrhenius_equation",
+   "level": 3,
    "title": {
     "es": "Ecuación de Arrhenius",
     "en": "Arrhenius equation",
@@ -3525,6 +3552,7 @@
   },
   {
    "id": "first_order_reaction_concentration",
+   "level": 4,
    "title": {
     "es": "Concentración en una reacción de primer orden",
     "en": "First-order reaction concentration",
@@ -3670,6 +3698,7 @@
   },
   {
    "id": "half_life_of_a_first_order_reaction",
+   "level": 4,
    "title": {
     "es": "Semivida de una reacción de primer orden",
     "en": "Half-life of a first-order reaction",
@@ -3745,6 +3774,7 @@
   },
   {
    "id": "freezing_point_depression",
+   "level": 3,
    "title": {
     "es": "Descenso crioscópico",
     "en": "Freezing point depression",
@@ -3889,6 +3919,7 @@
   },
   {
    "id": "boiling_point_elevation",
+   "level": 3,
    "title": {
     "es": "Ascenso ebulloscópico",
     "en": "Boiling point elevation",
@@ -4032,6 +4063,7 @@
   },
   {
    "id": "osmotic_pressure",
+   "level": 3,
    "title": {
     "es": "Presión osmótica",
     "en": "Osmotic pressure",
@@ -4204,6 +4236,7 @@
   },
   {
    "id": "raoults_law",
+   "level": 3,
    "title": {
     "es": "Ley de Raoult",
     "en": "Raoult’s law",
@@ -4313,6 +4346,7 @@
   },
   {
    "id": "partial_pressure_of_a_gas_dalton",
+   "level": 3,
    "title": {
     "es": "Presión parcial de un gas (Dalton)",
     "en": "Partial pressure of a gas (Dalton)",
@@ -4421,6 +4455,7 @@
   },
   {
    "id": "grahams_law_diffusion",
+   "level": 4,
    "title": {
     "es": "Ley de Graham (difusión)",
     "en": "Graham’s law (diffusion)",
@@ -4531,6 +4566,7 @@
   },
   {
    "id": "beer_lambert_law",
+   "level": 4,
    "title": {
     "es": "Ley de Beer-Lambert",
     "en": "Beer-Lambert law",
@@ -4675,6 +4711,7 @@
   },
   {
    "id": "degree_of_unsaturation",
+   "level": 3,
    "title": {
     "es": "Grado de insaturación",
     "en": "Degree of unsaturation",

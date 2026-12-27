@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "compound_interest",
+   "level": 2,
    "title": {
     "es": "Interés compuesto",
     "en": "Compound interest",
@@ -178,6 +179,7 @@
   },
   {
    "id": "loan_payment",
+   "level": 3,
    "title": {
     "es": "Cuota mensual de un préstamo",
     "en": "Monthly loan payment",
@@ -356,6 +358,7 @@
   },
   {
    "id": "percent_change",
+   "level": 2,
    "title": {
     "es": "Variación porcentual",
     "en": "Percentage change",
@@ -462,6 +465,7 @@
   },
   {
    "id": "discount",
+   "level": 1,
    "title": {
     "es": "Precio con descuento",
     "en": "Discounted price",
@@ -571,6 +575,7 @@
   },
   {
    "id": "simple_interest",
+   "level": 2,
    "title": {
     "es": "Interés simple",
     "en": "Simple interest",
@@ -713,6 +718,7 @@
   },
   {
    "id": "final_capital_with_simple_interest",
+   "level": 2,
    "title": {
     "es": "Capital final con interés simple",
     "en": "Final capital with simple interest",
@@ -855,6 +861,7 @@
   },
   {
    "id": "compound_interest_with_several_periods",
+   "level": 3,
    "title": {
     "es": "Interés compuesto con varias capitalizaciones",
     "en": "Compound interest with several periods",
@@ -1033,6 +1040,7 @@
   },
   {
    "id": "continuous_compounding",
+   "level": 3,
    "title": {
     "es": "Interés continuo",
     "en": "Continuous compounding",
@@ -1175,6 +1183,7 @@
   },
   {
    "id": "interest_earned_with_compounding",
+   "level": 3,
    "title": {
     "es": "Intereses ganados con interés compuesto",
     "en": "Interest earned with compounding",
@@ -1318,6 +1327,7 @@
   },
   {
    "id": "effective_annual_rate_from_nominal",
+   "level": 3,
    "title": {
     "es": "TAE a partir del TIN",
     "en": "Effective annual rate from nominal",
@@ -1428,6 +1438,7 @@
   },
   {
    "id": "present_value_of_a_future_amount",
+   "level": 3,
    "title": {
     "es": "Valor actual de un capital futuro",
     "en": "Present value of a future amount",
@@ -1571,6 +1582,7 @@
   },
   {
    "id": "time_to_reach_a_target",
+   "level": 3,
    "title": {
     "es": "Tiempo para alcanzar un capital",
     "en": "Time to reach a target",
@@ -1720,6 +1732,7 @@
   },
   {
    "id": "rate_needed_to_reach_a_target",
+   "level": 3,
    "title": {
     "es": "Interés necesario para alcanzar un capital",
     "en": "Rate needed to reach a target",
@@ -1861,6 +1874,7 @@
   },
   {
    "id": "rule_of_72",
+   "level": 3,
    "title": {
     "es": "Regla del 72",
     "en": "Rule of 72",
@@ -1936,6 +1950,7 @@
   },
   {
    "id": "savings_with_monthly_contributions",
+   "level": 3,
    "title": {
     "es": "Ahorro con aportaciones mensuales",
     "en": "Savings with monthly contributions",
@@ -2085,6 +2100,7 @@
   },
   {
    "id": "initial_amount_plus_monthly_savings",
+   "level": 3,
    "title": {
     "es": "Ahorro inicial más aportaciones mensuales",
     "en": "Initial amount plus monthly savings",
@@ -2268,6 +2284,7 @@
   },
   {
    "id": "monthly_saving_for_a_goal",
+   "level": 3,
    "title": {
     "es": "Aportación mensual para un objetivo",
     "en": "Monthly saving for a goal",
@@ -2418,6 +2435,7 @@
   },
   {
    "id": "present_value_of_an_annuity",
+   "level": 4,
    "title": {
     "es": "Valor actual de una renta anual",
     "en": "Present value of an annuity",
@@ -2567,6 +2585,7 @@
   },
   {
    "id": "value_of_a_perpetuity",
+   "level": 4,
    "title": {
     "es": "Valor de una renta perpetua",
     "en": "Value of a perpetuity",
@@ -2674,6 +2693,7 @@
   },
   {
    "id": "total_interest_on_a_loan",
+   "level": 3,
    "title": {
     "es": "Total de intereses de un préstamo",
     "en": "Total interest on a loan",
@@ -2824,6 +2844,7 @@
   },
   {
    "id": "outstanding_loan_balance",
+   "level": 4,
    "title": {
     "es": "Capital pendiente de un préstamo",
     "en": "Outstanding loan balance",
@@ -3015,6 +3036,7 @@
   },
   {
    "id": "loan_amount_from_the_payment",
+   "level": 3,
    "title": {
     "es": "Importe de préstamo según la cuota",
     "en": "Loan amount from the payment",
@@ -3165,6 +3187,7 @@
   },
   {
    "id": "debt_to_income_ratio",
+   "level": 3,
    "title": {
     "es": "Porcentaje de endeudamiento",
     "en": "Debt-to-income ratio",
@@ -3273,6 +3296,7 @@
   },
   {
    "id": "return_on_investment_roi",
+   "level": 3,
    "title": {
     "es": "Rentabilidad de una inversión (ROI)",
     "en": "Return on investment (ROI)",
@@ -3381,6 +3405,7 @@
   },
   {
    "id": "annualized_return",
+   "level": 4,
    "title": {
     "es": "Rentabilidad anualizada",
     "en": "Annualized return",
@@ -3523,6 +3548,7 @@
   },
   {
    "id": "real_return_after_inflation",
+   "level": 4,
    "title": {
     "es": "Rentabilidad real descontando la inflación",
     "en": "Real return after inflation",
@@ -3633,6 +3659,7 @@
   },
   {
    "id": "purchasing_power_after_inflation",
+   "level": 3,
    "title": {
     "es": "Poder adquisitivo tras la inflación",
     "en": "Purchasing power after inflation",
@@ -3776,6 +3803,7 @@
   },
   {
    "id": "future_price_with_inflation",
+   "level": 3,
    "title": {
     "es": "Precio futuro con inflación",
     "en": "Future price with inflation",
@@ -3919,6 +3947,7 @@
   },
   {
    "id": "price_with_vat",
+   "level": 2,
    "title": {
     "es": "Precio con IVA",
     "en": "Price with VAT",
@@ -4028,6 +4057,7 @@
   },
   {
    "id": "price_before_vat",
+   "level": 2,
    "title": {
     "es": "Precio sin IVA",
     "en": "Price before VAT",
@@ -4137,6 +4167,7 @@
   },
   {
    "id": "two_successive_discounts",
+   "level": 2,
    "title": {
     "es": "Dos descuentos seguidos",
     "en": "Two successive discounts",
@@ -4247,6 +4278,7 @@
   },
   {
    "id": "original_price_before_the_discount",
+   "level": 2,
    "title": {
     "es": "Precio original antes del descuento",
     "en": "Original price before the discount",
@@ -4356,6 +4388,7 @@
   },
   {
    "id": "profit_margin",
+   "level": 3,
    "title": {
     "es": "Margen sobre el precio de venta",
     "en": "Profit margin",
@@ -4464,6 +4497,7 @@
   },
   {
    "id": "markup",
+   "level": 3,
    "title": {
     "es": "Margen sobre el coste",
     "en": "Markup",
@@ -4572,6 +4606,7 @@
   },
   {
    "id": "selling_price_for_a_margin",
+   "level": 3,
    "title": {
     "es": "Precio de venta con un margen",
     "en": "Selling price for a margin",
@@ -4681,6 +4716,7 @@
   },
   {
    "id": "break_even_point_in_units",
+   "level": 3,
    "title": {
     "es": "Punto de equilibrio en unidades",
     "en": "Break-even point in units",
@@ -4830,6 +4866,7 @@
   },
   {
    "id": "profit_from_units_sold",
+   "level": 3,
    "title": {
     "es": "Beneficio según las unidades vendidas",
     "en": "Profit from units sold",
@@ -5005,6 +5042,7 @@
   },
   {
    "id": "hourly_wage",
+   "level": 2,
    "title": {
     "es": "Precio por hora de trabajo",
     "en": "Hourly wage",
@@ -5113,6 +5151,7 @@
   },
   {
    "id": "dividend_yield",
+   "level": 4,
    "title": {
     "es": "Rentabilidad por dividendo",
     "en": "Dividend yield",
@@ -5221,6 +5260,7 @@
   },
   {
    "id": "price_to_earnings_ratio",
+   "level": 4,
    "title": {
     "es": "PER de una acción",
     "en": "Price-to-earnings ratio",
@@ -5328,6 +5368,7 @@
   },
   {
    "id": "capm_expected_return",
+   "level": 4,
    "title": {
     "es": "CAPM: rentabilidad esperada",
     "en": "CAPM: expected return",
@@ -5471,6 +5512,7 @@
   },
   {
    "id": "sharpe_ratio",
+   "level": 4,
    "title": {
     "es": "Ratio de Sharpe",
     "en": "Sharpe ratio",
@@ -5616,6 +5658,7 @@
   },
   {
    "id": "straight_line_depreciation",
+   "level": 3,
    "title": {
     "es": "Amortización lineal",
     "en": "Straight-line depreciation",
@@ -5764,6 +5807,7 @@
   },
   {
    "id": "current_ratio",
+   "level": 3,
    "title": {
     "es": "Ratio de liquidez",
     "en": "Current ratio",
@@ -5872,6 +5916,7 @@
   },
   {
    "id": "debt_to_equity_ratio",
+   "level": 3,
    "title": {
     "es": "Ratio de endeudamiento",
     "en": "Debt-to-equity ratio",
@@ -5979,6 +6024,7 @@
   },
   {
    "id": "gross_rental_yield",
+   "level": 3,
    "title": {
     "es": "Rentabilidad bruta de un alquiler",
     "en": "Gross rental yield",
@@ -6087,6 +6133,7 @@
   },
   {
    "id": "net_rental_yield",
+   "level": 3,
    "title": {
     "es": "Rentabilidad neta de un alquiler",
     "en": "Net rental yield",
@@ -6229,6 +6276,7 @@
   },
   {
    "id": "currency_conversion",
+   "level": 1,
    "title": {
     "es": "Cambio de moneda",
     "en": "Currency conversion",
@@ -6337,6 +6385,7 @@
   },
   {
    "id": "economic_order_quantity_eoq",
+   "level": 3,
    "title": {
     "es": "Pedido óptimo (Wilson)",
     "en": "Economic order quantity (EOQ)",

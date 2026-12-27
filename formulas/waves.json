@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "wavelength",
+   "level": 2,
    "title": {
     "es": "Longitud de onda",
     "en": "Wavelength",
@@ -144,6 +145,7 @@
   },
   {
    "id": "wave_speed",
+   "level": 2,
    "title": {
     "es": "Velocidad de una onda",
     "en": "Wave speed",
@@ -253,6 +255,7 @@
   },
   {
    "id": "speed_of_sound_in_air",
+   "level": 3,
    "title": {
     "es": "Velocidad del sonido en el aire",
     "en": "Speed of sound in air",
@@ -328,6 +331,7 @@
   },
   {
    "id": "wave_speed_on_a_string",
+   "level": 4,
    "title": {
     "es": "Velocidad de una onda en una cuerda",
     "en": "Wave speed on a string",
@@ -438,6 +442,7 @@
   },
   {
    "id": "frequency_of_a_string",
+   "level": 3,
    "title": {
     "es": "Frecuencia de una cuerda",
     "en": "Frequency of a string",
@@ -618,6 +623,7 @@
   },
   {
    "id": "frequency_of_an_open_pipe",
+   "level": 3,
    "title": {
     "es": "Frecuencia de un tubo abierto",
     "en": "Frequency of an open pipe",
@@ -763,6 +769,7 @@
   },
   {
    "id": "frequency_of_a_closed_pipe",
+   "level": 3,
    "title": {
     "es": "Frecuencia de un tubo cerrado",
     "en": "Frequency of a closed pipe",
@@ -908,6 +915,7 @@
   },
   {
    "id": "doppler_effect",
+   "level": 3,
    "title": {
     "es": "Efecto Doppler",
     "en": "Doppler effect",
@@ -1125,6 +1133,7 @@
   },
   {
    "id": "beat_frequency",
+   "level": 4,
    "title": {
     "es": "Frecuencia de los batidos",
     "en": "Beat frequency",
@@ -1235,6 +1244,7 @@
   },
   {
    "id": "frequency_of_a_musical_note",
+   "level": 3,
    "title": {
     "es": "Frecuencia de una nota musical",
     "en": "Frequency of a musical note",
@@ -1308,6 +1318,7 @@
   },
   {
    "id": "distance_from_an_echo",
+   "level": 2,
    "title": {
     "es": "Distancia por el eco",
     "en": "Distance from an echo",
@@ -1418,6 +1429,7 @@
   },
   {
    "id": "distance_to_lightning",
+   "level": 1,
    "title": {
     "es": "Distancia de un rayo",
     "en": "Distance to lightning",
@@ -1528,6 +1540,7 @@
   },
   {
    "id": "intensity_of_a_spherical_wave",
+   "level": 3,
    "title": {
     "es": "Intensidad de una onda esférica",
     "en": "Intensity of a spherical wave",
@@ -1637,6 +1650,7 @@
   },
   {
    "id": "sound_intensity_level",
+   "level": 3,
    "title": {
     "es": "Nivel de intensidad sonora",
     "en": "Sound intensity level",
@@ -1712,6 +1726,7 @@
   },
   {
    "id": "sound_level_at_another_distance",
+   "level": 3,
    "title": {
     "es": "Nivel sonoro a otra distancia",
     "en": "Sound level at another distance",
@@ -1856,6 +1871,7 @@
   },
   {
    "id": "sum_of_two_sound_levels",
+   "level": 3,
    "title": {
     "es": "Suma de dos niveles sonoros",
     "en": "Sum of two sound levels",
@@ -1964,6 +1980,7 @@
   },
   {
    "id": "reverberation_time_sabine",
+   "level": 4,
    "title": {
     "es": "Tiempo de reverberación (Sabine)",
     "en": "Reverberation time (Sabine)",
@@ -2074,6 +2091,7 @@
   },
   {
    "id": "snells_law_refraction",
+   "level": 3,
    "title": {
     "es": "Ley de Snell (refracción)",
     "en": "Snell’s law (refraction)",
@@ -2223,6 +2241,7 @@
   },
   {
    "id": "critical_angle",
+   "level": 3,
    "title": {
     "es": "Ángulo límite de reflexión total",
     "en": "Critical angle",
@@ -2337,6 +2356,7 @@
   },
   {
    "id": "brewsters_angle",
+   "level": 4,
    "title": {
     "es": "Ángulo de Brewster",
     "en": "Brewster’s angle",
@@ -2445,6 +2465,7 @@
   },
   {
    "id": "speed_of_light_in_a_medium",
+   "level": 3,
    "title": {
     "es": "Velocidad de la luz en un medio",
     "en": "Speed of light in a medium",
@@ -2547,6 +2568,7 @@
   },
   {
    "id": "image_distance_of_a_lens",
+   "level": 3,
    "title": {
     "es": "Posición de la imagen de una lente",
     "en": "Image distance of a lens",
@@ -2655,6 +2677,7 @@
   },
   {
    "id": "magnification_of_a_lens",
+   "level": 3,
    "title": {
     "es": "Aumento de una lente",
     "en": "Magnification of a lens",
@@ -2762,6 +2785,7 @@
   },
   {
    "id": "lens_power",
+   "level": 3,
    "title": {
     "es": "Potencia de una lente",
     "en": "Lens power",
@@ -2836,6 +2860,7 @@
   },
   {
    "id": "lensmakers_equation",
+   "level": 4,
    "title": {
     "es": "Ecuación del constructor de lentes",
     "en": "Lensmaker’s equation",
@@ -2977,6 +3002,7 @@
   },
   {
    "id": "focal_length_of_a_mirror",
+   "level": 3,
    "title": {
     "es": "Distancia focal de un espejo",
     "en": "Focal length of a mirror",
@@ -3051,6 +3077,7 @@
   },
   {
    "id": "telescope_magnification",
+   "level": 3,
    "title": {
     "es": "Aumento de un telescopio",
     "en": "Telescope magnification",
@@ -3158,6 +3185,7 @@
   },
   {
    "id": "resolution_limit_rayleigh",
+   "level": 4,
    "title": {
     "es": "Límite de resolución (Rayleigh)",
     "en": "Resolution limit (Rayleigh)",
@@ -3274,6 +3302,7 @@
   },
   {
    "id": "fringe_spacing_young",
+   "level": 3,
    "title": {
     "es": "Separación de franjas (Young)",
     "en": "Fringe spacing (Young)",
@@ -3419,6 +3448,7 @@
   },
   {
    "id": "diffraction_grating_angle",
+   "level": 4,
    "title": {
     "es": "Ángulo de una red de difracción",
     "en": "Diffraction grating angle",
@@ -3569,6 +3599,7 @@
   },
   {
    "id": "maluss_law",
+   "level": 4,
    "title": {
     "es": "Ley de Malus",
     "en": "Malus’s law",
@@ -3678,6 +3709,7 @@
   },
   {
    "id": "hyperfocal_distance",
+   "level": 4,
    "title": {
     "es": "Distancia hiperfocal",
     "en": "Hyperfocal distance",
@@ -3822,6 +3854,7 @@
   },
   {
    "id": "lens_angle_of_view",
+   "level": 3,
    "title": {
     "es": "Ángulo de visión de un objetivo",
     "en": "Lens angle of view",

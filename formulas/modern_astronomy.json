@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "mass_energy_equivalence",
+   "level": 3,
    "title": {
     "es": "Equivalencia masa-energía",
     "en": "Mass-energy equivalence",
@@ -138,6 +139,7 @@
   },
   {
    "id": "lorentz_factor",
+   "level": 3,
    "title": {
     "es": "Factor de Lorentz",
     "en": "Lorentz factor",
@@ -241,6 +243,7 @@
   },
   {
    "id": "time_dilation",
+   "level": 3,
    "title": {
     "es": "Dilatación del tiempo",
     "en": "Time dilation",
@@ -379,6 +382,7 @@
   },
   {
    "id": "length_contraction",
+   "level": 3,
    "title": {
     "es": "Contracción de longitudes",
     "en": "Length contraction",
@@ -517,6 +521,7 @@
   },
   {
    "id": "relativistic_kinetic_energy",
+   "level": 3,
    "title": {
     "es": "Energía cinética relativista",
     "en": "Relativistic kinetic energy",
@@ -655,6 +660,7 @@
   },
   {
    "id": "photon_energy_from_frequency",
+   "level": 3,
    "title": {
     "es": "Energía de un fotón por su frecuencia",
     "en": "Photon energy from frequency",
@@ -758,6 +764,7 @@
   },
   {
    "id": "photon_energy_from_wavelength",
+   "level": 3,
    "title": {
     "es": "Energía de un fotón por su longitud de onda",
     "en": "Photon energy from wavelength",
@@ -861,6 +868,7 @@
   },
   {
    "id": "joules_to_electronvolts",
+   "level": 3,
    "title": {
     "es": "Julios a electronvoltios",
     "en": "Joules to electronvolts",
@@ -935,6 +943,7 @@
   },
   {
    "id": "photoelectric_effect",
+   "level": 3,
    "title": {
     "es": "Efecto fotoeléctrico",
     "en": "Photoelectric effect",
@@ -1079,6 +1088,7 @@
   },
   {
    "id": "de_broglie_wavelength",
+   "level": 3,
    "title": {
     "es": "Longitud de onda de De Broglie",
     "en": "De Broglie wavelength",
@@ -1216,6 +1226,7 @@
   },
   {
    "id": "heisenberg_uncertainty_principle",
+   "level": 3,
    "title": {
     "es": "Principio de incertidumbre de Heisenberg",
     "en": "Heisenberg uncertainty principle",
@@ -1318,6 +1329,7 @@
   },
   {
    "id": "compton_effect",
+   "level": 4,
    "title": {
     "es": "Efecto Compton",
     "en": "Compton effect",
@@ -1420,6 +1432,7 @@
   },
   {
    "id": "wiens_displacement_law",
+   "level": 3,
    "title": {
     "es": "Ley de Wien",
     "en": "Wien’s displacement law",
@@ -1523,6 +1536,7 @@
   },
   {
    "id": "hydrogen_energy_levels",
+   "level": 3,
    "title": {
     "es": "Niveles de energía del hidrógeno",
     "en": "Hydrogen energy levels",
@@ -1633,6 +1647,7 @@
   },
   {
    "id": "transition_wavelength_rydberg",
+   "level": 3,
    "title": {
     "es": "Longitud de onda de una transición (Rydberg)",
     "en": "Transition wavelength (Rydberg)",
@@ -1778,6 +1793,7 @@
   },
   {
    "id": "radioactive_decay",
+   "level": 3,
    "title": {
     "es": "Desintegración radiactiva",
     "en": "Radioactive decay",
@@ -1922,6 +1938,7 @@
   },
   {
    "id": "carbon_14_dating",
+   "level": 3,
    "title": {
     "es": "Datación por carbono 14",
     "en": "Carbon-14 dating",
@@ -1997,6 +2014,7 @@
   },
   {
    "id": "nuclear_binding_energy",
+   "level": 3,
    "title": {
     "es": "Energía de enlace nuclear",
     "en": "Nuclear binding energy",
@@ -2100,6 +2118,7 @@
   },
   {
    "id": "surface_gravity_of_a_body",
+   "level": 3,
    "title": {
     "es": "Gravedad en la superficie de un astro",
     "en": "Surface gravity of a body",
@@ -2238,6 +2257,7 @@
   },
   {
    "id": "escape_velocity",
+   "level": 3,
    "title": {
     "es": "Velocidad de escape",
     "en": "Escape velocity",
@@ -2376,6 +2396,7 @@
   },
   {
    "id": "orbital_speed",
+   "level": 3,
    "title": {
     "es": "Velocidad orbital",
     "en": "Orbital speed",
@@ -2514,6 +2535,7 @@
   },
   {
    "id": "orbital_period_keplers_third_law",
+   "level": 3,
    "title": {
     "es": "Periodo orbital (tercera ley de Kepler)",
     "en": "Orbital period (Kepler’s third law)",
@@ -2651,6 +2673,7 @@
   },
   {
    "id": "period_of_a_planet_in_years",
+   "level": 3,
    "title": {
     "es": "Periodo de un planeta en años",
     "en": "Period of a planet in years",
@@ -2726,6 +2749,7 @@
   },
   {
    "id": "geostationary_orbit_radius",
+   "level": 3,
    "title": {
     "es": "Radio de la órbita geoestacionaria",
     "en": "Geostationary orbit radius",
@@ -2864,6 +2888,7 @@
   },
   {
    "id": "schwarzschild_radius",
+   "level": 4,
    "title": {
     "es": "Radio de Schwarzschild",
     "en": "Schwarzschild radius",
@@ -2967,6 +2992,7 @@
   },
   {
    "id": "distance_from_parallax",
+   "level": 4,
    "title": {
     "es": "Distancia por paralaje",
     "en": "Distance from parallax",
@@ -3042,6 +3068,7 @@
   },
   {
    "id": "hubbles_law",
+   "level": 4,
    "title": {
     "es": "Ley de Hubble",
     "en": "Hubble’s law",
@@ -3151,6 +3178,7 @@
   },
   {
    "id": "absolute_magnitude_of_a_star",
+   "level": 4,
    "title": {
     "es": "Magnitud absoluta de una estrella",
     "en": "Absolute magnitude of a star",
@@ -3259,6 +3287,7 @@
   },
   {
    "id": "luminosity_of_a_star",
+   "level": 4,
    "title": {
     "es": "Luminosidad de una estrella",
     "en": "Luminosity of a star",
@@ -3396,6 +3425,7 @@
   },
   {
    "id": "redshift",
+   "level": 4,
    "title": {
     "es": "Corrimiento al rojo",
     "en": "Redshift",
@@ -3506,6 +3536,7 @@
   },
   {
    "id": "rocket_equation_tsiolkovsky",
+   "level": 4,
    "title": {
     "es": "Ecuación del cohete (Tsiolkovski)",
     "en": "Rocket equation (Tsiolkovsky)",
@@ -3656,6 +3687,7 @@
   },
   {
    "id": "light_years_to_kilometers",
+   "level": 2,
    "title": {
     "es": "Años luz a kilómetros",
     "en": "Light-years to kilometers",

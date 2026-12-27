@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "celsius_to_fahrenheit",
+   "level": 1,
    "title": {
     "es": "Celsius a Fahrenheit",
     "en": "Celsius to Fahrenheit",
@@ -110,6 +111,7 @@
   },
   {
    "id": "fahrenheit_to_celsius",
+   "level": 1,
    "title": {
     "es": "Fahrenheit a Celsius",
     "en": "Fahrenheit to Celsius",
@@ -185,6 +187,7 @@
   },
   {
    "id": "celsius_to_kelvin",
+   "level": 2,
    "title": {
     "es": "Celsius a kelvin",
     "en": "Celsius to kelvin",
@@ -260,6 +263,7 @@
   },
   {
    "id": "kelvin_to_celsius",
+   "level": 2,
    "title": {
     "es": "Kelvin a Celsius",
     "en": "Kelvin to Celsius",
@@ -335,6 +339,7 @@
   },
   {
    "id": "heat_to_change_temperature",
+   "level": 2,
    "title": {
     "es": "Calor para cambiar la temperatura",
     "en": "Heat to change temperature",
@@ -479,6 +484,7 @@
   },
   {
    "id": "heat_of_phase_change",
+   "level": 2,
    "title": {
     "es": "Calor de cambio de estado",
     "en": "Heat of phase change",
@@ -588,6 +594,7 @@
   },
   {
    "id": "equilibrium_temperature_of_a_mixture",
+   "level": 2,
    "title": {
     "es": "Temperatura de equilibrio de una mezcla",
     "en": "Equilibrium temperature of a mixture",
@@ -838,6 +845,7 @@
   },
   {
    "id": "heating_time",
+   "level": 3,
    "title": {
     "es": "Tiempo para calentar",
     "en": "Heating time",
@@ -1017,6 +1025,7 @@
   },
   {
    "id": "linear_thermal_expansion",
+   "level": 3,
    "title": {
     "es": "Dilatación lineal",
     "en": "Linear thermal expansion",
@@ -1159,6 +1168,7 @@
   },
   {
    "id": "area_thermal_expansion",
+   "level": 3,
    "title": {
     "es": "Dilatación superficial",
     "en": "Area thermal expansion",
@@ -1301,6 +1311,7 @@
   },
   {
    "id": "volume_thermal_expansion",
+   "level": 3,
    "title": {
     "es": "Dilatación volumétrica",
     "en": "Volume thermal expansion",
@@ -1443,6 +1454,7 @@
   },
   {
    "id": "heat_conduction_fourier",
+   "level": 4,
    "title": {
     "es": "Conducción de calor (Fourier)",
     "en": "Heat conduction (Fourier)",
@@ -1622,6 +1634,7 @@
   },
   {
    "id": "heat_convection",
+   "level": 4,
    "title": {
     "es": "Convección de calor",
     "en": "Heat convection",
@@ -1765,6 +1778,7 @@
   },
   {
    "id": "thermal_radiation_stefan_boltzmann",
+   "level": 4,
    "title": {
     "es": "Radiación térmica (Stefan-Boltzmann)",
     "en": "Thermal radiation (Stefan-Boltzmann)",
@@ -1936,6 +1950,7 @@
   },
   {
    "id": "thermal_resistance",
+   "level": 4,
    "title": {
     "es": "Resistencia térmica",
     "en": "Thermal resistance",
@@ -2081,6 +2096,7 @@
   },
   {
    "id": "boyles_law",
+   "level": 2,
    "title": {
     "es": "Ley de Boyle",
     "en": "Boyle’s law",
@@ -2226,6 +2242,7 @@
   },
   {
    "id": "charless_law",
+   "level": 2,
    "title": {
     "es": "Ley de Charles",
     "en": "Charles’s law",
@@ -2371,6 +2388,7 @@
   },
   {
    "id": "gay_lussacs_law",
+   "level": 2,
    "title": {
     "es": "Ley de Gay-Lussac",
     "en": "Gay-Lussac’s law",
@@ -2516,6 +2534,7 @@
   },
   {
    "id": "combined_gas_law",
+   "level": 2,
    "title": {
     "es": "Ley combinada de los gases",
     "en": "Combined gas law",
@@ -2731,6 +2750,7 @@
   },
   {
    "id": "work_at_constant_pressure",
+   "level": 3,
    "title": {
     "es": "Trabajo a presión constante",
     "en": "Work at constant pressure",
@@ -2876,6 +2896,7 @@
   },
   {
    "id": "work_at_constant_temperature",
+   "level": 4,
    "title": {
     "es": "Trabajo a temperatura constante",
     "en": "Work at constant temperature",
@@ -3084,6 +3105,7 @@
   },
   {
    "id": "final_pressure_in_an_adiabatic_process",
+   "level": 4,
    "title": {
     "es": "Presión final en un proceso adiabático",
     "en": "Final pressure in an adiabatic process",
@@ -3262,6 +3284,7 @@
   },
   {
    "id": "first_law_of_thermodynamics",
+   "level": 3,
    "title": {
     "es": "Primer principio de la termodinámica",
     "en": "First law of thermodynamics",
@@ -3370,6 +3393,7 @@
   },
   {
    "id": "carnot_efficiency",
+   "level": 4,
    "title": {
     "es": "Rendimiento de Carnot",
     "en": "Carnot efficiency",
@@ -3486,6 +3510,7 @@
   },
   {
    "id": "ideal_heat_pump_cop",
+   "level": 4,
    "title": {
     "es": "Eficiencia ideal de una bomba de calor",
     "en": "Ideal heat pump COP",
@@ -3603,6 +3628,7 @@
   },
   {
    "id": "ideal_refrigerator_cop",
+   "level": 4,
    "title": {
     "es": "Eficiencia ideal de un frigorífico",
     "en": "Ideal refrigerator COP",
@@ -3720,6 +3746,7 @@
   },
   {
    "id": "entropy_change",
+   "level": 4,
    "title": {
     "es": "Variación de entropía",
     "en": "Entropy change",
@@ -3828,6 +3855,7 @@
   },
   {
    "id": "root_mean_square_speed_of_a_gas",
+   "level": 4,
    "title": {
     "es": "Velocidad cuadrática media de un gas",
     "en": "Root-mean-square speed of a gas",
@@ -3966,6 +3994,7 @@
   },
   {
    "id": "mean_kinetic_energy_of_a_molecule",
+   "level": 4,
    "title": {
     "es": "Energía cinética media de una molécula",
     "en": "Mean kinetic energy of a molecule",
@@ -4069,6 +4098,7 @@
   },
   {
    "id": "newtons_law_of_cooling",
+   "level": 4,
    "title": {
     "es": "Enfriamiento de Newton",
     "en": "Newton’s law of cooling",
@@ -4248,6 +4278,7 @@
   },
   {
    "id": "dew_point_magnus",
+   "level": 4,
    "title": {
     "es": "Punto de rocío (Magnus)",
     "en": "Dew point (Magnus)",
@@ -4358,6 +4389,7 @@
   },
   {
    "id": "wind_chill",
+   "level": 3,
    "title": {
     "es": "Sensación térmica por viento",
     "en": "Wind chill",

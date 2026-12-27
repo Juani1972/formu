@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "kinetic_energy",
+   "level": 2,
    "title": {
     "es": "Energía cinética",
     "en": "Kinetic energy",
@@ -144,6 +145,7 @@
   },
   {
    "id": "potential_energy",
+   "level": 2,
    "title": {
     "es": "Energía potencial gravitatoria",
     "en": "Gravitational potential energy",
@@ -288,6 +290,7 @@
   },
   {
    "id": "uniform_acceleration",
+   "level": 2,
    "title": {
     "es": "Movimiento uniformemente acelerado",
     "en": "Uniformly accelerated motion",
@@ -431,6 +434,7 @@
   },
   {
    "id": "newton_second",
+   "level": 2,
    "title": {
     "es": "Segunda ley de Newton",
     "en": "Newton’s second law",
@@ -540,6 +544,7 @@
   },
   {
    "id": "gravitation",
+   "level": 2,
    "title": {
     "es": "Ley de la gravitación universal",
     "en": "Law of universal gravitation",
@@ -685,6 +690,7 @@
   },
   {
    "id": "projectile_range",
+   "level": 3,
    "title": {
     "es": "Alcance de un proyectil",
     "en": "Projectile range",
@@ -857,6 +863,7 @@
   },
   {
    "id": "pendulum",
+   "level": 3,
    "title": {
     "es": "Periodo de un péndulo",
     "en": "Pendulum period",
@@ -995,6 +1002,7 @@
   },
   {
    "id": "density",
+   "level": 2,
    "title": {
     "es": "Densidad",
     "en": "Density",
@@ -1105,6 +1113,7 @@
   },
   {
    "id": "average_speed",
+   "level": 1,
    "title": {
     "es": "Velocidad media",
     "en": "Average speed",
@@ -1214,6 +1223,7 @@
   },
   {
    "id": "final_speed_with_constant_acceleration",
+   "level": 2,
    "title": {
     "es": "Velocidad final con aceleración constante",
     "en": "Final speed with constant acceleration",
@@ -1357,6 +1367,7 @@
   },
   {
    "id": "final_speed_without_time",
+   "level": 2,
    "title": {
     "es": "Velocidad final sin conocer el tiempo",
     "en": "Final speed without time",
@@ -1500,6 +1511,7 @@
   },
   {
    "id": "average_acceleration",
+   "level": 2,
    "title": {
     "es": "Aceleración media",
     "en": "Average acceleration",
@@ -1642,6 +1654,7 @@
   },
   {
    "id": "braking_distance",
+   "level": 2,
    "title": {
     "es": "Distancia de frenado",
     "en": "Braking distance",
@@ -1785,6 +1798,7 @@
   },
   {
    "id": "total_stopping_distance",
+   "level": 2,
    "title": {
     "es": "Distancia total de detención",
     "en": "Total stopping distance",
@@ -1963,6 +1977,7 @@
   },
   {
    "id": "free_fall_time",
+   "level": 2,
    "title": {
     "es": "Tiempo de caída libre",
     "en": "Free-fall time",
@@ -2072,6 +2087,7 @@
   },
   {
    "id": "free_fall_impact_speed",
+   "level": 2,
    "title": {
     "es": "Velocidad de impacto en caída libre",
     "en": "Free-fall impact speed",
@@ -2181,6 +2197,7 @@
   },
   {
    "id": "maximum_height_of_a_vertical_throw",
+   "level": 2,
    "title": {
     "es": "Altura máxima de un lanzamiento vertical",
     "en": "Maximum height of a vertical throw",
@@ -2289,6 +2306,7 @@
   },
   {
    "id": "projectile_flight_time",
+   "level": 3,
    "title": {
     "es": "Tiempo de vuelo de un proyectil",
     "en": "Projectile flight time",
@@ -2433,6 +2451,7 @@
   },
   {
    "id": "maximum_height_of_a_projectile",
+   "level": 3,
    "title": {
     "es": "Altura máxima de un proyectil",
     "en": "Maximum height of a projectile",
@@ -2577,6 +2596,7 @@
   },
   {
    "id": "range_of_a_horizontal_throw",
+   "level": 3,
    "title": {
     "es": "Alcance de un tiro horizontal",
     "en": "Range of a horizontal throw",
@@ -2720,6 +2740,7 @@
   },
   {
    "id": "time_for_two_objects_to_meet",
+   "level": 2,
    "title": {
     "es": "Tiempo de encuentro de dos móviles",
     "en": "Time for two objects to meet",
@@ -2863,6 +2884,7 @@
   },
   {
    "id": "time_to_catch_up",
+   "level": 2,
    "title": {
     "es": "Tiempo de alcance de dos móviles",
     "en": "Time to catch up",
@@ -3013,6 +3035,7 @@
   },
   {
    "id": "weight",
+   "level": 2,
    "title": {
     "es": "Peso",
     "en": "Weight",
@@ -3122,6 +3145,7 @@
   },
   {
    "id": "friction_force",
+   "level": 2,
    "title": {
     "es": "Fuerza de rozamiento",
     "en": "Friction force",
@@ -3230,6 +3254,7 @@
   },
   {
    "id": "parallel_force_on_an_incline",
+   "level": 3,
    "title": {
     "es": "Fuerza paralela en un plano inclinado",
     "en": "Parallel force on an incline",
@@ -3375,6 +3400,7 @@
   },
   {
    "id": "normal_force_on_an_incline",
+   "level": 3,
    "title": {
     "es": "Fuerza normal en un plano inclinado",
     "en": "Normal force on an incline",
@@ -3520,6 +3546,7 @@
   },
   {
    "id": "acceleration_on_an_incline_with_friction",
+   "level": 3,
    "title": {
     "es": "Aceleración en un plano inclinado con rozamiento",
     "en": "Acceleration on an incline with friction",
@@ -3670,6 +3697,7 @@
   },
   {
    "id": "atwood_machine",
+   "level": 3,
    "title": {
     "es": "Máquina de Atwood",
     "en": "Atwood machine",
@@ -3815,6 +3843,7 @@
   },
   {
    "id": "centripetal_acceleration",
+   "level": 3,
    "title": {
     "es": "Aceleración centrípeta",
     "en": "Centripetal acceleration",
@@ -3923,6 +3952,7 @@
   },
   {
    "id": "centripetal_force",
+   "level": 3,
    "title": {
     "es": "Fuerza centrípeta",
     "en": "Centripetal force",
@@ -4066,6 +4096,7 @@
   },
   {
    "id": "maximum_speed_in_a_curve",
+   "level": 3,
    "title": {
     "es": "Velocidad máxima en una curva",
     "en": "Maximum speed in a curve",
@@ -4210,6 +4241,7 @@
   },
   {
    "id": "banking_angle_of_a_curve",
+   "level": 3,
    "title": {
     "es": "Ángulo de peralte de una curva",
     "en": "Banking angle of a curve",
@@ -4353,6 +4385,7 @@
   },
   {
    "id": "angular_speed",
+   "level": 2,
    "title": {
     "es": "Velocidad angular",
     "en": "Angular speed",
@@ -4427,6 +4460,7 @@
   },
   {
    "id": "linear_speed_in_rotation",
+   "level": 2,
    "title": {
     "es": "Velocidad lineal en un giro",
     "en": "Linear speed in rotation",
@@ -4535,6 +4569,7 @@
   },
   {
    "id": "frequency",
+   "level": 2,
    "title": {
     "es": "Frecuencia",
     "en": "Frequency",
@@ -4609,6 +4644,7 @@
   },
   {
    "id": "momentum",
+   "level": 3,
    "title": {
     "es": "Cantidad de movimiento",
     "en": "Momentum",
@@ -4718,6 +4754,7 @@
   },
   {
    "id": "impulse",
+   "level": 3,
    "title": {
     "es": "Impulso",
     "en": "Impulse",
@@ -4826,6 +4863,7 @@
   },
   {
    "id": "perfectly_inelastic_collision",
+   "level": 3,
    "title": {
     "es": "Choque totalmente inelástico",
     "en": "Perfectly inelastic collision",
@@ -5004,6 +5042,7 @@
   },
   {
    "id": "elastic_collision_final_speed_of_body_1",
+   "level": 4,
    "title": {
     "es": "Choque elástico (velocidad final del cuerpo 1)",
     "en": "Elastic collision (final speed of body 1)",
@@ -5182,6 +5221,7 @@
   },
   {
    "id": "elastic_collision_final_speed_of_body_2",
+   "level": 4,
    "title": {
     "es": "Choque elástico (velocidad final del cuerpo 2)",
     "en": "Elastic collision (final speed of body 2)",
@@ -5360,6 +5400,7 @@
   },
   {
    "id": "recoil_speed",
+   "level": 3,
    "title": {
     "es": "Velocidad de retroceso",
     "en": "Recoil speed",
@@ -5503,6 +5544,7 @@
   },
   {
    "id": "work_done_by_a_force",
+   "level": 2,
    "title": {
     "es": "Trabajo de una fuerza",
     "en": "Work done by a force",
@@ -5645,6 +5687,7 @@
   },
   {
    "id": "average_power",
+   "level": 2,
    "title": {
     "es": "Potencia media",
     "en": "Average power",
@@ -5753,6 +5796,7 @@
   },
   {
    "id": "power_at_constant_speed",
+   "level": 3,
    "title": {
     "es": "Potencia de una fuerza a velocidad constante",
     "en": "Power at constant speed",
@@ -5860,6 +5904,7 @@
   },
   {
    "id": "power_to_lift_a_load",
+   "level": 2,
    "title": {
     "es": "Potencia para elevar una carga",
     "en": "Power to lift a load",
@@ -6040,6 +6085,7 @@
   },
   {
    "id": "efficiency_of_a_machine",
+   "level": 2,
    "title": {
     "es": "Rendimiento de una máquina",
     "en": "Efficiency of a machine",
@@ -6155,6 +6201,7 @@
   },
   {
    "id": "mechanical_energy",
+   "level": 2,
    "title": {
     "es": "Energía mecánica",
     "en": "Mechanical energy",
@@ -6333,6 +6380,7 @@
   },
   {
    "id": "hookes_law",
+   "level": 2,
    "title": {
     "es": "Ley de Hooke",
     "en": "Hooke’s law",
@@ -6442,6 +6490,7 @@
   },
   {
    "id": "elastic_potential_energy",
+   "level": 3,
    "title": {
     "es": "Energía potencial elástica",
     "en": "Elastic potential energy",
@@ -6551,6 +6600,7 @@
   },
   {
    "id": "period_of_a_mass_on_a_spring",
+   "level": 3,
    "title": {
     "es": "Periodo de una masa en un muelle",
     "en": "Period of a mass on a spring",
@@ -6661,6 +6711,7 @@
   },
   {
    "id": "springs_in_series",
+   "level": 4,
    "title": {
     "es": "Muelles en serie",
     "en": "Springs in series",
@@ -6771,6 +6822,7 @@
   },
   {
    "id": "springs_in_parallel",
+   "level": 4,
    "title": {
     "es": "Muelles en paralelo",
     "en": "Springs in parallel",
@@ -6881,6 +6933,7 @@
   },
   {
    "id": "position_in_simple_harmonic_motion",
+   "level": 3,
    "title": {
     "es": "Posición en un movimiento armónico simple",
     "en": "Position in simple harmonic motion",
@@ -7061,6 +7114,7 @@
   },
   {
    "id": "maximum_speed_in_simple_harmonic_motion",
+   "level": 3,
    "title": {
     "es": "Velocidad máxima en un movimiento armónico simple",
     "en": "Maximum speed in simple harmonic motion",
@@ -7170,6 +7224,7 @@
   },
   {
    "id": "gravity_measured_with_a_pendulum",
+   "level": 3,
    "title": {
     "es": "Gravedad medida con un péndulo",
     "en": "Gravity measured with a pendulum",
@@ -7279,6 +7334,7 @@
   },
   {
    "id": "torque",
+   "level": 3,
    "title": {
     "es": "Momento de una fuerza",
     "en": "Torque",
@@ -7422,6 +7478,7 @@
   },
   {
    "id": "law_of_the_lever",
+   "level": 2,
    "title": {
     "es": "Ley de la palanca",
     "en": "Law of the lever",
@@ -7565,6 +7622,7 @@
   },
   {
    "id": "force_with_movable_pulleys",
+   "level": 2,
    "title": {
     "es": "Fuerza con poleas móviles",
     "en": "Force with movable pulleys",
@@ -7675,6 +7733,7 @@
   },
   {
    "id": "moment_of_inertia_of_a_disk",
+   "level": 4,
    "title": {
     "es": "Momento de inercia de un disco",
     "en": "Moment of inertia of a disk",
@@ -7785,6 +7844,7 @@
   },
   {
    "id": "moment_of_inertia_of_a_solid_sphere",
+   "level": 4,
    "title": {
     "es": "Momento de inercia de una esfera",
     "en": "Moment of inertia of a solid sphere",
@@ -7894,6 +7954,7 @@
   },
   {
    "id": "moment_of_inertia_of_a_rod_about_its_center",
+   "level": 4,
    "title": {
     "es": "Momento de inercia de una varilla por el centro",
     "en": "Moment of inertia of a rod about its center",
@@ -8003,6 +8064,7 @@
   },
   {
    "id": "rotational_kinetic_energy",
+   "level": 4,
    "title": {
     "es": "Energía cinética de rotación",
     "en": "Rotational kinetic energy",
@@ -8111,6 +8173,7 @@
   },
   {
    "id": "angular_momentum",
+   "level": 3,
    "title": {
     "es": "Momento angular",
     "en": "Angular momentum",
@@ -8219,6 +8282,7 @@
   },
   {
    "id": "angular_acceleration",
+   "level": 4,
    "title": {
     "es": "Aceleración angular",
     "en": "Angular acceleration",
@@ -8327,6 +8391,7 @@
   },
   {
    "id": "center_of_mass_of_two_bodies",
+   "level": 4,
    "title": {
     "es": "Centro de masas de dos cuerpos",
     "en": "Center of mass of two bodies",

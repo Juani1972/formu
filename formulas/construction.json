@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "concrete_volume_for_a_slab",
+   "level": 2,
    "title": {
     "es": "Volumen de hormigón de una losa",
     "en": "Concrete volume for a slab",
@@ -180,6 +181,7 @@
   },
   {
    "id": "wall_area_of_a_room",
+   "level": 2,
    "title": {
     "es": "Superficie de las paredes de una habitación",
     "en": "Wall area of a room",
@@ -325,6 +327,7 @@
   },
   {
    "id": "liters_of_paint",
+   "level": 2,
    "title": {
     "es": "Litros de pintura",
     "en": "Liters of paint",
@@ -469,6 +472,7 @@
   },
   {
    "id": "number_of_tiles",
+   "level": 2,
    "title": {
     "es": "Número de baldosas",
     "en": "Number of tiles",
@@ -649,6 +653,7 @@
   },
   {
    "id": "number_of_steps",
+   "level": 2,
    "title": {
     "es": "Número de peldaños",
     "en": "Number of steps",
@@ -759,6 +764,7 @@
   },
   {
    "id": "stair_comfort_blondel",
+   "level": 3,
    "title": {
     "es": "Comodidad de una escalera (Blondel)",
     "en": "Stair comfort (Blondel)",
@@ -897,6 +903,7 @@
   },
   {
    "id": "ramp_slope",
+   "level": 2,
    "title": {
     "es": "Pendiente de una rampa",
     "en": "Ramp slope",
@@ -1006,6 +1013,7 @@
   },
   {
    "id": "weight_of_a_round_bar",
+   "level": 2,
    "title": {
     "es": "Peso de una barra redonda",
     "en": "Weight of a round bar",
@@ -1151,6 +1159,7 @@
   },
   {
    "id": "weight_of_a_sheet",
+   "level": 2,
    "title": {
     "es": "Peso de una chapa",
     "en": "Weight of a sheet",
@@ -1331,6 +1340,7 @@
   },
   {
    "id": "mechanical_stress",
+   "level": 3,
    "title": {
     "es": "Tensión mecánica",
     "en": "Mechanical stress",
@@ -1440,6 +1450,7 @@
   },
   {
    "id": "strain",
+   "level": 3,
    "title": {
     "es": "Deformación unitaria",
     "en": "Strain",
@@ -1548,6 +1559,7 @@
   },
   {
    "id": "elongation_of_a_bar",
+   "level": 3,
    "title": {
     "es": "Alargamiento de una barra",
     "en": "Elongation of a bar",
@@ -1727,6 +1739,7 @@
   },
   {
    "id": "safety_factor",
+   "level": 3,
    "title": {
     "es": "Coeficiente de seguridad",
     "en": "Safety factor",
@@ -1836,6 +1849,7 @@
   },
   {
    "id": "second_moment_of_area_of_a_rectangle",
+   "level": 4,
    "title": {
     "es": "Momento de inercia de una sección rectangular",
     "en": "Second moment of area of a rectangle",
@@ -1946,6 +1960,7 @@
   },
   {
    "id": "section_modulus_of_a_rectangle",
+   "level": 4,
    "title": {
     "es": "Módulo resistente de una sección rectangular",
     "en": "Section modulus of a rectangle",
@@ -2056,6 +2071,7 @@
   },
   {
    "id": "maximum_moment_in_a_simply_supported_beam",
+   "level": 4,
    "title": {
     "es": "Momento máximo en una viga apoyada",
     "en": "Maximum moment in a simply supported beam",
@@ -2165,6 +2181,7 @@
   },
   {
    "id": "deflection_of_a_simply_supported_beam",
+   "level": 4,
    "title": {
     "es": "Flecha de una viga apoyada",
     "en": "Deflection of a simply supported beam",
@@ -2344,6 +2361,7 @@
   },
   {
    "id": "bending_stress",
+   "level": 4,
    "title": {
     "es": "Tensión por flexión",
     "en": "Bending stress",
@@ -2488,6 +2506,7 @@
   },
   {
    "id": "critical_buckling_load_euler",
+   "level": 4,
    "title": {
     "es": "Carga crítica de pandeo (Euler)",
     "en": "Critical buckling load (Euler)",
@@ -2667,6 +2686,7 @@
   },
   {
    "id": "gear_speed",
+   "level": 2,
    "title": {
     "es": "Velocidad de un engranaje",
     "en": "Gear speed",
@@ -2812,6 +2832,7 @@
   },
   {
    "id": "torque_from_power",
+   "level": 3,
    "title": {
     "es": "Par motor a partir de la potencia",
     "en": "Torque from power",
@@ -2922,6 +2943,7 @@
   },
   {
    "id": "spindle_speed",
+   "level": 3,
    "title": {
     "es": "Velocidad de giro para mecanizar",
     "en": "Spindle speed",
@@ -3032,6 +3054,7 @@
   },
   {
    "id": "heating_power_for_a_room",
+   "level": 2,
    "title": {
     "es": "Potencia de calefacción de una habitación",
     "en": "Heating power for a room",

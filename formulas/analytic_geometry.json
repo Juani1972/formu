@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "midpoint_x",
+   "level": 2,
    "title": {
     "es": "Punto medio (x)",
     "en": "Midpoint (x)",
@@ -140,6 +141,7 @@
   },
   {
    "id": "midpoint_y",
+   "level": 2,
    "title": {
     "es": "Punto medio (y)",
     "en": "Midpoint (y)",
@@ -245,6 +247,7 @@
   },
   {
    "id": "slope_of_the_line_through_two_points",
+   "level": 2,
    "title": {
     "es": "Pendiente de la recta por dos puntos",
     "en": "Slope of the line through two points",
@@ -416,6 +419,7 @@
   },
   {
    "id": "intercept_of_the_line_through_two_points",
+   "level": 2,
    "title": {
     "es": "Ordenada en el origen de la recta por dos puntos",
     "en": "Intercept of the line through two points",
@@ -587,6 +591,7 @@
   },
   {
    "id": "slope_of_the_perpendicular_line",
+   "level": 3,
    "title": {
     "es": "Pendiente de la recta perpendicular",
     "en": "Slope of the perpendicular line",
@@ -659,6 +664,7 @@
   },
   {
    "id": "angle_between_two_lines",
+   "level": 3,
    "title": {
     "es": "Ángulo entre dos rectas",
     "en": "Angle between two lines",
@@ -764,6 +770,7 @@
   },
   {
    "id": "distance_from_a_point_to_a_line",
+   "level": 3,
    "title": {
     "es": "Distancia de un punto a una recta",
     "en": "Distance from a point to a line",
@@ -996,6 +1003,7 @@
   },
   {
    "id": "distance_between_parallel_lines",
+   "level": 3,
    "title": {
     "es": "Distancia entre rectas paralelas",
     "en": "Distance between parallel lines",
@@ -1167,6 +1175,7 @@
   },
   {
    "id": "distance_from_a_point_to_a_plane",
+   "level": 3,
    "title": {
     "es": "Distancia de un punto a un plano",
     "en": "Distance from a point to a plane",
@@ -1465,6 +1474,7 @@
   },
   {
    "id": "distance_between_two_points_in_space",
+   "level": 3,
    "title": {
     "es": "Distancia entre dos puntos en el espacio",
     "en": "Distance between two points in space",
@@ -1703,6 +1713,7 @@
   },
   {
    "id": "triangle_area_from_its_vertices",
+   "level": 3,
    "title": {
     "es": "Área del triángulo por sus vértices",
     "en": "Triangle area from its vertices",
@@ -1940,6 +1951,7 @@
   },
   {
    "id": "magnitude_of_a_2d_vector",
+   "level": 2,
    "title": {
     "es": "Módulo de un vector en el plano",
     "en": "Magnitude of a 2D vector",
@@ -2046,6 +2058,7 @@
   },
   {
    "id": "magnitude_of_a_3d_vector",
+   "level": 3,
    "title": {
     "es": "Módulo de un vector en el espacio",
     "en": "Magnitude of a 3D vector",
@@ -2185,6 +2198,7 @@
   },
   {
    "id": "2d_dot_product",
+   "level": 3,
    "title": {
     "es": "Producto escalar en el plano",
     "en": "2D dot product",
@@ -2356,6 +2370,7 @@
   },
   {
    "id": "3d_dot_product",
+   "level": 3,
    "title": {
     "es": "Producto escalar en el espacio",
     "en": "3D dot product",
@@ -2593,6 +2608,7 @@
   },
   {
    "id": "angle_between_two_2d_vectors",
+   "level": 3,
    "title": {
     "es": "Ángulo entre dos vectores (plano)",
     "en": "Angle between two 2D vectors",
@@ -2764,6 +2780,7 @@
   },
   {
    "id": "angle_between_two_3d_vectors",
+   "level": 3,
    "title": {
     "es": "Ángulo entre dos vectores (espacio)",
     "en": "Angle between two 3D vectors",
@@ -3001,6 +3018,7 @@
   },
   {
    "id": "cross_product_x_component",
+   "level": 3,
    "title": {
     "es": "Producto vectorial (componente x)",
     "en": "Cross product (x component)",
@@ -3172,6 +3190,7 @@
   },
   {
    "id": "cross_product_y_component",
+   "level": 3,
    "title": {
     "es": "Producto vectorial (componente y)",
     "en": "Cross product (y component)",
@@ -3343,6 +3362,7 @@
   },
   {
    "id": "cross_product_z_component",
+   "level": 3,
    "title": {
     "es": "Producto vectorial (componente z)",
     "en": "Cross product (z component)",
@@ -3514,6 +3534,7 @@
   },
   {
    "id": "scalar_triple_product",
+   "level": 3,
    "title": {
     "es": "Producto mixto de tres vectores",
     "en": "Scalar triple product",
@@ -3851,6 +3872,7 @@
   },
   {
    "id": "projection_of_u_onto_v",
+   "level": 3,
    "title": {
     "es": "Proyección de u sobre v",
     "en": "Projection of u onto v",
@@ -4022,6 +4044,7 @@
   },
   {
    "id": "eccentricity_of_an_ellipse",
+   "level": 3,
    "title": {
     "es": "Excentricidad de la elipse",
     "en": "Eccentricity of an ellipse",
@@ -4135,6 +4158,7 @@
   },
   {
    "id": "eccentricity_of_a_hyperbola",
+   "level": 3,
    "title": {
     "es": "Excentricidad de la hipérbola",
     "en": "Eccentricity of a hyperbola",
@@ -4242,6 +4266,7 @@
   },
   {
    "id": "focal_length_of_a_parabola",
+   "level": 3,
    "title": {
     "es": "Distancia focal de una parábola",
     "en": "Focal length of a parabola",
@@ -4315,6 +4340,7 @@
   },
   {
    "id": "polar_to_cartesian_x",
+   "level": 3,
    "title": {
     "es": "Polares a cartesianas (x)",
     "en": "Polar to Cartesian (x)",
@@ -4421,6 +4447,7 @@
   },
   {
    "id": "polar_to_cartesian_y",
+   "level": 3,
    "title": {
     "es": "Polares a cartesianas (y)",
     "en": "Polar to Cartesian (y)",
@@ -4527,6 +4554,7 @@
   },
   {
    "id": "cartesian_to_polar_radius",
+   "level": 3,
    "title": {
     "es": "Cartesianas a polares (radio)",
     "en": "Cartesian to polar (radius)",

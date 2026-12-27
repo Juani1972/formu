@@ -35,6 +35,7 @@
  "formulas": [
   {
    "id": "z_score",
+   "level": 3,
    "title": {
     "es": "Puntuación típica",
     "en": "Standard score",
@@ -175,6 +176,7 @@
   },
   {
    "id": "normal_density",
+   "level": 4,
    "title": {
     "es": "Densidad de la normal",
     "en": "Normal density",
@@ -315,6 +317,7 @@
   },
   {
    "id": "binomial",
+   "level": 3,
    "title": {
     "es": "Probabilidad binomial",
     "en": "Binomial probability",
@@ -465,6 +468,7 @@
   },
   {
    "id": "margin_error",
+   "level": 3,
    "title": {
     "es": "Margen de error de una encuesta (95 %)",
     "en": "Survey margin of error (95%)",
@@ -574,6 +578,7 @@
   },
   {
    "id": "mean_of_five_values",
+   "level": 1,
    "title": {
     "es": "Media de cinco valores",
     "en": "Mean of five values",
@@ -779,6 +784,7 @@
   },
   {
    "id": "weighted_mean",
+   "level": 2,
    "title": {
     "es": "Media ponderada",
     "en": "Weighted mean",
@@ -1020,6 +1026,7 @@
   },
   {
    "id": "standard_deviation_of_five_values",
+   "level": 2,
    "title": {
     "es": "Desviación típica de cinco valores",
     "en": "Standard deviation of five values",
@@ -1225,6 +1232,7 @@
   },
   {
    "id": "coefficient_of_variation",
+   "level": 2,
    "title": {
     "es": "Coeficiente de variación",
     "en": "Coefficient of variation",
@@ -1331,6 +1339,7 @@
   },
   {
    "id": "range",
+   "level": 1,
    "title": {
     "es": "Rango de los datos",
     "en": "Range",
@@ -1443,6 +1452,7 @@
   },
   {
    "id": "interquartile_range",
+   "level": 2,
    "title": {
     "es": "Rango intercuartílico",
     "en": "Interquartile range",
@@ -1554,6 +1564,7 @@
   },
   {
    "id": "upper_outlier_limit",
+   "level": 3,
    "title": {
     "es": "Límite superior de valores atípicos",
     "en": "Upper outlier limit",
@@ -1666,6 +1677,7 @@
   },
   {
    "id": "lower_outlier_limit",
+   "level": 3,
    "title": {
     "es": "Límite inferior de valores atípicos",
     "en": "Lower outlier limit",
@@ -1778,6 +1790,7 @@
   },
   {
    "id": "standard_error_of_the_mean",
+   "level": 3,
    "title": {
     "es": "Error estándar de la media",
     "en": "Standard error of the mean",
@@ -1886,6 +1899,7 @@
   },
   {
    "id": "confidence_interval_upper_limit",
+   "level": 3,
    "title": {
     "es": "Intervalo de confianza (límite superior)",
     "en": "Confidence interval (upper limit)",
@@ -2060,6 +2074,7 @@
   },
   {
    "id": "confidence_interval_lower_limit",
+   "level": 3,
    "title": {
     "es": "Intervalo de confianza (límite inferior)",
     "en": "Confidence interval (lower limit)",
@@ -2234,6 +2249,7 @@
   },
   {
    "id": "sample_size_for_a_survey",
+   "level": 3,
    "title": {
     "es": "Tamaño de muestra para una encuesta",
     "en": "Sample size for a survey",
@@ -2376,6 +2392,7 @@
   },
   {
    "id": "one_sample_t_statistic",
+   "level": 4,
    "title": {
     "es": "Estadístico t de una muestra",
     "en": "One-sample t statistic",
@@ -2551,6 +2568,7 @@
   },
   {
    "id": "correlation_from_covariance_pearson",
+   "level": 3,
    "title": {
     "es": "Covarianza a correlación (Pearson)",
     "en": "Correlation from covariance (Pearson)",
@@ -2691,6 +2709,7 @@
   },
   {
    "id": "slope_of_the_regression_line",
+   "level": 3,
    "title": {
     "es": "Pendiente de la recta de regresión",
     "en": "Slope of the regression line",
@@ -2833,6 +2852,7 @@
   },
   {
    "id": "intercept_of_the_regression_line",
+   "level": 3,
    "title": {
     "es": "Ordenada de la recta de regresión",
     "en": "Intercept of the regression line",
@@ -3041,6 +3061,7 @@
   },
   {
    "id": "probability_of_a_or_b",
+   "level": 2,
    "title": {
     "es": "Probabilidad de A o B",
     "en": "Probability of A or B",
@@ -3197,6 +3218,7 @@
   },
   {
    "id": "conditional_probability",
+   "level": 3,
    "title": {
     "es": "Probabilidad condicionada",
     "en": "Conditional probability",
@@ -3310,6 +3332,7 @@
   },
   {
    "id": "bayes_theorem",
+   "level": 3,
    "title": {
     "es": "Teorema de Bayes",
     "en": "Bayes’ theorem",
@@ -3461,6 +3484,7 @@
   },
   {
    "id": "probability_of_at_least_one_success",
+   "level": 3,
    "title": {
     "es": "Probabilidad de al menos un acierto",
     "en": "Probability of at least one success",
@@ -3569,6 +3593,7 @@
   },
   {
    "id": "poisson_probability",
+   "level": 4,
    "title": {
     "es": "Probabilidad de Poisson",
     "en": "Poisson probability",
@@ -3677,6 +3702,7 @@
   },
   {
    "id": "geometric_probability",
+   "level": 4,
    "title": {
     "es": "Probabilidad geométrica",
     "en": "Geometric probability",
@@ -3785,6 +3811,7 @@
   },
   {
    "id": "exponential_distribution_cumulative",
+   "level": 4,
    "title": {
     "es": "Distribución exponencial (acumulada)",
     "en": "Exponential distribution (cumulative)",
@@ -3893,6 +3920,7 @@
   },
   {
    "id": "hypergeometric_probability",
+   "level": 4,
    "title": {
     "es": "Probabilidad hipergeométrica",
     "en": "Hypergeometric probability",
@@ -4095,6 +4123,7 @@
   },
   {
    "id": "mean_of_a_binomial",
+   "level": 3,
    "title": {
     "es": "Media de una binomial",
     "en": "Mean of a binomial",
@@ -4203,6 +4232,7 @@
   },
   {
    "id": "standard_deviation_of_a_binomial",
+   "level": 3,
    "title": {
     "es": "Desviación típica de una binomial",
     "en": "Standard deviation of a binomial",
@@ -4311,6 +4341,7 @@
   },
   {
    "id": "classifier_precision",
+   "level": 4,
    "title": {
     "es": "Precisión de un clasificador",
     "en": "Classifier precision",
@@ -4421,6 +4452,7 @@
   },
   {
    "id": "classifier_recall",
+   "level": 4,
    "title": {
     "es": "Exhaustividad de un clasificador",
     "en": "Classifier recall",
@@ -4531,6 +4563,7 @@
   },
   {
    "id": "classifier_accuracy",
+   "level": 4,
    "title": {
     "es": "Exactitud de un clasificador",
     "en": "Classifier accuracy",
@@ -4711,6 +4744,7 @@
   },
   {
    "id": "f1_score",
+   "level": 4,
    "title": {
     "es": "Valor F1",
     "en": "F1 score",
@@ -4856,6 +4890,7 @@
   },
   {
    "id": "positive_predictive_value_of_a_test",
+   "level": 4,
    "title": {
     "es": "Valor predictivo positivo de una prueba",
     "en": "Positive predictive value of a test",
